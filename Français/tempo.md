@@ -91,7 +91,7 @@
 **Todos são masculinos.**
 
 > [!NOTE]
-> Usa-se artigos somente para falar do dia em geral ou em datas completas. Ex.: `le dimanche` "aos domingos/todo domingo", `le dimanche 3 aôut` "domingo, 3 de agosto".
+> Usa-se artigos somente para falar do dia em geral ou em datas completas. Ex.: `le dimanche` "aos domingos/todo domingo", `le dimanche 3 août` "domingo, 3 de agosto".
 
 - `Lundi` Segunda-feira
 - `Mardi` Terça-feira

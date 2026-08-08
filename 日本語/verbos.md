@@ -442,7 +442,7 @@
 - <font size="5"><code><ruby>書<rt>か</rt></ruby>く</code></font> Escrever/Desenhar
 - <font size="5"><code><ruby>描<rt>えが</rt></ruby>く</code></font> Desenhar/Pintar
 - <font size="5"><code><ruby>焼<rt>や</rt></ruby>く</code></font> Grelhar/Assar/Fritar/Queimar/Torrar (T)
-    - Usado para todos os verbos quem envolvam fogo na culinária.
+    - Usado para todos os verbos que envolvam fogo na culinária.
 - <font size="5"><code><ruby>開<rt>あ</rt></ruby>く</code></font> Abrir (I)
     - Tem a nuance de criar uma abertura ou espaço vazio.
 - <font size="5"><code><ruby>開<rt>ひら</rt></ruby>く</code></font> Abrir (T/I)
@@ -847,7 +847,7 @@
     - Geralmente pelo gênero oposto.
 - <font size="5"><code><ruby>折<rt>お</rt></ruby>れる</code></font> Quebrar/Fraturar (I)
 - <font size="5"><code><ruby>焼<rt>や</rt></ruby>ける</code></font> Grelhar/Assar/Fritar/Torrar/Tostar/Queimar (I)
-    - Usado para todos os verbos quem envolvam fogo na culinária.
+    - Usado para todos os verbos que envolvam fogo na culinária.
 - <font size="5"><code><ruby>染<rt>そ</rt></ruby>める</code></font> Tingir
 - `いじめる` Atormentar/Provocar/Fazer bullying
 - <font size="5"><code><ruby>着<rt>き</rt>替<rt>が</rt></ruby>える</code></font> Trocar de roupa

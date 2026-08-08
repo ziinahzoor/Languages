@@ -116,12 +116,12 @@
     - O primeiro geralmente é mais subjetivo, enquanto o último é mais universal.
 
 > [!IMPORTANT]
-> Ambos <font size="5"><code><ruby>前<rt></rt></ruby></code></font> e <font size="5"><code><ruby>後<rt></rt></ruby></code></font> possuem tanto função temporal quanto espacial, mas elas podem parecer contraditórias, já que o primeiro pode ser traduzido como "antes" e "em frente" e o segundo como "depois" e "atrás".
-> Para compreender, podemos utilizar a analogia de <font size="5"><code><ruby>後<rt></rt></ruby></code></font> ser como o primeiro vagão de um trem. Ao passar por um túnel, todos os outros vagões ficam ATRÁS e vêm DEPOIS dele.
-> De maneira similar, <font size="5"><code><ruby>前<rt></rt></ruby></code></font> pode ser visto como o último vagão: todos os outros vêm ANTES e ficam NA FRENTE dele.
+> Ambos <font size="5"><code><ruby>前<rt>まえ</rt></ruby></code></font> e <font size="5"><code><ruby>後<rt>あと</rt></ruby></code></font> possuem tanto função temporal quanto espacial, mas elas podem parecer contraditórias, já que o primeiro pode ser traduzido como "antes" e "em frente" e o segundo como "depois" e "atrás".
+> Para compreender, podemos utilizar a analogia de <font size="5"><code><ruby>後<rt>あと</rt></ruby></code></font> ser como o primeiro vagão de um trem. Ao passar por um túnel, todos os outros vagões ficam ATRÁS e vêm DEPOIS dele.
+> De maneira similar, <font size="5"><code><ruby>前<rt>まえ</rt></ruby></code></font> pode ser visto como o último vagão: todos os outros vêm ANTES e ficam NA FRENTE dele.
 
 > [!IMPORTANT]
-> Ambos <font size="5"><code><ruby>前<rt></rt></ruby></code></font> e <font size="5"><code><ruby>先<rt></rt></ruby></code></font> indicam "antes" e "em frente", porém o primeiro tem uma nuance de ser uma posição direta, enquando o último indica que pode ser em qualquer ponto "antes" ou "em frente".
+> Ambos <font size="5"><code><ruby>前<rt>まえ</rt></ruby></code></font> e <font size="5"><code><ruby>先<rt>さき</rt></ruby></code></font> indicam "antes" e "em frente", porém o primeiro tem uma nuance de ser uma posição direta, enquando o último indica que pode ser em qualquer ponto "antes" ou "em frente".
 
 ## Orações subordinadas
 
