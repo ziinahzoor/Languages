@@ -580,6 +580,8 @@
 - `まつ` Esperar
 - <font size="5"><code><ruby>打<rt>う</rt></ruby>つ</code></font> Bater/Atingir/Acertar
     - Também utilizado em alguns casos figurados. Ex.: "O relógio bate 12 horas"
+    - <font size="5"><code><ruby>打<rt>う</rt></ruby>ち<ruby>上<rt>あ</rt></ruby>げる</code></font> Lançar/Disparar (T)
+    - <font size="5"><code><ruby>打<rt>う</rt></ruby>ち<ruby>明<rt>あ</rt></ruby>ける</code></font> Confidenciar/Revelar/Divulgar
 - <font size="5"><code><ruby>立<rt>た</rt></ruby>つ</code></font> Levantar/Ficar em pé (I)
     - <font size="5"><code><ruby>役<rt>やく</rt></ruby>に<ruby>立<rt>た</rt></ruby>つ</code></font> Ser útil/Ser prestativo
 - <font size="5"><code><ruby>持<rt>も</rt></ruby>つ</code></font> Carregar/Segurar
@@ -878,6 +880,7 @@
 - <font size="5"><code><ruby>終<rt>お</rt></ruby>える</code></font> Terminar/Graduar-se (T)
 - <font size="5"><code><ruby>勧<rt>すす</rt></ruby>める</code></font> Recomendar
 - <font size="5"><code><ruby>進<rt>すす</rt></ruby>める</code></font> Avançar/Adiantar/Levar adiante/Instar (T)
+- <font size="5"><code><ruby>明<rt>あ</rt></ruby>ける</code></font> Amanhecer
 
 ## Verbos する
 

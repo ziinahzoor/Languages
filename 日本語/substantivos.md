@@ -969,6 +969,7 @@
 - <font size="5"><code><ruby>同<rt>どう</rt>情<rt>じょう</rt></ruby></code></font> Simpatia/Compaixão/Pena
 - `ホームシック` Saudosidade/Saudade de casa
 - <font size="5"><code><ruby>楽<rt>らく</rt></ruby></code></font> Conforto/Relaxamento
+- <font size="5"><code><ruby>楽<rt>たの</rt></ruby>しみ</code></font> Prazer/Divertimento
 - `めまい` Tontura/Vertigem
 - <font size="5"><code><ruby>不<rt>ふ</rt>満<rt>まん</rt></ruby></code></font> Insatisfação/Descontentamento
 - <font size="5"><code><ruby>思<rt>おも</rt></ruby>いやり</code></font> Consideração
