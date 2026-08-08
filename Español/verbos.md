@@ -8,12 +8,14 @@
 - `Estar`
     - `Estar de acuerdo` Estar de acordo
     - `Estar listo` Estar pronto
+    - `Estar a tope` Estar lotado
 - `Hablar` Falar
 - `Necesitar` Necessitar
 - `Pagar`
 - `Trabajar` Trabalhar
 - `Interesar` Interessar
 - `Gustar` Gostar
+    - `Molar` Coloquial (Espanha)
 - `Encantar` Amar/Encantar
     - Geralmente não é usado com pessoas.
 - `Amar`
@@ -43,6 +45,7 @@
 - `Ducharse` Banhar-se
 - `Lavar`
 - `Lavarse` Lavar-se
+    - `Lavarse los dientes` Escovar os dentes
 - `Levantarse` Levantar-se
 - `Pintar`
 - `Empezar` Começar (Espanha)
@@ -51,6 +54,7 @@
 - `Buscar` Procurar
 - `Cerrar` Fechar
 - `Pasar` Passar
+    - `Pasárselo bien` Divertir-se/Passar bem
 - `Montar` Montar/Andar de
 - `Llegar` Chegar
 - `Derramar`
@@ -58,7 +62,7 @@
 - `Ayudar` Ajudar
 - `Dar`
 - `Estornudar` Espirrar
-- `Probar` Provar
+- `Probar` Provar/Experimentar
 - `Probarse` Experimentar
 - `Reprobar` Reprovar
 - `Almorzar` Almoçar
@@ -81,7 +85,7 @@
 - `Mandar`
 - `Girar` Virar
 - `Perdonar` Perdoar
-- `Contestar` Responder (por escrito)
+- `Contestar` Responder (por escrito ou telefone)
 - `Olvidar` Esquecer
     - `Olvidarse` Esquecer-se
 - `Alquilar` Alugar
@@ -99,6 +103,7 @@
     - `Llevar puesto` Vestir/Usar
         - Também pode ser simplesmente `llevar`.
     - `Llevarse bien` Se dar bem
+    - Também pode ser usado temporalmente para indicar há quanto tempo algo ocorre. Ex.: `Llevo seis años aquí` "Estou aqui há seis anos".
 - `Acostarse` Ir pra cama/Ir dormir
 - `Odiar`
 - `Acompañar` Acompanhar
@@ -122,7 +127,8 @@
 - `Pescar`
 - `Entrar`
 - `Reparar`
-- `Asar` Assar
+- `Asar` Assar/Grelhar
+- `Hornear` Assar (no forno)
 - `Completar`
 - `Preparar`
 - `Gastar`
@@ -162,9 +168,10 @@
 - `Desear` Desejar
 - `Tocar`
 - `Quitar` Tirar/Remover
+    - Também usado como "tomar" quando se refere a furtos e roubos.
 - `Saltar` Pular
 - `Besar` Beijar
-- `Picar`
+- `Picar` Picar/Coçar
     - Também pode ser "fazer um lanche"
 - `Importar`
 - `Mezclar` Misturar
@@ -186,6 +193,7 @@
 - `Grabar` Gravar
 - `Golpear` Acertar/Bater
 - `Dejar` Deixar
+    - `Dejarse` Emprestar
 - `Secar`
 - `Bajarse` Descer
 - `Funcionar`
@@ -232,6 +240,15 @@
 - `Mencionar`
 - `Sospechar` Suspeitar
 - `Multiplicar`
+- `Echarse la siesta` Tirar uma soneca
+- `Apuntarse` Topar/Estar dentro
+- `Peinarse` Pentear-se
+- `Alojar` Hospedar
+- `Tardar` Demorar/Levar (tempo)
+- `Exiliar` Exilar
+- `Pelar` Descascar
+- `Echar` Jogar/Lançar/Derramar/Despejar
+- `Trocear` Cortar (em pedaços)/Retalhar
 
 ## Los verbos -er
 
@@ -242,10 +259,12 @@
 - `Tener` Ter
     - `Tener éxito` Ter sucesso
     - `Tener ganas` Ter vontade
+    - `Tener una avería` Enguiçar
 - `Querer`
 - `Conocer` Conhecer
 - `Correr`
 - `Saber`
+    - `Saber a` Ter sabor de/Ter gosto de
 - `Leer` Ler
 - `Comprender` Entender
 - `Entender`
@@ -266,6 +285,7 @@
 - `Poner` Por/Colocar
     - `Ponerse` Vestir/Calçar/Sentir-se
         - Usado com emoções para significar "ficar", "tornar-se".
+    - É muito utilizado com pedidos em restaurantes. Ex.: `¿Qué le pongo?` "O que você gostaria (de pedir)?"
 - `Llover` Chover
 - `Poder`
 - `Perder`
@@ -273,6 +293,7 @@
 - `Coger` Pegar
     - Usado com esse sentido apenas na Espanha.
     - Na América Latina, possui conotação pejorativa.
+- `Recoger` Limpar/Arrumar (um quarto)
 - `Traer` Trazer
 - `Esconder`
 - `Encender` Acender/Ligar
@@ -301,6 +322,10 @@
 - `Barrer` Varrer
 - `Oler` Cheirar
     - `Oler mal` Feder
+- `Tejer` Tricotar
+- `Suspender` Reprovar/Ser reprovado
+- `Cocer` Cozinhar
+- `Soler` Costumar
 
 ## Los verbos -ir
 
@@ -313,6 +338,7 @@
 - `Escribir` Escrever
 - `Salir` Sair
 - `Dormir`
+    - `Dormirse` Dormir demais
 - `Abrir`
 - `Decir` Dizer
 - `Seguir`
@@ -322,6 +348,8 @@
 - `Preferir`
 - `Pedir`
     - `Pedir prestado` Pedir emprestado
+    - `Pedir hora` Marcar hora/Marcar consulta
+    - `Pedir una cita` Marcar uma consulta
 - `Servir`
 - `Pedir`
 - `Morir` Morrer
@@ -339,7 +367,7 @@
 - `Imprimir`
 - `Conducir` Dirigir
 - `Cubrir` Cobrir
-- `Recibir` Receber
+- `` Receber
 - `Construir`
 - `Describir` Descrever
 - `Incluir`
@@ -351,3 +379,4 @@
 - `Batir` Bater
 - `Divertirse` Divertir-se
 - `Competir`
+  Recibir

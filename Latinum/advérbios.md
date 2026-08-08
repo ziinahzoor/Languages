@@ -49,6 +49,9 @@
 - `Quandocumque` Em qualquer momento/Sempre que
 - `Qualitercumque` De qualquer forma/Seja como for
 - `Quoque` Também
+    - Pospositivo.
+- `Etiam` E também/E até/Até mesmo
+    - Prepositivo ou no início da frase.
 - `Cotidie` Diariamente
     - `Cottidie/Quotidie` Alternativas
 - `Interdum` Às vezes/Ocasionalmente
@@ -85,4 +88,9 @@
 - `Neque` Nem/E não/Também não
     - `Nec` Abreviação
 - `Foras` De fora
-- `Etiam` E também/E até
+- `Modo` Só/Somente
+- `Huc` A isto
+- `Diu` Por muito tempo/O dia inteiro
+- `Ad tempus` Por um tempo/Na hora
+- `Ut` Como (relativo)
+- `Cur` Por que/Por quê

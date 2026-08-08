@@ -17,6 +17,7 @@
     - Costuma complementar a informação anterior, sem necessariamente adicionar carga emocional.
 - `または` Ou
     - Mais formal que usar a partícula `か`.
+- `そこで` Então/Por isso
 - `それとも` Ou ao invés/Alternativamente
     - Usado apenas em perguntas.
     - Conecta duas alternativas em forma de uma pergunta.
@@ -24,6 +25,7 @@
     - É mais casual.
     - Geralmente usado para responder uma pergunta com outra alternativa.
 - `それで` Com isso/Por isso/Portanto/Consequentemente
+    - Indica causa e efeito
 - `それでは` Então.../Bem.../Se este é o caso...
     - Geralmente usado pra encerrar conversas ou introduzir observações.
     - `では` Abreviação
@@ -37,6 +39,8 @@
 - `けど` Mas/Apesar de (Fim de frase)
     - `だけど` Usado depois de substantivos e adjetivos-な. Também no início de frases.
     - `けれども` Teineigo
+- `ただし` Dados que/Entretanto (objetivo)
+- `ただ` Dados que/Entretanto (subjetivo)
 - `ところが` Mesmo assim/No entanto
     - Indica um resultado inesperado.
 - `ところで` A propósito
@@ -49,6 +53,8 @@
 - `だって` Porque/Afinal/Mas/Mesmo que
     - A tradução correta seria "é dito que...", o que justifica todos os usos contrastantes.
     - É usado como "porque" somente no início de uma frase.
+    - No fim de uma frase, após `ん・なん`, indica "ouvi dizer que". Essa construção sempre aparece após substantivos ou nominalizações.
+    - Quando usado diretamente após um substantivo, indica "até mesmo" ou "qualquer".
 - <font size="5"><code><ruby>次<rt>つぎ</rt></ruby>に</code></font> Em seguida/Depois disso
 - `ないで` Sem/Ao invés de
 - `ために` Para/Com o propósito de/Em consideração a
@@ -78,9 +84,11 @@
 - `こら` Ei! (Repreensivo)
 - `おお` Oh!
     - `あら` Feminino
-- `さあ` Vamos/Bora
-    - Usado para encorajar ou apressar.
+- `さ・さあ` Vamos/Bora
+    - Usado para encorajar ou apressar
+    - Também usada como palavra de preenchimento, similar a "sabe".
 - `さあ` Não tenho certeza
+    - Usado para ponderações.
 - `どれ` Vamos lá/Deixa eu ver
 - `しばらく` Há quanto tempo!
 - `まさか` Não pode ser/Não acredito/De jeito nenhum/Nunca
@@ -91,6 +99,11 @@
 - <font size="5"><code><ruby>嘘<rt>うそ</rt></ruby></code></font> Mentira!/Não acredito!
 - `あった` Aí está!/Achei!/Lembrei!
 - `あのさ・あのね` Olha.../Ouça.../Sabe...
+- `おっと` Opa/Ops
+- `こう` Erm/Ahn
+    - Usado como pausa, similar ao que fazemos com "tipo".
+- `さて` Pois bem/Bem/Agora
+    - Às vezes usado como conjunção, geralmente indicando "logo quando".
 
 ## <ruby>相<rt>あい</rt>槌<rt>づち</rt></ruby> - Interjeições de atenção
 
@@ -127,4 +140,3 @@
 - `やれやれ` Ok, ok/Ah coitado (Ao confortar ou ajudar alguém)
 - `もう` Chega!
 - `いいなあ` Que inveja!
-- `どうしよう` O que eu faço?!

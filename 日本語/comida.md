@@ -1,6 +1,7 @@
 # <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby> - Comida
 
 - <font size="5"><code><ruby>食<rt>しょく</rt>品<rt>ひん</rt></ruby></code></font> Alimento/Produto alimentar
+- <font size="5"><code><ruby>食<rt>しょく</rt>料<rt>りょう</rt></ruby></code></font> Alimento/Mantimento
 - <font size="5"><code><ruby>食<rt>しょく</rt>料<rt>りょう</rt>品<rt>ひん</rt></ruby></code></font> Alimento/Mantimento
 - <font size="5"><code><ruby>材<rt>ざい</rt>料<rt>りょう</rt></ruby></code></font> Ingrediente
 - `おかず` Acompanhamento
@@ -23,6 +24,7 @@
     - <font size="5"><code><ruby>鶏<rt>とり</rt>肉<rt>にく</rt></ruby></code></font> Carne avina
         - `かしわ` Kansai-ben
 - <font size="5"><code><ruby>卵<rt>たまご</rt></ruby></code></font> Ovo
+- <font size="5"><code><ruby>玉<rt>たま</rt>子<rt>ご</rt></ruby></code></font> Ovo (cozido/frito)
 - `ラテ` Latte
 - `ハム` Presunto
 - `ラザニア` Lasanha

@@ -50,7 +50,7 @@
 
 - `Au lieu de` Ao invés de
 - `Au bord de` Na beira de
-- `Au bout de` No fim de
+- `Au bout de` No fim de (espacial)/Depois de (temporal)
 - `Au sein de` Dentro de
 - `Au nom de` Em nome de
 - `Au sujet de` A respeito de

@@ -11,6 +11,7 @@
 - `Casque` Capacete
 - `Bonnet` Gorro
 - `Cache-œil` Tapa-olho
+- `Masque` Máscara 🚹
 
 ## Le Corps - Corpo
 

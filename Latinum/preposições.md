@@ -8,6 +8,7 @@
 
 - `Ad` Para/Em direção a
 - `Apud` Em/Por
+    - Também utilizado para indicar "na residência de", similar ao "chez" do francês.
 - `Inter` Entre/Durante/Enquanto
 - `Contra`
 - `Iuxta` Próximo a

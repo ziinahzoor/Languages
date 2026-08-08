@@ -21,13 +21,15 @@
 - <font size="5"><code><ruby>生<rt>い</rt></ruby>き<ruby>物<rt>もの</rt></ruby></code></font> Ser-vivo/Criatura
 - <font size="5"><code><ruby>生<rt>せい</rt>物<rt>ぶつ</rt></ruby></code></font> Ser-vivo/Organismo
     - Mais científico.
-- <font size="5"><code><ruby>他<rt>た</rt>人<rt>にん</rt></ruby></code></font> Outro/Outra pessoa/Pessoa de fora da família
+- <font size="5"><code><ruby>他<rt>た</rt>人<rt>にん</rt></ruby></code></font> Outro/Outros/Outra pessoa/Pessoa de fora da família
+- <font size="5"><code><ruby>他<rt>た</rt>者<rt>しゃ</rt></ruby></code></font> Outro/Outros/Outra pessoa
 - `グループ` Grupo
 - <font size="5"><code><ruby>二人<rt>ふたり</rt></ruby>とも</code></font> Ambos/Os dois
     - <font size="5"><code><ruby>両<rt>りょう</rt>方<rt>ほう</rt></ruby>とも</code></font> Alternativa
 - <font size="5"><code><ruby>仲<rt>なか</rt>間<rt>ま</rt></ruby></code></font> Grupo/Classe/Categoria/Companhia
     - Também pode indicar um "companheiro", "camarada".
 - <font size="5"><code><ruby>観<rt>かん</rt>客<rt>きゃく</rt></ruby></code></font> Audiência
+- <font size="5"><code><ruby>歩<rt>ほ</rt>行<rt>こう</rt>者<rt>しゃ</rt></ruby></code></font> Pedestre
 
 ## Identidade
 
@@ -68,7 +70,8 @@
 - <font size="5"><code><ruby>年<rt>とし</rt>上<rt>うえ</rt></ruby></code></font> Mais velho
 - <font size="5"><code><ruby>年<rt>とし</rt>寄<rt>よ</rt></ruby>り</code></font> Idoso
     - <font size="5"><code>お<ruby>年<rt>とし</rt>寄<rt>よ</rt></ruby>り</code></font> Honorífico
-    - <font size="5"><code><ruby>老<rt>ろう</rt>人<rt>じん</rt></ruby></code></font> Mais utilizado em contextos formais
+    - <font size="5"><code><ruby>老<rt>ろう</rt>人<rt>じん</rt></ruby></code></font> Mais utilizado em contextos formais escritos
+        - Pode soar um pouco rude se usado diretamente com alguém.
 - <font size="5"><code>お<ruby>爺<rt>じい</rt></ruby>さん</code></font> Senhor/Idoso
 - <font size="5"><code>お<ruby>婆<rt>ばあ</rt></ruby>さん</code></font> Senhora/Idosa
     - <font size="5"><code><ruby>小<rt>お</rt>母<rt>ば</rt></ruby>さん</code></font> Vocativo
@@ -79,6 +82,7 @@
 - <font size="5"><code><ruby>外<rt>がい</rt>国<rt>こく</rt>人<rt>じん</rt></ruby></code></font> Estrangeiro
     - <font size="5"><code><ruby>外<rt>がい</rt>人<rt>じん</rt></ruby></code></font> Abreviação
         - Às vezes pode ser considerada rude.
+- <font size="5"><code><ruby>持<rt>も</rt></ruby>ち<ruby>主<rt>ぬし</rt></ruby></code></font> Proprietário/Dono
 - <font size="5"><code><ruby>女将<rt>おかみ</rt></ruby></code></font> Proprietária de um estabelecimento
 - <font size="5"><code><ruby>出<rt>しゅっ</rt>席<rt>せき</rt>者<rt>しゃ</rt></ruby></code></font> Participante
 - <font size="5"><code><ruby>独<rt>どく</rt>学<rt>がく</rt>者<rt>しゃ</rt></ruby></code></font> Autodidata
@@ -86,12 +90,16 @@
 - <font size="5"><code><ruby>主<rt>しゅ</rt>人<rt>じん</rt>公<rt>こう</rt></ruby></code></font> Protagonista
 - <font size="5"><code><ruby>悪<rt>あく</rt>役<rt>やく</rt></ruby></code></font> Vilão
 - `ばか` Estúpido/Idiota/Tolo
-- <font size="5"><code><ruby>市<rt>し</rt>民<rt>みん</rt></ruby></code></font> Cidadão
+- <font size="5"><code><ruby>市<rt>し</rt>民<rt>みん</rt></ruby></code></font> Cidadão (munipal)
+- <font size="5"><code><ruby>国<rt>こく</rt>民<rt>みん</rt></ruby></code></font> Cidadão (nacional)/Cidadãos/Nação
 - <font size="5"><code><ruby>恥<rt>は</rt></ruby>ずかしがり<ruby>屋<rt>や</rt></ruby></code></font> Tímido
 - <font size="5"><code><ruby>寝<rt>ね</rt>坊<rt>ぼう</rt></ruby></code></font> Dorminhoco
 - <font size="5"><code><ruby>朝<rt>あさ</rt>寝<rt>ね</rt>坊<rt>ぼう</rt></ruby></code></font> Dorminhoco (de manhã)
 - <font size="5"><code><ruby>怠<rt>なま</rt></ruby>け<ruby>者<rt>もの</rt></ruby></code></font> Preguiçoso
 - <font size="5"><code><ruby>恐<rt>こわ</rt></ruby>がり</code></font> Covarde
+- <font size="5"><code><ruby>人<rt>じん</rt>物<rt>ぶつ</rt></ruby></code></font> Personagem/Figura
+- <font size="5"><code><ruby>天<rt>てん</rt>才<rt>さい</rt></ruby></code></font> Gênio/Prodígio
+- <font size="5"><code><ruby>学<rt>がく</rt>者<rt>しゃ</rt></ruby></code></font> Estudioso/Erudito
 
 ### Criminosos
 
@@ -115,6 +123,9 @@
 - <font size="5"><code><ruby>患<rt>かん</rt>者<rt>じゃ</rt></ruby></code></font> Paciente
 - <font size="5"><code><ruby>聞<rt>き</rt></ruby>き<ruby>手<rt>て</rt></ruby></code></font> Ouvinte/Entrevistador
 - <font size="5"><code><ruby>面<rt>めん</rt>接<rt>せつ</rt>官<rt>かん</rt></ruby></code></font> Entrevistador
+- <font size="5"><code><ruby>死<rt>し</rt>者<rt>しゃ</rt></ruby></code></font> Morto/Falecido
+    - Também usado para se referir aos mortos em geral.
+- <font size="5"><code><ruby>死<rt>し</rt>体<rt>たい</rt></ruby></code></font> Cadáver
 
 ## Relacionais
 
@@ -130,6 +141,7 @@
 - `クラスメイト` Colega de classe
 - `ルームメイト・ルームメート` Colega de quarto
 - <font size="5"><code><ruby>同<rt>どう</rt>僚<rt>りょう</rt></ruby></code></font> Colega de trabalho
+- <font size="5"><code><ruby>助<rt>じょ</rt>手<rt>しゅ</rt></ruby></code></font> Assistente
 - `クライアント` Cliente
 - <font size="5"><code><ruby>客<rt>きゃく</rt></ruby></code></font> Visitante/Convidado/Cliente (Consumidor)
     - <font size="5"><code>お<ruby>客<rt>きゃく</rt></ruby>さん</code></font> Sonkeigo
@@ -184,7 +196,6 @@
     - <font size="5"><code><ruby>警<rt>けい</rt>察<rt>さつ</rt></ruby></code></font> Abreviação
     - <font size="5"><code>おまわりさん・お<ruby>巡<rt>まわ</rt></ruby>りさん</code></font> Coloquial
 - `ぶし` Guerreiro
-- `コーチ` Treinador
 - `ほんやくか` Tradutor
 - `しゃしんか` Fotógrafo
 - `プロ` Profissional
@@ -211,8 +222,12 @@
 - <font size="5"><code><ruby>通<rt>つう</rt>訳<rt>やく</rt></ruby></code></font> Intérprete
 - <font size="5"><code><ruby>校<rt>こう</rt>長<rt>ちょう</rt></ruby></code></font> Diretor (educacional)
 - `アナウンサー` Locutor/Apresentador
+- `コーチ` Treinador
 - `トレーナー` Treinador
+- <font size="5"><code><ruby>監<rt>かん</rt>督<rt>とく</rt></ruby></code></font> Diretor/Supervisor/Treinador
+    - Geralmente um diretor de cinema ou treinador de esportes.
 - <font size="5"><code><ruby>会<rt>かい</rt>計<rt>けい</rt></ruby></code></font> Contador/Tesoureiro/Caixa
+- <font size="5"><code><ruby>市<rt>し</rt>長<rt>ちょう</rt></ruby></code></font> Prefeito
 
 ### Profissões 士
 
@@ -432,11 +447,13 @@
 
 - `ホストファミリー` Família anfitriã
 
-## Grupos e Instituções
+## Grupos, Instituções e Departamentos
 
 - <font size="5"><code><ruby>警<rt>けい</rt>察<rt>さつ</rt></ruby></code></font> Polícia
 - <font size="5"><code><ruby>幕<rt>ばく</rt>府<rt>ふ</rt></ruby></code></font> Xogunato
 - <font size="5"><code><ruby>社<rt>しゃ</rt></ruby></code></font> Companhia/Firma/Associação
+- <font size="5"><code><ruby>人<rt>じん</rt>事<rt>じ</rt></ruby></code></font> Recursos Humanos
+- <font size="5"><code><ruby>軍<rt>ぐん</rt>隊<rt>たい</rt></ruby></code></font> Forças Armadas/Exército/Tropas
 
 ## Conjuntos
 
@@ -447,6 +464,7 @@
 
 ## Criaturas ocidentais
 
+- <font size="5"><code><ruby>化<rt>ば</rt></ruby>け<ruby>物<rt>もの</rt></ruby></code></font> Monstro
 - `にんぎょ` Sereia
 - `ゾンビ` Zumbi
 - <font size="5"><code><ruby>宇<rt>う</rt>宙<rt>ちゅう</rt>人<rt>じん</rt></ruby></code></font> Alienígena/Extraterrestre

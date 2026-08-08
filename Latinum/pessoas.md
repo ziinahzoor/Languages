@@ -32,6 +32,8 @@
 - `Fugitivus` Fugitivo
 - `Ancilla` Aia/Serva/Empregada
 - `Vicinus` Vizinho
+- `Verbero` Patife/Canalha
+- `Testis` Testemunha 🚹🚺
 
 ## Profissões
 
@@ -118,3 +120,9 @@
 - `Mercurius` Mercúrio
 - `Iuppiter/Ioves` Júpiter/Jove
     - `Iupiter/Juppiter/Jupiter` Alternativas
+- `Pluto` Plutão
+- `Proserpina`
+
+## Figuras mitológicas
+
+- `Umbra` Fantasma 🚺

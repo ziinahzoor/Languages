@@ -7,7 +7,8 @@
 - `Autem` Entretanto
 - `At` Ao que/Mas
     - Introduz uma ideia diferente, mas não totalmente oposta.
-- `Ut` Como/Que
+- `Ut` Como
+    - "Que" quando usado com o subjuntivo.
 - `Ne` Que não
 - `-que` E
     - Sufixada a palavras. Mais encontrada no latim mais arcaico, sendo mais utilizada que `et` nesse caso.
@@ -19,6 +20,9 @@
 - `Nam` Pois/Porque
 - `Ergo` Consequentemente/Portanto
 - `Dum` Enquanto
+- `Cum` Quando
+- `Atque` E também
+    - `Ac` Antes de consoantes
 
 # Interjeições
 

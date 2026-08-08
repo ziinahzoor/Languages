@@ -4,6 +4,8 @@
 
 **Não existem adjetivos de quarta e quinta declinações.**
 
+**Adjetivos usados no gênero neutro costumam indicar coisas em geral com aquela descrição. Ex.: `omnia` "todas as coisas"; `vera` "verdades".**
+
 ## Declinações
 
 ### Primeira e segunda declinações
@@ -109,6 +111,8 @@
 - `Plurimus` O mais/Inúmeros
     - Superlativo de `multus`
 - `Magnus` Grande
+- `Maximus` O maior
+    - Superlativo de `magnus`
 - `Parvus` Pequeno
 - `Minor` Menor
     - Comparativo de `parvus`
@@ -188,6 +192,16 @@
 - `Vicinus` Vizinho
 - `Publicus` Público
 - `Credulus` Crédulo
+- `Dulcis` Doce
+- `Mortuus` Morto
+- `Inferus` Baixo
+    - No neutro plural costuma indicar o inferno.
+- `Carus` Caro/Querido
+- `Iustus` Justo
+- `Verus` Verdadeiro
+- `Falsus` Falso
+- `Gravis` Pesado/Grave/Sério
+- `Altus` Alto
 
 ### Nacionalidade
 

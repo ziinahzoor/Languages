@@ -175,6 +175,7 @@
 - `Função de ponderar`: "talvez", "e se?", "queria que", "será se".
     - É a junção da partícula de questionamento `か` com a partícula de opinião `な`.
     - Geralmente usado como um pedido ou pergunta sutil quando usado com pessoas próximas ou mais jovens.
+    - Quando usado com `です`, costuma mudar para `かね`, indicando "eu acho".
 
 ### かしら
 
@@ -222,7 +223,8 @@
 
 - Também pode ser uma partícula finalizadora.
 - `Função de confirmação de opinião`: é utilizada para confirmar com o ouvinte se ele concorda com você. Expressa uma opinião compartilhada.
-    - `な・なあ` Mais casual/Usado bastante em Kansai.
+    - `な・なあ` Mais casual/Mais masculino/Usado bastante em Kansai.
+        - Não tem tanta força de confirmação quanto `ね`, tendo um sentido mais enfático.
     - Semelhante ao "né?" brasileiro.
     - Pode ser usado com um comando para soar mais tranquilizador.
     - Também é comum usar a negação `じゃない` no lugar de `ね`.
@@ -275,16 +277,29 @@
 
 - `Função de grau ou quantidade aproximada`: Aproximadamente
     - `ぐらい` é mais comum na fala.
-- `Função de limite aproximado`: "Pelo menos", "até mesmo", "na medida que", "a tal ponto que".
+- `Função de extensão inferior ou aproximada`: "Pelo menos", "até mesmo", "na medida que", "a tal ponto que".
 - `Função de similaridade`: "como"
     - Indica que algo é similar à extensão de uma outra coisa; aparenta ser outra coisa. Ex.: `竜くらい` "Como um dragão/Tão... quanto um dragão"
 - No geral, indica a extensão ou dimensão de algo.
+
+### ほど
+
+- `Função de extensão superior`: indica até onde uma ação pode chegar, sua extensão ou grau.
+    - "Até", "Tão... quanto/Tanto quanto", "como".
+        - Quando usado com frases negativas, indica "não tão... quanto".
+    - Usado com as formas atributivas das palavras.
+- `Função de gradualidade` "quanto mais A mais B".
+    - Usado como `AばAほどB`, onde A primeiro é usado na forma condicional e depois na forma atributiva. Ex.: `勉強をすればするほど。。。` "quanto mais você estuda, mais..."
+    - A construção pode ser abreviada removendo totalmente a parte hipotética: `AほどB`.
 
 ### まで
 
 - `Função de destino`: indica o ponto final de uma ação.
     - O ponto final pode ser um ponto no tempo, um ponto espacial, uma motivação, etc.
     - Determina que a primeira frase é uma conclusão da segunda.
+    - Também utilizado para indicar "até" no sentido de incluir. Ex.: `頭まで痛くなってきた` "Até minha cabeça começou a doer"
+        - É utilizado com substantivos e verbos na forma de dicionário.
+        - Também é possível usar com a forma-て para indicar "chegar ao ponto de".
     - Pode-se sufixar a partícula `も` para indicar "até mesmo".
 
 ### までに
@@ -292,16 +307,6 @@
 - `Função de limite temporal`: indica o ponto limite de uma ação, um prazo.
     - Indica que certa ação deve ser completada até certo ponto, tendo flexibilidade para ser completada antes.
     - É mais utilizado para ações curtas, diferente de `まで`.
-
-### ほど
-
-- `Função de limite superior`: indica até onde uma ação pode chegar, sua extensão ou grau.
-    - "Até", "Tão... quanto/Tanto quanto", "como".
-        - Quando usado com frases negativas, indica "não tão... quanto".
-    - Usado com as formas atributivas das palavras.
-- `Função de gradualidade` "quanto mais A mais B".
-    - Usado como `AばAほどB`, onde A primeiro é usado na forma condicional e depois na forma atributiva. Ex.: `勉強をすればするほど。。。` "quanto mais você estuda, mais..."
-    - A construção pode ser abreviada removendo totalmente a parte hipotética: `AほどB`.
 
 ### だけ
 
@@ -372,6 +377,8 @@
     - Partícula não-lógica.
     - Pode ser traduzido semanticamente como "também".
     - É inclusivo, oposto ao は.
+    - Quando ligado a verbos, liga-se ao radical do verbo ao invés de uma conjugação.
+    - Com frases negativas, costuma indicar "nem mesmo".
 - `Função de extensão numeral`: usado apenas com valores numéricos e contadores. Indica que o número é um pouco surpreendente, inesperado, excessivamente alto ou baixo.
     - A tradução mais comum é "até", e "nem mesmo" com frases negativas. Ex.: `10人も` "até (mesmo) dez pessoas".
 

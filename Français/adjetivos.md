@@ -390,6 +390,7 @@
 - `De seconde main` De segunda mão
 - `En mesure de` Capaz de
 - `Programmé` Programado
+- `Au courant` Atualizado
 
 ### Físicas
 

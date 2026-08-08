@@ -317,6 +317,7 @@
 - `Unde` De onde
 - `Quo` Para onde
 - `Quomodo` Como
+    - `Ut` Alternativa
 - `Quot` Quantos
 - `Quantus` Quanto
     - Declinável
@@ -331,6 +332,7 @@
 - `Nemo` Ninguém
 - `Nihil/Nil` Nada
 - `Aliquis` Alguém
+- `Aliquot` Alguns/Vários
 
 <table>
 	<thead>

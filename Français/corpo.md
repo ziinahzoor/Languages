@@ -7,6 +7,7 @@
         - `Bouille` Gíria 🚺
         - `Front` Testa 🚹
         - `Oreille` Orelha
+        - `Sourcil` Sobrancelha 🚹
         - `Œil` Olho
             - `Yeux` Olhos
         - `Nez` Nariz

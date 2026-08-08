@@ -184,6 +184,7 @@
 - `すき` Gostável
     - `だいすき` Amável
 - <font size="5"><code><ruby>色<rt>いろ</rt>々</ruby></code></font> Diversos/Vários/Todo tipo
+    - <font size="5"><code><ruby>様<rt>さま</rt>々<rt>ざま</rt></ruby></code></font> Formal
 - <font size="5"><code><ruby>大<rt>たい</rt>変<rt>へん</rt></ruby></code></font> Trabalhoso/Problemático/Complicado/Difícil/Muito (Extremamante)
     - Mais relacionado ao esforço físico ou emocional.
 - <font size="5"><code><ruby>複<rt>ふく</rt>雑<rt>ざつ</rt></ruby></code></font> Complicado/Complexo
@@ -311,6 +312,14 @@
 - <font size="5"><code><ruby>優<rt>ゆう</rt>秀<rt>しゅう</rt></ruby></code></font> Excelente/Superior/Fora do comum/Brilhante
 - <font size="5"><code><ruby>幼<rt>よう</rt>稚<rt>ち</rt></ruby></code></font> Infantil
 - <font size="5"><code><ruby>高<rt>こう</rt>速<rt>そく</rt></ruby></code></font> De alta velocidade/Expresso
+- <font size="5"><code><ruby>不<rt>ふ</rt>満<rt>まん</rt></ruby></code></font> Insatisfeito/Descontente
+- <font size="5"><code><ruby>深<rt>しん</rt>刻<rt>こく</rt></ruby></code></font> Severo/Grave
+- <font size="5"><code><ruby>新<rt>あら</rt></ruby>た</code></font> Fresco/Renovado/Novo
+- <font size="5"><code><ruby>素<rt>す</rt>直<rt>なお</rt></ruby></code></font> Obediente/Manso
+    - Também usado para indicar "liso" para se referir a cabelo.
+- <font size="5"><code><ruby>可<rt>か</rt>能<rt>のう</rt></ruby></code></font> Possível
+- <font size="5"><code><ruby>異<rt>い</rt>常<rt>じょう</rt></ruby></code></font> Incomum/Anormal
+- <font size="5"><code><ruby>大<rt>おお</rt></ruby>げさ</code></font> Exagerado
 
 ## Adjetivos たる
 

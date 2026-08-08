@@ -401,12 +401,16 @@
 - Forma-se outro verbo, adicionando o verbo ichidan aulixiar `る`.
     - `られる` para verbos ichidan. Na conversação, o `ら` geralmente não é dito, o que é chamado de <font size="5"><code><ruby>ら</ruby><ruby>抜<rt>ぬ</rt></ruby>き<ruby>言<rt>こと</rt>葉<rt>ば</rt></ruby></code></font>. Também se aplica ao verbo `来る`.
 - Este verbo é a forma potencial: demonstra a capacidade da ação ser feita.
-- Geralmente o verbo na forma potencial acompanha a partícula `が`, mas também é possível utilizar `を` sem problemas.
-- `Forma plana` + `ことができる` é usado em contextos formais.
-- Verbos する intuitivamente devem usam a forma potencial de `する`: `できる`.
-    - `Substantivo-verbo` + `することができる` em contextos formais.
+- Verbos na forma potencial acompanham as partículas `を` ou `が`, sendo a última mais comum.
+- Em contextos formais, utiliza-se a forma plana + `ことができる.
+    - Essa forma também é utilizada para indicar que uma situação é possível. Ex.: `この部屋は使うことができる` "Este quarto pode ser usado".
+- Verbos-する intuitivamente devem usam a forma potencial de `する`: `できる`. Ex.: `運転ができる` "Eu posso dirigir".
+    - `Substantivo-verbo` + `することができる` em contextos formais. Ex.: `運転することができる` "Eu posso dirigir".
 - `分かる` (entender) já expressa potencial, portanto sua forma potencial não é usada.
 - `ある` não possui forma potencial.
+
+> [!TIP]
+> No dia-a-dia, a forma potencial é usada para indicar as habilidades pessoais de alguém, enquanto `ことができる` é utilizado para indicar a possibilidade de algo.
 
 <h3 id="var_imperativa"><ruby>命<rt>めい</rt>令<rt>れい</rt>形<rt>けい</rt></ruby> - Forma imperativa</h3>
 
@@ -593,13 +597,13 @@
 #### の
 
 - É quase sempre utilizado com frases terminadas em adjetivos e substantivos.
-- Obrigatoriamente usado com verbos perceptivos, como `見る` e `聞く` e de paragem, como `止める` e `やめる`.
-- Tem um senso de imediatismo e de realmente realizar ou sentir a ação.
+- Obrigatoriamente usado com verbos perceptivos, como `見る` e `聞く` e de paragem, como `止める` e `やめる`. Ou seja, tudo que é imediatamente perceptível.
+- Tem um senso de imediatismo e de realmente realizar, participar ou sentir a ação. Com isto, também é utilizado com verbos que indicam imediatismo, como "esperar", "ajudar".
 - Podemos dizer que quando usado com outro verbo, ambos devem ocorrer ao mesmo tempo. Isso tem a ver com o imediatismo descrito no ponto anterior.
 
 #### こと
 
-- Representa de forma abstrata a "ideia de" algo. Ou seja, a ação como uma afirmação sobre o mundo, um fato.
+- Representa de forma abstrata a "ideia de" algo. Ou seja, a ação como uma afirmação sobre o mundo, um fato. Portanto, utilizado com verbos de conhecimento, decisão e comunicação.
 - Quase sempre usado para frases terminadas em verbos.
     - `だ`, `です` e `である` estão inclusos, para que não haja confusão com a forma explicativa.
 - Quando usado com frases terminadas em adjetivos e substantivos, tem um senso de observar as coisas de um ponto de vista mais abstrato, menos urgente que o imediatismo de `の`.
@@ -608,6 +612,9 @@
 
 > [!TIP]
 > Enquanto `こと` se refere à ideia da ação ou regras gerais (fatos, conceitos, hábitos), `の` se remete mais a ações expererienciadas ou instâncias específicas (o "imediatismo"). Ex.: `手伝うのが好き` gostar de ajudar em alguma situação, ajudar de forma concreta; `手伝うことが好き` gostar do ato de ajudar, da ideia abstrata de ajudar.
+
+> [!CAUTION]
+> Note que `聞く` "ouvir" é uma armadilha. Quando se refere a realmente ouvir um som, é um verbo perceptivo e utiliza `の`, mas quando se refere a uma informação passada (como em "ouvir dizer"), é um verbo de conhecimento e utiliza `こと`. `気づく` "perceber" é similar: pode-se perceber algo concreto ou algo abstrato, como "perceber que esqueceu".
 
 ### Formas なる・する
 
@@ -626,7 +633,7 @@
 ##### ようになる
 
 - Passar a/Começar a/Para que/Para chegar ao ponto de/Se tornar capaz de
-- Indica uma mudança na capacidade ou possibilidade de fazer algo.
+- Indica uma mudança na capacidade ou possibilidade de fazer algo, ou até mesmo um hábito.
 
 ##### ことになる
 

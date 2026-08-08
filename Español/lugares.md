@@ -47,6 +47,7 @@
 
 ### Las Direcciones - Direções
 
+- `Recto` Reto
 - `Derecho` Reto
 - `Derecha` Direita
 - `Izquierda` Esquerda
@@ -60,7 +61,9 @@
 - `Cocina` Cozinha
 - `Baño` Banheiro
     - `Servicios`
-- `Habitación` Quarto/Cômodos
+    - `Cuarto de baño`
+    - `Aseo`
+- `Habitación` Quarto/Cômodo
     - Geralmente ao se falar de hóteis ou hospedagens.
 - `Dormitório` Quarto
     - Mais utilizado para se referir ao quarto pessoal.
@@ -68,11 +71,11 @@
 - `Patio` Quintal
 - `Jardín` Jardim
 - `Sala`
+- `Salón` Sala de estar/Salão
 - `Comedor` Sala de jantar/Refeitório
 - `Césped` Gramado
-- `Salón` Salão
 - `Techo` Teto
-- `Garaje` Garagem
+- `Garaje` Garagem 🚹
 - `Portón` Portão
 - `Pasillo` Corredor
 - `Corredor`
@@ -83,15 +86,18 @@
 
 - `Sitio` Lugar
 - `Hotel`
+- `Hostal` Hostel
 - `Aeropuerto` Aeroporto
 - `Banco`
 - `Hospital`
 - `Museo` Museu
 - `Ruta` Rota
 - `Calle` Rua 🚺
+    - `C` Abreviação
 - `Carretera` Estrada
 - `Autopista` Rodovia
 - `Avenida`
+    - `Avda.` Abreviação
 - `Mercado`
 - `Supermercado`
 - `Restaurante`
@@ -100,6 +106,9 @@
 - `Pueblo` Cidade (Town)
 - `Aldea` Aldeia
 - `Escuela` Escola
+- `Colegio` Escola 🚹
+    - Na Espanha se refere especificamente à escola primária.
+- `Instituto` Instituto/Escola de ensino médio 🚹
 - `Ferrocarril` Ferrovia 🚹
 - `Estación` Estação
     - `Estación de tren` Estação de trem
@@ -114,6 +123,7 @@
 - `Dirección` Endereço
 - `Piso` Andar
 - `Plaza` Praça
+    - `Plza.` Abreviação
 - `Playa` Praia
 - `Piscina`
 - `Cine` Cinema
@@ -130,7 +140,9 @@
 - `Teatro`
 - `Iglesia` Igreja
 - `Bar`
+- `Barra` Bar (local de preparação de drinks) 🚺
 - `Campamento` Acampamento
+    - `Camping` Alternativa
 - `Fábrica`
 - `Castillo` Castelo
 - `Campo`
@@ -147,6 +159,8 @@
 - `Zona`
 - `Colina`
 - `Departamento` Departamento/Apartamento
+- `Apartamento`
+    - `Piso` Espanha
 - `Concejo municipal` Conselho municipal
 - `Salida` Saída
 - `Andén` Plataforma 🚹
@@ -158,6 +172,8 @@
 - `Circo`
 - `Panadería` Padaria
 - `Frutería` Frutaria
+- `Carnicería` Açougue 🚺
+- `Pescadería` Peixaria
 - `Quiosco` Banca de jornal 🚹
 - `Afueras` Periferia
 - `Foro` Fórum
@@ -182,3 +198,7 @@
     - Na Espanha é feminino.
 - `Planeta`
 - `Comunidad` Comunidade
+- `Consulta` Consultório 🚺
+- `Passeo` Calçadão
+    - `P.º` Abreviação
+- `Pirámide` Pirâmide

@@ -20,13 +20,13 @@
 - <font size="5"><code><ruby>月<rt>つき</rt></ruby></code></font> Mês
     - <font size="5"><code><ruby>半<rt>はん</rt>月<rt>げつ</rt></ruby></code></font> Meio mês
 - <font size="5"><code><ruby>学<rt>がっ</rt>期<rt>き</rt></ruby></code></font> Semestre (Acadêmico)
+- <font size="5"><code><ruby>半<rt>はん</rt>年<rt>とし</rt></ruby></code></font> Meio ano/Semestre
 - <font size="5"><code><ruby>年<rt>とし・ねん</rt></ruby></code></font> Ano
     - Não segue à risca as regras kunyomi e onyomi. Costuma ser `ねん` para contar ou indicar anos e `とし` quando usado sozinho.
     - Em expressões relativas também não segue as regras e estas devem ser decoradas.
     - <font size="5"><code><ruby>本<rt>ほん</rt>年<rt>ねん</rt></ruby></code></font> Este ano (formal)
     - <font size="5"><code><ruby>年<rt>ねん</rt>度<rt>ど</rt></ruby></code></font> Ano fiscal
         - Geralmente começa no dia 1 de Abril.
-    - <font size="5"><code><ruby>半<rt>はん</rt>年<rt>とし</rt></ruby></code></font> Meio ano/Semestre
     - <font size="5"><code><ruby>元<rt>がん</rt>年<rt>ねん</rt></ruby></code></font> Primeiro ano de uma era imperial
 - <font size="5"><code><ruby>世><rt>せい</rt>紀<rt>き</rt></ruby></code></font> Século
 
@@ -35,7 +35,9 @@
 - <font size="5"><code><ruby>時<rt>じ</rt>刻<rt>こく</rt></ruby></code></font> Hora (específica)
 - <font size="5"><code><ruby>真<rt>ま</rt>夜<rt>よ</rt>中<rt>なか</rt></ruby></code></font> Meia-noite
 - <font size="5"><code><ruby>夜<rt>よ</rt>中<rt>なか</rt></ruby></code></font> Madrugada
+- <font size="5"><code><ruby>夜<rt>よ</rt>明<rt>あ</rt></ruby>け</code></font> Amanhecer/Alvorecer
 - <font size="5"><code><ruby>朝<rt>あさ</rt>日<rt>ひ</rt></ruby></code></font> Nascer do Sol
+- <font size="5"><code><ruby>早<rt>そう</rt>朝<rt>ちょう</rt></ruby></code></font> Cedo de manhã
 - <font size="5"><code><ruby>朝<rt>あさ</rt></ruby>・<ruby>日<rt>ひ</rt></ruby>の<ruby>出<rt>で</rt></ruby></code></font> Manhã
     - Se refere ao início da manhã ou a manhã em si.
 - <font size="5"><code><ruby>午<rt>ご</rt>前<rt>ぜん</rt>中<rt>ちゅう</rt></ruby></code></font> (Na) manhã
@@ -53,6 +55,7 @@
 
 ### Períodos do ano
 
+- <font size="5"><code><ruby>年<rt>ねん</rt>始<rt>し</rt></ruby></code></font> Começo do ano
 - <font size="5"><code><ruby>梅雨<rt>つゆ</rt></ruby></code></font> Temporada de chuva
 - `シーズン` Temporada (divisão do ano, de algum evento)
 - <font size="5"><code><ruby>頃<rt>ころ</rt></ruby></code></font> Época
@@ -120,6 +123,7 @@
 - <font size="5"><code><ruby>今<rt>きょ</rt>日<rt>う</rt></ruby></code></font> Hoje
 - <font size="5"><code><ruby>明日<rt>あした</rt></ruby></code></font> Amanhã
     - <font size="5"><code><ruby>明<rt>あ</rt>日<rt>す</rt></ruby></code></font> Formal
+- <font size="5"><code><ruby>明<rt>みょう</rt>朝<rt>ちょう</rt></ruby></code></font> Amanhã de manhã
 - <font size="5"><code><ruby>明<rt>あ</rt>後日<rt>さって</rt></ruby></code></font> Depois de amanhã
 
 ### Relativo ao ano
@@ -135,9 +139,12 @@
 - <font size="5"><code>この<ruby>頃<rt>ごろ</rt></ruby></code></font> Hoje em dia/Esses dias
 - `これから` Daqui pra frente/De agora em diante
 - <font size="5"><code><ruby>今<rt>こん</rt>後<rt>ご</rt></ruby></code></font> De agora em diante
+- <font size="5"><code><ruby>前<rt>ぜん</rt>回<rt>かい</rt></ruby></code></font> Da última vez
+- <font size="5"><code><ruby>同<rt>どう</rt>時<rt>じ</rt></ruby></code></font> Mesmo tempo
 
 #### Divisões fundamentais do tempo
 
+- <font size="5"><code><ruby>過<rt>か</rt>去<rt>こ</rt></ruby></code></font> Passado
 - <font size="5"><code><ruby>現<rt>げん</rt>在<rt>ざい</rt></ruby></code></font> Presente/Hoje/Agora
 - <font size="5"><code><ruby>将<rt>しょう</rt>来<rt>らい</rt></ruby></code></font> Futuro (próximo)
 - <font size="5"><code><ruby>未<rt>み</rt>来<rt>らい</rt></ruby></code></font> Futuro (distante)

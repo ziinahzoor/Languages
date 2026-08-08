@@ -3,6 +3,7 @@
 - `Pan` Pão 🚹
 - `Ensalada` Salada 🚺
 - `Sándwich` Sanduíche
+    - `Bocadillo` Espanha
 - `Queso` Queijo
 - `Carne`
     - `Bistec` Bife
@@ -15,6 +16,7 @@
 - `Huevo` Ovo
 - `Chocolate`
 - `Pastel` Bolo
+    - `Tarta` Espanha 🚺
 - `Bebida`
 - `Sopa`
 - `Postre` Sobremesa
@@ -104,6 +106,23 @@
 - `Almuerzo` Almoço
 - `Cena` Janta
 - `Merienda` Lanche 🚺
+- `Bocadillo` Lanche/Aperitivo
+- `Aperitivo`
+    - `Tapa` 🚺
+    - `Picada` 🚺
+    - `Abreboca`
+    - `Pasaboca` Colômbia
+    - `Pincho` Espanha
+    - `Picoteo` Espanha
+    - `Botana` México 🚺
+    - `Pasapalo` Venezuela
+    - `Copetín` Paraguai e alguns outros países da América do Sul e Central
+- `Ración` Porção
+- `Entrantes` Aperitivos de entrada
+- `Primer plato` Entrada 🚹
+    - `Entrada` 🚺
+- `Segundo plato` Prato principal
+- `Postre` Sobremesa 🚹
 
 ## Comidas Típicas
 

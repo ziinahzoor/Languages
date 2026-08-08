@@ -19,6 +19,7 @@
     - <font size="5"><code><ruby>私<rt>あたい</rt></ruby></code></font> é usado por mulheres em Kansai
 - <font size="5"><code><ruby>貴<rt>あな</rt>方<rt>た</rt></ruby></code></font> Tu/Você
     - Hoje é considerado um pouco distante ou até mesmo rude, sendo mais comum utilizar o nome da pessoa com um honorífico.
+    - Costuma ser usado por casais um pouco mais velhos como termo carinhoso para se referir um ao outro, similar a "querido(a)" ou "carinho(a)".
     - <font size="5"><code><ruby>貴<rt>あん</rt>方<rt>た</rt></ruby></code></font> Forma familiar, considerada rude.
     - <font size="5"><code>お<ruby>前<rt>まえ</rt></ruby></code></font> Amistoso e casual com amigos, rude com estranhos.
     - <font size="5"><code><ruby>君<rt>きみ</rt></ruby></code></font> Amistoso e familiar, usado com pessoas de mesmo ou status mais baixo.
@@ -102,6 +103,13 @@
         <td>どこ</td>
     </tr>
     <tr>
+        <th>Maneira (Antes de verbos)</th>
+        <td>こう</td>
+        <td>そう</td>
+        <td>ああ</td>
+        <td>どう</td>
+    </tr>
+    <tr>
         <th>Tipo (Geral)</th>
         <td>こういう</td>
         <td>そういう</td>
@@ -109,7 +117,7 @@
         <td>どういう</td>
     </tr>
     <tr>
-        <th>Tipo (Específico)</th>
+        <th>Tipo/Forma (Específico)</th>
         <td>こんな</td>
         <td>そんな</td>
         <td>あんな</td>
@@ -123,11 +131,18 @@
         <td>どのような</td>
     </tr>
     <tr>
-        <th>Maneira</th>
-        <td>こう</td>
-        <td>そう</td>
-        <td>ああ</td>
-        <td>どう</td>
+        <th>Símile (Antes de adjetivos)</th>
+        <td>こんなにも</td>
+        <td>そんなにも</td>
+        <td>あんなにも</td>
+        <td>どんなにも</td>
+    </tr>
+    <tr>
+        <th>Símile (Abreviação; Antes de adjetivos)</th>
+        <td>こうも</td>
+        <td>そうも</td>
+        <td>ああも</td>
+        <td>どうも</td>
     </tr>
 </table>
 
@@ -148,6 +163,8 @@
 **`そんな` é bastante usado como uma expressão de surpresa e frustação. É algo como "ah não!", "de jeito nenhum!", "não diga isso!".**
 
 **As palavras de tipo são determinantes. Para as não-determinantes acrescenta-se a partícula `に`.**
+
+**As palavras de tipo geral podem acrescentar <font size="5"><code><ruby>感<rt>かん</rt></ruby>じ</code></font>, `ふうに` ou `よう` para soar menos direto. O primeiro sendo o mais casual e o último mais formal.**
 
 > [!NOTE]
 > O pronome `どこ` também pode referir a um aspecto de uma pessoa, como a personalidade. Ex.: `彼のどこが好きですか` "O que você gosta nele?".

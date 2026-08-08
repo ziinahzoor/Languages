@@ -1,5 +1,8 @@
 # Ideofones: Palavras onomatopaicas e miméticas
 
+> [!NOTE]
+> Ao utilizar um ideofone de forma adverbial é mais comum utilizar hiragana, ao passo que é mais comum usar katakana ao utilizá-los como onomatopeias.
+
 ## <ruby>擬<rt>ぎ</rt>声<rt>せい</rt>語<rt>ご</rt></ruby> Sons de animais ou pessoas
 
 - `ヒソヒソ` De forma sussurante (Advérbio)

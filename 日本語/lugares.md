@@ -10,9 +10,11 @@
 
 **Para indicar uma loja que vende alguma coisa, é só adicionar o sufixo <font size="5"><code><ruby>屋<rt>や</rt></ruby></code></font>. Ex.: <font size="5"><code>ぴざ<ruby>屋<rt>や</rt></ruby></code></font> "pizzaria". Para outras instituições públicas ou formais se usa <font size="5"><code><ruby>館<rt>かん</rt></ruby></code></font>.**
 
+**<font size="5"><code><ruby>室<rt>しつ</rt></ruby></code></font> costuma indicar uma sala ou cômodo.**
+
 - <font size="5"><code><ruby>現<rt>げん</rt>場<rt>ば</rt></ruby></code></font> Cena (de um evento, acidente, crime)
 - <font size="5"><code><ruby>置<rt>お</rt><ruby>き</ruby>場<rt>ば</rt></ruby></code></font> Lugar para colocar algo
-- <font size="5"><code><ruby>会<rt>かい</rt>場<rt>じょう</rt></ruby></code></font> Local
+- <font size="5"><code><ruby>会<rt>かい</rt>場<rt>じょう</rt></ruby></code></font> Local/Ponto de encontro
 - <font size="5"><code><ruby>辺<rt>へん</rt></ruby></code></font> Área/Região
 - <font size="5"><code><ruby>地<rt>ち</rt>域<rt>いき</rt></ruby></code></font> Região
 - <font size="5"><code><ruby>近<rt>きん</rt>所<rt>じょ</rt></ruby></code></font> Vizinhança
@@ -26,6 +28,7 @@
     - <font size="5"><code>お<ruby>店<rt>みせ</rt></ruby></code></font> Sonkeigo
     - <font size="5"><code><ruby>店<rt>てん</rt>内<rt>ない</rt></ruby></code></font> Dentro da loja
         - Geralmente é usado para dizer que vai se consumir um produto no local ao invés de levar pra casa.
+- <font size="5"><code><ruby>本<rt>ほん</rt>店<rt>てん</rt></ruby></code></font> Loja matriz/Loja principal
 - <font size="5"><code><ruby>支<rt>し</rt>店<rt>てん</rt></ruby></code></font> Filial/Subsidiária
 - <font size="5"><code><ruby>売<rt>ばい</rt>店<rt>てん</rt></ruby></code></font> Estande/Quiosque/Barraca
 - <font size="5"><code><ruby>茶<rt>さ</rt>店<rt>てん</rt></ruby></code></font> Casa de chá
@@ -73,7 +76,11 @@
 - <font size="5"><code><ruby>地<rt>じ</rt>元<rt>もと</rt></ruby></code></font> Área local/Minha cidade/Lá onde eu moro
 - <font size="5"><code><ruby>田舎<rt>いなか</rt></ruby></code></font> Interior/Área rural
 - <font size="5"><code><ruby>地<rt>ち</rt>方<rt>ほう</rt></ruby></code></font> Províncias rurais
+- <font size="5"><code><ruby>市<rt>し</rt>内<rt>ない</rt></ruby></code></font> Dentro da cidade
+- <font size="5"><code><ruby>市<rt>し</rt>外<rt>がい</rt></ruby></code></font> Fora da cidade/Subúrbio
 - <font size="5"><code><ruby>郊<rt>こう</rt>外<rt>がい</rt></ruby></code></font> Subúrbio
+- <font size="5"><code><ruby>町<rt>まち</rt>外<rt>はず</rt></ruby>れ</code></font> Periferia/Subúrbio
+- <font size="5"><code><ruby>丁<rt>ちょう</rt>目<rt>め</rt></ruby></code></font> Distrito/Bloco
 - `ホーム` Plataforma
 - `かいさつ` Portão de embarque
 - <font size="5"><code><ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>え</code></font> Escala/Conexão (de trens)
@@ -134,10 +141,14 @@
 - `スパ` Spa
 - `おまつり` Festival
 - <font size="5"><code><ruby>映<rt>えい</rt>画<rt>が</rt>館<rt>かん</rt></ruby></code></font> Cinema
+- <font size="5"><code><ruby>歩<rt>ほ</rt>道<rt>どう</rt></ruby></code></font> Trilha/Caminho/Calçada
 - <font size="5"><code><ruby>道<rt>みち</rt></ruby></code></font> Rua/Estrada/Caminho (Geral)
 - <font size="5"><code><ruby>通<rt>とお</rt></ruby>り</code></font> Rua (Da cidade)
+- <font size="5"><code><ruby>車<rt>しゃ</rt>道<rt>どう</rt></ruby></code></font> Pista
 - <font size="5"><code><ruby>高<rt>こう</rt>速<rt>そく</rt></ruby></code></font> Rodovia
+- <font size="5"><code><ruby>国<rt>こく</rt>道<rt>どう</rt></ruby></code></font> Rodovia nacional
 - <font size="5"><code><ruby>鉄<rt>てつ</rt>道<rt>どう</rt></ruby></code></font> Ferrovia
+- <font size="5"><code><ruby>近<rt>ちか</rt>道<rt>みち</rt></ruby></code></font> Atalho
 - <font size="5"><code><ruby>百<rt>ひゃく</rt>円<rt>えん</rt></ruby>ショップ</code></font> Loja de 1,99
 - `ステージ` Palco
 - `スタジアム` Estádio
@@ -162,7 +173,6 @@
 - `クリニック` Clínica
 - <font size="5"><code><ruby>薬<rt>やっ</rt>局<rt>きょく</rt></ruby></code></font> Farmácia
     - <font size="5"><code><ruby>薬<rt>くすり</rt>屋<rt>や</rt></ruby></code></font> Alternativa
-- `こうがい` Subúrbio
 - `おばけやしき` Casa assombrada
 - `ゲームセンター` Fliperama
 - `タワー` Torre
@@ -206,7 +216,7 @@
 - <font size="5"><code><ruby>土<rt>と</rt>地<rt>ち</rt></ruby></code></font> Lote/Terreno
 - <font size="5"><code><ruby>田<rt>た</rt></ruby>んぼ</code></font> Arrozal
 - <font size="5"><code><ruby>行方<rt>ゆくえ</rt></ruby></code></font> Paradeiro
-- <font size="5"><code><ruby>町<rt>まち</rt>外<rt>はず</rt></ruby>れ</code></font> Periferia/Subúrbio
+- `クラブ` Boate
 
 ## Estabelecimentos 屋
 
@@ -219,7 +229,8 @@
 - <font size="5"><code><ruby>本<rt>ほん</rt>屋<rt>や</rt></ruby></code></font> Livraria
 - <font size="5"><code><ruby>電<rt>でん</rt>気<rt>き</rt>屋<rt>や</rt></ruby></code></font> Loja de eletrodomésticos
 - <font size="5"><code><ruby>八<rt>や</rt>百<rt>お</rt>屋<rt>や</rt></ruby></code></font> Verdureiro
-- <font size="5"><code><ruby>居<rt>い</rt>酒<rt>ざか</rt>屋<rt>や</rt></ruby></code></font> Pub japonês
+- <font size="5"><code><ruby>居<rt>い</rt>酒<rt>ざか</rt>屋<rt>や</rt></ruby></code></font> Pub japonês/Bar
+    - <font size="5"><code><ruby>飲<rt>の</rt></ruby>み<ruby>屋<rt>や</rt></ruby></code></font> Alternativa
 
 ## <ruby>親<rt>しん</rt>戚<rt>せき</rt>所<rt>ところ</rt></ruby> - Lugares Relativos
 
@@ -254,6 +265,7 @@
 - <font size="5"><code><ruby>底<rt>そこ</rt></ruby></code></font> Fundo/Sola
 - <font size="5"><code><ruby>端<rt>はし</rt></ruby></code></font> Fim/Final/Borda/Beira
 - <font size="5"><code><ruby>地<rt>ち</rt>下<rt>か</rt></ruby></code></font> Subsolo
+- <font size="5"><code><ruby>頂<rt>ちょう</rt>上<rt>じょう</rt></ruby></code></font> Cume/Pico/Topo
 
 ### <ruby>方<rt>ほう</rt>向<rt>こう</rt></ruby> - Direções
 
@@ -343,6 +355,7 @@
 - <font size="5"><code><ruby>食<rt>しょく</rt>堂<rt>どう</rt></ruby></code></font> Sala de jantar/Cafeteria
 - <font size="5"><code><ruby>廊<rt>ろう</rt>下<rt>か</rt></ruby></code></font> Corredor
 - <font size="5"><code><ruby>屋<rt>おく</rt>上<rt>じょう</rt></ruby></code></font> Telhado/Terraço
+- <font size="5"><code><ruby>車<rt>しゃ</rt>庫<rt>こ</rt></ruby></code></font> Garagem
 
 ### Tipos de casa
 
@@ -357,6 +370,8 @@
 - `LDK` Casa com sala de estar, sala de jantar e cozinha
     - `XLDK` LDK com X quartos. Ex.: `2LDK` é um LDK com 2 quartos.
 - `ワンルーム` Quitinete/Estúdio
+- <font size="5"><code><ruby>別<rt>べっ</rt>荘<rt>そう</rt></ruby></code></font> Casa de férias
+    - Também usado como eufemismo para prisão.
 
 ## Lugares espirituiais ou fictícios
 
@@ -372,6 +387,7 @@
 - <font size="5"><code><ruby>外<rt>がい</rt>国<rt>こく</rt></ruby></code></font> País estrangeiro
     - <font size="5"><code><ruby>外<rt>がい</rt>国<rt>こく</rt>語<rt>ご</rt></ruby></code></font> Língua estrangeira
 - <font size="5"><code><ruby>自<rt>じ</rt>国<rt>こく</rt></ruby></code></font> Próprio país
+- <font size="5"><code><ruby>国<rt>こく</rt>内<rt>ない</rt></ruby></code></font> Dentro do país/Doméstico/Interno
 
 ### アフリカ - África
 
@@ -384,6 +400,7 @@
 
 - `カナダ` Canadá
 - `アメリカ` Estados Unidos
+    - `ニューヨーク` Nova Iorque
 - `ハワイ` Havaí
 - `メキシコ` México
 
@@ -398,8 +415,10 @@
 - <font size="5"><code><ruby>日<rt>に</rt>本<rt>ほん</rt></ruby></code></font> Japão
 - <font size="5"><code><ruby>中<rt>ちゅう</rt>国<rt>ごく</rt></ruby></code></font> China
     - <font size="5"><code><ruby>漢<rt>かん</rt></ruby></code></font> Termos compostos
+    - `シャンハイ` Changai
 - <font size="5"><code><ruby>北<rt>きた</rt>朝<rt>ちょう</rt>鮮<rt>せん</rt></ruby></code></font> Coreia do Norte
 - <font size="5"><code><ruby>韓<rt>かん</rt>国<rt>こく</rt></ruby></code></font> Coreia do Sul
+    - `ソウル` Seul
 - `ベトナム` Vietnã
 - <font size="5"><code><ruby>台<rt>たい</rt>湾<rt>わん</rt></ruby></code></font> Taiwan
 - `マレーシア` Malásia
@@ -422,11 +441,9 @@
 
 - `オーストラリア` Austrália
 
-## <ruby>都<rt>と</rt>市<rt>し</rt></ruby>と<ruby>町<rt>まち</rt></ruby> - Cidades
+### Relações
 
-- `ニューヨーク` Nova Iorque
-- `シャンハイ` Changai
-- `ソウル` Seul
+- <font size="5"><code><ruby>日<rt>にち</rt>米<rt>べい</rt></ruby></code></font> Japão e Estados Unidos/Nipo-americano
 
 ## <ruby>惑<rt>わく</rt>星<rt>せい</rt></ruby> - Planetas
 

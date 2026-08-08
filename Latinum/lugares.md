@@ -37,6 +37,9 @@
     - Encontrado apenas no plural.
 - `Tentorium` Tenda ✴️
 - `Mare` Mar ✴️
+- `Campus` Campo/Planícia 🚹
+- `Inferos` Submundo/Inferno
+- `Fovea` Buraco/Poço/Fosso 🚺
 
 ## Domus - Casa
 
@@ -127,6 +130,7 @@
 ## Relativos
 
 - `Hic` Aqui
+    - `Huc` Para cá
 - `Ante` Na frente/Em frente
 - `Post` Atrás
 - `Prope` Perto

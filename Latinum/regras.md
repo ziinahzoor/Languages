@@ -73,6 +73,7 @@
     - Os que não usam locativo, devem usar a preposição `in` + ablativo.
     - No locativo, o plural segue sempre o plural do ablativo. No singular, os substantivos da primeira e segunda declinação seguem o genitivo e da terceira seguem o ablativo.
 - O sufixo `-tas` é similar ao "-dade" do português. Ex.: `universitas` → "universidade".
+- `Est` no início da frase indica "há".
 
 ## Perguntas
 

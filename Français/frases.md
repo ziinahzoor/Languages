@@ -64,6 +64,7 @@
 ## Desejos
 
 - `Bonne chance` Boa sorte
+    - `Bon courage` Alternativa
 
 ## Agradecimento
 

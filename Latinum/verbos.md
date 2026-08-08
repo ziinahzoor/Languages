@@ -21,6 +21,7 @@
 - `Adire` Aproximar
 - `Abire` Partir/Ir embora/Sair
 - `Mori/Moriri` Morrer
+- `Memini/Meminisse` Lembrar/Relembrar
 
 ## Verbos -are
 
@@ -46,7 +47,7 @@
 - `Verberare` Bater (com um instrumento)
     - Tem uma nuance de aplicar uma punição formal.
 - `Gustare` Provar/Experimentar
-- `Excitare` Acordar (T)
+- `Excitare` Acordar/Levantar (T)
 - `Exclamare` Exclamar
 - `Laudare` Elogiar/Enaltecer
 - `Perflare` Soprar
@@ -81,6 +82,10 @@
 - `Cogitare` Cogitar
 - `Procrastinare` Procrastinar
 - `Aegrotare` Estar doente
+- `Orare` Orar
+- `Temptare` Tentar
+- `Advocare` Chamar/Convocar/Convidar
+- `Lacrimare` Chorar
 
 ## Verbos -ēre
 
@@ -110,6 +115,8 @@
 - `Terrere` Assustar/Aterrorizar
 - `Valere` Ter força
 - `Commiscere` Misturar
+- `Mordere` Morder
+- `Flere` Chorar (por)
 
 ## Verbos -ere
 
@@ -140,6 +147,8 @@
 - **`Loqui/Loquier`** Falar/Dizer
 - `Ascendere` Subir/Ascender
 - `Descendere` Descer
+- `Edere` Comer
+    - `Esse` Alternativa
 - `Comedere` Comer
 - `Fluere` Fluir
 - `Colligere` Reunir/Coletar
@@ -153,7 +162,10 @@
 - `Circumspicere` Olhar em volta
 - `Spectare` Observar
 - `Quaerere` Procurar/Buscar
+- `Cedere` Ir/Prosseguir
 - `Accedere` Aproximar/Alcançar
+- `Praecedere` Preceder/Ir antes
+- `Procedere` Proceder/Avançar
 - `Fugere` Fugir
 - `Capere` Pegar/Capturar
 - `Accipere` Receber/Aceitar
@@ -169,13 +181,20 @@
 - `Vincere` Vencer/Derrotar/Conquistar
 - `Relinquere` Abandonar/Desistir
 - `Defendere` Defender
-- `Procedere` Proceder/Avançar
 - `Rumpere` Quebrar
 - `Resistere` Recuar/Resistir
 - `Conicere` Arremesar/Lançar/Jogar
 - `Inicere` Arremessar/Lançar/Jogar
 - `Surgere` Levantar/Subir/Surgir
 - **`Sequor`** Seguir
+- `Nubere` Casar (realizado por uma mulher)
+- `In matrimonium ducere` Casar (realizado por um homem)
+- `Vivere` Viver
+- `Tendere` Prosseguir
+- `Sinere` Permitir
+- `Convertere` Virar/Girar
+- `Recedere` Receder/Recuar/Retroceder
+- `Cadere` Cair
 
 ## Verbos -ire
 
@@ -194,3 +213,4 @@
 - `Redire` Voltar/Retornar
 - `Revenire` Voltar/Retornar
 - `Aperire` Descobrir
+- **`Mentiri`** Mentir

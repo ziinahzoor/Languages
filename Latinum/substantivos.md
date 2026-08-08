@@ -21,6 +21,7 @@
 - `Unda` Onda
 - `Fulmen` Raio ✴️
 - `Oceanus` Oceano
+- `Umbra` Sombra
 
 ## Objetos pessoais
 
@@ -54,6 +55,7 @@
 - `Antidotum` Antídoto ✴️
 - `Puteus` Poço/Fonte/Cisterna 🚹
 - `Ianua` Entrada (porta dupla, portão duplo)
+- `Porta`
 
 ### Quarto
 
@@ -115,6 +117,19 @@
 - `Amicitia` Amizade
 - `Victus` (Estilo de) Vida 🚹
 - `Fama`
+- `Vox` Voz
+- `Nuptiae` Casamento 🚺
+- `Vita` Vida
+- `Mors` Morte
+- `Gratia` Graça/Gratidão
+- `Amor`
+- `Pars` Parte
+- `Falsum` Mentira/Inverdade ✴️
+- `Veritas` Verdade
+- `Falsitas` Falsidade
+- `Iustitia` Justiça
+    - `Iusticia` Alternativa
+    - `Justitia` Alternativa
 
 ## Compras
 
@@ -132,11 +147,19 @@
 - `Colloquium` Conversa/Discussão ✴️
     - `Conloquium` Alternativa
 - `Litteris` Literatura
-- `Carmen` Canção ✴️
 - `Carminum` Canção/Poema ✴️
 - `Proelium` Batalha/Combate ✴️
 - `Medicina`
+
+### Música
+
+- `Carmen` Canção ✴️
 - `Musa` Música/Canção
+- `Cantus` Canto/Música
+
+#### Instrumentos
+
+- `Lyra` Lira
 
 ## Veículos
 

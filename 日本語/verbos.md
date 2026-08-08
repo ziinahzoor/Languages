@@ -77,6 +77,8 @@
 
 ## <ruby>助<rt>じょ</rt>動<rt>どう</rt>詞<rt>し</rt></ruby> - Auxiliares
 
+- `ない` Verbo auxiliar negativo
+    - Não confundir com o adjetivo auxiliar.
 - `ます` Verbo auxiliar honorífico formal (Teineigo)
 - `れる/られる` Verbo auxiliar passivo (Ichidan)
 - `せる/させる` Verbo auxiliar causativo (Ichidan)
@@ -86,20 +88,24 @@
     - Possui duas nuances:
         - Aparência: "parece que"
             - Conecta-se ao radical dos verbos (base い) ou adjetivos (sem os "sufixos" い ou な).
+            - Pode ser usado com ou sem a cópula.
         - Boatos: "ouvi dizer que/dizem que"
             - Conecta-se à palavra completa (forma plana de verbos/adjetivos-い ou adjetivo-な + `だ`).
-    - A informação tem uma credibilidade relativamente baixa, visual imediata.
+            - Utiliza a cópula obrigatoriamente.
+    - A informação tem uma credibilidade relativamente baixa, visual imediata para a nuance de aparência, e de alta credibilidade para boatos e rumores.
     - `そう` também pode ser utilizado na função de adjetivo (ligando-se à `な`) ou de advérbio (ligando-se a `に`).
 - `ようだ・ようです` Parece que/É como se
     - É mais formal que `みたい`.
     - Vem de `のよう` "Aparência de".
-    - Tem a nuance da informação ter mais credibilidade do que quando se usa `そうだ`, baseando-se em situações ou experiências.
+    - Tem a nuance da informação ter mais credibilidade do que quando se usa `そう`, baseando-se em situações ou experiências vivenciadas diretamente.
     - `よう` também pode ser utilizado na função de adjetivo (ligando-se à `な`, "como") ou de advérbio (ligando-se a `に`, "de forma a/de forma que").
     - <font size="5"><code><ruby>如<rt>ごと</rt></ruby>し</code></font> Clássico/Literário
         - <font size="5"><code><ruby>如<rt>ごと</rt></ruby>く</code></font> Forma conjuntiva
         - <font size="5"><code><ruby>如<rt>ごと</rt></ruby>き</code></font> Forma atributiva
 - `らしい` Parece que/Aparentemente/Ouvi dizer que
-    - Similar aos anteriores, porém indica bastante confiança na informação.
+    - Similar a `そうだ` (para boatos), porém indica menos ou mesma confiança na informação.
+    - Mais comum em conversas.
+    - Também utilizado como adjetivo auxiliar após substantivos para indicar "parecido com" ou "semelhante a", como o sufixo "-like" do inglês.
 - `なら` Se. Forma hipotética de `だ`
     - Indica uma condição: "se", "desde que".
     - É mais hipotético que `たら`, tem a nuance de "se estamos falando de...", como se fosse a forma condicional da partícula `は`.
@@ -210,7 +216,7 @@
 - <font size="5"><code><ruby>乗<rt>の</rt></ruby>る</code></font> Andar de/Embarcar/Pegar (transporte)
     - <font size="5"><code><ruby>相<rt>そう</rt>談<rt>だん</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る</code></font> Aconselhar
 - <font size="5"><code><ruby>始<rt>はじ</rt></ruby>まる</code></font> Começar (I)
-- <font size="5"><code><ruby>終<rt>お</rt></ruby>わる</code></font> Terminar/Acabar
+- <font size="5"><code><ruby>終<rt>お</rt></ruby>わる</code></font> Terminar/Acabar (I)
 - <font size="5"><code><ruby>踊<rt>おど</rt></ruby>る</code></font> Dançar
 - <font size="5"><code><ruby>泊<rt>と</rt></ruby>まる</code></font> Ficar (em algum lugar)/Hospedar-se
 - <font size="5"><code><ruby>止<rt>と</rt></ruby>まる</code></font> Parar (Movimento)
@@ -259,6 +265,7 @@
 - <font size="5"><code><ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がる</code></font> Alimentar-se
 - <font size="5"><code><ruby>知<rt>し</rt></ruby>る</code></font> Saber/Conhecer/Descobrir/Ficar sabendo
     - Utilizado com o seu <font size="5"><code><ruby>外<rt>そと</rt></ruby></code></font>.
+    - <font size="5"><code><ruby>知<rt>し</rt></ruby>り<ruby>合<rt>あ</rt></ruby>う</code></font> Conhecer um ao outro
 - <font size="5"><code><ruby>困<rt>こま</rt></ruby>る</code></font> Estar com problemas/Estar em apuros/Estar incomodado
 - <font size="5"><code><ruby>売<rt>う</rt></ruby>る</code></font> Vender
 - <font size="5"><code><ruby>蹴<rt>け</rt></ruby>る</code></font> Chutar
@@ -273,7 +280,7 @@
 - <font size="5"><code><ruby>決<rt>き</rt></ruby>まる</code></font> Estar decidido/Estar determinado (I)
 - <font size="5"><code><ruby>見<rt>み</rt></ruby>つかる</code></font> Ser achado/Ser encontrado (I)
 - <font size="5"><code><ruby>残<rt>のこ</rt></ruby>る</code></font> Restar/Sobrar
-- <font size="5"><code><ruby>黙<rt>だま</rt></ruby>る</code></font> Calar-se
+- <font size="5"><code><ruby>黙<rt>だま</rt></ruby>る</code></font> Calar-se (I)
 - <font size="5"><code><ruby>釣<rt>つ</rt></ruby>る</code></font> Pescar
 - <font size="5"><code><ruby>移<rt>うつ</rt></ruby>る</code></font> Mudar-se/Transferir-se
 - `うつる` Infectar/Contaminar/Espalhar
@@ -337,6 +344,9 @@
     - Nesse último sentido, é bastante encontrado como `により` para dizer "por causa de/depende de". É mais objetivo do que `ために`.
 - <font size="5"><code><ruby>迫<rt>せま</rt></ruby>る</code></font> Aproximar/Pressionar (I)
 - `しかる` Repreender
+- `たまる` Acumular
+- `ハマる` Curtir/Gostar
+- <font size="5"><code><ruby>語<rt>かた</rt></ruby>る</code></font> Falar sobre/Descrever/Narrar
 
 ### う
 
@@ -368,9 +378,12 @@
     - `に会う` Encontrar o/a
 - <font size="5"><code><ruby>合<rt>あ</rt>う</ruby></code></font> Caber/Servir/Combinar/Juntar/Fundir
     - Também utilizado como "estar correto" ou "estar em sincronia".
+    - Também é usado após a forma conjuntiva de outros verbos para indicar que a ação foi feita reciprocamente. Ex.: `取り合う` "Lutar um com o outro"; `助け合う` "Ajudar um ao outro"
     - <font size="5"><code><ruby>口<rt>くち</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う</code></font> Ser do gosto/Ser do agrado (paladar)
     - <font size="5"><code><ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う</code></font> Estar a tempo (de)/Chegar a tempo (para)
     - <font size="5"><code><ruby>似<rt>に</rt>合<rt>あ</rt>う</ruby></ruby></code></font> Combinar/Servir bem
+    - <font size="5"><code><ruby>釣<rt>つ</rt></ruby>り<ruby>合<rt>あ</rt></ruby>う</code></font> Equilibrar/Adequar-se (I)
+    - <font size="5"><code><ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>う</code></font> Discutir/Conversar (juntos)
 - <font size="5"><code><ruby>使<rt>つか</rt>う</ruby></code></font>
     - Para contextos impessoais, como instruções, avisos e documentos, é mais comum usar <font size="5"><code><ruby>使<rt>し</rt>用<rt>よう</rt></ruby>する</code></font>
 - <font size="5"><code><ruby>笑<rt>わら</rt></ruby>う</code></font> Rir
@@ -403,6 +416,7 @@
 - <font size="5"><code><ruby>見<rt>み</rt>舞<rt>ま</rt></ruby>う</code></font> Fazer uma visita (para verificar a saúde)
 - <font size="5"><code><ruby>失<rt>うしな</rt></ruby>う</code></font> Perder (chances, oportunidades, pessoas)
 - <font size="5"><code><ruby>行<rt>おこな</rt></ruby>う</code></font> Realizar/Executar/Levar a cabo
+- `ちぎる` Despedaçar/Rasgar em pedaços
 
 ### く
 
@@ -434,10 +448,10 @@
 - <font size="5"><code><ruby>開<rt>ひら</rt></ruby>く</code></font> Abrir (T/I)
     - Tem a nuance de ser um movimento tridimensional, como algo se "desdobrar" ao abrir. Quando intercambiável com <font size="5"><code><ruby>開<rt>あ</rt></ruby>く</code></font>, tem mais foco no movimento de abrir do que na ação de abrir.
     - É o verbo utilizado quando abrir tem o sentido de "inaugurar" ou "criar".
-    - Também é utilizado como "organizar" ou "realizar" para eventos.
+    - Também é utilizado como "organizar", "acontecer" ou "realizar" para eventos.
 - <font size="5"><code><ruby>歩<rt>ある</rt></ruby>く</code></font> Andar
 - <font size="5"><code><ruby>咲<rt>さ</rt></ruby>く</code></font> Florescer
-- <font size="5"><code><ruby>空<rt>す</rt></ruby>く</code></font> Esvaziar
+- <font size="5"><code><ruby>空<rt>す</rt></ruby>く</code></font> Estar vazio
     - <font size="5"><code>お<ruby>腹<rt>なか</rt></ruby>が<ruby>空<rt>す</rt></ruby>く</code></font> Ter fome
         - Geralmente usado no passado.
 - <font size="5"><code><ruby>履<rt>は</rt></ruby>く</code></font> Vestir/Calçar/Usar (Parte inferior)
@@ -494,6 +508,8 @@
 - `はしゃぐ` Alegrar-se/Divertir-se
 - <font size="5"><code><ruby>騒<rt>さわ</rt></ruby>ぐ</code></font> Fazer barulho/Fazer um fuzuê
 - <font size="5"><code><ruby>稼<rt>かせ</rt></ruby>ぐ</code></font> Ganhar dinheiro
+- `つなぐ` Conectar/Ligar/Juntar/Atar/Prender (T)
+    - Também usado para "segurar" mãos e "transferir" ligações.
 
 ### す
 
@@ -527,8 +543,9 @@
 - <font size="5"><code><ruby>殺<rt>ころ</rt></ruby>す</code></font> Matar
 - <font size="5"><code><ruby>沸<rt>わ</rt></ruby>かす</code></font> Esquentar/Ferver (T)
     - Também pode significar "excitar" ou "animar".
-- <font size="5"><code><ruby>回<rt>まわ</rt></ruby>る</code></font> Girar/Rodar/Passar/Circular (T)
+- <font size="5"><code><ruby>回<rt>まわ</rt></ruby>す</code></font> Girar/Rodar/Passar/Circular (T)
     - "Passar" tem o sentido de "transferir".
+- <font size="5"><code>かき<ruby>回<rt>まわ</rt></ruby>す</code></font> Misturar/Mexer
 - <font size="5"><code><ruby>起<rt>お</rt></ruby>こす</code></font> Causar
     - Fazer algo acontecer ou acordar algo ou alguém.
 - <font size="5"><code><ruby>暮<rt>く</rt></ruby>らす</code></font> Viver/Passar os dias/Ganhar a vida
@@ -545,7 +562,7 @@
 - <font size="5"><code><ruby>壊<rt>こわ</rt></ruby>す</code></font> Quebrar (T)
     - <font size="5"><code>お<ruby>腹<rt>なか</rt></ruby>を<ruby>壊<rt>こわ</rt></ruby>す</code></font> Ter dor de barriga
 - <font size="5"><code><ruby>犯<rt>おか</rt></ruby>す</code></font> Cometer (erros ou crimes)/Transgredir/Violar
-- <font size="5"><code><ruby>写<rt>うつ</rt></ruby>す</code></font> Copiar/Transcrever
+- <font size="5"><code><ruby>写<rt>うつ</rt></ruby>す</code></font> Copiar/Transcrever/Duplicar
 - <font size="5"><code><ruby>訳<rt>やく</rt></ruby>す</code></font> Traduzir/Interpretar
 - <font size="5"><code><ruby>過<rt>す</rt></ruby>ごす</code></font> Passar tempo
     - Foca na duração ou no modo como se passa um período, ou seja, tempo decorrido.
@@ -556,6 +573,7 @@
     - Causar qualquer sentimento de choque.
 - <font size="5"><code><ruby>下<rt>お</rt></ruby>ろす</code></font> Descer/Abaixar/Baixar (T)
 - <font size="5"><code><ruby>見<rt>み</rt>回<rt>まわ</rt></ruby>す</code></font> Olhar em volta/Olhar ao redor
+- <font size="5"><code><ruby>燃<rt>も</rt></ruby>やす</code></font> Queimar/Incendiar (T)
 
 ### つ
 
@@ -580,6 +598,7 @@
 ### ぶ
 
 - <font size="5"><code><ruby>呼<rt>よ</rt></ruby>ぶ</code></font> Chamar/Convocar/Convidar
+    - <font size="5"><code><ruby>呼<rt>よ</rt></ruby>び<ruby>出<rt>だ</rt></ruby>す</code></font> Chamar/Convocar (exigir presença)
 - <font size="5"><code><ruby>遊<rt>あそ</rt></ruby>ぶ</code></font> Passar tempo/Divertir-se/Brincar/Jogar
     - Indica passar o tempo de forma agradável ou não produtiva.
 - `まなぶ` Aprender
@@ -602,7 +621,7 @@
     - Geralmente usado na forma `ている`
 - <font size="5"><code><ruby>読<rt>よ</rt></ruby>む</code></font> Ler
     - <font size="5"><code><ruby>空<rt>くう</rt>気<rt>き</rt></ruby>を<ruby>読<rt>よ</rt></ruby>む</code></font> Ler o ambiente
-- <font size="5"><code><ruby>進<rt>すす</rt></ruby>む</code></font> Avançar/Seguir em frente/Ir rápido
+- <font size="5"><code><ruby>進<rt>すす</rt></ruby>む</code></font> Avançar/Seguir em frente/Ir rápido (I)
 - <font size="5"><code><ruby>頼<rt>たの</rt></ruby>む</code></font> Pedir/Solicitar/Implorar
 - <font size="5"><code><ruby>楽<rt>たの</rt></ruby>しむ</code></font> Divertir-se/Satisfazer-se
 - <font size="5"><code><ruby>刻<rt>きざ</rt></ruby>む</code></font> Picar/Fatiar/Cortar
@@ -699,7 +718,7 @@
 - <font size="5"><code><ruby>挙<rt>あ</rt></ruby>げる</code></font> Conduzir (uma cerimônia)
 - <font size="5"><code><ruby>続<rt>つづ</rt></ruby>ける</code></font> Continuar (T)
 - <font size="5"><code><ruby>助<rt>たす</rt>ける</ruby></code></font> Ajudar/Resgatar/Socorrer (T)
-- <font size="5"><code><ruby>教<rt>おし</rt></ruby>える</code></font> Ensinar
+- <font size="5"><code><ruby>教<rt>おし</rt></ruby>える</code></font> Ensinar/Contar
     - Também é usado para contar informações novas.
 - <font size="5"><code><ruby>答<rt>こた</rt></ruby>える</code></font> Responder
     - Geralmente acompanha `に`.
@@ -827,7 +846,7 @@
 - `モテる` Ser popular/Ser querido
     - Geralmente pelo gênero oposto.
 - <font size="5"><code><ruby>折<rt>お</rt></ruby>れる</code></font> Quebrar/Fraturar (I)
-- <font size="5"><code><ruby>焼<rt>や</rt></ruby>ける</code></font> Queimar/Grelhar/Assar/Fritar/Torrar/Tostar (I)
+- <font size="5"><code><ruby>焼<rt>や</rt></ruby>ける</code></font> Grelhar/Assar/Fritar/Torrar/Tostar/Queimar (I)
     - Usado para todos os verbos quem envolvam fogo na culinária.
 - <font size="5"><code><ruby>染<rt>そ</rt></ruby>める</code></font> Tingir
 - `いじめる` Atormentar/Provocar/Fazer bullying
@@ -835,6 +854,11 @@
 - <font size="5"><code><ruby>暮<rt>く</rt></ruby>れる</code></font> Escurecer
     - Também pode significar "chegar ao fim", sendo bastante utilizado com períodos como dia, estação, etc.
 - <font size="5"><code><ruby>冷<rt>ひ</rt></ruby>える</code></font> Gelar (I)
+    - De uma temperatura ambiente para frio.
+- <font size="5"><code><ruby>冷<rt>さ</rt></ruby>める</code></font> Esfriar/Resfriar (I)
+    - De uma temperatura quente para ambiente ou frio.
+- <font size="5"><code><ruby>取<rt>と</rt></ruby>れる</code></font> Sair/Desprender-se (I)
+    - Também usado como "aliviar" ao se referir a dores, ou "extrair" quando usado com qualquer coisa que seja coletável, como pescar um peixe ou colher algum fruto.
 - <font size="5"><code><ruby>取<rt>と</rt></ruby>り<ruby>替<rt>りか</rt></ruby>える</code></font> Substituir/Repor/Trocar
 - <font size="5"><code><ruby>知<rt>し</rt></ruby>らせる</code></font> Avisar/Notificar/Informar/Aconselhar
 - <font size="5"><code><ruby>銃<rt>じゅう</rt></ruby>で<ruby>撃<rt>う</rt></ruby>たれる</code></font> Ser baleado
@@ -843,11 +867,17 @@
 - <font size="5"><code><ruby>追<rt>お</rt></ruby>いかける</code></font> Perseguir
 - <font size="5"><code><ruby>撫<rt>な</rt></ruby>でる</code></font> Acariciar/Afagar
 - <font size="5"><code><ruby>合<rt>あ</rt></ruby>わせる</code></font> Combinar/Juntar/Somar (T)
+    - <font size="5"><code><ruby>力<rt>ちから</rt></ruby>を<ruby>合<rt>あ</rt></ruby>わせる</code></font> Juntar forças/Cooperar
+    - <font size="5"><code><ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせる</code></font> Virar-se com/Contentar-se com/Dar um jeito com
 - <font size="5"><code><ruby>広<rt>ひろ</rt></ruby>げる</code></font> Estender
 - <font size="5"><code><ruby>外<rt>はず</rt></ruby>れる</code></font> Ser desconectado
 - <font size="5"><code><ruby>生<rt>は</rt></ruby>える</code></font> Crescer/Brotar
 - <font size="5"><code><ruby>切<rt>き</rt></ruby>れる</code></font> Quebrar/Ser cortado (I)
 - <font size="5"><code><ruby>作<rt>つく</rt></ruby>り<ruby>上<rt>あ</rt></ruby>げる</code></font> Construir (processo)/Desenvolver
+- <font size="5"><code><ruby>埋<rt>う</rt></ruby>める</code></font> Enterrar/Encher
+- <font size="5"><code><ruby>終<rt>お</rt></ruby>える</code></font> Terminar/Graduar-se (T)
+- <font size="5"><code><ruby>勧<rt>すす</rt></ruby>める</code></font> Recomendar
+- <font size="5"><code><ruby>進<rt>すす</rt></ruby>める</code></font> Avançar/Adiantar/Levar adiante/Instar (T)
 
 ## Verbos する
 
@@ -1067,3 +1097,23 @@
 - <font size="5"><code><ruby>拍<rt>はく</rt>手<rt>しゅ</rt></ruby></code></font> Aplaudir
 - <font size="5"><code><ruby>発<rt>はっ</rt>見<rt>けん</rt></ruby></code></font> Descobrir
 - <font size="5"><code><ruby>誤<rt>ご</rt>解<rt>かい</rt></ruby></code></font> Entender mal/Equivocar-se
+- <font size="5"><code><ruby>供<rt>きょう</rt>給<rt>きゅう</rt></ruby></code></font> Fornecer/Prover
+- <font size="5"><code><ruby>解<rt>かい</rt>決<rt>けつ</rt></ruby></code></font> Solucionar/Resolver
+- <font size="5"><code><ruby>批<rt>ひ</rt>判<rt>はん</rt></ruby></code></font> Criticar
+- <font size="5"><code><ruby>進<rt>しん</rt>学<rt>がく</rt></ruby></code></font> Avançar para o próximo nível educacional
+    - Entrar no ensino médio, universidade, etc.
+- <font size="5"><code><ruby>受<rt>じゅ</rt>験<rt>けん</rt></ruby></code></font> Prestar vestibular
+- <font size="5"><code><ruby>工<rt>く</rt>夫<rt>ふう</rt></ruby></code></font> Elaborar/Maquinar/Inventar
+- <font size="5"><code><ruby>特<rt>とく</rt>定<rt>てい</rt></ruby></code></font> Especificar
+- <font size="5"><code><ruby>暗<rt>あん</rt>記<rt>き</rt></ruby></code></font> Memorizar
+- <font size="5"><code><ruby>輸<rt>ゆ</rt>入<rt>にゅう</rt></ruby></code></font> Importar
+- <font size="5"><code><ruby>解<rt>かい</rt>散<rt>さん</rt></ruby></code></font> Dispersar/Dissolver
+- <font size="5"><code><ruby>結<rt>けつ</rt>論<rt>ろん</rt></ruby></code></font> Concluir
+- <font size="5"><code><ruby>修<rt>しゅ</rt>理<rt>うり</rt></ruby></code></font> Reparar
+- <font size="5"><code><ruby>尊<rt>そん</rt>敬<rt>けい</rt></ruby></code></font> Respeitar/Admirar
+- <font size="5"><code><ruby>納<rt>なっ</rt>得<rt>とく</rt></ruby></code></font> Compreender/Aceitar/Consentir
+- <font size="5"><code><ruby>違<rt>い</rt>反<rt>はん</rt></ruby></code></font> Violar/Infringir/Transgredir/Quebrar
+- <font size="5"><code><ruby>入<rt>にゅう</rt>社<rt>しゃ</rt></ruby></code></font> Entrar em uma empresa
+- `いたずら` Fazer travessura
+- <font size="5"><code><ruby>集<rt>しゅう</rt>中<rt>ちゅう</rt></ruby></code></font> Concentrar
+- <font size="5"><code><ruby>予<rt>よ</rt>防<rt>ぼう</rt></ruby></code></font> Prevenir

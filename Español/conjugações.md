@@ -108,9 +108,17 @@
     </tr>
 </table>
 
+- Alguns verbos sofrem alterações na raíz ao conjugar no presente, exceto para a primeira e segunda pessoas do plural:
+    - `e` → `i`. Ex.: `pedir` → `pido`
+    - `e` → `ie`. Ex.: `cerrar` → `cierro`
+    - `i` → `ie`. Ex.: `adquirir` → `adquiero`
+    - `o` → `ue`. Ex.: `dormir` → `duermo`
+    - `u` → `ue`. Ex.: `jugar` → `juego`
+    - Note que também deve-se considerar os prefixos. Ex.: `descontar` → `descuento`
+
 ### Verbos irregulares
 
--   A primeira pessoa de verbos terminados em `guir` se torna `go`. Dos terminados em `ger` e `gir` se torna `jo`.
+- A primeira pessoa de verbos terminados em `guir` se torna `go`. Dos terminados em `ger` e `gir` se torna `jo`.
 
 | Pronome             | Ser   | Estar   | Haber         | Tener   | Ir    |
 | ------------------- | ----- | ------- | ------------- | ------- | ----- |
@@ -124,7 +132,7 @@
 
 <h2 id="var_presente-progressivo">El Presente Progressivo/Contínuo - Presente Contínuo</h2>
 
--   Formado pelo verbo `estar` + particípio do presente
+- Formado pelo verbo `estar` + particípio do presente
 
 <h2 id="var_preterito-imperfecto">El Pretérito Imperfecto/Copretérito - Pretérito Imperfeito</h2>
 
@@ -174,7 +182,7 @@
 
 <h2 id="var_imperfecto-progressivo">El Pretérito Imperfecto Progressivo/Contínuo - Pretérito Imperfeito Contínuo</h2>
 
--   Formado pelo pretérito imperfeito de `haber` + gerúndio.
+- Formado pelo pretérito imperfeito de `haber` + gerúndio.
 
 <h2 id="var_preterito-perfecto-simple">El Pretérito Perfecto Simple - Pretérito Perfeito</h2>
 
@@ -224,17 +232,17 @@
 
 <h2 id="var_preterito-perfecto-progressivo">El Pretérito Perfecto Progressivo/Contínuo - Pretérito Perfeito Contínuo</h2>
 
--   Formado pelo pretérito perfeito de `estar` + gerúndio.
+- Formado pelo pretérito perfeito de `estar` + gerúndio.
 
 <h2 id="var_preterito-perfecto-compuesto">El Pretérito Perfecto Compuesto o Antepresente - Pretérito Composto</h2>
 
--   Formado pelo verbo `haber` no presente do indicativo + particípio do pretérito.
--   Tem uma nuance em que as ações são mais recentes do que no pretérito simples, podendo ter continuado até o presente.
--   É mais utilizado na Espanha. Em outros lugares o perfeito simples é preferido para ações no passado.
+- Formado pelo verbo `haber` no presente do indicativo + particípio do pretérito.
+- Tem uma nuance em que as ações são mais recentes do que no pretérito simples, podendo ter continuado até o presente.
+- É mais utilizado na Espanha. Em outros lugares o perfeito simples é preferido para ações no passado.
 
 <h2 id="var_preterito-pluscuamperfecto">El Pretérito Pluscuamperfecto o Antecopretérito - Pretérito Mais-que-perfeito</h2>
 
--   Formar pelo verbo `haber` no imperfeito + particípio do pretérito.
+- Formar pelo verbo `haber` no imperfeito + particípio do pretérito.
 
 <h2 id="var_futuro-simple">El Futuro Simple - Futuro Simples</h2>
 
@@ -278,15 +286,15 @@
 
 <h2 id="var_futuro-progressivo">El Futuro Progressivo/Contínuo - Futuro Contínuo</h2>
 
--   Formar pelo verbo `estar` no futuro + gerúndio.
+- Formar pelo verbo `estar` no futuro + gerúndio.
 
 <h2 id="var_futuro-informal">El Futuro Informal - Futuro Imediato</h2>
 
--   Poder ser formado por uma conjugação de `ir` + a + infinitivo.
+- Poder ser formado por uma conjugação de `ir` + a + infinitivo.
 
 <h2 id="var_futuro-compuesto">El Futuro Compuesto - Futuro Perfeito</h2>
 
--   Formado pelo futuro simples de `haber` + particípio do pretérito.
+- Formado pelo futuro simples de `haber` + particípio do pretérito.
 
 ---
 
@@ -346,7 +354,8 @@
 
 **A raíz do verbo geralmente é a mesma raíz da terceira pessoa do plural no pretérito do indicativo.**
 
--   O pretérito imperfeito possui duas conjugações e ambas estão corretas, mas a primeira é mais comum.
+- Indica que a ação foi finalizada no passado.
+- O pretérito imperfeito possui duas conjugações e ambas estão corretas, mas a primeira é mais comum.
 
 <table>
     <thead>
@@ -388,39 +397,40 @@
     </tr>
 </table>
 
--   Na primeira pessoa do plural, acrescenta-se um acento na última vogal antes da terminação.
+- Na primeira pessoa do plural, acrescenta-se um acento na última vogal antes da terminação.
 
 <h2 id="var_preterito-subjuntivo">El Pretérito Perfecto - Pretérito Perfeito</h2>
 
--   Formado por presente do subjuntivo de `haber` + particípio do pretérito.
+- Formado por presente do subjuntivo de `haber` + particípio do pretérito.
+- Indica que a ação tem ligação com o presente.
 
 <h2 id="var_pluscuamperfecto-subjuntivo">El Pluscuamperfecto - Pretérito Mais-que-perfeito</h2>
 
--   Formado pelo pretérito imperfeito do subjuntivo de `haber` + particípio do pretérito.
+- Formado pelo pretérito imperfeito do subjuntivo de `haber` + particípio do pretérito.
 
 ---
 
 <h1 id="var_imperativo">El Imperativo - Imperativo</h1>
 
--   Para `tú`, utilizar a conjugação da terceira pessoa do singular do indicativo. Em negativos, continuar com a segunda pessoa, mas no subjuntivo.
--   Para `vos`, utilizar a conjugação da terceira pessoa do singular do indicativo com acento na última sílaba. O imperativo de `ir` é `andá`. Em negativos, usar a forma tú dos presente do subjuntivo.
--   Para `nosotros`, é a mesma forma do subjuntivo.
--   Para `usted` e `ustedes`, utilizar a conjugação da terceira pessoa do subjuntivo, no singular e plural, respectivamente.
--   Para `vosotros`, trocar o "r" do infinitivo por `d`. Em reflexivos, trocar por `os`. Em negativos, usar a forma vosotros do presente do subjuntivo.
+- Para `tú`, utilizar a conjugação da terceira pessoa do singular do indicativo. Em negativos, continuar com a segunda pessoa, mas no subjuntivo.
+- Para `vos`, utilizar a conjugação da terceira pessoa do singular do indicativo com acento na última sílaba. O imperativo de `ir` é `andá`. Em negativos, usar a forma tú dos presente do subjuntivo.
+- Para `nosotros`, é a mesma forma do subjuntivo.
+- Para `usted` e `ustedes`, utilizar a conjugação da terceira pessoa do subjuntivo, no singular e plural, respectivamente.
+- Para `vosotros`, trocar o "r" do infinitivo por `d`. Em reflexivos, trocar por `os`. Em negativos, usar a forma vosotros do presente do subjuntivo.
 
 ---
 
 <h1 id="var_condicional">El Condicional o Pospretérito - Condicional</h1>
 
--   Utiliza a mesma conjugação dos verbos -er/-ir do pretérito imperfeito. Porém se afixa ao verbo no infinitivo, e não à raíz.
+- Utiliza a mesma conjugação dos verbos -er/-ir do pretérito imperfeito. Porém se afixa ao verbo no infinitivo, e não à raíz.
 
 <h2 id="var_condicional-progressivo">El Condicional Progressivo/Contínuo - Condicional Contínuo</h2>
 
--   Formar pelo verbo `estar` no condicional + gerúndio.
+- Formar pelo verbo `estar` no condicional + gerúndio.
 
 <h2 id="var_condicional-compuesto">El Condicional Compuesto o Antepospretérito - Condicional Perfeito</h2>
 
--   Formado pelo condicional de `haber` + particípio do pretérito.
+- Formado pelo condicional de `haber` + particípio do pretérito.
 
 ---
 
@@ -484,6 +494,7 @@
             <td>Poner</td>
             <td>Escribir</td>
             <td>Ver</td>
+            <td>Volver</td>
         </tr>
     </thead>
     <tr>
@@ -493,6 +504,7 @@
         <td>Puesto</td>
         <td>Escrito</td>
         <td>Visto</td>
+        <td>Vuelto</td>
     </tr>
 </table>
 
@@ -500,6 +512,6 @@
 
 <h1 id="var_voz-passiva">La Voz Pasiva - Voz Passiva</h1>
 
--   Pode ser formada de duas formas:
-    -   Conjugação de `ser` + particípio do pretérito do verbo
-    -   `Se` + conjugação do verbo na terceira pessoa.
+- Pode ser formada de duas formas:
+    - Conjugação de `ser` + particípio do pretérito do verbo
+    - `Se` + conjugação do verbo na terceira pessoa.

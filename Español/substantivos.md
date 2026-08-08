@@ -28,6 +28,7 @@
 - `Terremoto`
 - `Suelo` Solo
 - `Polvo` Pó
+- `Catarata` Cachoeira
 
 ### Los Materiales - Materiais
 
@@ -62,16 +63,21 @@
 - `Lavaplatos` Pia/Lava-louça 🚹
 - `Plato` Prato
 - `Nevera` Geladeira
-    - `Refrigerador`
+    - `Refrigerador` México/Chile/América Central 🚹
         - `Refri`
+    - `Frigorífico` Espanha 🚹
+        - `Frigo`
+    - `Heladera` Argentina/Uruguai/Paraguai
 - `Estufa` Fogão
 - `Cafetera` Cafeteira
 - `Juego` Jogo (de talheres, etc)
 - `Microondas` Micro-ondas
+- `Horno` Forno
 
 ### Banheiro
 
 - `Lavamanos` Pia 🚹
+    - `Lavabo` 🚹
 - `Toalla` Toalha
 - `Ducha` Chuveiro 🚺
 - `Jabón` Sabão
@@ -82,6 +88,7 @@
 
 - `Mesa de noche` Mesa de cabeceira
 - `Cama`
+    - `Cama de matrimonio` Cama de casal
 - `Cómoda` Cômoda
 - `Armario` Guarda-roupas
 - `Manta` Cobertor 🚺
@@ -129,7 +136,6 @@
 - `Mostrador` Bancada 🚹
 - `Película` Filme 🚺
 - `Escritorio` Mesa 🚹
-- `Carta`
 - `Periódico` Jornal
 - `Estantería` Estante
 - `Estante` Prateleira 🚹
@@ -158,6 +164,10 @@
 - `Cigarrillo` Cigarro
 - `Archivo` Arquivo
 - `Documento`
+    - `Documento Nacional de Identidad` Documento de Identidade
+        - `Carné de Identidad` Alternativa
+        - `Cédula de Identidad` Alternativa
+        - `DNI` Sigla
 - `Revista`
 - `Máquina`
 - `Cuaderno` Caderno
@@ -212,6 +222,12 @@
 - `Electrodoméstico` Eletrodoméstico
 - `Producto` Produto
 - `Calculadora`
+- `Encendedor` Isqueiro
+    - `Mechero` Espanha
+- `Crema` Creme
+- `Pastilla` Comprimido 🚺
+- `Jarabe` Xarope
+- `Aspiradora` Aspirador 🚺
 
 ## Abstratos
 
@@ -248,7 +264,6 @@
 - `Conversación` Conversa
 - `Arte` 🚹
 - `Grupo`
-- `Asignatura` Matéria
 - `Palabra` Palavra
 - `Edad` Idade
 - `Lengua` Língua/Idioma
@@ -344,7 +359,7 @@
 - `Trozo` Pedaço
 - `Modelo`
 - `Lado`
-- `Carrera` Carreira
+- `Carrera` Carreira/Curso/Formação 🚺
 - `Lunar` Bolinha (padrão de bolinhas) 🚹
 - `Uso`
 - `Mayoría` Maioria
@@ -426,6 +441,11 @@
 - `Sociedad` Sociedade
 - `Línea` Linha
 - `Acento` Sotaque
+- `Montón` Montão
+- `Estancia` Estadia
+- `Remojo` Molho/Imersão
+- `Corte` Mico/Vergonha 🚹
+- `Cola` Fila
 
 ### Medidas
 
@@ -450,11 +470,18 @@
 ## Transporte
 
 - `Boleto` Passagem 🚹
+    - `Passaje` Alternativa
+    - `Billete` Espanha
 - `Equipaje` Bagagem
 - `Taxi` Táxi
 - `Tren` Trem
 - `Autobús` Ônibus
+    - `Bus` Abreviação
+    - `Colectivo` Argentina/Peru
+    - `Ómnibus` Uruguai
+    - `Guagua` Caribe 🚺
 - `Carro`
+    - `Auto` Alternativa
     - `Coche` Espanha
     - `Baúl` Porta-malas
     - `Motor`
@@ -486,7 +513,8 @@
 - `Curso` Curso/Série escolar
 - `Compra`
 - `Lección` Lição
-- `Viaje` Viagem
+- `Viaje` Viagem 🚹
+    - `Viaje organizado` Pacote de viagem
 - `Ajedrez` Xadrez
 - `Espectáculo` Espetáculo
 - `Juguete` Brinquedo
@@ -533,6 +561,7 @@
 - `Producción` Produção
 - `Debate`
 - `Elección` Eleição
+- `Senderismo` Trilha/Caminhada 🚹
 
 ### Compras
 
@@ -548,18 +577,21 @@
 - `Reservación` Reserva
     - `Reserva` Espanha
 - `Entrada` Ingresso
-- `Menú` Cardápio
+- `Menú` Cardápio (de preço fixo)
+- `Carta` Cardápio 🚺
 - `Propina` Gorjeta
 - `Oferta`
 - `Descuento` Desconto
 - `Cajero automático` Caixa eletrônico
 - `Caja registradora` Caixa registradora
+- `Impuesto` Imposto
 
 ### La Escuela - Escola
 
 - `Regla` Régua
 - `Estuche` Estojo
 - `Mochila`
+- `Asignatura` Matéria/Disciplina
 
 ### Áreas de Estudo
 
@@ -593,6 +625,7 @@
 
 - `Deporte` Esporte
 - `Partido` Jogo
+- `Fútbol` Futebol
 - `Baloncesto` Basquete
     - `Básquetbol`
     - `Básquet`

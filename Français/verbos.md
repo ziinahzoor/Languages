@@ -276,7 +276,8 @@
 - `Rappeler` Ligar de volta
 - `Se rappeler` Se lembrar
 - `Compléter` Completar
-- `S'améliorer` Melhorar
+- `Améliorer` Melhorar
+    - `S'améliorer` Reflexivo
 - `Répéter` Repetir
 - `Saigner` Sangrar
 - `Tuer` Matar
@@ -457,6 +458,12 @@
 - `Hurler` Uivar
 - `Témoigner` Testemunhar
 - `Râler` Resmungar
+- `Froncer` Franzir
+- `S'éloigner` Afastar-se
+- `Noter` Anotar
+- `Compter` Contar
+- `Vexer` Irritar/Ofender
+- `Appuyer` Pressionar/Apoiar
 
 ## -ir Verbes
 

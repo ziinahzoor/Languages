@@ -61,8 +61,6 @@
     - Inteligente (Com `ser`)
 - `Verde` Imaturo
 - `Ocupado`
-- `Aburrido` Entediante
-- `Divertido`
 - `Nervioso` Nervoso
 - `Joven` Jovem
 - `Simpático`
@@ -88,6 +86,7 @@
 - `Moreno`
 - `Estudioso`
 - `Perezoso` Preguiçoso
+    - `Vago` Alternativa
 - `Responsable` Responsável
 - `Oscuro` Escuro
 - `Mismo` Mesmo
@@ -97,8 +96,11 @@
 - `Peligroso` Perigoso
 - `Próximo`
 - `Listo` Pronto
+- `Salado` Salgado
 - `Dulce` Doce
 - `Picante`
+- `Soso` Insosso
+- `Crudo` Cru
 - `Cálido` Morno
 - `Caliente` Quente
 - `Caluroso` Caloroso/Quente (Clima)
@@ -112,7 +114,11 @@
 - `Final`
 - `Pasado` Passado/Último
 - `Pobre`
+- `Aburrido` Entediante
+- `Divertido`
 - `Gracioso` Engraçado
+- `Chistoso` Engraçado/Piadista
+- `Bromista` Piadista
 - `Siguiente` Seguinte/Próximo
 - `Posible` Possível
 - `Fantástico`
@@ -210,6 +216,7 @@
 - `Perdido` Perdido/Desaparecido
 - `Clásico` Clássico
 - `Cariño` Querido
+- `Cariñoso` Carinhoso
 - `Individual`
 - `Recto` Reto
 - `Enorme`
@@ -270,8 +277,21 @@
 - `Regional`
 - `Municipal`
 - `Optimista` Otimista
+- `Pesimista` Pessimista
 - `Tolerante`
 - `Oficial`
 - `Serio` Sério
 - `Contento` Contente
 - `Estresado` Estressado
+- `Amueblado` Mobiliado
+- `Asustado` Assustado
+- `Acogedor` Acolhedor
+- `De cine` Fantástico/Incrível
+- `Cutre` Maltrapilho/Surrado
+- `Hortera` Cafona
+- `Chulo` Legal/Bonito
+- `Mono` Fofo (Espanha)
+- `Majo` Gente fina (Espanha)
+- `Paciente`
+- `Sincero`
+- `Mentiroso`

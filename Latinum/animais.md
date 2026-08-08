@@ -1,5 +1,7 @@
 # Animalia - Animais ✴️
 
+- `Fera` Fera/Animal selvagem 🚺
+- `Bestia` Besta
 - `Psittacus` Papagaio
 - `Piscis` Peixe
 - `Pavo` Pavão
@@ -10,3 +12,6 @@
     - `Bufus` Alternativa
 - `Lupus` Lobo
 - `Serpens` Cobra/Serpente
+- `Leo` Leão
+- `Ursus` Urso
+- `Ovis` Ovelha

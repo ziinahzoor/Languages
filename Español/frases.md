@@ -65,3 +65,8 @@
 ## Dúvida
 
 - `¿Y eso?` Como assim?
+
+## Outras
+
+- `Estamos a` Hoje é
+    - Usado com datas

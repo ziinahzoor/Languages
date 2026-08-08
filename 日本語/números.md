@@ -166,6 +166,7 @@
 ### Operações
 
 - <font size="5"><code><ruby>足<rt>た</rt></ruby>す</code></font> Somar
+    - `プラス` Mais
 - <font size="5"><code><ruby>引<rt>ひ</rt></ruby>く</code></font> Subtrair
     - `マイナス` Menos
 - <font size="5"><code><ruby>掛<rt>か</rt></ruby>ける</code></font> Multiplicar

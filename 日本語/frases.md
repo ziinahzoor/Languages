@@ -86,7 +86,8 @@
     - <font size="5"><code><ruby>明<rt>あ</rt></ruby>けましておめでとうございます</code></font> Teineigo
 - `つまらないものですが` Não é muito, mas... (Ao dar um presente)
 - <font size="5"><code>どうぞお<ruby>幸<rt>しあわ</rt></ruby>せに</code></font> Felicidades!/Seja feliz!
-- `おめでと` Parabéns!
+- `おめでとうございます` Parabéns!
+    - `おめでとう` Casual
     - <font size="5"><code>お<ruby>誕<rt>たん</rt>生<rt>じょう</rt>日<rt>び</rt></ruby>おめでとう</code></font> Feliz aniversário!
     - `ご...おめでとうございます` Parabéns pelo(a)...!
         - Usado com eventos como casamento, formatura, etc. O prefixo `ご` é usado na maioria desses casos.

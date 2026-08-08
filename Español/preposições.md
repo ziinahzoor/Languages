@@ -1,21 +1,29 @@
 # Las Preposiciones - Preposições
 
--   `Con` Com
--   `Sin` Sem
--   `Y` E
--   `En` Em/No/Na/Dentro
--   `A` Para (To)
--   `Para` Para (For, By)
--   `Por`
--   `De`
--   `Hacia` Em direção a (Towards)/Por volta de
--   `Ante`
--   `Tras` Seguindo
--   `Bajo` Debaixo
--   `Sobre`
--   `Entre`
--   `Durante`
--   `Hasta` Até
--   `A lo largo de` Ao longo de
--   `Según` Segundo
--   `Contra`
+- `Con` Com
+- `Sin` Sem
+- `Y` E
+- `En` Em/No/Na/Dentro
+- `A` Para (To)
+- `Para` Para (For, By)
+- `Por`
+- `De`
+- `Hacia` Em direção a (Towards)/Por volta de
+- `Ante`
+- `Tras` Seguindo
+- `Bajo` Debaixo
+- `Sobre`
+- `Entre`
+- `Durante`
+- `A lo largo de` Ao longo de
+- `Según` Segundo
+- `Contra`
+- `Desde`
+    - Também usado em situações em que usaríamos "de" para destacar o ponto de partida. Ex.: `Veo la playa desde la ventana` "Vejo a praia da janela".
+- `Hasta` Até
+- `Hace` Há
+    - Pode ser usado com `desde`
+
+> [!IMPORTANT]
+> As preposições `a` e `en` espacialmente indicam destino/posição associada a um ponto de referência e localização, respectivamente, mesmo quando em português usamos "em" para indicar direção.
+> Ex.: `LLegué a casa` "Cheguei em casa"; `Estoy en casa` "Estou em casa".

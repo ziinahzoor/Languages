@@ -10,7 +10,8 @@
 - `キャップ` Boné
 - <font size="5"><code><ruby>眼<rt>め</rt>鏡<rt>がね</rt></ruby></code></font> Óculos
     - `サングラス` Óculos de sol
-- `コンタクト` Lentes de contato
+- `コンタクトレンズ` Lentes de contato
+    - `コンタクト` Abreviação
 - `マスク` Máscara
 - `イアリング` Brinco
 - <font size="5"><code><ruby>兜<rt>かぶと</rt></ruby></code></font> Elmo

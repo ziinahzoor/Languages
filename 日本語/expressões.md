@@ -28,26 +28,32 @@
     - É pouco utilizado em contextos casuais
     - `みたい` Casual
 - `〜ように` Como/Similar a/Para que
-    - `〜ような` Adnominal
-    - Se sufixa a verbos na forma de dicionário. Substantivos devem usar a forma adnominal.
+    - `〜ような` Adnominal (ao prefixar-se a um substantivo)
+    - Se sufixa a verbos na forma de dicionário ou substantivos com `の`.
     - Usado com verbos não-volicionais, a forma negativa e a forma potencial.
     - Outra forma de fazer o imperativo se usado no fim da frase.
-    - Quando usado com verbos que indicam algum controle sobre a ação (volicionais), quer dizer "para que", indicando propósito.
+    - Quando usado com verbos que indicam algum controle sobre a ação (volicionais), quer dizer "para que/de forma que", indicando propósito.
 - `〜ようにいう` Dizer de forma que
     - Indica dizer algo a alguém de forma indireta, suavizada, de forma com que a ênfase está no resultado do que foi dito e não no que foi dito em si.
 - `〜ようにいのる` Esperar que
     - Indica expectativa e anseio sobre algo acontecer.
     - Costuma ser abreviado para apenas `〜ように`, especialmente após a conjugação `ます` dos verbos.
     - É similar à construção `といい`.
-- `〜にみえる` Parece (observação visual)
+- `〜にみえる` Parece (subjetivo, observação visual)
+- `〜とみえる` Concluí-se que/Parece que (objetivo)
 - `について` Sobre/A respeito de
     - `についてどうおもう？` O que você acha de...?
+    - <font size="5"><code>に<ruby>関<rt>かん</rt></ruby>して</code></font> Mais formal
+        - Pode-se ligar a substantivos usando a forma de dicionário do verbo: `に関する`
+- <font size="5"><code>に<ruby>対<rt>たい</rt></ruby>して</code></font> Em direção a (towards)/Contra/Em contraste a
+    - Pode-se ligar a substantivos usando a forma de dicionário do verbo: `に対する`
 - <font size="5"><code>に<ruby>基<rt>もと</rt></ruby>づいて</code></font> Baseado em
 - `…とおり` Como esperado/Como prometido
 - `ところ` Acabar de.../Estar prestes a...
     - Quando usado após a forma plana indica "estar prestes a".
     - Quando usado após o passado indica "acabar de".
     - Quando usado após a forma contínua indica "estar no meio de".
+- `ところだった` Quase/Prestes a
 - `…として` Como.../Do ponto de vista de...
 - `それから` Depois disso
 - `…にとって` Do ponto de vista de...
@@ -102,7 +108,7 @@
 - `ということだ` É dito que/Significa que
 - `とのことだ` É dito que/Ouvi dizer que
 - `AというB` O/Um B chamado A.
-- `ごとに` A cada
+- `ごとに` Cada/A cada/Toda
     - Acontece todas as vezes, sem exceção
     - Sufixal
 - `おきに` A cada (intervalo de)/De... em...
@@ -125,7 +131,9 @@
         - `おかげさまで` Teineigo
             - Também pode significar "por sorte", "felizmente" ou "graças a Deus".
 - `...でいいです` Pode me chamar só de...
-- `そういえば` Falando nisso/Agora que você disse
+- `そういえば` Agora que você disse/Falando nisso
+    - Tem a nuance de lembrar de alguma coisa.
+- `といえば` Falando nisso/Quando se trata de
 - `すこしも...ない` Não é nem um pouco.../Não... nem um pouco
 - <font size="5"><code>A は B の<ruby>一<rt>ひと</rt></ruby>つだ</code></font> A é um de (muitos) B
 - <font size="5"><code><ruby>少<rt>すく</rt></ruby>なくない</code></font> Bastantes/Não são poucos
@@ -135,7 +143,6 @@
 - `だけではなく` Não só... mas também
     - `だけでなく` Abreviação
     - Geralmente vem antes de uma vírgula. Se a vírgula não for utilizada, deve ser escrito como `だけではなくて`
-- `...とみえる` Concluí-se que/Parece que
 - <font size="5"><code><ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby></code></font> Muito tempo/Por muito tempo
 - `のせいで` Por causa de/Por culpa de
 - `なんとか` Alguma coisa/E tal/Fulano de tal
@@ -159,7 +166,7 @@
     - <font size="5"><code><ruby>何<rt>なに</rt>様<rt>さま</rt></ruby></code></font> Abreviação
 - <font size="5"><code><ruby>昔<rt>むかし</rt>々</ruby></code></font> Era uma vez/Há muito tempo atrás
 - <font size="5"><code><ruby>一<rt>いっ</rt>生<rt>しょう</rt></ruby>に<ruby>一<rt>いち</rt>度<rt>ど</rt></ruby></code></font> Uma vez na vida
-- `そのため` Por causa disso
+- `そのため（に）` Por causa disso
 - <font size="5"><code>その<ruby>頃<rt>ころ</rt></ruby></code></font> Naquele momento/Naquela época
 - `どうしたらいい・どうしたほうがいい` O que eu devo fazer?/Como devo proceder?
 - `どうしよう` O que eu vou fazer?!
@@ -193,8 +200,8 @@
 - `そのうち` No seu tempo/Em algum momento/Um dia desses
     - Também indicado para indicar "X deles/X dos" quando se referindo a membros de algum grupo, ligando-se a um substantivo com `の`.
 - `まだまだです` Ainda não cheguei lá/Ainda tenho muito chão pra percorrer
-- `なの` Isso!/Certo?
-    - É muito utilizado por mulheres no fim de frases e tem função similar aos explicativos `のです・んです`, tanto para afirmações quanto para questionamentos.
+- `なの` Quer dizer/Isso!/Certo?
+    - É muito utilizado (mais por mulheres) no fim de frases e tem função similar aos explicativos `のです・んです`, tanto para afirmações quanto para questionamentos, geralmente para clarificação ou definição sobre algum tópico.
 - <font size="5"><code><ruby>多<rt>おお</rt></ruby>くの<ruby>場<rt>ば</rt>合<rt>あい</rt></ruby></code></font> Na maioria dos casos/Na maioria das vezes
 - <font size="5"><code><ruby>上<rt>うえ</rt></ruby>で</code></font> Ao
     - Indica o que ocorre ao realizar uma ação.
@@ -208,6 +215,23 @@
 - `ことがある` Tem vezes que/Às vezes
     - Usado com verbos e adjetivos no presente.
     - `こともある` Mas também tem vezes que
+- <font size="5"><code>あっという<ruby>間<rt>ま</rt></ruby>に</code></font> Num piscar de olhos
+    - Literalmente "no intervalo de dizer um 'ah'".
+- <font size="5"><code>に<ruby>合<rt>あ</rt></ruby>わせて</code></font> De acordo com
+- <font size="5"><code>に<ruby>合<rt>あ</rt></ruby>った</code></font> Que combina com
+- <font size="5"><code>その<ruby>結<rt>けっ</rt>果<rt>か</rt></ruby></code></font> Como resultado/Como consequência
+- `どんなに～ても・どんなに～でも` Não importa o quão (qualidades e ações)
+- `いくら～ても・いくら～でも` Não importa o quanto (quantidades)
+- <font size="5"><code>XかはYによって<ruby>違<rt>ちが</rt></ruby>う</code></font> Se X, depende de Y
+    - `XかはYによる` Abreviação
+    - Indica possibilidades
+- <font size="5"><code><ruby>訳<rt>わけ</rt></ruby>だ</code></font> Por isso/Por isso que/Então
+- <font size="5"><code><ruby>訳<rt>わけ</rt></ruby>ではない</code></font> Não é que/Não significa que/Não é como se
+- <font size="5"><code>と<ruby>同<rt>どう</rt>時<rt>じ</rt></ruby>に</code></font> Ao mesmo tempo/Ao mesmo tempo que
+    - Substantivos e adjetivos-な se ligam utilizando `である`, porém é frequentemente omitido.
+- <font size="5"><code><ruby>関<rt>かん</rt>係<rt>けい</rt></ruby>がある</code></font> Ter relação (com)/Estar envolvido (com/em)
+    - Costuma vir depois da partícula `に` para indicar uma conexão com algo e `と` para indicar a relação entre duas coisas.
+- `そういうことか` Ah!/Entendi!/Então é por isso!
 
 ## Provérbios
 

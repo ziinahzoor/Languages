@@ -4,7 +4,7 @@
 > Muitos substantivos podem se tornar advérbios ao sufixar `に`.
 
 > [!IMPORTANT]
-> Palavras miméticas miméticas e onomatopeias podem ser utilizadas como advérbios ao sufixar `と`. Essas palavras são chamadas às vezes de advérbios-と.
+> Palavras miméticas miméticas e onomatopeias podem ser utilizadas como advérbios ao sufixar `と`. Essas palavras são chamadas às vezes de advérbios-と e a utilização da partícula costuma ser opcional.
 
 ## Afirmação
 
@@ -44,7 +44,7 @@
 - <font size="5"><code><ruby>本<rt>ほん</rt>当<rt>とう</rt></ruby>に</code></font> Realmente/Verdadeiramente
     - `ほんまに` Kansai-ben
 - <font size="5"><code><ruby>誠<rt>まこと</rt></ruby>に</code></font> Sinceramente/Verdadeiramente
-- `ちゃんと` Diligentemente/Apropriadamente/Corretamente
+- `ちゃんと` Adequadamente/Diligentemente/Apropriadamente/Corretamente
 - <font size="5"><code><ruby>速<rt>はや</rt></ruby>く</code></font> Rapidamente
 - <font size="5"><code><ruby>速<rt>はや</rt></ruby>めに</code></font> Um pouco mais rápido
 - <font size="5"><code><ruby>遅<rt>おそ</rt></ruby>く</code></font> Vagarosamente
@@ -77,7 +77,7 @@
 - <font size="5"><code><ruby>必<rt>ひっ</rt>死<rt>し</rt></ruby>に</code></font> Freneticamente/Desesperadamente
     - <font size="5"><code><ruby>必<rt>ひっ</rt>死<rt>し</rt></ruby>になって</code></font> Desesperadamente/Pela própria vida
 - <font size="5"><code><ruby>各<rt>かく</rt>自<rt>じ</rt></ruby></code></font> Cada um/Individualmente
-- `ずっと` Continuadamente/O tempo inteiro
+- `ずっと` Continuadamente/O tempo inteiro/Desde sempre/Para sempre
     - `ずーっと` Enfático
     - Também pode ser usado depois de `から` para indicar que algo acontece desde aquele ponto.
     - Tem uma nuance de "cada vez mais", mas em questão espaçial e temporal ao invés de intensidade.
@@ -125,6 +125,8 @@
 - `ふわり` Gentilmente
     - Advérbio-と
 - `もしかして` Por acaso/Se não estou enganado
+- `じかに` Diretamente/Em pessoa
+- <font size="5"><code><ruby>勝<rt>かっ</rt>手<rt>て</rt></ruby>に</code></font> Arbitrariamente/Sem pedir/Sem permissão
 
 ## Intensidade/Quantidade
 
@@ -138,6 +140,7 @@
         - Também é usado com esse sentido atualmente.
 - `ずいぶん` Muito (Emocional, Surpresa)
     - Similar a `どうも`, mas indica que algo é "mais que o esperado".
+    - Advérbio-と
 - `うんと` Muito (Abundância)
     - Pode indicar tanto intensidade quanto quantidade.
 - `とても` Muito (Intensidade)
@@ -153,9 +156,11 @@
     - Geralmente usado com frases negativas
     - Polar inverso de `とても`.
     - Significa "mais que/mais de" quando usado como sufixo em frases afirmativas.
+- `あまりに` Tão... que
 - `なかなか` Bem/Bastante/Consideravelmente/Relativamente/Moderadamente
     - Simplesmente não/De jeito nenhum/De nenhuma maneira/Dificilmente (com frases negativas)
 - `かなり` Bastante/Consideravelmente
+    - Também costuma ser usado de forma "adjetiva", ligando a substantivos com `の`.
 - `だいぶ` Bastante/Consideravelmente
 - `すごく` Tão/Imensamente/Extremamente
     - Também usado como uma forma mais casual de `とても`
@@ -194,10 +199,12 @@
     - Em frases negativas significa "dificilmente", "quase não", "quase nunca".
 - <font size="5"><code><ruby>半<rt>はん</rt>分<rt>ぶん</rt></ruby></code></font> Metade
 - <font size="5"><code><ruby>全<rt>ぜん</rt>部<rt>ぶ</rt></ruby></code></font> Tudo/Totalmente
-- <font size="5"><code><ruby>段<rt>だん</rt>々<rt>だん</rt></ruby></code></font> Gradualmente/Pouco a pouco/Cada vez mais
+- <font size="5"><code><ruby>段<rt>だん</rt>々<rt>だん</rt></ruby></code></font> Gradualmente/Pouco a pouco/Passo a passo/Cada vez mais
     - Indica uma progressão/mudança gradual
+    - Advérbio-と
 - `どんどん` Progressivamente/Rapidamente/Continuadamente
     - Indica uma progressão/mudança rápida
+    - Advérbio-と
 - <font size="5"><code><ruby>約<rt>やく</rt></ruby></code></font> Aproximadamente
     - É usado antes do que se refere, diferentemente de `くらい`.
 - <font size="5"><code><ruby>数<rt>すう</rt>回<rt>かい</rt></ruby></code></font> Algumas vezes
@@ -206,6 +213,7 @@
 - `それほど` A tal ponto/A esse ponto/A esse nível
 - `いっぱい` Todos/Inteiro/Muitos
     - Se refere à quantidade ou capacidade, diferente de `すべて` que foca mais na totalidade.
+- <font size="5"><code><ruby>思<rt>おも</rt></ruby>い<ruby>切<rt>き</rt></ruby>り</code></font> Com todas as forças
 
 ## Tempo
 
@@ -241,8 +249,9 @@
 - `たまに` Ocasionalmente/De vem em quando
 - `よく` Frequentemente
     - Quando diretamente antes do verbo, pode significar "bem, de maneira habilidosa, propriamente"
-- <font size="5"><code><ruby>大<rt>たい</rt>抵<rt>てい</rt></ruby></code></font> Geralmente (frequência)
+- <font size="5"><code><ruby>大<rt>たい</rt>抵<rt>てい</rt></ruby></code></font> Geralmente (frequência)/Na maior parte das vezes
 - `だいたい` Cerca de/Mais ou menos/Basicamente/No geral/Geralmente (grau ou quantidade)
+    - Pode-se visualizar como o "contorno" ou "esboço" de algo.
 - `いつも` Sempre
 - `いつまでも` Para sempre
 - `いついつまでも` Indefinidamente
@@ -260,12 +269,16 @@
       – É mais geral que `時`, que indica um ponto específico no tempo.
 - <font size="5"><code><ruby>時<rt>とき</rt></ruby></code></font> Quando
     - Usado depois de adjetivos, verbos e substantivos para indicar um momento específico.
-- <font size="5"><code><ruby>到<rt>とう</rt>頭<rt>とう</rt></ruby></code></font> Finalmente
+- `やっと` Finalmente
+    - Indica alívio.
+- <font size="5"><code><ruby>到<rt>とう</rt>頭<rt>とう</rt></ruby></code></font> No fim das contas/Finalmente
     - Geralmente escrito em kana.
-    - Envolve algum esforço. Ou seja, não costuma ser usado para coisas que acontecem naturalmente ou repentinamente.
+    - Envolve algum processo. Ou seja, não costuma ser usado para coisas que acontecem naturalmente ou repentinamente.
 - `いよいよ` Finalmente
+    - Indica antecipação.
     - Costuma ser usado para coisas que acontecem naturalmente ou repentinamente, que não envolvem um esforço para o resultado.
 - `ついに` Finalmente/Por fim
+    - Similar a `とうとう`, porém mais dramático e formal/literário.
 - <font size="5"><code><ruby>先<rt>さき</rt></ruby>に</code></font> Antes/Anteriormente/Primeiro/De antemão
 - <font size="5"><code><ruby>時<rt>じ</rt>間<rt>かん</rt>通<rt>どお</rt></ruby>り</code></font> Na hora
 - <font size="5"><code><ruby>今<rt>いま</rt>頃<rt>ごろ</rt></ruby></code></font> Por volta dessa época
@@ -285,6 +298,10 @@
 - <font size="5"><code><ruby>年<rt>ねん</rt>々<rt>ねん</rt></ruby></code></font> Cada ano/Ano após ano
 - <font size="5"><code><ruby>先<rt>せん</rt>日<rt>じつ</rt></ruby></code></font> Outro dia/Esses dias/Um dia desses/Há poucos dias.
 - `たびに` Cada vez que/Sempre que
+- <font size="5"><code><ruby>改<rt>あらた</rt></ruby>めて</code></font> De novo/Outra vez
+    - Tem a nuance de realizar novamente, mas com uma nova perspectiva.
+- <font size="5"><code><ruby>当<rt>とう</rt>分<rt>ぶん</rt></ruby>の<ruby>間<rt>あいだ</rt></ruby></code></font> Por enquanto/Por ora
+- <font size="5"><code><ruby>二<rt>に</rt>度<rt>ど</rt></ruby>と</code></font> Nunca mais
 
 ## Dúvida
 
@@ -320,7 +337,7 @@
     - Advérbio-と
 - <font size="5"><code><ruby>最<rt>さい</rt>初<rt>しょ</rt></ruby></code></font> Inicialmente
 - `まず` Primeiramente
-- `はじめに` Primeiramente
+- `はじめに` Primeiramente/Para começar
 - `やっと` Por fim/Finalmente
 - <font size="5"><code><ruby>最<rt>さい</rt>後<rt>ご</rt></ruby>に</code></font> Por último
 
@@ -341,7 +358,9 @@
 - <font size="5"><code><ruby>結<rt>けっ</rt>局<rt>きょく</rt></ruby></code></font> Afinal/No fim das contas
 - <font size="5"><code><ruby>例<rt>たと</rt></ruby>えば</code></font> Por exemplo
 - <font size="5"><code><ruby>少<rt>すく</rt></ruby>なくとも</code></font> Pelo menos
-- <font size="5"><code><ruby>只<rt>ただ</rt></ruby></code></font> Só/Apenas/Nada além de
+- `ただ` Simplesmente/Meramente/Só/Apenas/Nada além de
+- `それぞれ` Cada um
+- `ついでに` Aproveitando que/Já que/Enquanto
 
 ## Auxiliares
 
@@ -394,6 +413,7 @@
     - Também usado para descrever substantivos como adjetivos-な ou verbos como advérbios (ligados à に), semelhante a "-ário", "-ico", "-ivo".
     - Para a função de ponto de vista, geralmente é encontrado adjetivamente, ligado à partícula `に`.
     - Quando sufixado a nomes, geralmente indica algo que é característico da pessoa. Ex.: `リサ的` "de uma forma 'Lisa'", "isso é tão Lisa".
+- <font size="5"><code><ruby>全<rt>ぜん</rt>般<rt>ぱん</rt></ruby></code></font> Em geral/No geral
 
 ## Prefixos
 

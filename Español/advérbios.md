@@ -67,7 +67,6 @@
 - `De todas formas` De toda forma
     - `De todas maneras` De toda maneira
 - `Menos mal` Menos mal/Felizmente
-- `Desde`
 - `Abajo` Abaixo
 - `Arriba` Acima
 - `Tal como` Como/Tal como
@@ -91,6 +90,9 @@
 - `Por suerte` Por sorte
 - `Por desgracia` Infelizmente
 - `En este momento` Neste momento
+- `Por adelantado` Com antecedência/De antemão
+- `A continuación` Em seguida
+- `Algo` Um tanto
 
 ## De modo
 

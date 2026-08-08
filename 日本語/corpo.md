@@ -146,6 +146,7 @@
 ## Partes não-humanas
 
 - <font size="5"><code><ruby>翼<rt>つばさ</rt></ruby></code></font> Asa
+- <font size="5"><code><ruby>羽<rt>はね</rt></ruby></code></font> Pena/Asa
 
 ## Cortes de cabelo
 

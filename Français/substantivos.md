@@ -268,6 +268,9 @@
     - `CNI` Acrônimo
 - `Carte SIM` Chip de celular 🚺
 - `Colis` Pacote
+- `Comptoir` Balcão
+- `Bouton` Botão
+- `Vitre` Vidraça/Vidro 🚺
 
 ### Les Appareils Électriques et Électroniques - Elétricos e Eletrônicos
 
@@ -699,6 +702,11 @@
 - `Laïcité` Laicidade
 - `Principe` Princípio
 - `Devise` Lema 🚺
+- `Prononciation` Pronúncia
+- `Objectif` Objetivo
+- `Éducation` Educação
+- `Porte-bonheur` Amuleto da sorte
+- `Facteur` Fator
 
 ### Les figures de style - Figuras de linguagem
 
@@ -745,6 +753,7 @@
 - `Flemme` Preguiça
 - `Mécontentement` Descontentamento
     - `Ras-le-bol` Informal
+- `Joie` Alegria
 - `Symptôme` Sintoma
 
 ### Unidades de medida
@@ -1032,6 +1041,7 @@
 - `Ressources humaines` Recursos humanos 🚺
 - `Lettres` Letras
 - `Littérature` Literatura
+- `Économie` Economia
 
 ### L'Art - Arte 🚹
 
