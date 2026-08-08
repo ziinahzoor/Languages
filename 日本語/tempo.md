@@ -99,8 +99,8 @@
     - É um substantivo, não um advérbio.
     - Tem a nuance de sequência, ordem ou prioridade.
 - <font size="5"><code><ruby>今<rt>いま</rt></ruby></code></font> Agora/Atual
-    - <font size="5"><code><ruby>今<rt>いま</rt></rt></ruby>から</code></font> A partir de agora/Agora mesmo
-    - <font size="5"><code><ruby>今<rt>いま</rt></rt></ruby>まで</code></font> Até agora
+    - <font size="5"><code><ruby>今<rt>いま</rt></ruby>から</code></font> A partir de agora/Agora mesmo
+    - <font size="5"><code><ruby>今<rt>いま</rt></ruby>まで</code></font> Até agora
     - <font size="5"><code><ruby>今<rt>いま</rt>頃<rt>ごろ</rt></ruby></code></font> A esta hora
     - <font size="5"><code>たった<ruby>今<rt>いま</rt></ruby></code></font> Exatamente agora/Neste minuto
 - <font size="5"><code><ruby>後<rt>あと</rt></ruby></code></font> Depois
