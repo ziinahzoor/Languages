@@ -32,7 +32,6 @@
 - `Sonnencreme` Protetor solar 🚺
 - `Geschenk` Presente ✴️
     - `Geburtstagsgeschenk` Presente de aniversário ✴️
-- `Geschenk` Presente ✴️
 - `Eintrittskarte` Ingresso 🚺
 
 ## Abstrato

@@ -87,7 +87,6 @@
 - `De repente` De repente
 - `De buena gana` Voluntariamente
 - `De memoria` De cabeça/De cor
-- `Por suerte` Por sorte
 - `Por desgracia` Infelizmente
 - `En este momento` Neste momento
 - `Por adelantado` Com antecedência/De antemão
@@ -118,4 +117,3 @@
 - `Silenciosamente`
 - `Recientemente`
 - `Actualmente` Atualmente
-- `Así` Assim

@@ -950,7 +950,6 @@
 - <font size="5"><code><ruby>願<rt>ねが</rt></ruby>い</code></font> Pedido/Favor/Desejo
     - <font size="5"><code>お<ruby>願<rt>ねが</rt></ruby>い</code></font> Teineigo
 - <font size="5"><code><ruby>緊<rt>きん</rt>張<rt>ちょう</rt></ruby></code></font> Tensão/Nervosismo/Estresse
-- `ストレス` Estresse
 - <font size="5"><code><ruby>痛<rt>いた</rt></ruby>み</code></font> Dor
 - <font size="5"><code><ruby>悲<rt>かな</rt></ruby>しみ</code></font> Tristeza
 - <font size="5"><code><ruby>緊<rt>きん</rt>張<rt>ちょう</rt></ruby></code></font> Nervosismo/Tensão

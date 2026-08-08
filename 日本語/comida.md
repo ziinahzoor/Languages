@@ -80,9 +80,7 @@
 - `マヨネーズ` Maionese
 - `キャラメル` Caramelo
 - `プリン` Pudim
-- `ラザニア` Lasanha
 - `スパイス` Tempero
-- `ガム` Chiclete
 - `ミント` Hortelã
 - `バター` Manteiga
 - `くり` Castanha-japonesa

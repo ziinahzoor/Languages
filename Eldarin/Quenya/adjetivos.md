@@ -54,7 +54,6 @@
 -   `Mirima` Amável/Precioso
 -   `Melima` Amoroso
 -   `Haura` Enorme
--   `Tiuca` Grosso/Gordo
 -   `Mussë` Suave/Macio
 -   `Amba` Mais
 -   `Arya` Melhor
@@ -69,7 +68,6 @@
 -   `Ulca` Mau
 -   `Ninquë` Branco/Pálido
 -   `Laiwa` Doente
--   `Titta` Pequeno
 -   `Níca` Pequeno
 -   `Alanwa` Adulto/Crescido
 -   `Lauca` Morno

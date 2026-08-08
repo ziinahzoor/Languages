@@ -34,7 +34,6 @@
 - `Vocare` Chamar
 - `Habitare` Morar
 - `Servare` Salvar/Proteger
-- `Habitare` Morar
 - `Sacrificare` Sacrificar
 - `Constare` Custar (com o ablativo)
 - `Visitare` Visitar
@@ -82,7 +81,6 @@
 - `Cogitare` Cogitar
 - `Procrastinare` Procrastinar
 - `Aegrotare` Estar doente
-- `Orare` Orar
 - `Temptare` Tentar
 - `Advocare` Chamar/Convocar/Convidar
 - `Lacrimare` Chorar
@@ -103,7 +101,6 @@
     - Usado com o dativo
 - `Olere` Cheirar
 - `Delere` Destruir
-- `Sedere` Sentar
 - `Solere` Costumar/Estar acostumado
 - `Implere` Encher/Preencher
 - `Contorquere` Girar/Arremessar/Lançar

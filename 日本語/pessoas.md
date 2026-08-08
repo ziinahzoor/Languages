@@ -215,7 +215,6 @@
 - `メイド` Empregado doméstico
 - <font size="5"><code><ruby>主<rt>しゅ</rt>夫<rt>ふ</rt></ruby></code></font> Dono de casa
 - <font size="5"><code><ruby>主<rt>しゅ</rt>婦<rt>ふ</rt></ruby></code></font> Dona de casa
-- `ボランティア` Voluntário
 - `ジャーナリスト` Jornalista
 - `パイロット` Piloto
 - `ユーチューバー` YouTuber

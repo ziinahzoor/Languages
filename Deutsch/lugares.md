@@ -58,7 +58,6 @@
 - `Station` Estação
     - `U-Bahnstation` Estação de metrô
 - `Marktplatz` Mercado
-- `Wohnung` Apartamento 🚺
 - `Aufzug` Elevador
 - `Gleis` Trilho ✴️
 - `Reisezentrum` Centro turístico ✴️

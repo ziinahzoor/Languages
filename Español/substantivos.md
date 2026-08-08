@@ -235,7 +235,6 @@
 - `Cosa` Coisa
 - `Cita` Encontro/Compromisso 🚺
 - `Amor`
-- `Cosa` Coisa
 - `Idea` Ideia
 - `Color` Cor 🚹
 - `Cumpleaños` Aniversário
@@ -277,7 +276,6 @@
 - `Anuncio` Anúncio
 - `Oración` Frase
 - `Nacionalidad` Nacionalidade
-- `Ruido` Barulho
 - `Ejemplo` Exemplo
 - `Suspenso` Suspense
 - `Proyecto` Projeto
@@ -300,15 +298,12 @@
 - `Noticia` Notícia
 - `Verdad` Verdade
 - `Canal`
-- `Anuncio` Anúncio
-- `Idea` Ideia
 - `Identificación` Identificação
 - `Vuelo` Voo
 - `Llamada` Chamada
 - `Vista`
 - `Magia`
 - `Vez`
-- `Razón` Razão
 - `Charla` Conversa
 - `Principio` Princípio
 - `Nacimento` Nascimento
@@ -342,7 +337,6 @@
 - `Error` Erro
 - `Ortografía` Ortografia
 - `Vocabulario` Vocabulário
-- `Espacio` Espaço
 - `Cancelatión` Cancelamento
 - `Manera` Maneira
 - `Fila`
@@ -411,7 +405,6 @@
 - `Calidad` Qualidade
 - `Total`
 - `Mezcla` Mistura
-- `Receta` Receita
 - `Sabor`
 - `Marca`
 - `Tamaño` Tamanho

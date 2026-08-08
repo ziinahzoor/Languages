@@ -36,7 +36,6 @@
 - `ライオン` Leão
 - `ゾウ` Elefante
 - `オオカミ` Lobo
-- `パンダ` Panda
 - `レッサーパンダ` Panda vermelho
 
 #### げっ<ruby>歯<rt>し</rt>類<rt>るい</rt></ruby> - Roedores

@@ -135,7 +135,6 @@
 - `C'est nickel` Perfeito
 - `Bosser comme un dingue` Trabalhar feito um louco
 - `Être payé au lance-pierre` Receber uma mixaria
-- `Veuillez trouver ci-joint` Segue em anexo
 - `Rêve de gosse` Sonho de infância
 - `Le jeu en vaut la chandelle` Vale a pena/Vale o risco
 - `Remettre en question` Colocar em dúvida

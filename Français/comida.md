@@ -15,18 +15,16 @@
 - `Pain` Pão
 - `Fromage` Queijo
 - `Jambon` Presunto
-- `Dessert` Sobremesa
-- `Glace` Sorvete 🚺
 - `Dessert` Sobremesa 🚹
+- `Glace` Sorvete 🚺
 - `Œuf` Ovo
     - `Jaune d'œuf` Gema 🚹
     - `Blanc d'œuf` Clara 🚹
 - `Gâteau` Bolo
-- `Huile` Óleo
+- `Huile` Óleo 🚺
 - `Vinaigre` Vinagre
 - `Confiture` Geleia
 - `Yaourt` Iogurte
-- `Patê` Massa
 - `Miel` Mel
 - `Beurre` Manteiga 🚹
 - `Céréal` Cereal
@@ -38,17 +36,14 @@
 - `Soupe` Sopa
 - `Pique-nique` Piquenique
 - `Farine` Farinha
-- `Porc` Carne de porco
 - `Poulet` Frango
 - `Pâte` Massa
-- `Huile` Óleo 🚺
+
 - `Ail` Alho
-- `Vinaigre` Vinagre
 - `Saucisse` Salsicha
 - `Crème` Creme
 - `Purée` Purê/Mingau 🚺
 - `Pain grillé` Torrada 🚹
-- `Jambon` Presunto
 - `Bonbon` Doce
 - `Sushi`
 - `Frite salée` Batata frita

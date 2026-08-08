@@ -109,7 +109,6 @@
 - `Τριπλός` Triplo
 - `Ελαφρός` Leve
 - `Βαρύς` Pesado
-- `Αριστερός` Esquerdo
 - `Δεξιός` Direito
 - `Βόρειος` Norte
 - `Νότιος` Sul
@@ -152,4 +151,3 @@
     - `Αφρικάνικος` Coloquial
 - `Ασιανός` Asiático
     - `Ασιατικός` Alternativa
-    - `Ασιάτικος` Alternativa

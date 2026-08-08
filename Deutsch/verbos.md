@@ -62,7 +62,6 @@
 - `Putzen` Limpar/Esfregar
 - `Verstehen` Entender
 - `Tanzen` Dançar
-- `Surfen` Surfar
 - `Campen` Acampar
 - `Grillen` Grelhar
 - `Reisen` Viajar

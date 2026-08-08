@@ -57,7 +57,6 @@
 - `Invité` Convidado
 - `Passager` Passageiro
 - `Voyageur` Viajante
-- `Public` Público
 - `Star` Estrela (Celebridade)
     - `Vedette` Termo um pouco mais antigo
 - `Type` Cara
@@ -161,7 +160,6 @@
 - `Responsable` Gerente
 - `Manageur` Gerente
 - `Chef de projet` Gerente de projetos
-- `Mécanicien` Mecânico
 - `Humoriste` Comediante/Humorista
 - `Coiffeur` Cabeleireiro
 - `Ouvrier` Trabalhador/Operário

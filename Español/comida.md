@@ -10,7 +10,7 @@
 - `Hamburguesa` Hambúrguer 🚺
 - `Azúcar` Açúcar
 - `Sal` 🚺
-- `Miel` Mel
+- `Miel` Mel 🚺
 - `Helado` Sorvete
 - `Aceite` Azeite
 - `Huevo` Ovo
@@ -34,7 +34,6 @@
 - `Aceite` Óleo
 - `Verdura`
 - `Dulce` Doce
-- `Miel` Mel 🚺
 - `Tostada` Torrada
 - `Mermelada` Geleia
 - `Jalea` Geleia
@@ -50,7 +49,6 @@
 - `Salchicha` Salsicha
 - `Especia` Tempero 🚺
 - `Ingrediente`
-- `Vainilla` Baunilha
 - `Maní` Amendoim
 - `Mostaza` Mostarda
 - `Mayonesa` Maionese

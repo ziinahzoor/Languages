@@ -21,7 +21,6 @@
 - `Unda` Onda
 - `Fulmen` Raio ✴️
 - `Oceanus` Oceano
-- `Umbra` Sombra
 
 ## Objetos pessoais
 
@@ -123,7 +122,6 @@
 - `Mors` Morte
 - `Gratia` Graça/Gratidão
 - `Amor`
-- `Pars` Parte
 - `Falsum` Mentira/Inverdade ✴️
 - `Veritas` Verdade
 - `Falsitas` Falsidade

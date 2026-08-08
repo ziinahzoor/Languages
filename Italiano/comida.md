@@ -11,7 +11,6 @@
 -   `Dolce` Doce
 -   `Bistecca` Bife 🚺
 -   `Carne`
--   `Gelato` Sorvete
 
 ## Le Bevande - Bebidas
 

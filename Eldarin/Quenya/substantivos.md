@@ -15,7 +15,6 @@
 -   `Sírë` Corrente de água/Rio
     -   `Sír` Forma curta
     -   `Sirya` Rio
--   `Alda` Árvore
 -   `Ráva` Margem de um corpo d'água
 -   `Salquë` Grama
 -   `Hwesta` Brisa

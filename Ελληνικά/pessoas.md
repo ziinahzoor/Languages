@@ -118,7 +118,6 @@
 - `Γιαγιά` Avó
 - `Εγγόνι` Neto/Neta ✴️
 - `Εγγονή` Neta
-- `Εγγονή` Neta
 - `Νονός` Padrinho
 - `Νονά` Madrinha
 - `Φίλη` Namorada

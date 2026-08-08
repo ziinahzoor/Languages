@@ -112,7 +112,6 @@
 - `Μπανιέρα` Banheira
 - `Ντους` Chuveiro ✴️
 - `Νιπτήρας` Lavatório
-- `Σφουγγάρι` Esponja ✴️
 
 ### Quarto
 

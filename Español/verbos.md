@@ -144,7 +144,6 @@
 - `Patinar`
 - `Empacar` Fazer as malas
 - `Ahorrar` Economizar
-- `Alquilar` Alugar
 - `Sueñar` Sonhar
 - `Terminar`
 - `Cancelar`
@@ -355,7 +354,6 @@
     - `Pedir una cita` Marcar uma consulta
 - `Servir`
 - `Pedir`
-- `Morir` Morrer
 - `Repetir`
 - `Ocurrir` Acontecer/Ocorrer
 - `Decidir`

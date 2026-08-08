@@ -66,7 +66,6 @@
 - `Musclé` Musculoso
 - `Costaud` Bombado
 - `Chic` Chique/Estiloso
-- `Élégant` Elegante
 - `À la mode` Na moda
 - `Moderne` Moderno
 - `Argenté` Prateado
@@ -235,7 +234,6 @@
 - `Débordé` Sobrecarregado
 - `Particulier` Particular
 - `Public` Público
-- `Privé` Privado
 - `Renouvelable` Renovável
 - `Doué` Dotado/Talentoso
 - `Pertinent` Pertinente/Relevante
@@ -369,7 +367,6 @@
 - `Bienvenu` Bem-vindo
 - `Debout` Em pé/De pé
 - `Seul` Sozinho/Solitário
-- `Divorcé` Divorciado
 - `Séparé` Separado
 - `Dur` Duro
 - `Mou` Mole
@@ -398,7 +395,6 @@
 - `Fatigant` Cansativo
 - `Malade` Doente
 - `Mal`
-- `Malade` Doente
 - `Chaud` Quente/Calor
 - `Froid` Frio
     - Também é substantivo

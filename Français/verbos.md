@@ -147,7 +147,6 @@
 - `Arroser` Regar
 - `Fermer` Fechar
     - `Fermer à clé` Trancar
-- `Laver` Lavar
 - `Vérifier` Verificar/Checar
 - `Changer` Mudar/Alterar/Trocar
     - `Changer de décor` Mudar de cenário
@@ -332,7 +331,6 @@
 - `Se maquiller` Maquiar-se
 - `Déclarer` Declarar
 - `Glisser` Escorregar
-- `Taper` Digitar
 - `Surveiller` Supervisionar/Ficar de olho
 - `Remplacer` Substituir
 - `Emballer` Embalar

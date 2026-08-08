@@ -63,7 +63,6 @@
 - `Verde` Imaturo
 - `Ocupado`
 - `Nervioso` Nervoso
-- `Joven` Jovem
 - `Simpático`
 - `Preocupado`
 - `Famoso`
@@ -71,7 +70,6 @@
 - `Emocionada`
 - `Enojado` Com raiva (América Latina)
     - `Enfadado` Espanha
-- `Nervioso` Nervoso
 - `Sorprendido` Surpreendido
 - `Último`
 - `Saludable` Saudável
@@ -121,7 +119,6 @@
 - `Chistoso` Engraçado/Piadista
 - `Bromista` Piadista
 - `Siguiente` Seguinte/Próximo
-- `Posible` Possível
 - `Fantástico`
 - `Grandísimo` Grandíssimo
 - `Cansadísimo` Cansadíssimo
@@ -136,7 +133,6 @@
 - `Estupendo`
 - `Lleno` Cheio
 - `Vegetariano`
-- `Saludable` Saudável
 - `Excelente`
 - `Genial` Legal/Excelente
 - `Guay` Legal (Espanha)
@@ -262,7 +258,6 @@
 - `Típico`
 - `Adicional`
 - `Raro` Estranho/Raro
-- `Clásico` Clássico
 - `Avergonzado` Envergonhado
 - `Activo` Ativo
 - `Torcido` Torto

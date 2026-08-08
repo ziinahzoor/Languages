@@ -171,7 +171,6 @@
 - `Dessin` Desenho
 - `Tableau` Quadro (Pintura)
 - `Peinture` Pintura
-- `Portrait` Retrato
 - `Devoir` Tarefa
 - `Pelouse` Gramado
 - `Papier` Papel
@@ -194,7 +193,6 @@
 - `Timbre` Selo
 - `Plan` Mapa (Geográfico)
 - `Carte` Mapa (Guias e diagramas)
-- `Guide` Guia
 - `Monument` Monumento
 - `Parapluie` Guarda-chuva
 - `Enveloppe` Envelope
@@ -210,7 +208,6 @@
 - `Joeut` Brinquedo
 - `Formulaire` Formulário
 - `Tapis` Tapete
-- `Rideau` Cortina 🚹
 - `Meuble` Móvel
 - `Tiroir` Gaveta 🚹
 - `Commode` Cômoda
@@ -424,7 +421,6 @@
 - `Tranche` Fatia
 - `Pause` Pausa/Intervalo
 - `Équipe` Equipe
-- `Réservation` Reserva
 - `Paire` Par 🚺
 - `Naissance` Nascimento
 - `Sexe` Sexo
@@ -449,7 +445,6 @@
 - `Concubinage` Morar juntos
 - `Union libre` União estável
 - `Mariage` Casamento
-- `Lune de miel` Lua de mel
 - `Bazar` Velharia/Porcaria 🚹
 - `Liste` Lista
     - `Liste de courses` Lista de compras
@@ -657,7 +652,6 @@
 - `Géolocalisation` Geolocalização
 - `Reconnaissance faciale` Reconhecimento facial 🚺
 - `Vidéosurveillance` Videovigilância
-- `Grève` Greve
 - `Manifestation` Manifestação
 - `Réforme` Reforma
     - `Réforme des retraits` Reforma da previdência
@@ -672,7 +666,6 @@
 - `Gentrification` Gentrificação
 - `Obsolescence` Obsolescência
 - `Effet de mode` Modismo/Moda passageira 🚹
-- `Taux` Taxa 🚹
 - `Croissance` Crescimento 🚺
 - `Déficit`
 - `Excédent` Superávit/Excedente
