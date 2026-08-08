@@ -62,3 +62,4 @@
 - `Hélas` Infelizmente
 - `Eh bien/Et bien` Então/Bem
 - `Hop` Tcharan
+- `Tant mieux` Ainda bem/Que bom

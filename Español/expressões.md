@@ -27,6 +27,7 @@
     - Usado para indicar reações alérgicas, como espinhas, caroços, etc.
 - `Ni idea` Nem ideia/Não tenho ideia
 - `Dar papaya` Dar bobeira/Dar mole (Colômbia)
+- `¿Qué me dices?` Como assim?/Não pode ser
 
 ## Gírias
 

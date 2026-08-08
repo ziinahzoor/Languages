@@ -57,6 +57,7 @@
 - `Mouche` Mosquito 🚺
 - `Papillon` Borboleta 🚹
 - `Abeille` Abelha
+- `Puce` Pulga
 
 ## Moluscos e Artrópodes
 

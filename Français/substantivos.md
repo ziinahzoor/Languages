@@ -176,6 +176,7 @@
 - `Pelouse` Gramado
 - `Papier` Papel
 - `Cahier` Caderno
+- `Carnet` Caderneta/Livreto 🚹
 - `Crayon` Lápis
 - `Coffre` Cofre/Porta-malas
 - `Bureau` Escrivaninha/Mesa de trabalho
@@ -214,6 +215,7 @@
 - `Tiroir` Gaveta 🚹
 - `Commode` Cômoda
 - `Fauteuil` Poltrona 🚹
+- `Fauteuil roulant` Cadeira de rodas 🚹
 - `Paquet` Pacote
 - `Ciseau` Cinzel
 - `Ciseaux` Tesoura 🚹
@@ -271,6 +273,7 @@
 - `Comptoir` Balcão
 - `Bouton` Botão
 - `Vitre` Vidraça/Vidro 🚺
+- `Classeur` Fichário
 
 ### Les Appareils Électriques et Électroniques - Elétricos e Eletrônicos
 
@@ -320,6 +323,8 @@
 - `Intelligence artificielle` Inteligência artificial
 - `Like` Curtida 🚹
 - `Hashtag` 🚹
+- `Clé USB` Pen drive 🚺
+    - `Clé` Abreviação
 
 ## Abstratos
 
@@ -707,6 +712,7 @@
 - `Éducation` Educação
 - `Porte-bonheur` Amuleto da sorte
 - `Facteur` Fator
+- `Piège` Armadilha 🚹
 
 ### Les figures de style - Figuras de linguagem
 
@@ -973,7 +979,8 @@
 - `Chèque` Cheque
 - `Distributeur` Caixa eletrônico
 - `Réduction` Desconto 🚺
-- `Bon de réduction` Cupom de desconto
+- `Bon` Cupom/Vale/Voucher
+    - `Bon de réduction` Cupom de desconto
 - `Caisse` Caixa
 - `Solde` Promoção
 - `Souvenir` Lembrancinha

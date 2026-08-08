@@ -249,6 +249,9 @@
 - `Pelar` Descascar
 - `Echar` Jogar/Lançar/Derramar/Despejar
 - `Trocear` Cortar (em pedaços)/Retalhar
+- `Alegrarse` Alegrar-se
+- `Enamorarse` Apaixonar-se
+- `Enfadarse` Irritar-se/Zangar-se/Chatear-se
 
 ## Los verbos -er
 
@@ -283,9 +286,9 @@
     - `Verse` Olhar/Parecer(-se)
 - `Doler` Doer
 - `Poner` Por/Colocar
+    - É muito utilizado com pedidos em restaurantes. Ex.: `¿Qué le pongo?` "O que você gostaria (de pedir)?"
     - `Ponerse` Vestir/Calçar/Sentir-se
         - Usado com emoções para significar "ficar", "tornar-se".
-    - É muito utilizado com pedidos em restaurantes. Ex.: `¿Qué le pongo?` "O que você gostaria (de pedir)?"
 - `Llover` Chover
 - `Poder`
 - `Perder`
@@ -379,4 +382,5 @@
 - `Batir` Bater
 - `Divertirse` Divertir-se
 - `Competir`
-  Recibir
+- Recibir
+- `Aburrirse` Entediar-se

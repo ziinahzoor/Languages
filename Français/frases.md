@@ -70,6 +70,7 @@
 
 - `Merci` Obrigado
     - `Merci beaucoup` Muito obrigado
+- `Je vous remercie` Agradeço a você
 - `De rien` De nada
 - `Je t'en prie` Não tem de quê/Fique à vontade
 - `Grâce à toi` Graças a você

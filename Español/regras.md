@@ -63,56 +63,56 @@
     </tr>
 </table>
 
--   `El` é artigo, `él` é pronome
--   `Mucho` é usado antes de substantivos, depois de verbos e antes dos advérbios "antes", "después", "menor", "mayor", "mejor" e "peor". `Muy` é usado antes de adjetivos, advérbios e locuções adverbiais.
--   `Hay` se traduz para "há"/"there is"
--   Para falar que algo acontece em um dia da semana, se usa `el` + dia, não `en el` + dia.
--   Para pedir algo geralmente se usa `quisiera`
--   `De` + `el` = `Del`
--   `A` + `el` = `Al`
--   Palavras que iniciam com som de "a" usam o artigo `el`.
--   Sempre que um verbo se ligar a uma pessoa, deve-se usar o conectivo `a`.
--   Adjetivos masculinos perdem o "o" quando vêm antes do substantivo. Ex.: `Un buen estudiante`.
--   Futuro pode ser formado por `verbo ir` + `a` + `verbo no infinitivo`
--   Quando há um verbo composto na frase, o pronome pode vir antes do primeiro verbo ou se tornar um sufixo do último (que está no infinitivo).
--   Em solicitações e propostas, é comum não usar verbos de apoio, como "poder".
--   Geralmente quando algum pronome ou adjetivo termina em "o", ao colocá-lo antes do substantivo, perde-se o "o".
--   Adiciona-se o sufixo `ísimo` para aumentar o grau de um adjetivo.
--   O diminutivo é feito com os sufixos `-ito` e `-ita`.
+- `El` é artigo, `él` é pronome
+- `Mucho` é usado antes de substantivos, depois de verbos e antes dos advérbios "antes", "después", "menor", "mayor", "mejor" e "peor". `Muy` é usado antes de adjetivos, advérbios e locuções adverbiais.
+- `Hay` se traduz para "há"/"there is"
+- Para falar que algo acontece em um dia da semana, se usa `el` + dia, não `en el` + dia.
+- Para pedir algo geralmente se usa `quisiera`
+- `De` + `el` = `Del`
+- `A` + `el` = `Al`
+- Palavras que iniciam com som de "a" usam o artigo `el`.
+- Sempre que um verbo se ligar a uma pessoa, deve-se usar o conectivo `a`.
+- Adjetivos masculinos perdem o "o" quando vêm antes do substantivo. Ex.: `Un buen estudiante`.
+- Futuro pode ser formado por `verbo ir` + `a` + `verbo no infinitivo`
+- Quando há um verbo composto na frase, o pronome pode vir antes do primeiro verbo ou se tornar um sufixo do último (que está no infinitivo).
+- Em solicitações e propostas, é comum não usar verbos de apoio, como "poder".
+- Geralmente quando algum pronome ou adjetivo termina em "o", ao colocá-lo antes do substantivo, perde-se o "o".
+- Adiciona-se o sufixo `ísimo` para aumentar o grau de um adjetivo.
+- O diminutivo é feito com os sufixos `-ito` e `-ita`.
 
 ## Los Articulos - Artigos
 
 ### Definidos
 
--   `El` O
-    -   `Lo` Usado antes de adjetivos (mesmo que nominalizados), particípios, advérbios e o pronome "que".
--   `La` A
+- `El` O
+    - `Lo` Usado antes de adjetivos nominalizados, particípios, advérbios e o pronome "que".
+- `La` A
 
 ### Indefinidos
 
--   `Un` Um
--   `Una` Uma
+- `Un` Um
+- `Una` Uma
 
 ## Falsos amigos - Falsos cognatos
 
--   `Doce` Doze
--   `Ligero` Leve
--   `Exquisito` Delicioso
--   `Perezoso` Preguiçoso
--   `Enojado` Com raiva
--   `Aula` Sala de aula
--   `Todavía` Ainda
--   `Cuello` Pescoço
--   `Embarazada` Grávida
--   `Guitarra` Violão
--   `Oso` Urso
--   `Oficina` Escritório
--   `Escritório` Mesa/Escrivaninha
--   `Padre` Pai
--   `Pasta` Massa
--   `Pastel` Bolo
--   `Pronto` Logo
--   `Rojo` Vermelho
--   `Taza` Xícara
--   `Vaso` Copo
--   `Cena` Jantar
+- `Doce` Doze
+- `Ligero` Leve
+- `Exquisito` Delicioso
+- `Perezoso` Preguiçoso
+- `Enojado` Com raiva
+- `Aula` Sala de aula
+- `Todavía` Ainda
+- `Cuello` Pescoço
+- `Embarazada` Grávida
+- `Guitarra` Violão
+- `Oso` Urso
+- `Oficina` Escritório
+- `Escritório` Mesa/Escrivaninha
+- `Padre` Pai
+- `Pasta` Massa
+- `Pastel` Bolo
+- `Pronto` Logo
+- `Rojo` Vermelho
+- `Taza` Xícara
+- `Vaso` Copo
+- `Cena` Jantar

@@ -12,6 +12,7 @@
 - `Sino` Mas/Senão
 - `Tanto como` Tanto quanto
 - `Al igual que` Assim como
+- `Ya que` Pois/Porque/Já que
 
 ## Locuções conjuntivas
 

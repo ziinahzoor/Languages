@@ -48,8 +48,9 @@
 - `Triste`
 - `Enfermo` Doente
 - `Bueno` Bom
-    - `Buen` Prenominal
+    - `Buen` Prenominal (apenas masculino)
 - `Malo` Mau
+    - `Mal` Prenominal (apenas masculino)
 - `Nuevo` Novo
 - `Viejo` Velho
 - `Jóven` Jovem
@@ -138,6 +139,7 @@
 - `Saludable` Saudável
 - `Excelente`
 - `Genial` Legal/Excelente
+- `Guay` Legal (Espanha)
 - `Pálido`
 - `Semanal`
 - `Correcto` Correto

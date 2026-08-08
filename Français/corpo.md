@@ -47,3 +47,4 @@
 - `Blessure` Ferida
 - `Hématome` Hematoma
     - `Bleu` Gíria
+- `Perruque` Peruca
