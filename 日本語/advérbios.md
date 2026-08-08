@@ -428,3 +428,4 @@
         - Cor `赤い`: `まっ`, e o kanji `赤` muda sua leitura de `あか` para `か`
 - <font size="5"><code><ruby>数<rt>すう</rt></ruby></code></font> Alguns/Vários/Uma quantidade de
 - <font size="5"><code><ruby>抗<rt>こう</rt></ruby></code></font> Anti
+- <font size="5"><code><ruby>不<rt>ふ</rt></ruby></code></font> Não

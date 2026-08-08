@@ -1582,6 +1582,7 @@
     - <font size="5"><code><ruby>労<rt>ろう</rt>働<rt>どう</rt></ruby></code></font> Alternativa
 - `アルバイト` Trabalho de meio-período
     - `バイト`
+- <font size="5"><code><ruby>職<rt>しょく</rt>業<rt>ぎょう</rt></ruby></code></font> Ocupação
 - <font size="5"><code><ruby>仕<rt>し</rt>事<rt>ごと</rt></ruby>の<ruby>依<rt>い</rt>頼<rt>らい</rt></ruby></code></font> Solicitação de serviço
 - <font size="5"><code><ruby>就<rt>しゅう</rt>職<rt>しょく</rt></ruby></code></font> Busca de emprego
 - <font size="5"><code><ruby>求<rt>きゅう</rt>人<rt>じん</rt></ruby></code></font> Vaga de emprego
