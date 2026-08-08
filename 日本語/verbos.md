@@ -241,14 +241,14 @@
     - Também possui conotação pejorativa.
     - Também é usado como uma versão mais casual de `あげる`
     - É mais utilizado também para representar o ato de "fazer" quando o que será feito é implícito ou não-especificado. Ex.: `私がやる` "Eu que farei"
-    - <font size="5"><code><ruby>やって来る<rt></rt></ruby></code></font> Aparecer/Chegar/Vir vindo/Vir junto/Estar a caminho
+    - <font size="5"><code>やって<ruby>来<rt>く</rt></ruby>る</code></font> Aparecer/Chegar/Vir vindo/Vir junto/Estar a caminho
 - <font size="5"><code><ruby>治<rt>なお</rt></ruby>る</code></font> Recuperar-se/Curar-se
 - `ぬる` Aplicar/Pintar
     - Serve para remédios
 - <font size="5"><code><ruby>被<rt>かぶ</rt></ruby>る</code></font> Vestir/Usar (na cabeça)
 - <font size="5"><code><ruby>降<rt>ふ</rt></ruby>る</code></font> Cair (chuva, neve, cinzas)
     - Geralmente acompanha o `が`
-    - <font size="5"><code><ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt></rt></ruby>す</code></font> Começar a cair
+    - <font size="5"><code><ruby>降<rt>ふ</rt></ruby>り<ruby>出<rt>だ</rt></ruby>す</code></font> Começar a cair
     - <font size="5"><code><ruby>雨<rt>あめ</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る</code></font> Chover
     - <font size="5"><code><ruby>雪<rt>ゆき</rt></ruby>が<ruby>降<rt>ふ</rt></ruby>る</code></font> Nevar
 - <font size="5"><code><ruby>曇<rt>くも</rt></ruby>る</code></font> Embaçar/Nublar
@@ -257,11 +257,11 @@
 - <font size="5"><code><ruby>上<rt>のぼ</rt></ruby>る</code></font> Escalar/Ascender/Levantar-se
     - <font size="5"><code><ruby>登<rt>のぼ</rt></ruby>る</code></font> Alternativa
     - <font size="5"><code><ruby>昇<rt>のぼ</rt></ruby>る</code></font> Alternativa
-- <font size="5"><code><ruby>下<rt>さ</rt><rt></rt></ruby>がる</code></font> Abaixar/Cair/Descer (I)
+- <font size="5"><code><ruby>下<rt>さ</rt></ruby>がる</code></font> Abaixar/Cair/Descer (I)
     - Também pode significar "ir pra trás", "recuar".
 - <font size="5"><code><ruby>下<rt>くだ</rt></ruby>る</code></font> Descer
     - Locomover de um ponto mais alto para um mais baixo, com foco no processo de descida.
-- <font size="5"><code>ぶら<ruby>下<rt>さ</rt><rt></rt></ruby>がる</code></font> Pendurar/Balançar (I)
+- <font size="5"><code>ぶら<ruby>下<rt>さ</rt></ruby>がる</code></font> Pendurar/Balançar (I)
 - <font size="5"><code><ruby>召<rt>め</rt></ruby>し<ruby>上<rt>あ</rt></ruby>がる</code></font> Alimentar-se
 - <font size="5"><code><ruby>知<rt>し</rt></ruby>る</code></font> Saber/Conhecer/Descobrir/Ficar sabendo
     - Utilizado com o seu <font size="5"><code><ruby>外<rt>そと</rt></ruby></code></font>.

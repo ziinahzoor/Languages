@@ -1329,7 +1329,7 @@
 - `つり` Pesca
 - <font size="5"><code><ruby>準<rt>じゅん</rt>備<rt>び</rt></ruby></code></font> Preparação
 - `デート` Encontro
-- <font size="5"><code><ruby>手<rt>て</rt>洗<rt>あら</rt><rt></rt></ruby>い</code></font> Lavar as mãos
+- <font size="5"><code><ruby>手<rt>て</rt>洗<rt>あら</rt></ruby>い</code></font> Lavar as mãos
 - <font size="5"><code><ruby>手<rt>しゅ</rt>術<rt>じゅつ</rt></ruby></code></font> Cirurgia/Operação/Procedimento
 - <font size="5"><code><ruby>小<rt>しょう</rt>説<rt>せつ</rt></ruby></code></font> Romance (livro)
 - `サービス` Serviço

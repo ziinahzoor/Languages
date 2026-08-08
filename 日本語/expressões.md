@@ -185,7 +185,7 @@
 - <font size="5"><code>の<ruby>紹<rt>しょう</rt>介<rt>かい</rt></ruby>で</code></font> Através de/Pela introdução de
 - <font size="5"><code>という<ruby>意<rt>い</rt>味<rt>み</rt></ruby>だ</code></font> Isso significa
 - `ただの` Nada além de/Apenas/Um simples
-- <font size="5"><code>その<ruby>他<rt></rt></ruby>ほか</code></font> E o resto/E os outros/Além de
+- <font size="5"><code>その<ruby>他<rt>ほか</rt></ruby></code></font> E o resto/E os outros/Além de
     - Geralmente vem após a partícula `と`.
 - <font size="5"><code>って<ruby>感<rt>かん</rt></ruby>じ</code></font> Dar a sensação de/Ter a impressão que/Parecer que
     - Bastante utilizado para finalizar uma linha de raciocínio.

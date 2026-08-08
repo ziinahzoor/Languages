@@ -189,7 +189,7 @@
     - <font size="5"><code>ちょっとの<ruby>間<rt>あいだ</rt></ruby></code></font> Por um instante/Por um momento
 - `もっと` Mais
 - <font size="5"><code><ruby>一<rt>いち</rt>番<rt>ばん</rt></ruby></code></font> O melhor/O mais...
-    - <font size="5"><code><ruby>いっちゃん<rt></rt></ruby></code></font> Kansai-ben
+    - `いっちゃん` Kansai-ben
 - <font size="5"><code><ruby>最<rt>もっと</rt></ruby>も</code></font> O mais...
 - `まあまあ` Mais ou menos/Razoável
     - Também serve para confortar alguém, como um "calma, calma". Para animais se usa `どうどう`

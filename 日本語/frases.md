@@ -74,8 +74,8 @@
         - `ごめんね` Abreviação (geralmente feminina)
     - <font size="5"><code><ruby>失<rt>しつ</rt>礼<rt>れい</rt></ruby>します</code></font> Teineigo
         - Literalmente "estou sendo rude".
-    - <font size="5"><code><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt>ありません<rt></rt></ruby></code></font> Sinto muito/Mil desculpas
-        - <font size="5"><code><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt>ございません<rt></rt></ruby></code></font> Kenjougo
+    - <font size="5"><code><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ありません</code></font> Sinto muito/Mil desculpas
+        - <font size="5"><code><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません</code></font> Kenjougo
     - `すんまへん・すまへん・すいまへん・すまん` Kansai-ben
 - <font size="5"><code>お<ruby>気<rt>き</rt></ruby>の<ruby>毒<rt>どく</rt></ruby>に</code></font> Sinto muito em ouvir isso/Que pena
 

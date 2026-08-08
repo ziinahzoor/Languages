@@ -311,15 +311,15 @@
 
 ## <ruby>食<rt>しょく</rt>事<rt>じ</rt></ruby> - Refeições
 
-- <font size="5"><code><ruby>朝<rt>あさ</rt>ご<rt></rt>飯<rt>はん</rt></ruby></code></font> Café da manhã
+- <font size="5"><code><ruby>朝<rt>あさ</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby></code></font> Café da manhã
     - <font size="5"><code><ruby>朝<rt>ちょう</rt>食<rt>しょく</rt></ruby></code></font> Honorífico
-- <font size="5"><code><ruby>昼<rt>ひる</rt>ご<rt></rt>飯<rt>はん</rt></ruby></code></font> Almoço
+- <font size="5"><code><ruby>昼<rt>ひる</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby></code></font> Almoço
     - `ランチ`
     - <font size="5"><code><ruby>昼<rt>ちゅう</rt>食<rt>しょく</rt></ruby></code></font> Honorífico
 - `おやつ` Lanche
 - <font size="5"><code><ruby>夕<rt>ゆう</rt>飯<rt>はん</rt></ruby></code></font> Jantar
     - <font size="5"><code><ruby>夕<rt>ゆう</rt>食<rt>しょく</rt></ruby></code></font> Honorífico
-- <font size="5"><code><ruby>晩<rt>ばん</rt>ご<rt></rt>飯<rt>はん</rt></ruby></code></font> Jantar
+- <font size="5"><code><ruby>晩<rt>ばん</rt></ruby>ご<ruby>飯<rt>はん</rt></ruby></code></font> Jantar
     - <font size="5"><code><ruby>夜<rt>や</rt>食<rt>しょく</rt></ruby></code></font> Honorífico
     - Geralmente se refere ao jantar quando realizado mais tarde ou uma refeição após o jantar.
 - <font size="5"><code>ご<ruby>飯<rt>はん</rt></ruby></code></font> Refeição

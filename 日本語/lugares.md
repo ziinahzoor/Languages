@@ -341,7 +341,7 @@
 - <font size="5"><code><ruby>部<rt>へ</rt>屋<rt>や</rt></ruby></code></font> Quarto/Cômodo
 - <font size="5"><code><ruby>寝<rt>しん</rt>室<rt>しつ</rt></ruby></code></font> Quarto
 - `きゃくしつ` Quarto de visitas
-- <font size="5"><code>お<ruby>手<rt>て</rt>洗<rt>あら</rt><rt></rt></ruby>い</code></font> Banheiro
+- <font size="5"><code>お<ruby>手<rt>て</rt>洗<rt>あら</rt></ruby>い</code></font> Banheiro
     - <font size="5"><code><ruby>便<rt>べん</rt>所<rt>じょ</rt></ruby></code></font> Alternativa
     - `トイレ` Casual
 - <font size="5"><code><ruby>浴<rt>よく</rt>室<rt>しつ</rt></ruby></code></font> Sala de banho
