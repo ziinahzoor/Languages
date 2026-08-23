@@ -113,6 +113,7 @@
     - Exceto em perguntas envolvendo um dos verbos diretamente, pois nesse caso, se responde com o mesmo verbo usado pra pergunta.
 - <font size="5"><code><ruby>先<rt>さき</rt></ruby></code></font> é uma opção menos imediata à <font size="5"><code><ruby>前<rt>まえ</rt></ruby></code></font> no que diz respeito a local e <font size="5"><code><ruby>後<rt>あと</rt></ruby></code></font> no que diz respeito ao tempo.
 - <font size="5"><code><ruby>要<rt>い</rt></ruby></code>る</font> e <font size="5"><code><ruby>必<rt>ひつ</rt>要<rt>よう</rt></ruby></code></font> implicam que algo é necessário. A diferença é que o último pode ser utilizado com ações.
+    - O primeiro é mais utilizado com substantivos e o último com verbos.
     - O primeiro geralmente é mais subjetivo, enquanto o último é mais universal.
 
 > [!IMPORTANT]

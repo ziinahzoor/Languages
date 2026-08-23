@@ -132,6 +132,7 @@
 ## <font size="5"><code><ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby></code></font> Bebidas
 
 - <font size="5"><code><ruby>水<rt>みず</rt></ruby></code></font> Água
+    - <font size="5"><code><ruby>飲<rt>の</rt></ruby>み<ruby>水<rt>みず</rt></ruby></code></font> Água potável
     - <font size="5"><code><ruby>湯<rt>ゆ</rt></ruby></code></font> Água quente
         - <font size="5"><code>お<ruby>湯<rt>ゆ</rt></ruby></code></font> Teineigo
     - <font size="5"><code><ruby>冷<rt>ひ</rt></ruby>や</code></font> Água gelada

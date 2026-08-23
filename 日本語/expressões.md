@@ -31,10 +31,13 @@
     - `〜ような` Adnominal (ao prefixar-se a um substantivo)
     - Se sufixa a verbos na forma de dicionário ou substantivos com `の`.
     - Usado com verbos não-volicionais, a forma negativa e a forma potencial.
-    - Outra forma de fazer o imperativo se usado no fim da frase.
+    - Outra forma de fazer o imperativo se usado no fim da frase, com uma nuance mais permissiva (deixar/não deixar).
     - Quando usado com verbos que indicam algum controle sobre a ação (volicionais), quer dizer "para que/de forma que", indicando propósito.
-- `〜ようにいう` Dizer de forma que
-    - Indica dizer algo a alguém de forma indireta, suavizada, de forma com que a ênfase está no resultado do que foi dito e não no que foi dito em si.
+    - <font size="5"><code>〜ように<ruby>言<rt>い</rt></ruby>う</code></font> Dizer de forma que/Dizer para
+        - Indica dizer algo a alguém de forma indireta, suavizada, de forma com que a ênfase está no resultado do que foi dito e não no que foi dito em si. Como um comando. Ex.: `早く来るように言った` "Eu disse para ele vir cedo".
+    - <font size="5"><code>〜ように<ruby>頼<rt>たの</rt></ruby>む</code></font> Pedir para
+    - <font size="5"><code>〜ようにお<ruby>願<rt>ねが</rt></ruby>いする</code></font> Solicitar para
+    - <font size="5"><code>〜ように<ruby>注<rt>ちゅう</rt>意<rt>い</rt></ruby>する</code></font> Avisar para
 - `〜ようにいのる` Esperar que
     - Indica expectativa e anseio sobre algo acontecer.
     - Costuma ser abreviado para apenas `〜ように`, especialmente após a conjugação `ます` dos verbos.
@@ -56,7 +59,7 @@
 - `ところだった` Quase/Prestes a
 - `…として` Como.../Do ponto de vista de...
 - `それから` Depois disso
-- `…にとって` Do ponto de vista de...
+- `…にとって` Do ponto de vista de.../Para (no que diz respeito)...
 - `あっちこっち` Pra lá e pra cá
 - <font size="5"><code><ruby>大<rt>たい</rt>変<rt>へん</rt></ruby></code></font> Estou em apuros
 - `ははーん` A-ha!
@@ -81,7 +84,7 @@
 - <font size="5"><code>どうぞ、お<ruby>先<rt>さき</rt></ruby>に</code></font> Por favor, você primeiro
 - <font size="5"><code>お<ruby>大事<rt>だいじ</rt></ruby>に</code></font> Cuide-se/Melhoras
 - `だけあって` Não é à toa que/Por bom motivo que
-- <font size="5"><code><ruby>毎<rt>ごと</rt></ruby>に</code></font> Um por um
+- <font size="5"><code><ruby>毎<rt>ごと</rt></ruby>に</code></font> Um por um/A cada/Em intervalos de
 - <font size="5"><code><ruby>二人<rt>ふたり</rt></ruby>ずつ</code></font> De dois em dois
 - `どうなってもいい` Não estou nem aí
 - `そうだといい` Espero que sim
@@ -89,6 +92,7 @@
 - `うるさい` Cale a boca
 - <font size="5"><code><ruby>念<rt>ねん</rt></ruby>のため</code></font> Por via das dúvidas
 - `かどうか` Se... ou não
+    - `XてもXなくても` Alternativa (apenas com verbos)
 - <font size="5"><code><ruby>かも知<rt>し</rt></ruby>れない</code></font> Talvez
     - Usado de forma modal com predicados. Para uso elíptico ou em um nível discursivo, usa-se `ことによると`
     - Geralmente escrito somente com kana.
@@ -135,9 +139,10 @@
     - Tem a nuance de lembrar de alguma coisa.
 - `といえば` Falando nisso/Quando se trata de
 - `すこしも...ない` Não é nem um pouco.../Não... nem um pouco
-- <font size="5"><code>A は B の<ruby>一<rt>ひと</rt></ruby>つだ</code></font> A é um de (muitos) B
+- <font size="5"><code>AはBの<ruby>一<rt>ひと</rt></ruby>つだ</code></font> A é um de (muitos) B
 - <font size="5"><code><ruby>少<rt>すく</rt></ruby>なくない</code></font> Bastantes/Não são poucos
-- <font size="5"><code>A<ruby>場<rt>ば</rt>合<rt>あい</rt></ruby>は B</code></font> No caso de A, B
+- <font size="5"><code>A<ruby>場<rt>ば</rt>合<rt>あい</rt></ruby>はB</code></font> No caso de A, B
+    - Informalmente, é mais comum usar `とき`.
 - <font size="5"><code>を<ruby>通<rt>とお</rt></ruby>して</code></font> Através de/Por meio de
 - <font size="5"><code><ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>えばいいかな</code></font> Como eu deveria dizer isso...?
 - `だけではなく` Não só... mas também
@@ -147,9 +152,10 @@
 - `のせいで` Por causa de/Por culpa de
 - `なんとか` Alguma coisa/E tal/Fulano de tal
 - <font size="5"><code><ruby>構<rt>かま</rt></ruby>わない</code></font> Sem problema/Não importa/Não me importo
-- `わけがない` Não é possível que
+- `わけがない` Não é possível que/Não tem como
     - Indica incredulidade.
     - `わけない` Abreviação
+- `わけではない` Não significa que/Não quer dizer que
 - <font size="5"><code><ruby>通<rt>とお</rt></ruby>り</code></font> Como dito
     - Usado com `言う`
 - `トントンだ` Dá no mesmo
@@ -232,6 +238,20 @@
 - <font size="5"><code><ruby>関<rt>かん</rt>係<rt>けい</rt></ruby>がある</code></font> Ter relação (com)/Estar envolvido (com/em)
     - Costuma vir depois da partícula `に` para indicar uma conexão com algo e `と` para indicar a relação entre duas coisas.
 - `そういうことか` Ah!/Entendi!/Então é por isso!
+- `ままに` Do jeito que está/Como está
+    - Geralmente usado para indicar que uma ação é realizada de acordo com a situação ou estado atual, sem mudanças.
+    - A partícula `に` costuma ser omitida.
+- `しかない` Nada além de/Não ter escolha além de
+    - Usado após verbos na forma de dicionário, contadores ou substantivos.
+- <font size="5"><code><ruby>構<rt>かま</rt></ruby>わない</code></font> Sem problema/Não importa/Não me importo
+- `からいうと・からいって・からいえば` Em termos de/Do ponto de vista de
+    - Para usar com pessoas, costuma ser na forma <font size="5"><code>～の<ruby>立<rt>たち</rt>場<rt>ば</rt></ruby>からいうと</code></font> "posição", ou <font size="5"><code>～の<ruby>視<rt>し</rt>点<rt>てん</rt></ruby>からいうと</code></font> "ponto de vista".
+- `ことから` Pelo fato de que/Devido ao fato de que
+    - Vem depois da forma atributiva das palavras.
+    - Indica um motivo baseado em um fato observado.
+- `ことだから` Já que.../Como se trata de...
+    - Vem depois da forma atributiva das palavras.
+    - Indica uma justificativa.
 
 ## Provérbios
 

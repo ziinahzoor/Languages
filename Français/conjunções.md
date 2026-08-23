@@ -13,7 +13,7 @@
 - `Donc` Então/Portanto
     - Indica causalidade, consequência.
     - Pode ser substituído por `alors` na maior parte dos casos (o contrário não necessariamente).
-- `Dès que` Assim que/Desde que
+- `Dès que` Desde que/A partir de/Assim que
 - `Pour autant que` Dado que
 - `Selon que` De acordo com o que
 - `Alors que` Enquanto que (simultaneidade ou contraste)
@@ -63,3 +63,5 @@
 - `Eh bien/Et bien` Então/Bem
 - `Hop` Tcharan
 - `Tant mieux` Ainda bem/Que bom
+- `Quel dommage` Que pena
+- `Comment ça?` Como assim?/Como é que é?

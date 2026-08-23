@@ -68,6 +68,7 @@
     - Também pode ser usado para indicar intensidade como "bastante".
 - `Ainsi` Dessa forma/Por isso
 - `Par ailleurs` Além disso/Além do mais
+- `D'ailleurs` Aliás/Além disso/Falando nisso/A propósito
 - `Du coup` Por isso
 - `Tout/Toute` Muito/Bastante
     - Quando usada com adjetivos.
@@ -133,13 +134,15 @@
 - `Comme d'habitude` Como sempre
 - `Comme prévu` Conforme esperado
 - `Nulle part` Em nenhum lugar
-- `D'un coup` De uma vez
+- `D'un coup` De uma (só) vez
+    - Também usado como "de repente".
 - `De près` De perto
 - `De loin` De longe
 - `Petit à petit` Pouco a pouco
 - `Peu à peu` Pouco a pouco
 - `Contre toute attente` Contra todas as expectativas
 - `À la bonne franquette` Sem cerimônias/Informalmente
+- `À contrecœur` Relutantemente/De má vontade
 
 ## De manière - De modo
 
@@ -186,6 +189,7 @@
 - `Notamment` Especialmente/Particularmente
 - `Paradoxalement` Paradoxalmente
 - `Curieusement` Curiosamente
+- `Étonnamment` Surpreendentemente
 
 ## Os Porquês
 

@@ -78,7 +78,11 @@
 
 ## Concordância
 
+- `Ça me va` Por mim tudo bem/Está bom para mim
+
 ## Dúvidas
 
 - `On est le combien?` Que dia é hoje?
 - `Je suis bien chez...?` Estou falando com...? (no telefone)
+- `Qu'est-ce que c'est?` O que é isso?
+    - `Qu'est-ce que c'est que ça?` Enfático/Surpreso

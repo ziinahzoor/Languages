@@ -29,6 +29,7 @@
 - `Suelo` Solo
 - `Polvo` Pó
 - `Catarata` Cachoeira
+- `Ola` Onda
 
 ### Los Materiales - Materiais
 
@@ -83,6 +84,7 @@
 - `Jabón` Sabão
 - `Maquillaje` Maquiagem 🚹
 - `Champú` Xampú
+- `Hilo dental` Fio dental
 
 ### Quarto
 
@@ -94,6 +96,7 @@
 - `Manta` Cobertor 🚺
 - `Almohada` Travesseiro 🚺
 - `Despertador`
+- `Sábana` Lençol 🚺
 
 ### Sala
 
@@ -120,6 +123,7 @@
 - `Camisa`
 - `LLave` Chave
 - `Regalo` Presente
+    - `Obsequio` Alternativa
 - `Cortina`
 - `Joya` Jóia
 - `Libro` Livro
@@ -135,6 +139,7 @@
 - `Videojuego` Videogame
 - `Mostrador` Bancada 🚹
 - `Película` Filme 🚺
+    - `Peli` Abreviação
 - `Escritorio` Mesa 🚹
 - `Periódico` Jornal
 - `Estantería` Estante
@@ -228,6 +233,7 @@
 - `Pastilla` Comprimido 🚺
 - `Jarabe` Xarope
 - `Aspiradora` Aspirador 🚺
+- `Fregona` Esfregão/Mop 🚺
 
 ## Abstratos
 
@@ -439,6 +445,7 @@
 - `Remojo` Molho/Imersão
 - `Corte` Mico/Vergonha 🚹
 - `Cola` Fila
+- `Olor` Odor
 
 ### Medidas
 

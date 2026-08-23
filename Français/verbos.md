@@ -223,6 +223,8 @@
 - `Casser` Quebrar
     - `Casser la dalle` Matar a fome
     - `Casser la croûte` Fazer um lanchinho/Dar uma beliscada
+- `Briser` Quebrar
+    - `Se briser` Quebrar-se
 - `Pousser` Empurrar
     - `Pousser un coup de gueule` Esbravejar
 - `Blesser` Machucar/Ferir
@@ -462,6 +464,21 @@
 - `Compter` Contar
 - `Vexer` Irritar/Ofender
 - `Appuyer` Pressionar/Apoiar
+- `Pimenter` Temperar
+- `Soupirer` Suspirar
+- `Périmer` Expirar/Ficar obsoleto/Perder/Vencer (validade)
+- `Mâcher` Mastigar
+- `Piéger` Encurralar/Enganar/Armar para
+- `Insister` Insistir/Enfatizar
+- `Encourager` Encorajar
+- `Agripper` Segurar/Agarrar
+- `Régler` Resolver
+- `Balader` Caminhar/Vagar
+- `Épuiser` Secar/Espremer
+- `Féliciter` Parabenizar
+- `Pencher` Inclinar
+    - `Se pencher` Inclinar-se/Investigar
+- `Angoisser` Preocupar/Estressar
 
 ## -ir Verbes
 
@@ -554,14 +571,18 @@
 - `Rougir` Corar/Ficar vermelho
 - `Refroidir` Resfriar
 - `Atterrir` Aterrisar
-- `Tenir au courant` Manter informado
-    - `Tenir au jus` Alternativa
+- `Tenir` Ter/Manter
+    - `Se tenir` Manter-se/Permanecer/Comportar-se
+    - `Tenir au courant` Manter informado
+        - `Tenir au jus` Alternativa
 - `Vomir` Vomitar
 - `Se reconvertir` Requalificar-se
 - `Obtenir` Obter
 - `Se munir` Munir-se/Equipar-se
 - `Valoir la peine` Valer a pena
 - `Affaiblir` Enfraquecer
+- `Salir` Sujar
+- `Pourrir` Apodrecer
 
 ## -re Verbes
 
@@ -644,6 +665,7 @@
     - `Faire les courses` Fazer compras (comida, itens essenciais)
     - `Faire les magasins` Fazer compras (itens não-essenciais)
         - `Magasiner` Québécois
+    - `Faire les cent pas` Andar de um lado para o outro
     - `Faire les gros titres` Virar manchete
     - `Se faire mal` Machucar-se
     - `Se faire la bise` Beijar-se (na bochecha)
@@ -709,6 +731,10 @@
 - `Soumettre` Submeter
 - `Accroître` Aumentar/Crescer
     - `Accroitre` Pós-reforma de 90
+- `Détendre` Relaxar/Afrouxar/Despendurar
+    - `Se détendre` Relaxar/Descontrair
+- `Ramasser` Pegar/Coletar/Recolher
+- `Admettre` Admitir
 
 ## Les Verbes Défectueux - Verbos Defectivos
 

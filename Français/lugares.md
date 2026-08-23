@@ -305,3 +305,4 @@
 - `Terroir` Território
 - `Secteur` Setor
 - `Galerie` Galeria
+- `Raccourci` Atalho

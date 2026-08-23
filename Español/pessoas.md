@@ -59,6 +59,7 @@
 - `Dueño` Dono
 - `Héroe` Herói
 - `Heroína`
+- `Inmobiliaria` Imobiliária
 
 ## Profissões
 

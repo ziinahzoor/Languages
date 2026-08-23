@@ -280,6 +280,7 @@
 ## Reflexivos
 
 - Se usa somente o pronome <font size="5"><code><ruby>自<rt>じ</rt>分<rt>ぶん</rt></ruby></code></font> com qualquer pessoa, sendo esta definida pelo contexto da conversa.
+- Ainda há o sufixo <font size="5"><code><ruby>自<rt>じ</rt>身<rt>しん</rt></ruby></code></font>, indicando "o próprio X" ou "X em si", agindo como um intensificador. Inclusive pode ser sufixado a `自分` para intensificá-lo.
 
 ## Relativos
 

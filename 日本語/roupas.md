@@ -67,6 +67,7 @@
     - `スニーカー` Tênis
     - `サンダル` Sandália
     - `スリッパ` Chinelo/Pantufa
+    - `ハイヒール` Salto alto
 - <font size="5"><code><ruby>靴<rt>くつ</rt>下<rt>した</rt></ruby></code></font> Meia
 
 ## アクセサリー - Acessórios

@@ -28,6 +28,9 @@
 - `Ni idea` Nem ideia/Não tenho ideia
 - `Dar papaya` Dar bobeira/Dar mole (Colômbia)
 - `¿Qué me dices?` Como assim?/Não pode ser
+- `Yo que tú` Se eu fosse você
+- `Resulta que` Acontece que
+- `A que no sabes...` Você não sabe...
 
 ## Gírias
 

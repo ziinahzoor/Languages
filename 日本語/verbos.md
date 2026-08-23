@@ -108,9 +108,10 @@
     - Também utilizado como adjetivo auxiliar após substantivos para indicar "parecido com" ou "semelhante a", como o sufixo "-like" do inglês.
 - `なら` Se. Forma hipotética de `だ`
     - Indica uma condição: "se", "desde que".
-    - É mais hipotético que `たら`, tem a nuance de "se estamos falando de...", como se fosse a forma condicional da partícula `は`.
+    - É mais situacional que `たら`, tem a nuance de "se estamos falando de...", mais contextual do que hipotético.
     - Não é utilizado com ordem de eventos, ou seja, é inteiramente hipotético, e não condicional.
     - Usado para suposições, contrastes, conselhos, avisos, etc. Ou seja, indica a opinião de quem fala.
+    - Em frases cuja situação tem evidências de acontecer, costuma-se adicionar a partícula `の` entre o verbo e `なら`.
 - `がる` Agir como/Mostrar sinais de
     - Utilizado comumente para falar de outras pessoas. Como o japonês preza pela indireção, não costuma-se supor diretamente como uma pessoa está. Portanto, não costuma-se dizer `彼は怖い` "Ele está com medo", e sim `彼は怖がっている` "Ele mostra sinais de que está com medo".
 
@@ -212,6 +213,7 @@
     - <font size="5"><code>コピーを<ruby>取<rt>と</rt></ruby>る</code></font> Tirar uma cópia (fotocópia)
     - <font size="5"><code><ruby>年<rt>とし</rt></ruby>を<ruby>取<rt>と</rt></ruby>る</code></font> Envelhecer
         - <font size="5"><code><ruby>年<rt>とし</rt></ruby>を<ruby>取<rt>と</rt></ruby>っている</code></font> Ser velho
+    - <font size="5"><code><ruby>取<rt>と</rt></ruby>っておく</code></font> Deixar separado/Guardar para depois
 - <font size="5"><code><ruby>撮<rt>と</rt>る</ruby></code></font> Tirar foto/Gravar/Filmar
 - <font size="5"><code><ruby>乗<rt>の</rt></ruby>る</code></font> Andar de/Embarcar/Pegar (transporte)
     - <font size="5"><code><ruby>相<rt>そう</rt>談<rt>だん</rt></ruby>に<ruby>乗<rt>の</rt></ruby>る</code></font> Aconselhar
@@ -229,10 +231,12 @@
 - <font size="5"><code><ruby>閉<rt>し</rt></ruby>まる</code></font> Fechar (I)
 - <font size="5"><code><ruby>上<rt>あ</rt></ruby>がる</code></font> Subir (I)
     - Também significa "parar" quando se refere à chuva e "entrar" em casas e estabelecimentos.
+    - <font size="5"><code><ruby>起<rt>お</rt></ruby>き<ruby>上<rt>あ</rt></ruby>がる</code></font> Levantar-se/Por-se de pé
 - <font size="5"><code><ruby>上<rt>のぼ</rt></ruby>る</code></font> Subir (I)
     - Locomover de um ponto mais baixo para um mais alto, com foco no processo de subida.
-- <font size="5"><code><ruby>曲<rt>ま</rt></ruby>がる</code></font> Virar/Curvar
+- <font size="5"><code><ruby>曲<rt>ま</rt></ruby>がる</code></font> Virar/Curvar/Dobrar
 - <font size="5"><code><ruby>送<rt>おく</rt></ruby>る</code></font> Mandar/Enviar
+    - <font size="5"><code><ruby>見<rt>み</rt>送<rt>おく</rt></ruby>る</code></font> Ir despedir-se/Acompanhar a partida
 - <font size="5"><code><ruby>回<rt>まわ</rt></ruby>る</code></font> Girar/Rodar/Andar em volta/Dar volta/Transitar (I)
 - <font size="5"><code><ruby>怒<rt>おこ</rt></ruby>る</code></font> Irritar-se
 - <font size="5"><code><ruby>頑<rt>がん</rt>張<rt>ば</rt></ruby>る</code></font> Dar o melhor/Fazer o melhor/Persistir/Perseverar
@@ -360,6 +364,8 @@
     - <font size="5"><code><ruby>言<rt>ゆ</rt></ruby>う</code></font> Kansai-ben
     - <font size="5"><code><ruby>文<rt>もん</rt>句<rt>く</rt></ruby>を<ruby>言<rt>い</rt></ruby>う</code></font> Reclamar
     - <font size="5"><code><ruby>悪<rt>わる</rt>口<rt>ぐち</rt></ruby>を<ruby>言<rt>い</rt></ruby>う</code></font> Falar mal/Xingar/Ofender
+    - <font size="5"><code>ように<ruby>言<rt>い</rt></ruby>う</code></font> Dizer para
+        - Indica que foi dito a alguém para realizar alguma ação. Ex.: `早く来るように言った` "Eu disse para ele vir cedo".
 - <font size="5"><code><ruby>買<rt>か</rt></ruby>う</code></font> Comprar
 - <font size="5"><code><ruby>飼<rt>か</rt></ruby>う</code></font> Ter/Criar (para animais)
 - <font size="5"><code><ruby>思<rt>おも</rt></ruby>う</code></font> Pensar/Achar (T)
@@ -396,7 +402,7 @@
 - <font size="5"><code><ruby>習<rt>なら</rt></ruby>う</code></font> Aprender (Com alguém ensinando)
 - <font size="5"><code><ruby>吸<rt>す</rt></ruby>う</code></font> Chupar/Sugar/Fumar/Inalar
 - <font size="5"><code><ruby>洗<rt>あら</rt></ruby>う</code></font> Lavar
-- <font size="5"><code><ruby>向<rt>む</rt></ruby>かう</code></font> Encarar/Enfrentar/Defrontar/Ir em direção
+- <font size="5"><code><ruby>向<rt>む</rt></ruby>かう</code></font> Encarar/Enfrentar/Defrontar/Ir em direção (I)
 - <font size="5"><code><ruby>叶<rt>かな</rt></ruby>う</code></font> Realizar/Tornar real
 - <font size="5"><code><ruby>通<rt>かよ</rt></ruby>う</code></font> Frequentar/Ir e voltar
     - Indica o ato de ir a um lugar regularmente.
@@ -499,6 +505,7 @@
 - `ほどく` Desatar (concreto)
 - <font size="5"><code><ruby>羽<rt>は</rt></ruby>ばたく</code></font> Bater asas
 - <font size="5"><code><ruby>浮<rt>う</rt></ruby>く</code></font> Flutuar
+- <font size="5"><code><ruby>向<rt>む</rt></ruby>く</code></font> Virar para/Olhar para
 
 ### ぐ
 
@@ -546,7 +553,7 @@
 - <font size="5"><code><ruby>回<rt>まわ</rt></ruby>す</code></font> Girar/Rodar/Passar/Circular (T)
     - "Passar" tem o sentido de "transferir".
 - <font size="5"><code>かき<ruby>回<rt>まわ</rt></ruby>す</code></font> Misturar/Mexer
-- <font size="5"><code><ruby>起<rt>お</rt></ruby>こす</code></font> Causar
+- <font size="5"><code><ruby>起<rt>お</rt></ruby>こす</code></font> Causar/Levantar/Acordar (T)
     - Fazer algo acontecer ou acordar algo ou alguém.
 - <font size="5"><code><ruby>暮<rt>く</rt></ruby>らす</code></font> Viver/Passar os dias/Ganhar a vida
     - Tem a nuance "estilo de vida", "propósito" de viver ou morar em algum lugar.
@@ -567,6 +574,7 @@
 - <font size="5"><code><ruby>過<rt>す</rt></ruby>ごす</code></font> Passar tempo
     - Foca na duração ou no modo como se passa um período, ou seja, tempo decorrido.
 - <font size="5"><code><ruby>髪<rt>かみ</rt></ruby>を<ruby>梳<rt>と</rt></ruby>かす</code></font> Pentear o cabelo
+- <font size="5"><code><ruby>許<rt>ゆる</rt></ruby>す</code></font> Permitir/Consentir
 - <font size="5"><code><ruby>許<rt>ゆる</rt></ruby>す・<ruby>赦<rt>ゆる</rt></ruby>す</code></font> Perdoar
 - <font size="5"><code><ruby>刺<rt>さ</rt></ruby>す</code></font> Furar/Perfurar/Apunhalar/Picar/Ferroar
 - <font size="5"><code><ruby>驚<rt>おどろ</rt></ruby>かす</code></font> Surpreender/Assustar
@@ -574,6 +582,7 @@
 - <font size="5"><code><ruby>下<rt>お</rt></ruby>ろす</code></font> Descer/Abaixar/Baixar (T)
 - <font size="5"><code><ruby>見<rt>み</rt>回<rt>まわ</rt></ruby>す</code></font> Olhar em volta/Olhar ao redor
 - <font size="5"><code><ruby>燃<rt>も</rt></ruby>やす</code></font> Queimar/Incendiar (T)
+- <font size="5"><code><ruby>流<rt>なが</rt></ruby>す</code></font> Drenar/Fluir/Derramar/Deixar correr/Escorrer (T)
 
 ### つ
 
@@ -881,6 +890,10 @@
 - <font size="5"><code><ruby>勧<rt>すす</rt></ruby>める</code></font> Recomendar
 - <font size="5"><code><ruby>進<rt>すす</rt></ruby>める</code></font> Avançar/Adiantar/Levar adiante/Instar (T)
 - <font size="5"><code><ruby>明<rt>あ</rt></ruby>ける</code></font> Amanhecer
+- <font size="5"><code><ruby>含<rt>ふく</rt></ruby>める</code></font> Incluir
+    - Também pode significar "colocar algo na boca".
+- <font size="5"><code><ruby>優<rt>すぐ</rt></ruby>れる</code></font> Sobressair/Destacar-se/Superar/Ultrapassar (I)
+- <font size="5"><code><ruby>向<rt>む</rt></ruby>ける</code></font> Virar (para)/Encarar/Defrontar/Ir em direção (T)
 
 ## Verbos する
 
@@ -1120,3 +1133,12 @@
 - `いたずら` Fazer travessura
 - <font size="5"><code><ruby>集<rt>しゅう</rt>中<rt>ちゅう</rt></ruby></code></font> Concentrar
 - <font size="5"><code><ruby>予<rt>よ</rt>防<rt>ぼう</rt></ruby></code></font> Prevenir
+- <font size="5"><code><ruby>観<rt>かん</rt>察<rt>さつ</rt></ruby></code></font> Observar/Vigiar
+- <font size="5"><code><ruby>報<rt>ほう</rt>告<rt>こく</rt></ruby></code></font> Relatar
+- <font size="5"><code><ruby>信<rt>しん</rt>用<rt>よう</rt></ruby></code></font> Confiar
+- <font size="5"><code><ruby>決<rt>けっ</rt>定<rt>てい</rt></ruby></code></font> Decidir/Determinar
+- <font size="5"><code><ruby>帰<rt>き</rt>国<rt>こく</rt></ruby></code></font> Voltar ao país
+- <font size="5"><code><ruby>克<rt>こく</rt>服<rt>ふく</rt></ruby></code></font> Conquistar/Superar
+- <font size="5"><code><ruby>要<rt>よう</rt>求<rt>きゅう</rt></ruby></code></font> Exigir
+- <font size="5"><code><ruby>早<rt>はや</rt>起<rt>お</rt></ruby>き</code></font> Acordar cedo
+- <font size="5"><code><ruby>一<rt>ひと</rt>言<rt>こと</rt></ruby></code></font> Dar uma palavrinha

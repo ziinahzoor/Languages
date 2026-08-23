@@ -125,8 +125,12 @@
 - `ふわり` Gentilmente
     - Advérbio-と
 - `もしかして` Por acaso/Se não estou enganado
+- `もしかしたら` Talvez/Por algum acaso
 - `じかに` Diretamente/Em pessoa
 - <font size="5"><code><ruby>勝<rt>かっ</rt>手<rt>て</rt></ruby>に</code></font> Arbitrariamente/Sem pedir/Sem permissão
+- <font size="5"><code><ruby>無<rt>む</rt>理<rt>り</rt></ruby>やり</code></font> À força
+- <font size="5"><code><ruby>元<rt>もと</rt>々<rt>もと</rt></ruby></code></font> Originalmente/Por natureza/Desde o início
+- <font size="5"><code><ruby>単<rt>たん</rt></ruby>に</code></font> Simplesmente/Meramente
 
 ## Intensidade/Quantidade
 
@@ -214,6 +218,7 @@
 - `いっぱい` Todos/Inteiro/Muitos
     - Se refere à quantidade ou capacidade, diferente de `すべて` que foca mais na totalidade.
 - <font size="5"><code><ruby>思<rt>おも</rt></ruby>い<ruby>切<rt>き</rt></ruby>り</code></font> Com todas as forças
+- <font size="5"><code><ruby>次<rt>つぎ</rt>々<rt>つぎ</rt></ruby>に</code></font> Um por um/Um após o outro
 
 ## Tempo
 
@@ -267,7 +272,7 @@
 - <font size="5"><code><ruby>頃<rt>ころ</rt></ruby></code></font> Aproximadamente/Por volta de (período específico no tempo)
     - `ごろ` quando usado como sufixo.
       – É mais geral que `時`, que indica um ponto específico no tempo.
-- <font size="5"><code><ruby>時<rt>とき</rt></ruby></code></font> Quando
+- <font size="5"><code><ruby>時<rt>とき</rt></ruby></code></font> Quando/Se
     - Usado depois de adjetivos, verbos e substantivos para indicar um momento específico.
 - `やっと` Finalmente
     - Indica alívio.
@@ -361,6 +366,7 @@
 - `ただ` Simplesmente/Meramente/Só/Apenas/Nada além de
 - `それぞれ` Cada um
 - `ついでに` Aproveitando que/Já que/Enquanto
+- `かえって` Pelo contrário/Em vez disso/Ao invés
 
 ## Auxiliares
 
@@ -414,6 +420,7 @@
     - Para a função de ponto de vista, geralmente é encontrado adjetivamente, ligado à partícula `に`.
     - Quando sufixado a nomes, geralmente indica algo que é característico da pessoa. Ex.: `リサ的` "de uma forma 'Lisa'", "isso é tão Lisa".
 - <font size="5"><code><ruby>全<rt>ぜん</rt>般<rt>ぱん</rt></ruby></code></font> Em geral/No geral
+- <font size="5"><code><ruby>街<rt>がい</rt></ruby></code></font> Área/Distrito/Rua
 
 ## Prefixos
 
@@ -429,3 +436,4 @@
 - <font size="5"><code><ruby>数<rt>すう</rt></ruby></code></font> Alguns/Vários/Uma quantidade de
 - <font size="5"><code><ruby>抗<rt>こう</rt></ruby></code></font> Anti
 - <font size="5"><code><ruby>不<rt>ふ</rt></ruby></code></font> Não
+- <font size="5"><code><ruby>電<rt>でん</rt>子<rt>し</rt></ruby></code></font> Eletrônico

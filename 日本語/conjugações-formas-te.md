@@ -125,7 +125,7 @@
 - Muitas vezes a forma completa é abreviada apenas para `なくちゃ`.
     - Pode soar um pouco feminino
 - Também pode ser escrita através da construção condicional `なければ` ao invés de `なくては`, que pode ser abreviada para `なきゃ`.
-    - A construção condicional é mais utilizada para a forma obrigativa, o que ajuda a distinguir melhor da forma proibitiva.
+    - Costuma ser mais utilizada em situações formais.
 - `いけない` também pode ser substituído por `ならない`.
     - Tem uma nuance menos pessoal, como a obrigação vir de uma lei, regra, ou expectativa social.
     - Tem uma nuance mais forte e portanto indica ações que não podem, em hipótese alguma, deixar de ser feitas.
@@ -133,13 +133,21 @@
 - Existe ainda outra forma: `ない` + `と` + `いけない`
     - Costuma ser abreviado para apenas `ないと`.
     - `いけない` também pode ser substituído por `だめ`, porém não por `ならない`.
-    - É um pouco menos casual que a abreviação da construção condicional.
+    - Indica uma obrigação que deve ser cumprida absolutamente.
+
+> [!TIP]
+> Construções, da mais informal para a mais formal: `なくちゃ・なきゃ` → `ないと` → `なくては` → `なければ`.
+> Verbos de obrigação, do mais informal para o formal: Nenhum → `だめ` → `いけない` → `ならない`.
 
 <h2 id="var_solicitativa-permissiva">Forma て+いい - Solicitativa-permissiva</h2>
 
 - Forma de permissão: Dá ou pede-se permissão para realizar alguma ação ou pergunta-se se ficará tudo bem ao realizá-la.
 - Pode-se responder utilizando a forma afirmativa ou negativa da frase.
 - Em sonkeigo, usa-se `て` + `よろしい`.
+
+<h2 id="var_gratidao">Forma て+よかった - Gratidão/Alívio</h2>
+
+- "Que bom que...", "Ainda bem que...", "Fico feliz que...".
 
 <h3 id="var_solicitativa-optativa">Forma て+もいい - Solicitativa-permissiva optativa</h3>
 
@@ -153,6 +161,10 @@
 
 - Indica ao ouvinte que a ação não é necessária, dando-o permissão para realizá-la somente se quiser.
 - No discurso casual, `も` pode ser omitido.
+
+<h3 id="var_solicitativa-optativa">Forma て+もかまわない - Permissiva indiferente</h3>
+
+- Indica que o falante não se importa com ou não toma como problema a ação do ouvinte, ou seja, que ele pode fazer o que quiser.
 
 <h2 id="var_solicitativa-benefactiva">Forma て+くれない - Solicitativa benefactiva</h2>
 

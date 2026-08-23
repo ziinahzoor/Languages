@@ -4,13 +4,13 @@
 - `Humain` Humano
 - `Gens` Gente
 - `Public` Público
-- `Mec` Cara
 - `Homme` Homem
-- `Homme au foyer` Dono de casa
     - `Père au foyer` Dono de casa (que fica cuidando dos filhos)
+- `Femme` Mulher
+- `Mec` Cara
 - `Bonhomme` Cara
     - Também utilizado para se referir a bonecos.
-- `Femme` Mulher
+- `Gars` Cara/Rapaz
 - `Garçon` Menino
 - `Fille` Menina/Filha
 - `Adulte` Adulto
@@ -105,10 +105,17 @@
 - `Jeune fille` Donzela/Solteira
 - `Garant` Fiador
 - `Caution` Fiador 🚺
+- `Supporter` Torcedor/Fã
+    - `Supporteur` Alternativa
+- `Chrétien` Cristão
+- `Musulman` Muçulmano
+- `Voyant` Vidente
+- `Mineur` Menor (de idade)
 
 ## Profissões
 
 - `Salarié` Funcionário
+- `Homme au foyer` Dono de casa
 - `Homme de ménage` Faxineiro
 - `Homme d'affaires` Empresário
 - `Journalist` Jornalista
@@ -194,6 +201,7 @@
 - `Romancier` Romancista
 - `Commissaire-priseur` Leiloeiro
 - `Facteur` Carteiro
+- `Gendarme`
 
 ## La famille - Família
 

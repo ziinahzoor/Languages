@@ -273,6 +273,7 @@
 - `Laïc` Laico
 - `Tricolor`
 - `Militaire` Militar
+- `Estival`
 
 ### Personalidade
 
@@ -410,6 +411,7 @@
 - `Onctueux` Oleoso/Cremoso
 - `Ferme` Firme
 - `Surgelé` Congelado
+- `Pourri` Podre/Apodrecido
 
 ## Sentimento/Emoção
 
@@ -417,6 +419,7 @@
 - `Marrant` Divertido/Engraçado
 - `Divertissant` Divertido
 - `Drôle` Engraçado
+    - `Rigolo` Coloquial
 - `Content` Contente
 - `Heureux` Feliz
 - `Malheureux` Infeliz
@@ -435,6 +438,7 @@
 - `Déçu` Decepcionado
 - `Furieux` Furioso
 - `Nerveux` Nervoso
+- `Fâché` Bravo/Irritado/Com raiva
 - `En colère` Bravo/Irritado
 - `Jaloux` Invejoso/Com inveja/Ciumento
 - `Angoissé` Ansioso/Angustiado
@@ -451,6 +455,8 @@
 - `Captivant` Cativante
 - `Provocant` Provocante/Provocativo
 - `Réel` Real
+- `Décevant` Decepcionante
+- `En sueur` Suando
 
 ## Qualidade
 

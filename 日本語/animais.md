@@ -72,6 +72,7 @@
 - `いるか` Golfinho
 - <font size="5"><code><ruby>鰻<rt>うなぎ</rt></ruby></code></font> Enguia
 - <font size="5"><code><ruby>鯨<rt>くじら</rt></ruby></code></font> Baleia
+- <font size="5"><code><ruby>貝<rt>かい</rt></ruby></code></font> Marisco/Crustáceo
 
 ### <ruby>魚<rt>さかな</rt></ruby> - Peixes
 

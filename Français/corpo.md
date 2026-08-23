@@ -41,6 +41,7 @@
 - `Cerveau` Cérebro
 - `Estomac` Estômago
 - `Sang` Sangue
+- `Chair` Carne
 
 ## Relacionado
 
@@ -48,3 +49,4 @@
 - `Hématome` Hematoma
     - `Bleu` Gíria
 - `Perruque` Peruca
+- `Sueur` Suor

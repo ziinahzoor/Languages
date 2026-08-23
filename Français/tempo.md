@@ -46,6 +46,7 @@
 - `Temps plein` Período integral
 - `Pause-déjeuner` Pausa para o almoço
     - `Pause-déj` Abreviação
+- `Entracte` Intervalo (teatro)
 
 ## Époques - Épocas
 

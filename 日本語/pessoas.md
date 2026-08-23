@@ -453,6 +453,7 @@
 - <font size="5"><code><ruby>社<rt>しゃ</rt></ruby></code></font> Companhia/Firma/Associação
 - <font size="5"><code><ruby>人<rt>じん</rt>事<rt>じ</rt></ruby></code></font> Recursos Humanos
 - <font size="5"><code><ruby>軍<rt>ぐん</rt>隊<rt>たい</rt></ruby></code></font> Forças Armadas/Exército/Tropas
+- <font size="5"><code><ruby>議<rt>ぎ</rt>会<rt>かい</rt></ruby></code></font> Congresso/Parlamento/Assembleia Legislativa
 
 ## Conjuntos
 

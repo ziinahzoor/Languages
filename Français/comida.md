@@ -7,7 +7,7 @@
 - `Sel` Sal
 - `Salade` Salada
 - `Chocolat` Chocolate
-- `Viande` Carne
+- `Viande` Carne (comestível)
     - `Porc` Carne de porco 🚹
     - `Bœuf` Bife (carne de vaca)
     - `Veau` Vitela 🚹
@@ -38,7 +38,6 @@
 - `Farine` Farinha
 - `Poulet` Frango
 - `Pâte` Massa
-
 - `Ail` Alho
 - `Saucisse` Salsicha
 - `Crème` Creme
@@ -76,6 +75,10 @@
 - `Bouillon` Caldo
 - `Sésame` Gergelim
 - `Gluten` Glúten
+- `Chair` Polpa (firme, sólida)
+    - Ex.: do melão, coco, abóbora, manga.
+- `Pulpe` Polpa (fibrosa, cheia de suco)
+    - Ex.: do tomate, laranja, ou polpa congelada para suco.
 
 ## Les Légumes - Vegetais
 
@@ -101,6 +104,7 @@
 - `Tomate` 🚺
 - `Orange` Laranja
 - `Fraise` Morango 🚺
+- `Framboise` Framboesa
 - `Banane` Banana
 - `Pomme` Maçã
 - `Pêche` Pêssego 🚺
@@ -116,6 +120,7 @@
 - `Ananas` Abacaxi
 - `Cerise` Cereja
 - `Noix de coco` Coco 🚺
+- `Cajou` Caju
 
 ## Les Boissons - Bebidas
 

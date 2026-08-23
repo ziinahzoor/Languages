@@ -138,6 +138,11 @@
 - `Rêve de gosse` Sonho de infância
 - `Le jeu en vaut la chandelle` Vale a pena/Vale o risco
 - `Remettre en question` Colocar em dúvida
+- `Pas n'importe (qui/quoi/quel(le)/où)...` Não é qualquer.../Não é um(a)... qualquer
+- `Au cas où` Por via das dúvidas/No caso de
+- `Allez` Vamos lá
+- `C'est pas la peine` Não vale a pena
+    - `Pas la peine` Abreviação
 
 ## Verlan
 

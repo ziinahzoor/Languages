@@ -23,6 +23,7 @@
 - `Mal`
 - `Todavía` Ainda (Yet)
 - `Cuándo` Quando
+    - Para frases no futuro, o verbo deve vir no subjuntivo.
 - `Luego` Depois/Logo
 - `A menudo` Frequentemente
 - `Siempre` Sempre
@@ -72,6 +73,7 @@
 - `Tal como` Como/Tal como
 - `A la venta` À venda
 - `Igual`
+    - O comparativo é feito com `igual de`
 - `Contra`
 - `A través` Através
 - `Por el momento` Por ora
@@ -92,6 +94,11 @@
 - `Por adelantado` Com antecedência/De antemão
 - `A continuación` Em seguida
 - `Algo` Um tanto
+- `Al final` No fim/No final
+- `Puede que` Pode ser que
+    - Acompanha o subjuntivo
+- `En cuanto` Assim que
+    - `Tan pronto como` Alternativa
 
 ## De modo
 
@@ -117,3 +124,4 @@
 - `Silenciosamente`
 - `Recientemente`
 - `Actualmente` Atualmente
+- `Total, que` Resumidamente/Basicamente (coloquial)

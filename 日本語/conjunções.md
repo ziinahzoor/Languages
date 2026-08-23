@@ -17,7 +17,7 @@
     - Costuma complementar a informação anterior, sem necessariamente adicionar carga emocional.
 - `または` Ou
     - Mais formal que usar a partícula `か`.
-- `そこで` Então/Por isso
+- `そこで` Sendo assim/Então/Por isso
 - `それとも` Ou ao invés/Alternativamente
     - Usado apenas em perguntas.
     - Conecta duas alternativas em forma de uma pergunta.
@@ -26,6 +26,7 @@
     - Geralmente usado para responder uma pergunta com outra alternativa.
 - `それで` Com isso/Por isso/Portanto/Consequentemente
     - Indica causa e efeito
+    - Também costuma ser abreviado para `で`.
 - `それでは` Então.../Bem.../Se este é o caso...
     - Geralmente usado pra encerrar conversas ou introduzir observações.
     - `では` Abreviação
@@ -66,6 +67,7 @@
     - Costuma acompanhar a partícula `で`.
     - Quando vem após um predicado, indica "enquanto que", "por um lado", "de um lado". Se vem no início da frase, indica "por outro lado".
 - `なぜなら…からです` Porque/O motivo é que
+- `とすると・したら・とすれば` Supondo que/Presumindo que/Partindo do pressuposto/Se é o caso
 
 # <ruby>感<rt>かん</rt>動<rt>どう</rt>詞<rt>し</rt></ruby> - Interjeições
 
@@ -140,3 +142,4 @@
 - `やれやれ` Ok, ok/Ah coitado (Ao confortar ou ajudar alguém)
 - `もう` Chega!
 - `いいなあ` Que inveja!
+- `おや` Oh!/Opa! (Surpresa)

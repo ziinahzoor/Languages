@@ -157,6 +157,7 @@
 - `Mejorar` Melhorar
 - `Deletrear` Soletrar
 - `Cortar`
+    - `Cortarse el pelo` Cortar o cabelo
 - `Apurarse` Apressar-se
 - `Sumar` Somar
 - `Cruzar`
@@ -224,8 +225,7 @@
 - `Cobrar`
 - `Fregar` Esfregar
     - Mais comum no México e Espanha
-- `Trapear` Esfregar
-    - Mais comum na América Latina
+    - `Trapear` América Latina
 - `Planchar` Passar roupa
 - `Maquillarse` Maquiar-se
 - `Sacar` Tirar/Sacar
@@ -246,11 +246,12 @@
 - `Tardar` Demorar/Levar (tempo)
 - `Exiliar` Exilar
 - `Pelar` Descascar
-- `Echar` Jogar/Lançar/Derramar/Despejar
+- `Echar` Passar/Jogar/Lançar/Derramar/Despejar
 - `Trocear` Cortar (em pedaços)/Retalhar
 - `Alegrarse` Alegrar-se
 - `Enamorarse` Apaixonar-se
 - `Enfadarse` Irritar-se/Zangar-se/Chatear-se
+- `Afeitarse` Barbear-se
 
 ## Los verbos -er
 
@@ -270,6 +271,7 @@
 - `Leer` Ler
 - `Comprender` Entender
 - `Entender`
+- `Tender` Estender
 - `Aprender`
 - `Volver` Voltar
     - `Volverse` Tornar-se
@@ -288,6 +290,7 @@
     - É muito utilizado com pedidos em restaurantes. Ex.: `¿Qué le pongo?` "O que você gostaria (de pedir)?"
     - `Ponerse` Vestir/Calçar/Sentir-se
         - Usado com emoções para significar "ficar", "tornar-se".
+    - `Poner una película` Passar um filme
 - `Llover` Chover
 - `Poder`
 - `Perder`
@@ -339,6 +342,7 @@
 - `Morir` Morrer
 - `Escribir` Escrever
 - `Salir` Sair
+    - `Salir de copas` Sair para beber
 - `Dormir`
     - `Dormirse` Dormir demais
 - `Abrir`

@@ -6,6 +6,7 @@
 - `Lune` Lua
 - `Plante` Planta
 - `Arbre` Árvore 🚹
+    - `Chêne` Carvalho
 - `Feuille` Folha
 - `Lumière` Luz
 - `Mer` Mar 🚺
@@ -34,6 +35,7 @@
 - `Réchauffement climatique` Aquecimento global
 - `Énergie` Energia
 - `Dune` Duna
+- `Mousse` Espuma
 
 ### Les Arbres et les Plantes - Árvores 🚹 e Plantas
 
@@ -52,6 +54,7 @@
 - `Soie` Seda
 - `Métal` Metal
 - `Verre` Vidro
+- `Paillette` Lantejoula/Glitter 🚺
 
 ### Les Catastrophes - Desastres 🚺
 
@@ -68,8 +71,8 @@
 ### Infraestrutura
 
 - `Mur` Parede/Muro
-- `Toit` Telhado (Fora)
-- `Plafond` Teto (Dentro)
+- `Toit` Telhado
+- `Plafond` Teto
 - `Sol` Chão/Piso
 
 ### Le Salon - Sala
@@ -95,6 +98,7 @@
 - `Bol` Tigela 🚹
 - `Saladier` Tigela 🚹
 - `Carafe` Jarra
+    - `Pichet` França Ocidental 🚹
 - `Évier` Pia 🚹
 - `Nappe` Toalha de mesa
 - `Lave-vaisselle` Lava-louça 🚹
@@ -125,9 +129,11 @@
 
 - `Lit` Cama 🚹
     - `Pieu` Gíria 🚹
+    - `Lit superposé` Beliche 🚹
 - `Armoire` Guarda-roupas
 - `Drap` Lençol
 - `Table de chevet` Mesa de cabeceira
+- `Liseuse` Mesa de cabeceira
 
 ### Quintal
 
@@ -146,10 +152,13 @@
 - `Table` Mesa
 - `Guide` Guia
 - `Clé` Chave
+- `Clé à molette` Chave inglesa
+- `Tournevis` Chave de fenda 🚹
 - `Clavier` Teclado
 - `Porte` Porta
 - `Portail` Portão
 - `Fenêtre` Janela
+- `Hublot` Vigia (janela de aviões, barcos e máquinas de lavar)
 - `Chaise` Cadeira
 - `Stylo` Caneta 🚹
 - `Surligneur` Marca-texto
@@ -182,6 +191,7 @@
 - `Poupée` Boneca
 - `Balle` Bola (Pequena)
 - `Ballon` Bola (Grande) 🚹
+- `Boule` Bola (Sólida)/Globo 🚺
 - `Boîte` Caixa
     - `Boite` Pós-reforma de 90
 - `Escalier` Escada
@@ -271,6 +281,10 @@
 - `Bouton` Botão
 - `Vitre` Vidraça/Vidro 🚺
 - `Classeur` Fichário
+- `Devis` Aparelho
+- `Marque-page` Marcador de página
+- `Accoudoir` Braço/Apoio de braço
+- `Haut-parleur` Alto-falante
 
 ### Les Appareils Électriques et Électroniques - Elétricos e Eletrônicos
 
@@ -304,6 +318,7 @@
 - `Calculatrice` Calculadora
 - `Câble` Cabo
 - `Chargeur` Carregador
+- `Écouteur` Fone de ouvido
 
 #### L'Informatique - Computação
 
@@ -508,7 +523,8 @@
 - `Sujet` Assunto
 - `Mort` Morte
 - `Rôle` Papel/Função 🚹
-- `Climatisation` Climatização
+- `Climatisation` Climatização/Ar condicionado 🚺
+    - `Clim` Abreviação
 - `Service` Serviço
 - `Entrée` Entrada
 - `Attraction` Atração
@@ -706,6 +722,10 @@
 - `Porte-bonheur` Amuleto da sorte
 - `Facteur` Fator
 - `Piège` Armadilha 🚹
+- `Gorgée` Gole 🚺
+- `Victoire` Vitória
+- `Défaite` Derrota
+- `Chaleur` Calor 🚺
 
 ### Les figures de style - Figuras de linguagem
 
@@ -898,6 +918,9 @@
 - `Grasse matinée` Dormir até mais tarde 🚺
 - `Défilé` Desfile
 - `Consultation` Consulta
+- `Appel` Chamada 🚹
+- `Promenade` Passeio/Caminhada
+- `Balade` Caminhada/Volta
 
 ### Le Travail - Trabalho
 
@@ -941,7 +964,6 @@
 - `Exposition` Exposição
 - `Festival`
 - `Compétition` Competição
-- `Promenade` Passeio/Caminhada
 - `Excursion` Excursão
 - `Rentrée des classes` Volta às aulas
 - `Épreuve` Prova/Teste 🚺
@@ -959,6 +981,7 @@
     - `Carte sans contact` Cartão contactless/por aproximação
 - `Compte courant` Conta corrente 🚹
 - `Billet` Nota/Entrada 🚹
+    - Também usado para cédulas.
 - `Pièce` Moeda
 - `Argent` Dinheiro/Prata
 - `Monnaie` Moeda/Troco 🚺
@@ -1061,6 +1084,7 @@
 **O verbo relacionado a realizar o esporte é `faire`, junto da preposição `de` e o artigo. Alguns também podem usar `jouer à`.**
 
 - `Match` Partida
+- `But` Gol
 - `Football` Futebol
     - `Foot` Coloquial
 - `Football américain` Futebol americano

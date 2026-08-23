@@ -40,3 +40,4 @@
 ## Termos relacionados
 
 - <font size="5"><code><ruby>白<rt>しろ</rt>黒<rt>くろ</rt></ruby></code></font> Preto e branco
+- <font size="5"><code><ruby>無<rt>む</rt>色<rt>しょく</rt></ruby></code></font> Incolor

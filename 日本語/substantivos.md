@@ -39,10 +39,13 @@
     - <font size="5"><code><ruby>木<rt>き</rt>々<rt>ぎ</rt></ruby></code></font> Grupo de árvores
     - <font size="5"><code><ruby>枝<rt>えだ</rt></ruby></code></font> Galho
     - <font size="5"><code><ruby>葉<rt>は</rt></ruby></code></font> Folha
+        - <font size="5"><code><ruby>葉<rt>は</rt></ruby>っぱ</code></font> Alternativa
         - <font size="5"><code><ruby>紅<rt>こう</rt>葉<rt>よう</rt></ruby></code></font> Folhas de outono (vermelhas)
     - <font size="5"><code><ruby>幹<rt>みき</rt></ruby></code></font> Tronco
 - <font size="5"><code><ruby>林<rt>はやし</rt></ruby></code></font> Bosque
 - <font size="5"><code><ruby>森<rt>もり</rt></ruby></code></font> Floresta
+- <font size="5"><code><ruby>森<rt>しん</rt>林<rt>りん</rt></ruby></code></font> Floresta/Selva
+    - Geralmente usado em termos técnicos.
 - <font size="5"><code><ruby>石<rt>せき</rt>油<rt>ゆ</rt></ruby></code></font> Petróleo
 - <font size="5"><code><ruby>草<rt>くさ</rt></ruby></code></font> Grama
 - <font size="5"><code><ruby>坂<rt>さか</rt></ruby></code></font> Declive/Colina
@@ -58,6 +61,7 @@
 - <font size="5"><code><ruby>湖<rt>みずうみ</rt></ruby></code></font> Lago
 - <font size="5"><code><ruby>渦<rt>うず</rt></ruby></code></font> Redemoinho
 - <font size="5"><code><ruby>波<rt>なみ</rt></ruby></code></font> Onda
+- <font size="5"><code><ruby>貝<rt>かい</rt></ruby></code></font> Concha
 
 ### Desastres naturais
 
@@ -68,6 +72,7 @@
 
 ### Elementos e Matéria
 
+- <font size="5"><code><ruby>酸<rt>さん</rt>素<rt>そ</rt></ruby></code></font> Oxigênio
 - <font size="5"><code><ruby>火<rt>ひ</rt></ruby></code></font> Fogo
 - <font size="5"><code><ruby>氷<rt>こおり</rt></ruby></code></font> Gelo
 - <font size="5"><code><ruby>光<rt>ひかり</rt></ruby></code></font> Luz
@@ -78,6 +83,7 @@
 - `エネルギー` Energia
 - <font size="5"><code><ruby>燃<rt>ねん</rt>料<rt>りょう</rt></ruby></code></font> Combustível
 - <font size="5"><code><ruby>熱<rt>ねつ</rt></ruby></code></font> Calor/Temperatura
+- <font size="5"><code><ruby>電<rt>でん</rt>子<rt>し</rt></ruby></code></font> Elétron
 
 #### <ruby>物<rt>ぶっ</rt>質<rt>しつ</rt></ruby> - Materiais/Substâncias
 
@@ -461,6 +467,7 @@
 - <font size="5"><code><ruby>質<rt>しつ</rt>問<rt>もん</rt></ruby></code></font> Pergunta
 - <font size="5"><code><ruby>問<rt>と</rt></ruby>い</code></font> Pergunta/Indagação/Consulta
     - Geralmente usada em provas, testes e pesquisas.
+- <font size="5"><code><ruby>疑<rt>ぎ</rt>問<rt>もん</rt></ruby></code></font> Dúvida
 - <font size="5"><code><ruby>答<rt>こた</rt></ruby>え</code></font> Resposta/Solução
 - <font size="5"><code><ruby>返<rt>へん</rt>事<rt>じ</rt></ruby></code></font> Resposta/Réplica
     - <font size="5"><code>お<ruby>返<rt>へん</rt>事<rt>じ</rt></ruby></code></font> Sonkeigo
@@ -505,7 +512,7 @@
     - `Lサイズ` Grande
     - `Mサイズ` Médio
     - `Sサイズ` Pequeno
-- <font size="5"><code><ruby>命<rt>いのち</rt></ruby></code></font> Vida (Biológica)
+- <font size="5"><code><ruby>命<rt>いのち</rt></ruby></code></font> Vida (Biológica)/Força de vida
 - <font size="5"><code><ruby>人<rt>じん</rt>生<rt>せい</rt></ruby></code></font> Vida (Jornada, experiência)
 - <font size="5"><code><ruby>生<rt>せい</rt>活<rt>かつ</rt></ruby></code></font> Vida (Diária)
 - <font size="5"><code><ruby>暮<rt>く</rt></ruby>らし</code></font> Vida/Na vida
@@ -529,6 +536,7 @@
 - <font size="5"><code><ruby>音<rt>おと</rt></ruby></code></font> Som/Barulho
 - <font size="5"><code><ruby>声<rt>こえ</rt></ruby></code></font> Voz/Som de um animal
 - <font size="5"><code><ruby>意<rt>い</rt>味<rt>み</rt></ruby></code></font> Significado
+- <font size="5"><code><ruby>年<rt>ねん</rt>齢<rt>れい</rt></ruby></code></font> Idade
 - <font size="5"><code><ruby>年<rt>とし</rt>格<rt>かっ</rt>好<rt>こう</rt></ruby></code></font> Idade aparente/Idade aproximada
 - <font size="5"><code><ruby>告<rt>こく</rt>白<rt>はく</rt></ruby></code></font> Confissão/Admissão/Declaração de amor
 - `つもり` Intenção/Propósito
@@ -697,7 +705,8 @@
 - <font size="5"><code><ruby>技<rt>ぎ</rt>術<rt>じゅつ</rt></ruby></code></font> Técnica (aplicada)/Tecnologia
 - <font size="5"><code><ruby>遠<rt>えん</rt>慮<rt>りょ</rt></ruby></code></font> Hesitação/Repressão
 - <font size="5"><code><ruby>偶<rt>ぐう</rt>然<rt>ぜん</rt></ruby></code></font> Coincidência/Acaso
-- <font size="5"><code><ruby>決<rt>き</rt></ruby>まり</code></font> Rotina/Hábito
+- <font size="5"><code><ruby>日<rt>にっ</rt>課<rt>か</rt></ruby></code></font> Rotina
+- <font size="5"><code><ruby>決<rt>き</rt></ruby>まり</code></font> Hábito
     - <font size="5"><code>お<ruby>決<rt>き</rt></ruby>まり</code></font> Sonkeigo
 - <font size="5"><code><ruby>免<rt>めん</rt>税<rt>ぜい</rt></ruby></code></font> Isenção fiscal
 - <font size="5"><code><ruby>名<rt>な</rt>前<rt>まえ</rt></ruby> </code></font> Nome/Primeiro nome
@@ -894,7 +903,8 @@
 - <font size="5"><code><ruby>賞<rt>しょう</rt></ruby></code></font> Prêmio
 - <font size="5"><code><ruby>発<rt>はっ</rt>見<rt>けん</rt></ruby></code></font> Descoberta
 - <font size="5"><code><ruby>誤<rt>ご</rt>解<rt>かい</rt></ruby></code></font> Mal-entendido/Equívoco
-- <font size="5"><code><ruby>需<rt>じゅ</rt>要<rt>よう</rt></ruby></code></font> Demanda
+- <font size="5"><code><ruby>需<rt>じゅ</rt>要<rt>よう</rt></ruby></code></font> Demanda (necessidade)
+- <font size="5"><code><ruby>要<rt>よう</rt>求<rt>きゅう</rt></ruby></code></font> Demanda/Exigência
 - <font size="5"><code><ruby>代<rt>か</rt></ruby>わり</code></font> Substituto/Substituição/Reposição
 - <font size="5"><code><ruby>供<rt>きょう</rt>給<rt>きゅう</rt></ruby></code></font> Fornecimento/Provisão
 - <font size="5"><code><ruby>解<rt>かい</rt>決<rt>けつ</rt></ruby></code></font> Solução/Resolução
@@ -916,6 +926,16 @@
 - <font size="5"><code><ruby>集<rt>しゅう</rt>中<rt>ちゅう</rt></ruby></code></font> Concentração
 - <font size="5"><code><ruby>長<rt>なが</rt>持<rt>も</rt></ruby>ち</code></font> Duradouro
 - <font size="5"><code><ruby>予<rt>よ</rt>防<rt>ぼう</rt></ruby></code></font> Prevenção
+- <font size="5"><code><ruby>損<rt>そん</rt></ruby></code></font> Perda
+- <font size="5"><code><ruby>決<rt>けっ</rt>定<rt>てい</rt></ruby></code></font> Decisão/Determinação
+- <font size="5"><code><ruby>反<rt>はん</rt>省<rt>せい</rt></ruby></code></font> Reflexão/Introspecção
+- <font size="5"><code><ruby>不<rt>ふ</rt>幸<rt>こう</rt></ruby></code></font> Infelicidade/Infortúnio
+- <font size="5"><code><ruby>克<rt>こく</rt>服<rt>ふく</rt></ruby></code></font> Conquista/Superação
+- <font size="5"><code><ruby>効<rt>こう</rt>果<rt>か</rt></ruby></code></font> Efeito
+- <font size="5"><code><ruby>自<rt>じ</rt>己<rt>こ</rt></ruby></code></font> Próprio/Auto/Pessoal
+- <font size="5"><code><ruby>出<rt>しゅっ</rt>欠<rt>けつ</rt></ruby></code></font> Presença (ou ausência)
+- <font size="5"><code><ruby>統<rt>とう</rt>計<rt>けい</rt></ruby></code></font> Estatística
+- <font size="5"><code><ruby>一<rt>ひと</rt>言<rt>こと</rt></ruby></code></font> (Em) Poucas palavras
 
 ### <ruby>気<rt>き</rt>持<rt>も</rt>ち</ruby> - Sentimentos e Sensações
 
@@ -926,6 +946,7 @@
 - <font size="5"><code><ruby>実<rt>じっ</rt>感<rt>かん</rt></ruby></code></font> Sentimento real
 - <font size="5"><code><ruby>感<rt>かん</rt></ruby>じ</code></font> Sensação/Sensação/Impressão
     - Se refere a algum sentimento não-especificado.
+- <font size="5"><code><ruby>印<rt>いん</rt>象<rt>しょう</rt></ruby></code></font> Impressão
 - <font size="5"><code><ruby>具<rt>ぐ</rt>合<rt>あい</rt></ruby></code></font> Condição/Estado/Saúde
 - <font size="5"><code><ruby>気<rt>き</rt>分<rt>ぶん</rt></ruby></code></font> Humor/Estado de espírito/Saúde (psicológica)
 - <font size="5"><code><ruby>恋<rt>こい</rt></ruby></code></font> Paixão/Amor (romântico)
@@ -949,6 +970,7 @@
 - `びっくり` Surpresa
 - <font size="5"><code><ruby>願<rt>ねが</rt></ruby>い</code></font> Pedido/Favor/Desejo
     - <font size="5"><code>お<ruby>願<rt>ねが</rt></ruby>い</code></font> Teineigo
+- <font size="5"><code><ruby>望<rt>のぞ</rt></ruby>み</code></font> Desejo/Esperança (expectativa)
 - <font size="5"><code><ruby>緊<rt>きん</rt>張<rt>ちょう</rt></ruby></code></font> Tensão/Nervosismo/Estresse
 - <font size="5"><code><ruby>痛<rt>いた</rt></ruby>み</code></font> Dor
 - <font size="5"><code><ruby>悲<rt>かな</rt></ruby>しみ</code></font> Tristeza
@@ -974,6 +996,7 @@
 - <font size="5"><code><ruby>思<rt>おも</rt></ruby>いやり</code></font> Consideração
 - `ケチ` Avareza
 - <font size="5"><code><ruby>尊<rt>そん</rt>敬<rt>けい</rt></ruby></code></font> Respeito/Admiração
+- <font size="5"><code><ruby>信<rt>しん</rt>用<rt>よう</rt></ruby></code></font> Confiança
 
 ### Saúde e Condições
 
@@ -1258,7 +1281,7 @@
 ## <ruby>活<rt>かつ</rt>動<rt>どう</rt></ruby> - Atividades
 
 - <font size="5"><code><ruby>用<rt>よう</rt></ruby></code></font> Tarefa/Negócio/Uso/Propósito
-- <font size="5"><code><ruby>種<rt>しゅ</rt>目<rt>もく</rt></ruby></code></font> Evento
+- <font size="5"><code><ruby>種<rt>しゅ</rt>目<rt>もく</rt></ruby></code></font> Evento (categoria)
     - Dentro de um contexto de competição ou atividade, como disciplinas ou categorias.
 - `カラオケ` Karaoke
 - `プロジェクト` Projeto
@@ -1268,6 +1291,7 @@
 - `キャンプ` Acampamento
 - `ヨガ` Yoga
 - `レポート` Relatório
+- <font size="5"><code><ruby>報<rt>ほう</rt>告<rt>こく</rt></ruby></code></font> Relatório
 - `かだい` Tarefa
     - Possui contexto mais amplo que `しゅくだい`, podendo ser utilizado no trabalho e em outras situações.
     - No contexto escolar, é mais utilizado no ensino médio e superior.
@@ -1292,6 +1316,8 @@
 - <font size="5"><code><ruby>演<rt>えん</rt>技<rt>ぎ</rt></ruby></code></font> Performance/Atuação
 - <font size="5"><code><ruby>演<rt>えん</rt>奏<rt>そう</rt></ruby></code></font> Performance musical
 - <font size="5"><code><ruby>試合<rt>しあい</rt></ruby></code></font> Partida/Jogo
+- <font size="5"><code><ruby>勝<rt>しょう</rt>負<rt>ぶ</rt></ruby></code></font> Partida/Competição
+    - Qualquer atividade que envolva um vencedor e um perdedor.
 - `バレエ` Balé
 - `パフォーマンス` Atuação
 - `ブログ` Blog
@@ -1322,7 +1348,8 @@
 - <font size="5"><code><ruby>喧<rt>けん</rt>嘩<rt>か</rt></ruby></code></font> Briga
 - `えんぎ` Atuação
 - `アプリ` Aplicativo
-- `スピーチ` Discurso
+- <font size="5"><code><ruby>演<rt>えん</rt>説<rt>ぜつ</rt></ruby></code></font> Discurso
+    - `スピーチ` Alternativa
 - `プログラミング` Programação
 - <font size="5"><code><ruby>番<rt>ばん</rt>組<rt>ぐみ</rt></ruby></code></font> Programa de TV
 - <font size="5"><code><ruby>趣<rt>しゅ</rt>味<rt>み</rt></ruby></code></font> Hobby
@@ -1428,6 +1455,10 @@
 - <font size="5"><code><ruby>戦<rt>たたか</rt></ruby>い</code></font> Batalha/Luta/Conflito
 - <font size="5"><code><ruby>応<rt>おう</rt>援<rt>えん</rt></ruby></code></font> Torcida/Apoio
 - `いたずら` Travessura/Pegadinha/Truque
+- <font size="5"><code><ruby>打<rt>う</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせ</code></font> Briefing/Reunião preparatória
+- <font size="5"><code><ruby>観<rt>かん</rt>察<rt>さつ</rt></ruby></code></font> Observação
+- <font size="5"><code><ruby>帰<rt>き</rt>国<rt>こく</rt></ruby></code></font> Voltar ao país
+- <font size="5"><code><ruby>早<rt>はや</rt>起<rt>お</rt></ruby>き</code></font> Acordar cedo
 
 ### Jogos
 
@@ -1446,6 +1477,7 @@
 
 ### イベント - Eventos
 
+- <font size="5"><code><ruby>行<rt>ぎょう</rt>事<rt>じ</rt></ruby></code></font> Evento (formal)/Cerimônia
 - <font size="5"><code><ruby>出<rt>で</rt>来<rt>き</rt>事<rt>ごと</rt></ruby></code></font> Ocorrência/Acontecimento
 - <font size="5"><code><ruby>式<rt>しき</rt></ruby></code></font> Cerimônia/Celebração/Ritual
 - <font size="5"><code><ruby>儀<rt>ぎ</rt>式<rt>しき</rt></ruby></code></font> Rito/Ritual
@@ -1523,6 +1555,7 @@
 - `カンニング` Colar (em provas)
 - <font size="5"><code><ruby>休<rt>きゅう</rt>校<rt>こう</rt></ruby></code></font> Recesso escolar (por feriado ou emergência)
 - <font size="5"><code><ruby>単<rt>たん</rt>位<rt>い</rt></ruby></code></font> Crédito (escolar/universitário)
+- <font size="5"><code><ruby>学<rt>がっ</rt>界<rt>かい</rt></ruby></code></font> Mundo acadêmico
 
 #### Áreas de Estudo
 
@@ -1581,7 +1614,7 @@
 - <font size="5"><code><ruby>力<rt>ちから</rt>仕<rt>し</rt>事<rt>ごと</rt></ruby></code></font> Trabalho manual
     - <font size="5"><code><ruby>労<rt>ろう</rt>働<rt>どう</rt></ruby></code></font> Alternativa
 - `アルバイト` Trabalho de meio-período
-    - `バイト`
+    - `バイト` Abreviação
 - <font size="5"><code><ruby>職<rt>しょく</rt>業<rt>ぎょう</rt></ruby></code></font> Ocupação
 - <font size="5"><code><ruby>仕<rt>し</rt>事<rt>ごと</rt></ruby>の<ruby>依<rt>い</rt>頼<rt>らい</rt></ruby></code></font> Solicitação de serviço
 - <font size="5"><code><ruby>就<rt>しゅう</rt>職<rt>しょく</rt></ruby></code></font> Busca de emprego
@@ -1640,6 +1673,7 @@
 - `サイクリング` Ciclismo
 - `きんトレ` Musculação
 - `ボウリング` Boliche
+- <font size="5"><code><ruby>相撲<rt>すもう</rt></ruby></code></font> Sumô
 
 #### Equipamento
 

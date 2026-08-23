@@ -18,6 +18,7 @@
 - `Éléphant` Elefante
 - `Lapin` Coelho
 - `Baleine` Baleia
+- `Âne` Burro
 
 ### Predadores
 

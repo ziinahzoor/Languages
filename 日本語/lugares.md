@@ -105,6 +105,7 @@
 - <font size="5"><code><ruby>病<rt>びょう</rt>院<rt>いん</rt></ruby></code></font> Hospital
 - <font size="5"><code><ruby>海<rt>うみ</rt></ruby></code></font> Mar/Praia
 - <font size="5"><code><ruby>浜<rt>はま</rt>辺<rt>べ</rt></ruby></code></font> Praia
+- <font size="5"><code><ruby>海<rt>うみ</rt>辺<rt>べ</rt></ruby></code></font> Beira-mar/Litoral
 - <font size="5"><code><ruby>海<rt>かい</rt>岸<rt>がん</rt></ruby></code></font> Costa/Litoral
 - <font size="5"><code><ruby>公<rt>こう</rt>園<rt>えん</rt></ruby></code></font> Parque público
 - `ゆうえんち` Parque temático
@@ -126,6 +127,7 @@
     - <font size="5"><code>お<ruby>城<rt>しろ</rt></ruby></code></font> Sonkeigo
 - `ロビー` Entrada/Portaria/Salão
 - <font size="5"><code><ruby>受<rt>うけ</rt>付<rt>つけ</rt></ruby></code></font> Recepção
+- <font size="5"><code><ruby>市<rt>いち</rt>場<rt>ば</rt></ruby></code></font> Feira/Mercado
 - `スーパー` Supermercado
 - <font size="5"><code><ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby></code></font> `としょかん` Biblioteca
 - `ジム` Ginásio
@@ -217,13 +219,15 @@
 - <font size="5"><code><ruby>田<rt>た</rt></ruby>んぼ</code></font> Arrozal
 - <font size="5"><code><ruby>行方<rt>ゆくえ</rt></ruby></code></font> Paradeiro
 - `クラブ` Boate
+- <font size="5"><code><ruby>屋<rt>や</rt>台<rt>たい</rt></ruby></code></font> Banca/Barraquinha/Carrinho
 
 ## Estabelecimentos 屋
 
 - <font size="5"><code>パン<ruby>屋<rt>や</rt></ruby></code></font> Padaria
 - <font size="5"><code>ぴざ<ruby>屋<rt>や</rt></ruby></code></font> Pizzaria
-- <font size="5"><code>ラーメン<ruby>屋<rt>や</rt></ruby></code></font> Loja de lámen
-- <font size="5"><code><ruby>寿<rt>す</rt>司<rt>し</rt>屋<rt>や</rt></ruby></code></font> Loja de sushi
+- <font size="5"><code>ラーメン<ruby>屋<rt>や</rt></ruby></code></font> Restaurante de lámen
+- <font size="5"><code><ruby>蕎<rt>そ</rt>麦<rt>ば</rt>屋<rt>や</rt></ruby></code></font> Restaurante de soba
+- <font size="5"><code><ruby>寿<rt>す</rt>司<rt>し</rt>屋<rt>や</rt></ruby></code></font> Restaurante de sushi
 - <font size="5"><code><ruby>肉<rt>にく</rt>屋<rt>や</rt></ruby></code></font> Açougue
 - <font size="5"><code><ruby>床<rt>とこ</rt>屋<rt>や</rt></ruby></code></font> Cabeleireiro/Barbearia
 - <font size="5"><code><ruby>本<rt>ほん</rt>屋<rt>や</rt></ruby></code></font> Livraria
@@ -266,6 +270,7 @@
 - <font size="5"><code><ruby>端<rt>はし</rt></ruby></code></font> Fim/Final/Borda/Beira
 - <font size="5"><code><ruby>地<rt>ち</rt>下<rt>か</rt></ruby></code></font> Subsolo
 - <font size="5"><code><ruby>頂<rt>ちょう</rt>上<rt>じょう</rt></ruby></code></font> Cume/Pico/Topo
+- <font size="5"><code><ruby>表<rt>ひょう</rt>面<rt>めん</rt></ruby></code></font> Superfície
 
 ### <ruby>方<rt>ほう</rt>向<rt>こう</rt></ruby> - Direções
 

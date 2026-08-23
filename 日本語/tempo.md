@@ -140,6 +140,7 @@
 - `これから` Daqui pra frente/De agora em diante
 - <font size="5"><code><ruby>今<rt>こん</rt>後<rt>ご</rt></ruby></code></font> De agora em diante
 - <font size="5"><code><ruby>前<rt>ぜん</rt>回<rt>かい</rt></ruby></code></font> Da última vez
+- <font size="5"><code><ruby>次<rt>じ</rt>回<rt>かい</rt></ruby></code></font> Da próxima vez
 - <font size="5"><code><ruby>同<rt>どう</rt>時<rt>じ</rt></ruby></code></font> Mesmo tempo
 
 #### Divisões fundamentais do tempo
@@ -176,6 +177,7 @@
 - <font size="5"><code><ruby>今日<rt>きょう</rt>中<rt>じゅう</rt></ruby>に</code></font> Até o fim do dia
 - <font size="5"><code><ruby>一<rt>いっ</rt>生<rt>しょう</rt></ruby></code></font> A vida inteira
 - <font size="5"><code><ruby>長<rt>なが</rt>年<rt>ねん</rt></ruby></code></font> Muito tempo
+- <font size="5"><code><ruby>日<rt>にち</rt>常<rt>じょう</rt></ruby></code></font> Diário/Rotineiro/Ordinário
 
 ## <ruby>月<rt>つき</rt></ruby> - Meses
 

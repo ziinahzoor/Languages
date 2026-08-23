@@ -41,6 +41,7 @@
 
 - `Por favor`
 - `Tome asiento` Sente-se
+- `¿Me cobra?` Posso pagar?
 
 ## Arrependimento
 

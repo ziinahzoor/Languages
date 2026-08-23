@@ -170,6 +170,7 @@
     - É usado para se perguntar sobre o sujeito.
 - `À qui` De quem
 - `Quel`/`Quelle` Que/Qual (Determinante)
+    - Usado como "que" para exclamações. Ex.: `Quelle belle journée!` "Que dia bonito!"
 - `Lequel`/`Laquelle` Que/Qual
 - `Combien` Quanto
     - `Combien de` Quantos/Quantas

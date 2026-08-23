@@ -168,6 +168,8 @@
 - `ずるい` Astuto/Maroto/Sorrateiro
 - `しんどい` Cansado/Cansativo
 - <font size="5"><code><ruby>詳<rt>くわ</rt></ruby>しい</code></font> Detalhado/Conhecedor/Bem informado
+- `えらい` Admirável/Excepcional/Notável
+    - Também pode significar "cansativo" ou "difícil", dependendo do contexto.
 
 ## <ruby>形<rt>けい</rt>容<rt>よう</rt>動<rt>どう</rt>詞<rt>し</rt></ruby> - Adjetivos な
 
@@ -268,7 +270,8 @@
 - <font size="5"><code><ruby>高<rt>こう</rt>級<rt>きゅう</rt></ruby></code></font> De alto padrão/De alto nível/De luxo/De primeira linha
 - <font size="5"><code><ruby>可<rt>か</rt>能<rt>のう</rt></ruby></code></font> Possível
 - <font size="5"><code><ruby>無<rt>む</rt>理<rt>り</rt></ruby></code></font> Impossível/Irracional
-- <font size="5"><code><ruby>豊<rt>ゆた</rt></ruby>か</code></font> Abundante
+- <font size="5"><code><ruby>豊<rt>ゆた</rt></ruby>か</code></font> Abundante/Próspero
+- <font size="5"><code><ruby>豊<rt>ほう</rt>富<rt>ふ</rt></ruby></code></font> Abundante (quantidade)
 - <font size="5"><code><ruby>再<rt>さい</rt>生<rt>せい</rt>可<rt>か</rt>能<rt>のう</rt></ruby></code></font> Renovável
 - <font size="5"><code><ruby>不<rt>ふ</rt>明<rt>めい</rt></ruby></code></font> Pouco claro/Confuso/Obscuro
 - <font size="5"><code><ruby>明<rt>あき</rt></ruby>らか</code></font> Claro/Evidente/Óbvio
@@ -320,6 +323,9 @@
 - <font size="5"><code><ruby>可<rt>か</rt>能<rt>のう</rt></ruby></code></font> Possível
 - <font size="5"><code><ruby>異<rt>い</rt>常<rt>じょう</rt></ruby></code></font> Incomum/Anormal
 - <font size="5"><code><ruby>大<rt>おお</rt></ruby>げさ</code></font> Exagerado
+- <font size="5"><code><ruby>共<rt>きょう</rt>通<rt>つう</rt></ruby></code></font> (Em) comum/Mútuo/Compartilhado
+- <font size="5"><code><ruby>前<rt>まえ</rt>向<rt>む</rt></ruby>き</code></font> Frontal/Dianteiro
+- <font size="5"><code><ruby>後<rt>うし</rt></ruby>ろ<ruby>向<rt>む</rt></ruby>き</code></font> Traseiro
 
 ## Adjetivos たる
 
@@ -375,6 +381,8 @@
 - `いろんな` Diversos/Vários
 - <font size="5"><code><ruby>我<rt>わ</rt></ruby>が</code></font> Meu/Nosso
 - <font size="5"><code><ruby>大<rt>たい</rt></ruby>した</code></font> Grande coisa/Considerável/Significativo
+- <font size="5"><code><ruby>単<rt>たん</rt></ruby>なる</code></font> Mero
+    - Costuma ser usado em contextos negativos.
 
 ## Adjetivos-verbo
 

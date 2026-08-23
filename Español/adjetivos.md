@@ -292,3 +292,7 @@
 - `Paciente`
 - `Sincero`
 - `Mentiroso`
+- `Luminoso` Iluminado/Luminoso
+- `Céntrico` Central
+- `Inestable` Instável
+- `Húmedo` Úmido

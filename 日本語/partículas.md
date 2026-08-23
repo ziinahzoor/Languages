@@ -451,15 +451,18 @@
 
 ### たら・だら
 
-- Partícula condicional
-    - É a junção da conjugação do passado com `ら`, portanto se refere a ações no passado.
+- Partícula condicional/temporal
+    - É a junção da conjugação do passado com `ら`, mas NÃO se refere NECESSARIAMENTE a ações no passado.
+    - Basta adicionar `ら` à forma `た` do verbo (ou passado do adjetivo `い`) ou `ったら` à substantivos e adjetivos `な`
     - Gera uma condição que descreve que quando a primeira frase ocorre, a segunda também ocorrerá.
     - Geralmente é mais associada com "quando". Ex.: "Quando... então..."
     - Também tem função "Se... então..."
-    - Basta adicionar `ら` à forma `た` do verbo (ou passado do adjetivo `い`) ou `ったら` à substantivos e adjetivos `な`
     - Quando a segunda frase está no passado, a primeira geralmente indica "Depois que...".
     - Quando associada com uma conjugação no passado, é subentendido que a segunda frase é um evento inesperado.
-    - É utilizada com sugestões e conselhos. Ex.: "E se...?". Geralmente `たらどう`.
+    - É utilizada com sugestões e conselhos. Ex.: "E se...?". Geralmente `...たらどう` ou até mesmo só `...たら`.
+    - É pouco encontrada na linguagem escrita.
+    - O sujeito que acompanha o verbo condicional geralmente é marcado pela partícula `が`.
+    - Devido à natureza condicional e temporal, em frases ambíguas costuma-se utilizar `もし` para enfatizar o caráter condicional da frase.
 
 > [!NOTE]
 > Diferente das outras partículas, `たら` aceita uma conjugação de `ます` no meio de uma frase. Porém, essas construções são quase sempre encontradas em expressões ou no atendimento ao cliente.
@@ -530,8 +533,9 @@
 ### と vs ば vs たら・だら vs なら
 
 - Apenas `と` e `たら・だら` são partículas.
-- `と` indica um resultado inevitável, uma implicação lógica "se... então...".
+- `と` indica um resultado inevitável ou uma verdade universal, uma implicação lógica "se... então...".
     - Também é comumente para demonstrar o que ocorre em situações hipotéticas. Ex.: `開けると、見てください` "Quando você abrir, olhe" (ao demonstrar algo abrindo).
+    - Também utilizado em instruções ou para dar direções. Ex.: `右に曲がると、駅があります` "Se você virar à direita, há uma estação".
 - `ば` é uma condicional geral.
     - Lógico e portanto indica hipótese.
     - É mais rígida, geralmente indicando "se e somente se".
@@ -541,9 +545,15 @@
     - É mais formal e mais encontrada na escrita.
 - `たら・だら` indica algo sequencial/temporal, e portanto é melhor traduzido como "quando..., então...", mas também pode ser "se" (neste caso, geralmente acompanhado de `もし`).
     - É o mais abrangente e mais utilizado, podendo ser utilizado em quase todos os outros casos.
-- `なら` indica mais uma reação a uma possibilidade do que uma condição ou hipótese. "Já que... então", "Se... é o caso, então", "Se você está falando de..., então", "se ocorrer de..., então".
-    - Geralmente é usado em reação a alguma fala anterior ou contexto prévio. Nesse sentido, é bastante usado em sugestões, contrastes ou suposições.
+- `なら` é situacional. Ou seja, indica mais uma reação a uma possibilidade do que uma condição ou hipótese. "Já que... então", "Se... é o caso, então", "Se você está falando de..., então", "se ocorrer de..., então".
+    - Geralmente é usado em reação a alguma fala anterior ou contexto prévio. Nesse sentido, diferente de uma boa parte do uso das outras partículas, é bastante relacionada a intenções, vontades, desejos, sugestões, contrastes ou suposições.
     - Não indica implicações lógicas, ou seja, com resultados inevitáveis. Portanto, não sobrepõe-se com `と`.
+    - Na verdade, para seu uso hipotético, só é utilizada quando o resultado da hipótese é incerto.
+    - Também costuma ser bastante utilizada em situações contrafactuais (ou seja, uma hipótese que não poderia ser real). Ex.: `私がペンギンなら、飛ぼうとするだろう` "Se eu fosse um pinguim, tentaria voar".
+
+> [!NOTE]
+> Note que `と` e `ば` não podem ser usados para indicar as vontades ou intenções do falante.
+> `ば` pode ser usado nesses casos apenas com verbos situacionais, como `ある`, `いる`, `ている`, formas potenciais e adjetivos.
 
 ### ながら vs <ruby>間<rt>あいだ</rt></ruby>に vs うちに
 

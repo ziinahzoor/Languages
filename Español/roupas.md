@@ -1,5 +1,7 @@
 # La Ropa - Roupas
 
+- `Prenda` Peça de roupa/Vestimenta
+
 ## La Cabeza - Cabeça
 
 - `Gorra` Boné/Gorro 🚺

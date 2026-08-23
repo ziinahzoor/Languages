@@ -12,6 +12,7 @@
         - `Diente`
     - `Barba`
 - `Cuello` Pescoço
+- `Pecho` Peito
 - `Espalda` Costas
 - `Brazo` Braço
     - `Codo` Cotovelo
@@ -36,3 +37,7 @@
 - `Grano` Espinha 🚹
 - `Bulto` Caroço
 - `Llaga` Ferida/Úlcera
+
+## Relacionado
+
+- `Peinado` Penteado

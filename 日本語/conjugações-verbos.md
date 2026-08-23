@@ -367,6 +367,9 @@
 - Forma atributiva + `な`.
 - Indica um comando para não realizar uma ação.
 - O `る` no final dos verbos geralmente é abreviado casualmente para `ん`.
+- Também é possível usar a gíria `んじゃない` para indicar a mesma coisa, mas com uma nuance de status maior para status menor. Pode ser neutro ou irritado.
+    - Em perguntas é necessário avaliar a entonação para saber se é uma pergunta ou um comando. Ex.: `行くんじゃない` "Você não vai?" ou "Não vá!".
+    - No passado, `んじゃなかった` indica arrependimento.
 
 ---
 
@@ -426,6 +429,7 @@
     - `ある` → `あれ`
     - `する` → `しろ`
     - `くる` → `こい`
+- Para indicar uma ordem indireta (ou seja, dizer que você disse a alguém para fazer algo), pode-se usar <font size="5"><code>ように<ruby>言<rt>い</rt></ruby>う</code></font>.
 
 ---
 
@@ -670,5 +674,23 @@
 
 #### として
 
-- Sentido parecido com とする, porém tem o intuito de analisar sob a luz do que é considerado (analisar algo sobre essa consideração). Ex.: `外国人として彼の日本語がいいです` (Para um estrangeiro, seu japonês é muito bom).
+- Sentido parecido com とする, porém tem o intuito de analisar sob uma perspectiva. Ex.: `彼は学生として優秀です` "Ele é excelente COMO (na condição de) estudante".
 - É mais utilizado para indicar papéis. `レストランの店員として働く` "Ele trabalha como garçom em um restaurante".
+
+##### としては
+
+- Também analisa-se sob uma perspectiva, mas com uma nuance de contraste, criando uma avaliação sobre o que se espera. Ex.: `彼は学生としては優秀です` "COMO/PARA (pelo que se espera de) um estudante, ele é excelente".
+
+#### にして
+
+- É uma forma literária/formal de dizer "apesar de", "mesmo sendo". Ex.: `彼は学生にして優秀です` "Ele é excelente, mesmo sendo estudante".
+
+##### にしては
+
+- Diferente de `にして`, é utilizado fora de contextos formais e literários.
+- É semelhante a `としては`, porém com o contraste sendo ainda mais acentuado, gerando uma expectativa contrariada. Ex.: `子どもにしてはおとなしい('` "CONSIDERANDO QUE é uma criança, ele é quieto (diferente do que se espera de uma criança)".
+- É analisar o fato ao invés de sob uma perspectiva. `としては` "considerando COMO X" vs `にしては` "considerando QUE é X".
+
+##### にしても
+
+- "Mesmo se". É utilizado para indicar que uma ação ocorre ou deve ocorrer, ou um fato é verdadeiro, independentemente de outra ação. Ex.: `雨が降るにしても、試合は行われる` "Mesmo se chover, a partida será realizada".

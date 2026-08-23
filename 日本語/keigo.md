@@ -91,6 +91,24 @@
 - Abreviar a forma `ている` para `てる`.
 - Usar `って` ao invés de `は`.
 
+## Linguagem formal e linguagem polida
+
+> [!IMPORTANT]
+> A linguagem polida não é necessariamente formal. Podemos ser polidos sem necessariamente sermos formais.
+
+- A linguagem formal é mais objetiva e impessoal, enquanto a linguagem polida é mais cortês e fluida.
+- A linguagem formal costuma usar a forma nominal (ou conjuntiva) em vez da forma-て, e frequentemente mantém os verbos na forma de dicionário; o `です` costuma alternar para `である`.
+- Em textos formais, tanto `だ` quanto `である` podem ser utilizados como cópula. `だ` é geralmente mais subjetivo, enquanto `である` soa mais objetivo.
+- `であります` soa muito formal, sendo mais comum em discursos de políticos ou em contextos militares.
+- Em textos formais, pode-se narrar ações no passado e terminar a frase no presente para criar sensação de proximidade com o leitor.
+
+## Linguagem falada e linguagem escrita
+
+- A linguagem falada é caracterizada por usar menos partículas, porém utiliza muitas partículas finalizadoras; tende a ser mais direta e a omitir elementos gramaticais.
+- Na linguagem escrita, podemos utilizar a:
+    - Linguagem polida para focar no leitor, priorizar cortesia e fluidez para facilitar a leitura.
+    - Linguagem formal para focar no que o escritor quer comunicar; tende a ser mais objetiva e impessoal.
+
 ## Equivalentes verbais honoríficos
 
 <table>

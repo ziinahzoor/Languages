@@ -113,6 +113,8 @@
 - `Estación` Estação
     - `Estación de tren` Estação de trem
     - `Estación de ferrocarril` Estação ferroviária
+- `Estacionamento` Estacionamento
+    - `Aparcamiento` Alternativa
 - `Parque`
 - `Oficina` Escritório 🚺
 - `Taller` Oficina 🚹
@@ -202,3 +204,5 @@
 - `Passeo` Calçadão
     - `P.º` Abreviação
 - `Pirámide` Pirâmide
+- `Chalé`
+- `Peluquería` Cabelereiro 🚺

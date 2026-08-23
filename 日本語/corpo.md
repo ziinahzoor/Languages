@@ -19,7 +19,7 @@
     - <font size="5"><code><ruby>眉<rt>まゆ</rt>毛<rt>げ</rt></ruby></code></font> Sobrancelha (especificamente os cabelos)
     - <font size="5"><code><ruby>目<rt>め</rt></ruby></code></font> Olho
         - `まつげ` Cílio
-        - <font size="5"><code><ruby>涙<rt>なみだ</rt></ruby></code></font> Lágrimas
+        - <font size="5"><code><ruby>涙<rt>なみだ</rt></ruby></code></font> Lágrima
     - <font size="5"><code><ruby>鼻<rt>はな</rt></ruby></code></font> Nariz
         - <font size="5"><code><ruby>鼻<rt>び</rt>孔<rt>こう</rt></ruby></code></font> Narina
             - <font size="5"><code><ruby>鼻<rt>はな</rt></ruby>の<ruby>孔<rt>あな</rt></ruby></code></font> Casual
@@ -142,6 +142,7 @@
 - `しみ` Mancha
 - <font size="5"><code><ruby>生<rt>せい</rt>理<rt>り</rt></ruby></code></font> Menstruação
 - <font size="5"><code><ruby>虫<rt>むし</rt>歯<rt>ば</rt></ruby></code></font> Cárie
+- <font size="5"><code><ruby>汗<rt>あせ</rt></ruby></code></font> Suor
 
 ## Partes não-humanas
 
