@@ -11,12 +11,17 @@
 - `Si` Se
 - `Sino` Mas/Senão
 - `Tanto como` Tanto quanto
-- `Al igual que` Assim como
-- `Ya que` Pois/Porque/Já que
+- `Si bien` Embora/Apesar de
+- `En cambio` Por outro lado
+- `Aunque` Embora/Mesmo que/Apesar/Ainda que
 
 ## Locuções conjuntivas
 
 - `Así que` Por isto/Então
+- `Siempre que` Desde que/Contanto que/Sempre que
+    - `Siempre y cuando` Alternativa
+- `Al igual que` Assim como
+- `Ya que` Pois/Porque/Já que
 
 # Interjeições
 

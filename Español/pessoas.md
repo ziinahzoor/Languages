@@ -60,6 +60,7 @@
 - `Héroe` Herói
 - `Heroína`
 - `Inmobiliaria` Imobiliária
+- `Bailaor` Dançarino de flamenco
 
 ## Profissões
 
@@ -98,6 +99,7 @@
 - `Juez` Juíz
 - `Asistente` Assistente
 - `Empleado` Funcionário
+- `Reportero` Repórter
 
 ## La Familia - Família
 

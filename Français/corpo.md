@@ -14,6 +14,7 @@
             - `Pif` Gíria
         - `Joue` Bochecha
         - `Bouche` Boca
+            - `Lèvre` Lábio 🚺
             - `Dent` Dente 🚺
         - `Moustache` Bigode 🚺
         - `Menton` Queixo
@@ -26,6 +27,7 @@
     - `Poignée d'amour` Pneuzinho 🚺
 - `Dos` Costas 🚹
 - `Bras` Braço
+    - `Épaule` Ombro 🚺
     - `Coude` Cotovelo
     - `Main` Mão
         - `Doigt` Dedo

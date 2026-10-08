@@ -202,6 +202,8 @@
 - `Commissaire-priseur` Leiloeiro
 - `Facteur` Carteiro
 - `Gendarme`
+- `Coureur` Corredor
+- `Livreur` Entregador
 
 ## La famille - Família
 
@@ -256,3 +258,7 @@
 - `Ressources humaines` Recursos humanos
     - `RH` Abreviação
 - `Syndicat` Sindicato
+
+## Fictícias e mitológicas
+
+- `Momie` Múmia

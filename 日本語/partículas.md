@@ -52,8 +52,10 @@
     - Geralmente indica propósito.
 - `Função perspectiva e de associação`: pode indicar a perspectiva do tópico, a associação ou posse para conceitos abstratos, como relacionamentos. Limita o escopo. Ex.: `私には妹がある` EU TENHO uma irmã ("Na minha perspectiva, tenho uma irmã/Em relação a mim, tenho uma irmã", ou mais literalmente, "Para mim, existe uma irmã").
     - Nestes casos se usarmos somente uma das partículas a frase não soa natural.
+    - É utilizada principalmente com verbos intransitivos, indicando o efeito que a ação tem sobre o tópico.
 - `Função de propósito`: indica para que algo está sendo feito. `旅行するには、お金が必要です` "Para viajar, é necessário dinheiro/A fim de viajar, é preciso dinheiro".
     - Casualmente, é mais comum usar a partícula `のに`.
+    - Diferente da construção `ように`, não aceita afirmações volicionais. Indica estritamente o que é necessário ou o que deve ser feito.
 
 > [!TIP]
 > É muito utilizado com `ある` e `いる` para indicar que que algo existe em algum lugar ou alguém tem algo abstrato, já que o verbo `持つ` indica uma posse física. Portanto os verbos de existência indicam o que existe de forma instransitiva, enquanto a partícula `に` indica o "destino" da posse/existência e a partícula `は` demonstra que o foco da frase é esse destino, e não o que é "possuído".
@@ -134,6 +136,9 @@
 
 > [!IMPORTANT]
 > Não pode ser utilizada com a cópula `だ`. Em conversas informais, deve-se omitir a cópula ou usar a partícula `の`.
+
+> [!TIP]
+> Para todos os usos, pode-se pensar como um marcador de indefinição.
 
 - Também pode ser uma partícula finalizadora.
 - `Função interrogativa`: é utilizada no fim de uma frase para fazer uma pergunta.
@@ -271,7 +276,9 @@
 
 - `Função de dúvida`: é utilizada para adicionar um tom de dúvida à frase, como se quisesse confirmar os fatos.
 
-## <ruby>副<rt>ふく</rt>助<rt>じょ</rt>詞<rt>し</rt></ruby> - Adverbiais
+## <ruby>副<rt>ふく</rt>助<rt>じょ</rt>詞<rt>し</rt></ruby> - Adverbiais ou de foco
+
+**Dão foco ao que marcam. Contextualizam e controlam o fluxo da conversa. Podem substituir marcadoras de caso ou ser utilizadas com elas.**
 
 ### ぐらい・くらい
 
@@ -317,23 +324,17 @@
 - `Função de forma de limitação` (quando usado com a partícula `で` em `だけで`): "só de", "apenas com"
 - Sua versão literária é `のみ`.
 
-### しか
-
-- `Função de limitação negativa`: Só/Somente
-    - Indica condescendência, desagrado, insuficiência.
-    - É utilizado apenas com frases negativas.
-    - Diferente de `だけ`, que indica uma opção dentre várias, esta indica que sempre houve somente uma opção.
-
 ### ばかり
 
-- `Função de limitação quantitativa`: Só/Apenas/Nada além de
-    - Semelhante ao "just".
+- `Função de limitação quantitativa`: Nada além de/Só/Apenas
+    - Semelhante ao "nothing but" ou "just".
+    - Costuma ser subjetivo.
     - Quantidade ou Amplitude. Ex.: Estou apenas comendo.
     - Exclusividade.
     - Também indica continuidade como no português. Ex.: `ガソリンの値段は上がっていくばかりだ` "O preço da gasolina só cresce".
     - Também tem uma nuance hiperbólica, exagerando o que diz respeito a "apenas".
-    - Informalmente pode ser usado como `ばっかり` ou `ばっか`.
-    - Costuma ser muito utilizado como uma variação de `ている`: `てばかりいる` "fazer nada além de".
+    - Informalmente pode ser usado como `ばっかり` ou `ばっか`. Em Osaka também é comum encontrar `ばっかし`.
+    - Costuma ser muito utilizado como uma variação de `ている`: `てばかりいる` "fazer nada além de". No discurso casual, muitas vezes o `いる` é omitido.
     - Também é muito utilizado conjuntivamente antes de `で` (com verbos e substantivos) ou `いて` (somente com verbos).
     - Quando usado antes da partícula `に`, também indica uma limitação do motivo: "simplesmente porque", "só porque".
         - É utilizado com palavras na forma atributiva. Comumente usando com verbos no pretérito.
@@ -342,13 +343,6 @@
 - `Função de ação recente`: Acabar de
     - Quando usado com o verbo na forma `た`.
     - Indica algo que acabou de acontecer.
-
-### こそ
-
-- `Função enfática`: dá ênfase ao que se fala. "Precisamente", "exatamente", "certamente"
-    - Ex.: `私こそマネージャーです` "Sou EU o gerente".
-    - Substitui as partículas `を` ou `が`.
-    - Também costuma ser utilizada após a partícula `から` para indicar "precisamente porque".
 
 ### どころか
 
@@ -359,6 +353,14 @@
 - `Função de possibilidade`: "talvez".
 
 ## <ruby>係<rt>かかり</rt>助<rt>じょ</rt>詞<rt>し</rt></ruby> - De ligação
+
+> [!NOTE]
+> As partículas `は`, `も`, `でも` e `さえ` podem ser relacionadas através do que se espera sobre o que se ligam:
+>
+> - `は`: o complemento é esperado; nada inusitado.
+> - `も`: o complemento é incluído no que se é esperado; pode ser inusitado.
+> - `でも`: o complemento pode ou não ser incluído no que se é esperado; pode ser inusitado.
+> - `さえ`: o completo está totalmente fora do que se é esperado; é, por natureza, inusitado.
 
 ### は
 
@@ -391,6 +393,28 @@
     - É utilizada em sequência, após cada item considerado. Ex.: `ケーキでもクッキーでも...` "Seja bolo ou biscoito...".
 - `Função de alternativa`: "ou outra coisa", "ou... ou"
     - Usada com substantivos para indicar alternativas para o que se fala. Ex.: `コーヒーでも` "café ou outra coisa"; `コーヒーでもお茶でも` "ou café, ou chá"
+
+### さえ
+
+- `Função de limitação ou adição`: "(até/nem) mesmo".
+    - Costuma ser usada com outras partículas e costuma ser utilizada com frases negativas, indicando "nem mesmo".
+    - Por consequência, costuma lidar com os casos extremos de uma ação.
+- `Função de estipulação`: "se ao menos", "desde que".
+    - Quando o verbo que vem a seguir está na forma condicional (geralmente `ば`).
+
+### しか
+
+- `Função de limitação negativa`: Só/Somente
+    - Indica condescendência, desagrado, insuficiência.
+    - É utilizado apenas com frases negativas.
+    - Diferente de `だけ`, que indica uma opção dentre várias, esta indica que sempre houve somente uma opção.
+
+### こそ
+
+- `Função enfática`: dá ênfase ao que se fala. "Precisamente", "exatamente", "certamente"
+    - Ex.: `私こそマネージャーです` "Sou EU o gerente".
+    - Substitui as partículas `を` ou `が`.
+    - Também costuma ser utilizada após a partícula `から` para indicar "precisamente porque".
 
 ## <ruby>接<rt>せつ</rt>続<rt>ぞく</rt>助<rt>じょ</rt>詞<rt>し</rt></ruby> - Conjuntivas
 
@@ -447,7 +471,7 @@
         - Para associar com a função contrastiva, pode-se pensar como um "mas hein..." sem função semântica, após a frase introdutória.
 - `Função suavizadora`: pode suavizar uma pergunta ou uma situação negativa, utilizando de um leve contraste para tal. Ex.: `パン買ったけど、食べる？` "Eu trouxe pão, (mas) você quer?"
 - `けれども` Honorífico (Teineigo)
-    - O `も` é opcional em contextos mais casuais.
+    - O `も` é opcional em contextos mais casuais. Também é possível encontrar `けども`.
 
 ### たら・だら
 
@@ -522,10 +546,10 @@
 
 ### ので・なので vs から・だから
 
-- `ので・なので` é mais suave (portanto mais educado), com um tom explicativo-observativo: "como X ocorreu, então Y ocorreu".
+- `ので・なので` é mais suave e objetivo (portanto mais educado), com um tom explicativo-observativo: "como X ocorreu, então Y ocorreu".
     - Indica uma consequência lógica (resultado): Y ocorreu porque X ocorreu, porém poderia ter ocorrido sem X.
-        - Ou seja, não é naturalmente usado com suposições e opiniões.
-- `から・だから` é mais explícito, tem um tom mais justificativo: "Y aconteceu por causa de X".
+        - Ou seja, não é naturalmente usado com suposições e opiniões. Justamente pelo tom explicativo de `の`.
+- `から・だから` é mais explícito e subjetivo, tem um tom mais justificativo: "Y aconteceu por causa de X".
     - Indica uma causalidade (causa): Y ocorreu por causa de X, não poderia ter ocorrido sem X.
 - Devido a essa distinção entre o foco lógico e o causativo, `ので` é melhor traduzido como "devido a" e `から` como "porque/por causa de".
 - Essas formas são mais comuns para representar "porque" em frases conjuntivas. Em frases onde busca-se simplesmente responder uma pergunta, é mais comum utilizar os explicativos `んだ・んです・のだ・のです` e a abreviação de `ので`: `んで`.
@@ -551,9 +575,16 @@
     - Na verdade, para seu uso hipotético, só é utilizada quando o resultado da hipótese é incerto.
     - Também costuma ser bastante utilizada em situações contrafactuais (ou seja, uma hipótese que não poderia ser real). Ex.: `私がペンギンなら、飛ぼうとするだろう` "Se eu fosse um pinguim, tentaria voar".
 
-> [!NOTE]
+> [!TIP]
+> A partícula `なら` pode ser pensada como a "partícula `は` das condicionais", marcando a situação hipotética como um tópico a ser debatido. `は` → "Quanto à isso"; `なら` → "Se é quanto a isso".
+
+> [!IMPORTANT]
 > Note que `と` e `ば` não podem ser usados para indicar as vontades ou intenções do falante.
 > `ば` pode ser usado nesses casos apenas com verbos situacionais, como `ある`, `いる`, `ている`, formas potenciais e adjetivos.
+
+> [!IMPORTANT]
+> Note também que somente `と` e `たら・だら` possuem funções temporais ("quando"). Porém, `と`, por sua nuance de resultado inevitável, tem mais o sentido de "sempre que".
+> Também note que elas possuem uma sobreposição com <font size="5"><code><ruby>時<rt>とき</rt></ruby></code></font>, porém esta simplesmente indica um ponto no tempo, sem qualquer relação causal.
 
 ### ながら vs <ruby>間<rt>あいだ</rt></ruby>に vs うちに
 
@@ -564,9 +595,23 @@
 
 ### だけ vs しか vs ばかり vs ただ
 
-- `だけ` é quantativo, indica uma opção entre mais de uma.
-- `しか` indica insuficiência, apenas uma opção existente.
-- `ばかり` indica frequência ou excesso.
-- `ただ` indica que algo é "nada além de", "nada de especial".
+- `だけ` é neutro e quantativo, indica uma opção entre mais de uma.
+- `しか` indica insuficiência, escassez ou arrependimento, apenas uma opção existente ("nada além de"). Requer uma frase negativa e só pode ser usado com substantivos.
+    - Ainda existe `だけしか`, que enfatiza a insuficiência e tem uma conotação de pena, frustração ou reclamação.
+- `ばかり` indica tendência, frequência ou excesso. Costuma ter uma conotação de crítica quando usada fora de construções gramaticais.
+- `ただ` indica que algo é "meramente", "simplesmente", "nada além de", "nada de especial".
     - Usado no começo de frases, costuma acompanhar a partícula `の`.
     - Não é uma partícula.
+
+> [!NOTE]
+> Enquanto `だけ` captura um único momento ou quantidade, `ばかり` indica um padrão que se repete.
+> Como por exemplo: `テレビを見ているだけだ` "Eu só estou assistindo TV" (neutro, apenas uma ação) vs `テレビを見てばかりいる` "Eu só fico assistindo TV" (crítica, excesso de ação).
+
+> [!NOTE]
+> Enquanto `しか` trabalha com absolutos, `ばかり` indica uma tendência.
+> Como por exemplo: `このパン屋はパンしか売っていない` "Esta padaria só vende pão" (o único produto vendido é pão) vs `このパン屋はパンばかり売っている` "Essa padaria só vende pão" (o produto mais vendido é, de longe, pão).
+
+### ～たばかり vs ～たところ
+
+- Em `～たばかり`, o tempo recente é subjetivo e flexível, enquanto em `～たところ` é objetivo e imediato.
+- Somente `～たところ` pode ser utilizado para modificar um substantivo. Ex.: `買ったところのカビゴンのぬいぐるみ` "A pelúcia do Snorlax que acabei de comprar"

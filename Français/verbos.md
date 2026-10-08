@@ -106,7 +106,7 @@
 - `Balayer` Varrer
     - `Passer le balai`
 - `Plonger` Mergulhar
-    - `Faire de la plongée`
+    - `Faire de la plongée` Fazer mergulho
 - `Nettoyer` Limpar
 - `Réserver` Reservar
 - `Renvenser` Derrubar/Derramar
@@ -290,7 +290,7 @@
 - `Domestiquer` Domesticar
 - `S'enregistrer` Registrar-se/Fazer check-in
 - `Confirmer` Confirmar
-- `Décoller` Decolar
+- `Décoller` Decolar/Descolar
 - `Attacher` Prender (cintos de segurança, etc)
 - `Retarder` Atrasar
 - `Contrôler` Revisar/Inspecionar
@@ -443,6 +443,7 @@
 - `Dénoncer` Denunciar
 - `Attaquer en justice` Levar à justiça
 - `Balancer` Contar/Desembuchar
+- `Secouer` Balançar/Chacoalhar/Sacudir
 - `Soupçonner` Suspeitar
 - `S'expatrier` Expatriar-se
 - `Se saluer` Cumprimentar-se
@@ -479,6 +480,19 @@
 - `Pencher` Inclinar
     - `Se pencher` Inclinar-se/Investigar
 - `Angoisser` Preocupar/Estressar
+- `Décaler` Tirar do lugar/Mover do local original
+- `Lâcher` Soltar/Largar/Alargar
+- `Percer` Perfurar
+- `Visser` Parafusar/Enroscar
+- `Déchirer` Rasgar
+- `Écarquiller` Escancarar
+- `Avouer` Admitir/Confessar
+- `Gonfler` Inflar/Encher
+- `Effondrer` Desmoronar/Colapsar
+- `Deviner` Adivinhar
+- `Bâiller` Bocejar
+- `Hausser` Aumentar/Elevar
+    - `Hausser les épaules` Dar de ombros
 
 ## -ir Verbes
 
@@ -583,6 +597,7 @@
 - `Affaiblir` Enfraquecer
 - `Salir` Sujar
 - `Pourrir` Apodrecer
+- `Saisir` Agarrar/Segurar
 
 ## -re Verbes
 
@@ -594,6 +609,7 @@
     - `Être un carton` Ser um sucesso
     - `Être à la retraite/être retraité` Estar aposentado
     - `Être à la bourre` Estar atrasado (gíria)
+    - `Être à l'affût` Estar atento/Estar de olho
     - `Être en retard` Estar atrasado (por culpa própria)
     - `Être en feu` Estar queimando
     - `Être en baisse` Estar em baixa/Estar diminuindo
@@ -631,6 +647,8 @@
     - `Faire pipi` Fazer xixi
     - `Faire conossaince` Conhecer/Familiarizar-se
     - `Faire preuve` Demonstrar/Exibir
+    - `Faire semblant` Fingir
+    - `Faire exprès` Fazer de propósito
     - `Faire confiance à` Confiar
     - `Faire plaisir à` Agradar
     - `Faire comme ça` Fazer assim
@@ -735,6 +753,7 @@
     - `Se détendre` Relaxar/Descontrair
 - `Ramasser` Pegar/Coletar/Recolher
 - `Admettre` Admitir
+- `Atteindre` Alcançar
 
 ## Les Verbes Défectueux - Verbos Defectivos
 

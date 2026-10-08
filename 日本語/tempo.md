@@ -32,6 +32,7 @@
 
 ### Períodos do dia
 
+- <font size="5"><code><ruby>昼<rt>ちゅう</rt>夜<rt>や</rt></ruby></code></font> Dia e noite
 - <font size="5"><code><ruby>時<rt>じ</rt>刻<rt>こく</rt></ruby></code></font> Hora (específica)
 - <font size="5"><code><ruby>真<rt>ま</rt>夜<rt>よ</rt>中<rt>なか</rt></ruby></code></font> Meia-noite
 - <font size="5"><code><ruby>夜<rt>よ</rt>中<rt>なか</rt></ruby></code></font> Madrugada
@@ -43,8 +44,10 @@
 - <font size="5"><code><ruby>午<rt>ご</rt>前<rt>ぜん</rt>中<rt>ちゅう</rt></ruby></code></font> (Na) manhã
     - Se refere ao período antes de meio-dia ou "durante a manhã".
 - <font size="5"><code><ruby>昼<rt>ひる</rt></ruby></code></font> Dia (Período antes da noite)/Meio dia
-- <font size="5"><code><ruby>昼<rt>ひる</rt>間<rt>ま</rt></ruby></code></font> Dia (Período antes da noite)
+    - Mais comum como meio-dia.
+- <font size="5"><code><ruby>昼<rt>ひる</rt>間<rt>ま</rt></ruby></code></font> Dia (Período antes da noite)/De dia/Durante o dia
     - Mais comumente usada.
+    - <font size="5"><code><ruby>日<rt>にっ</rt>中<rt>ちゅう</rt></ruby></code></font> Mais formal
 - <font size="5"><code><ruby>夕<rt>ゆう</rt>日<rt>ひ</rt></ruby>・<ruby>日<rt>ひ</rt></ruby>の<ruby>入<rt>い</rt></ruby>り</code></font> Pôr do Sol
 - <font size="5"><code><ruby>夕<rt>ゆう</rt>方<rt>がた</rt></ruby></code></font> Tarde/Entardecer (Das 3 até cerca de 7 horas)
 - <font size="5"><code><ruby>夕<rt>ゆう</rt></ruby>べ</code></font> Anoitecer (Depois das 7)
@@ -103,7 +106,9 @@
     - <font size="5"><code><ruby>今<rt>いま</rt></ruby>まで</code></font> Até agora
     - <font size="5"><code><ruby>今<rt>いま</rt>頃<rt>ごろ</rt></ruby></code></font> A esta hora
     - <font size="5"><code>たった<ruby>今<rt>いま</rt></ruby></code></font> Exatamente agora/Neste minuto
+        - `ただいま` Alternativa
 - <font size="5"><code><ruby>後<rt>あと</rt></ruby></code></font> Depois
+    - <font size="5"><code><ruby>後<rt>のち</rt></ruby>ほど</code></font> Formal
     - <font size="5"><code><ruby>後<rt>ご</rt></ruby></code></font> Após/Depois de (advérbio)
         - <font size="5"><code>(の)<ruby>後<rt>あと</rt></ruby></code></font> Casual
         - <font size="5"><code><ruby>数<rt>すう</rt>秒<rt>びょう</rt>後<rt>ご</rt></ruby></code></font> Alguns segundos depois
@@ -115,12 +120,14 @@
     - <font size="5"><code><ruby>先<rt>さき</rt></ruby>に</code></font> Antes de/Primeiro/Antes (advérbio)
         - A mudança brusca no sentido se deve à relatividade das atividades. Ambas estão no futuro, porém uma será realizada antes da outra, o que dá o sentido.
     - Indica um futuro menos imediato e específico, diferente de `後`.
+- <font size="5"><code><ruby>当<rt>とう</rt>時<rt>じ</rt></ruby></code></font> Naquela ocasião
 
 ### Relativo ao dia
 
 - <font size="5"><code><ruby>一昨日<rt>おととい</rt></ruby></code></font> Anteontem
 - <font size="5"><code><ruby>昨<rt>きの</rt>日<rt>う</rt></ruby></code></font> Ontem
 - <font size="5"><code><ruby>今<rt>きょ</rt>日<rt>う</rt></ruby></code></font> Hoje
+    - <font size="5"><code><ruby>本<rt>ほん</rt>日<rt>じつ</rt></ruby></code></font> Formal
 - <font size="5"><code><ruby>明日<rt>あした</rt></ruby></code></font> Amanhã
     - <font size="5"><code><ruby>明<rt>あ</rt>日<rt>す</rt></ruby></code></font> Formal
 - <font size="5"><code><ruby>明<rt>みょう</rt>朝<rt>ちょう</rt></ruby></code></font> Amanhã de manhã
@@ -142,6 +149,7 @@
 - <font size="5"><code><ruby>前<rt>ぜん</rt>回<rt>かい</rt></ruby></code></font> Da última vez
 - <font size="5"><code><ruby>次<rt>じ</rt>回<rt>かい</rt></ruby></code></font> Da próxima vez
 - <font size="5"><code><ruby>同<rt>どう</rt>時<rt>じ</rt></ruby></code></font> Mesmo tempo
+- <font size="5"><code><ruby>現<rt>げん</rt>代<rt>だい</rt></ruby></code></font> Tempos modernos/Dias de hoje
 
 #### Divisões fundamentais do tempo
 
@@ -159,7 +167,8 @@
 - <font size="5"><code><ruby>休<rt>きゅう</rt>日<rt>じつ</rt></ruby></code></font> Feriado/Dia de folga
     - Pode ser um feriado nacional ou designado pela instituição. Tem uma nuance mais oficial que `休み`.
 - <font size="5"><code><ruby>祝<rt>しゅく</rt>日<rt>じつ</rt></ruby></code></font> Feriado nacional
-- <font size="5"><code>ひる<ruby>休<rt>やす</rt></ruby>み</code></font> Pausa pro almoço
+- <font size="5"><code><ruby>昼<rt>ひる</rt>休<rt>やす</rt></ruby>み</code></font> Pausa pro almoço
+- <font size="5"><code><ruby>昼<rt>ひる</rt>寝<rt>ね</rt></ruby></code></font> Soneca da tarde/Siesta
 - `さいご` Último
 - <font size="5"><code><ruby>暇<rt>ひま</rt></ruby>な<ruby>時<rt>とき</rt></ruby>・<ruby>暇<rt>ひま</rt></ruby></code></font> Tempo livre
 - <font size="5"><code><ruby>瞬<rt>しゅん</rt>間<rt>かん</rt></ruby></code></font> Momento/Instante
@@ -230,12 +239,17 @@
 
 **Usar <font size="5"><code><ruby>秒<rt>びょう</rt></ruby></code></font> para se referir ao segundo.**
 
-## <ruby>日<rt>ひ</rt></ruby>にち - Datas
+## <ruby>日<rt>ひ</rt>付<rt>づけ</rt></ruby> - Datas
+
+> [!NOTE]
+> A palavra <font size="5"><code><ruby>日<rt>ひ</rt>付<rt>づけ</rt></ruby></code></font> se refere a uma data marcada ou registrada, enquanto <font size="5"><code><ruby>日<rt>ひ</rt></ruby>にち</code></font> é uma data em que algum evento acontece, geralmente associada com organização de agenda.
 
 - <font size="5"><code><ruby>生<rt>せい</rt>年<rt>ねん</rt>月<rt>がっ</rt>日<rt>ぴ</rt></ruby></code></font> Data de nascimento
+- <font size="5"><code><ruby>元<rt>がん</rt>旦<rt>たん</rt></ruby></code></font> Ano Novo (primeiro dia)
 - <font size="5"><code><ruby>正<rt>しょう</rt>月<rt>がつ</rt></ruby></code></font> Ano Novo
-    - Primeiros três dias do ano.
+    - Se refere ao período festivo: os primeiros dias do ano (geralmente a primeira semana ou os primeiros três dias).
     - <font size="5"><code>お<ruby>正<rt>しょう</rt>月<rt>がつ</rt></ruby></code></font> Teineigo
+- <font size="5"><code><ruby>新<rt>しん</rt>年<rt>ねん</rt></ruby></code></font> Ano Novo (conceito)
 - `バレンタインデー` Dia dos namorados (14/02)
     - As mulheres é que costumam dar presentes.
 - `ホワイトデー` Dia Branco (14/03)
@@ -351,6 +365,7 @@
 ## <ruby>天<rt>てん</rt>気<rt>き</rt></ruby> - Clima
 
 **<font size="5"><code><ruby>気<rt>き</rt>候<rt>こう</rt></ruby></code></font> se refere ao clima a longo prazo ou o clima de uma área em geral.**
+**<font size="5"><code><ruby>天<rt>てん</rt>候<rt>こう</rt></ruby></code></font> se refere a uma condição climática e geralmente é usado como uma alternativa formal ou noticiosa.**
 
 - <font size="5"><code><ruby>晴<rt>は</rt></ruby>れ</code></font> Limpo/Ensolarado
 - <font size="5"><code><ruby>曇<rt>くも</rt></ruby>り</code></font> Nublado
@@ -366,7 +381,10 @@
 
 ## <ruby>季<rt>き</rt>節<rt>せつ</rt></ruby> - Estações
 
+- <font size="5"><code><ruby>春<rt>しゅん</rt>夏<rt>か</rt>秋<rt>しゅう</rt>冬<rt>とう</rt></ruby></code></font> As quatro estações
 - <font size="5"><code><ruby>春<rt>はる</rt></ruby></code></font> Primavera
+    - <font size="5"><code><ruby>春<rt>しゅん</rt>分<rt>ぶん</rt></ruby></code></font> Equinócio de primavera/Equinócio vernal
 - <font size="5"><code><ruby>夏<rt>なつ</rt></ruby></code></font> Verão
 - <font size="5"><code><ruby>秋<rt>あき</rt></ruby></code></font> Outono
+    - <font size="5"><code><ruby>秋<rt>しゅう</rt>分<rt>ぶん</rt></ruby></code></font> Equinócio de outono
 - <font size="5"><code><ruby>冬<rt>ふゆ</rt></ruby></code></font> Inverno

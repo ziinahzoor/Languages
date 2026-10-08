@@ -1,7 +1,7 @@
 # <ruby>片<rt>かた</rt>仮<rt>か</rt>名<rt>な</rt></ruby> - Katakana
 
 > [!NOTE]
-> O silabário japonês é chamado <font size="5"><code><ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt></ruby></code></font>.
+> O silabário japonês é chamado <font size="5"><code><ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt>図<rt>ず</rt></ruby></code></font> ou, mais simplesmente, <font size="5"><code><ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt></ruby></code></font>.
 > As linhas de consoantes são chamadas <font size="5"><code><ruby>行<rt>ぎょう</rt></ruby></code></font>. Ex.: A linha `カ` é dita <font size="5"><code>カ<ruby>行<rt>ぎょう</rt></ruby></code></font>
 > As colunas das vogais são chamadas <font size="5"><code><ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code><ruby>列<rt>れつ</rt></ruby></code></font>. Ex.: A coluna `イ` é dita <font size="5"><code>イ<ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code>イ<ruby>烈<rt>れつ</rt></ruby></code></font>.
 

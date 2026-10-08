@@ -159,6 +159,7 @@
     - Note que de forma positiva, é mais comum utilizar `必ず` do que esta construção.
 - Ao encadear adjetivos para descrever um substantivo, podemos usar tanto a forma continuativa quando a forma base do adjetivo. Ex.: `
 広くてきれいな家` ou `広いきれいな家`. Não é possível usar a forma base para encadear adjetivos se eles não forem ligados a um substantivo.
+- Usada com `する` para indicar "fazer/tornar [ADJETIVO]".
 
 > [!NOTE]
 > Quando a forma adverbial se liga à `ない`, é comum inserir a partícula `は` entre os dois para ênfase.
@@ -182,6 +183,9 @@
 - A forma subjetiva pode ser usada apenas com alguns adjetivos e indica algo que é específico para o locutor.
     - Geralmente a forma verbal plana associada a tais adjetivos termina em `む` e quase sempre são relacionados a sentimentos e emoções. Também com adjetivos que usam o kanji de "sabor": <font size="5">`味`</font>.
 
+> [!TIP]
+> A diferença, no geral, é que a forma subjetiva é mais metafórica, enquanto a objetiva é mais literal. Ex.: `甘さ` "doçura" (literalmente "o quão doce") e `甘み` "doçura" (subjetivamente "o sabor doce").
+
 ### Forma pronomial
 
 - Serve para se referir a um elemento previamente mencionado, utilizando somente sua caracterização por meio de um adjetivo.
@@ -191,7 +195,9 @@
 
 - Na forma aparente, troca-se o radical negativo `ない` por `なさそう`.
     - Para adjetivos い também pode-se usar como alternativa a forma aparente positiva + `じゃない`, semelhante a um adjetivo な
-- Quando algum adjetivo se refere a uma emoção, ele só pode ser usado para falar de si. Para se referir a outra pessoa, remove-se o `い` e adiciona-se o verbo auxiliar `がる`.
+- Quando algum adjetivo se refere a uma emoção, ele só pode ser usado para falar de si. Para se referir a outra pessoa, remove-se o `い` (ou diretamente para adjetivos-な) e adiciona-se o verbo auxiliar `がる` (de certa forma transformando o adjetivo em verbo).
+- De forma similar, podemos usar `がり` ao invés de `がる` para nominalizar o adjetivo, como em `寒がり` "pessoa que sente frio facilmente".
+    - Apenas para adjetivos-い.
 
 > [!CAUTION]
 > Quando essa forma é utilizada sem remover o sufixo `-い` dos adjetivos-い ou se liga a adjetivos-な com `だ`, na verdade ela tem uma nuance auditiva (e não visual), indicando que ouviu-se dizer que algo é como descrito pelo adjetivo.

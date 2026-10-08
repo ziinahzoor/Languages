@@ -33,6 +33,7 @@
 - `Perfecto` Perfeito
 - `Interesante` Interessante
 - `Interesado` Interessado
+    - "Oportunista" quando usado com `ser`.
 - `Cansado`
 - `Diferente`
 - `Distinto`
@@ -296,3 +297,19 @@
 - `Céntrico` Central
 - `Inestable` Instável
 - `Húmedo` Úmido
+- `Fatal`
+    - Também usado para indicar que algo é ruim ou terrível.
+- `Tierno` Terno/Delicado
+- `Predecible` Previsível
+- `Entretenido` Divertido
+- `Deprimente`
+- `Podrido` Podre
+- `Asequible` Acessível
+- `Sano` Saudável
+- `Ajeno` Alheio
+- `Cobarde` Covarde
+- `Caradura` Cara-de-pau/Sem-vergonha
+- `Enganchado` Viciado
+- `Adicto` Viciado
+- `Atento` Atencioso
+- `Terco` Teimoso

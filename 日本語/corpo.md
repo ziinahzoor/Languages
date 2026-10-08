@@ -1,6 +1,7 @@
 # <ruby>体<rt>からだ</rt></ruby> - Corpo
 
 - <font size="5"><code><ruby>身<rt>しん</rt>体<rt>たい</rt></ruby></code></font> Corpo (formal)
+- <font size="5"><code><ruby>全<rt>ぜん</rt>身<rt>しん</rt></ruby></code></font> Corpo inteiro
 - <font size="5"><code><ruby>体<rt>からだ</rt></ruby>の<ruby>部<rt>ぶ</rt>位<rt>い</rt></ruby></code></font> Parte do corpo
 - <font size="5"><code><ruby>四<rt>し</rt>肢<rt>し</rt></ruby></code></font> Membro (perna ou braço)
 - <font size="5"><code><ruby>器<rt>き</rt>官<rt>かん</rt></ruby></code></font> Órgão
@@ -72,6 +73,7 @@
 - <font size="5"><code><ruby>手<rt>て</rt></ruby>の<ruby>甲<rt>こう</rt></ruby></code></font> Dorso da mão
 - <font size="5"><code><ruby>手<rt>て</rt></ruby>の<ruby>平<rt>ひら</rt></ruby></code></font> Palma
 - <font size="5"><code><ruby>素<rt>す</rt>手<rt>で</rt></ruby></code></font> Mão vazia
+- <font size="5"><code><ruby>両<rt>りょう</rt>手<rt>て</rt></ruby></code></font> Ambas as mãos
 
 ## <ruby>下<rt>か</rt>半<rt>はん</rt>身<rt>しん</rt></ruby> - Inferiores
 
@@ -124,6 +126,7 @@
 - <font size="5"><code><ruby>腱<rt>けん</rt></ruby></code></font> Tendão
 - <font size="5"><code><ruby>静<rt>じょう</rt>脈<rt>みゃく</rt></ruby></code></font> Veia
 - <font size="5"><code><ruby>血<rt>ち</rt></ruby></code></font> Sangue
+- <font size="5"><code><ruby>神<rt>しん</rt>経<rt>けい</rt></ruby></code></font> Nervo
 
 ### <ruby>骨<rt>ほね</rt></ruby> - Ossos
 
@@ -155,5 +158,8 @@
 
 ## Relacionado
 
+- <font size="5"><code><ruby>心<rt>しん</rt>身<rt>しん</rt></ruby></code></font> Mente e corpo
 - <font size="5"><code><ruby>表<rt>ひょう</rt>情<rt>じょう</rt></ruby></code></font> Expressão facial
+- <font size="5"><code><ruby>笑<rt>え</rt>顔<rt>がお</rt></ruby></code></font> Sorriso
+- <font size="5"><code><ruby>笑<rt>わら</rt></ruby>い</code></font> Risada
 - <font size="5"><code><ruby>裸足<rt>はだし</rt></ruby></code></font> Descalço

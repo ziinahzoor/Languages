@@ -74,12 +74,12 @@
 
 ## Idade
 
-- `Neuf` Novo (Condição)
+- `Neuf` Novo (Condição/Objetivo)
     - `Tout neuf` Novo em folha
     - Não é um adjetivo BAGS.
-- `Nouveau` Novo (Pra mim)
+- `Nouveau` Novo (Subjetivo)
     - `Nouvel` Se começa com som de vogal
-- `Nouvelle` Nova (Pra mim)
+- `Nouvelle` Nova (Subjetivo)
 - `Jeune` Jovem
 - `Vieux` Velho
     - `Vieil` Se começa com som de vogal
@@ -303,6 +303,10 @@
 - `Dramatique` Dramático
 - `Déjanté` Excêntrico/Maluco
 - `Serein` Sereno/Tranquilo
+- `Malin` Maligno
+    - Também é uma gíria para "astuto", "esperto" ou "sagaz".
+- `Poli` Educado
+- `Sensé` Sensato
 
 ## Gosto
 
@@ -389,6 +393,7 @@
 - `En mesure de` Capaz de
 - `Programmé` Programado
 - `Au courant` Atualizado
+- `Coincé` Preso/Emperrado
 
 ### Físicas
 
@@ -412,6 +417,7 @@
 - `Ferme` Firme
 - `Surgelé` Congelado
 - `Pourri` Podre/Apodrecido
+- `Bouche bée` Boquiaberto
 
 ## Sentimento/Emoção
 
@@ -457,6 +463,7 @@
 - `Réel` Real
 - `Décevant` Decepcionante
 - `En sueur` Suando
+- `Dans tous ses états` Agitado/Em pânico
 
 ## Qualidade
 
@@ -541,6 +548,7 @@
 - `Proche` Próximo (Perto)
 - `Direct` Direto
 - `Issu` Originado
+- `Arrière` Traseiro
 
 ## Nível
 

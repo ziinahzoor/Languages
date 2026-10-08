@@ -19,6 +19,8 @@
 - <font size="5"><code><ruby>是<rt>ぜ</rt>非<rt>ひ</rt></ruby></code></font> Certamente/Com certeza
     - Possui um tom encorajador
 - <font size="5"><code><ruby>必<rt>かなら</rt></ruby>ず</code></font> Sempre (Sem exceção)/Certamente/Sem dúvidas
+    - <font size="5"><code><ruby>必<rt>かなら</rt></ruby>ずしも</code></font> Não necessariamente/Nem sempre
+        - Usado com frases negativas.
 - `なるほど` Correto/De fato
 - <font size="5"><code><ruby>実<rt>じつ</rt></ruby>は</code></font> Na verdade
 
@@ -33,6 +35,10 @@
     - `いえ` Mais utilizado no discurso honorífico
     - `ううん`
 
+## Comparação
+
+- `そっくり` Exatamente igual
+
 ## Modo
 
 - <font size="5"><code><ruby>大<rt>だい</rt>丈<rt>じょう</rt>夫<rt>ぶ</rt></ruby></code></font> Bem/Ok
@@ -41,6 +47,7 @@
     - Costuma ser utilizado ao realizar ações apropriadamente, de forma completa ou suficiente.
 - `きちんと` Apropriadamente/Precisamente
 - `ちょうど` Exatamente/Precisamente
+    - Geralmente usado de forma temporal pra indicar "acabar de", "agora há pouco" ou qualquer situação que tenha acontecido há pouquíssimo tempo.
 - <font size="5"><code><ruby>本<rt>ほん</rt>当<rt>とう</rt></ruby>に</code></font> Realmente/Verdadeiramente
     - `ほんまに` Kansai-ben
 - <font size="5"><code><ruby>誠<rt>まこと</rt></ruby>に</code></font> Sinceramente/Verdadeiramente
@@ -59,12 +66,14 @@
 - `すっかり` Inteiramente/Completamente/Totalmente
 - <font size="5"><code><ruby>全<rt>ぜん</rt>然<rt>ぜん</rt></ruby></code></font> Nem um pouco/De forma alguma
     - Usado com frases negativas. Apesar disso, casualmente é comum encontrar em frases positivas indicando "totalmente" ou "completamente", como <font size="5"><code><ruby>全<rt>ぜん</rt>部<rt>ぶ</rt></ruby></code></font>.
+- `さっぱり` Completamente
 - `まっすぐ` Direto/Diretamente
 - `ぴったり` Justo/Firmemente/Perfeitamente
 - `うまく` Habilmente/Habilidosamente
 - <font size="5"><code><ruby>特<rt>とく</rt></ruby>に</code></font> Particularmente/Especialmente
 - <font size="5"><code><ruby>別<rt>べつ</rt></ruby>に</code></font> Não particularmente/Separadamente/Exceto
     - Usado com frases negativas no primeiro caso.
+    - Com frases negativas, tem um sentido mais semelhante a "não é que", ou "na verdade não".
 - <font size="5"><code><ruby>別<rt>べつ</rt>々に</ruby></code></font> Separadamente
 - <font size="5"><code><ruby>別<rt>べつ</rt></ruby>なく</code></font> Independentemente de/Sem distinção de
     - É um substantivo e deve ser usado com `の`.
@@ -72,19 +81,26 @@
 - <font size="5"><code><ruby>砕<rt>くだ</rt>けた</ruby><ruby>言<rt>い</rt>い</ruby><ruby>方<rt>かた</rt></ruby></code></font> Casualmente/De maneira informal
 - `たまたま` Por acaso/Inesperadamente
   <font size="5"><code><ruby>細<rt>こま</rt></ruby>かく</code></font> Minuciosamente
-- <font size="5"><code><ruby>急<rt>きゅう</rt></ruby>に</code></font> De repente/Abruptamente/Inesperadamente
+- <font size="5"><code><ruby>急<rt>きゅう</rt></ruby>に</code></font> De repente/Abruptamente/Inesperadamente (mudança rápida)
     - <font size="5"><code><ruby>突<rt>とつ</rt>然<rt>ぜん</rt></ruby></code></font> Formal
+- <font size="5"><code><ruby>不<rt>ふ</rt>意<rt>い</rt></ruby>に</code></font> De repente/Abruptamente/Inesperadamente (surpresa)
 - <font size="5"><code><ruby>必<rt>ひっ</rt>死<rt>し</rt></ruby>に</code></font> Freneticamente/Desesperadamente
     - <font size="5"><code><ruby>必<rt>ひっ</rt>死<rt>し</rt></ruby>になって</code></font> Desesperadamente/Pela própria vida
 - <font size="5"><code><ruby>各<rt>かく</rt>自<rt>じ</rt></ruby></code></font> Cada um/Individualmente
-- `ずっと` Continuadamente/O tempo inteiro/Desde sempre/Para sempre
+- `ずっと` O tempo inteiro/Desde sempre/Para sempre/Continuadamente/Por muito/Bem mais
     - `ずーっと` Enfático
+    - De maneira geral, pode ser entendido como um "intervalo extremamente grande".
     - Também pode ser usado depois de `から` para indicar que algo acontece desde aquele ponto.
     - Tem uma nuance de "cada vez mais", mas em questão espaçial e temporal ao invés de intensidade.
     - Também usado para indicar "desde sempre" e "para sempre".
     - Fora do contexto temporal, também é usado em comparações para indicar uma distância considerável: "muito mais", "de longe".
 - `やっぱり` Mesmo assim/Como esperado/No fim das contas
     - Também pode ser usado de forma interjetiva como "eu sabia!".
+    - `やっぱ` Abreviação casual
+    - `やはり` Formal
+- `さすが` Como era de se esperar (de)/Naturalmente
+    - Costuma indicar algo inevitável e é muito usado como elogio.
+    - Também pode ser usado de forma nominativa com o mesmo sentido: `さすがの味ですね` "O sabor é de se esperar, não é?!".
 - <font size="5"><code><ruby>偶<rt>ぐう</rt>然<rt>ぜん</rt></ruby></code></font> Por acaso
 - <font size="5"><code><ruby>絶<rt>ぜっ</rt>対<rt>たい</rt></ruby>・<ruby>絶<rt>ぜっ</rt>対<rt>たい</rt></ruby>に</code></font> Absolutamente/Definitivamente
 - `のんびり` De maneira despreocupada/De maneira relaxada/No lazer
@@ -125,12 +141,21 @@
 - `ふわり` Gentilmente
     - Advérbio-と
 - `もしかして` Por acaso/Se não estou enganado
-- `もしかしたら` Talvez/Por algum acaso
+- `もしかしたら・もしかして・もしかすると` Talvez/Por algum acaso (começo de frases)
+    - Costuma ser utilizado com `かもしれない` para enfatizá-lo.
 - `じかに` Diretamente/Em pessoa
 - <font size="5"><code><ruby>勝<rt>かっ</rt>手<rt>て</rt></ruby>に</code></font> Arbitrariamente/Sem pedir/Sem permissão
-- <font size="5"><code><ruby>無<rt>む</rt>理<rt>り</rt></ruby>やり</code></font> À força
+- <font size="5"><code><ruby>無<rt>む</rt>理<rt>り</rt></ruby>やり</code></font> À força/Contra a vontade
 - <font size="5"><code><ruby>元<rt>もと</rt>々<rt>もと</rt></ruby></code></font> Originalmente/Por natureza/Desde o início
 - <font size="5"><code><ruby>単<rt>たん</rt></ruby>に</code></font> Simplesmente/Meramente
+- `ばかに` Ridiculamente
+- <font size="5"><code><ruby>一<rt>いち</rt>度<rt>ど</rt></ruby>に</code></font> De uma só vez
+- <font size="5"><code><ruby>仲<rt>なか</rt>良<rt>よ</rt></ruby>く</code></font> Harmoniosamente/Dar-se bem/Estar em bons termos
+- <font size="5"><code><ruby>直<rt>ただ</rt></ruby>ちに</code></font> Diretamente
+- `そっと` Suavemente/Gentilmente/Secretamente/Furtivamente/Escondido
+- <font size="5"><code><ruby>前<rt>まえ</rt>向<rt>む</rt></ruby>きに</code></font> Positivamente
+- <font size="5"><code><ruby>殊<rt>こと</rt></ruby>に</code></font> Especialmente/Particularmente
+- <font size="5"><code><ruby>急<rt>きゅう</rt>激<rt>げき</rt></ruby>に</code></font> Drasticamente
 
 ## Intensidade/Quantidade
 
@@ -155,6 +180,7 @@
     - `ガチ` Coloquial (Seriamente)
     - <font size="5"><code><ruby>超<rt>ちょう</rt></ruby></code></font> Coloquial (Super)
     - `えらい` Kansai-ben
+    - Também pode ser utilizado com frases negativas (geralmente com o verbo no potencial) para indicar impossibilidade.
 - `あまり` Não muito
     - `あんまり` Casual
     - Geralmente usado com frases negativas
@@ -173,6 +199,7 @@
 - <font size="5"><code><ruby>数<rt>かず</rt>々<rt>かず</rt></ruby></code></font> Muitos/Numerosos/Vários
 - `たくさん` Muitos (Quantidade)
     - `ぎょうさん・ようさん` Kansai-ben
+    - `いっぱい` Casual
 - `たいへん` Muito/Extremamente (mais subjetivo)
 - <font size="5"><code><ruby>非<rt>ひ</rt>常<rt>じょう</rt></ruby>に</code></font> Extremamente (mais objetivo)
 - <font size="5"><code><ruby>一<rt>いっ</rt>生<rt>しょう</rt>懸<rt>けん</rt>命<rt>めい</rt></ruby></code></font> O máximo possível/O melhor possível/Da melhor forma possível
@@ -203,6 +230,7 @@
     - Em frases negativas significa "dificilmente", "quase não", "quase nunca".
 - <font size="5"><code><ruby>半<rt>はん</rt>分<rt>ぶん</rt></ruby></code></font> Metade
 - <font size="5"><code><ruby>全<rt>ぜん</rt>部<rt>ぶ</rt></ruby></code></font> Tudo/Totalmente
+- <font size="5"><code><ruby>益<rt>ます</rt>々<rt>ます</rt></ruby></code></font> Cada vez mais
 - <font size="5"><code><ruby>段<rt>だん</rt>々<rt>だん</rt></ruby></code></font> Gradualmente/Pouco a pouco/Passo a passo/Cada vez mais
     - Indica uma progressão/mudança gradual
     - Advérbio-と
@@ -219,6 +247,8 @@
     - Se refere à quantidade ou capacidade, diferente de `すべて` que foca mais na totalidade.
 - <font size="5"><code><ruby>思<rt>おも</rt></ruby>い<ruby>切<rt>き</rt></ruby>り</code></font> Com todas as forças
 - <font size="5"><code><ruby>次<rt>つぎ</rt>々<rt>つぎ</rt></ruby>に</code></font> Um por um/Um após o outro
+- `いつもより` Mais do que o normal
+- `さらに` Ainda mais/Além do mais
 
 ## Tempo
 
@@ -230,9 +260,11 @@
 - <font size="5"><code><ruby>又<rt>また</rt></ruby></code></font> De novo
     - Geralmente escrito em kana.
     - Quando conecta duas orações, tem o sentido de "e também/adicionalmente", semelhante a `それに`, porém é mais utilizado na escrita.
+- <font size="5"><code><ruby>再<rt>ふたた</rt></ruby>び</code></font> Novamente/Mais uma vez/Outra vez (formal)
 - `まだ` Ainda
     - `まだまだ・まだです` Ainda não
 - `もう` Já
+    - `すでに` Formal/Escrito
     - <font size="5"><code>もう<ruby>少<rt>すこ</rt>し</ruby></code></font> Um pouco mais
     - `もう一つ` Mais uma coisa/Mais um...
     - `もういちど` Mais uma vez
@@ -241,22 +273,30 @@
 - <font size="5"><code><ruby>間<rt>ま</rt></ruby>もなく</code></font> Em breve/Logo
     - É mais usado em contextos informativos
     - Geralmente indica um tempo mais curto e concreto que `もうすぐ`.
-- `すぐ・すぐに` Imediatamente/Neste momento/Sem demora
+- `すぐ・すぐに` Sem demora/Imediatamente/Neste momento
+    - Também pode ser usado espacialmente como "por perto".
+    - Também pode ser usado como "facilmente", "sem dificuldade".
 - <font size="5"><code><ruby>今<rt>いま</rt></ruby>すぐ</code></font> Imediatamente/Pra já/Agora mesmo
+    - Indica mais urgência que `すぐ`.
+    - <font size="5"><code><ruby>直<rt>ただ</rt></ruby>ちに</code></font> Formal
+        - Também pode ser usado espacialmente como "diretamente".
+- <font size="5"><code><ruby>今<rt>いま</rt>頃<rt>ごろ</rt></ruby></code></font> Por volta dessa época
 - `さっき` Agora há pouco/Pouco tempo atrás/Uns minutos atrás/Agorinha/Mais cedo
     - <font size="5"><code><ruby>先<rt>さき</rt></ruby>ほど</code></font> Formal
 - <font size="5"><code><ruby>最<rt>さい</rt>近<rt>きん</rt></ruby></code></font> Recentemente/Ultimamente
 - <font size="5"><code>この<ruby>頃<rt>ごろ</rt></ruby></code></font> Ultimamente/Hoje em dia
-- <font size="5"><code><ruby>決<rt>けっ</rt></ruby>して</code></font> Nunca/De forma alguma
+- <font size="5"><code><ruby>決<rt>け</rt></ruby>して・<ruby>決<rt>けっ</rt></ruby>して</code></font> Nunca/De forma alguma/Asseguradamente não
     - Usado com frases negativas.
 - <font size="5"><code><ruby>滅<rt>めっ</rt>多<rt>た</rt></ruby>に</code></font> Raramente
-- <font size="5"><code><ruby>時々<rt>ときどき</rt></ruby></code></font> Às vezes
+- <font size="5"><code><ruby>時<rt>とき</rt>々<rt>どき</rt></ruby></code></font> Às vezes (frequência)
+- <font size="5"><code><ruby>時<rt>とき</rt></ruby>には</code></font> Tem vezes que/Às vezes (cenário específico ou exceção)
 - `たまに` Ocasionalmente/De vem em quando
 - `よく` Frequentemente
     - Quando diretamente antes do verbo, pode significar "bem, de maneira habilidosa, propriamente"
 - <font size="5"><code><ruby>大<rt>たい</rt>抵<rt>てい</rt></ruby></code></font> Geralmente (frequência)/Na maior parte das vezes
 - `だいたい` Cerca de/Mais ou menos/Basicamente/No geral/Geralmente (grau ou quantidade)
     - Pode-se visualizar como o "contorno" ou "esboço" de algo.
+    - Indica a essência ou o resumo do que se fala.
 - `いつも` Sempre
 - `いつまでも` Para sempre
 - `いついつまでも` Indefinidamente
@@ -286,22 +326,24 @@
     - Similar a `とうとう`, porém mais dramático e formal/literário.
 - <font size="5"><code><ruby>先<rt>さき</rt></ruby>に</code></font> Antes/Anteriormente/Primeiro/De antemão
 - <font size="5"><code><ruby>時<rt>じ</rt>間<rt>かん</rt>通<rt>どお</rt></ruby>り</code></font> Na hora
-- <font size="5"><code><ruby>今<rt>いま</rt>頃<rt>ごろ</rt></ruby></code></font> Por volta dessa época
-- <font size="5"><code><ruby>間<rt>あいだ</rt></ruby>に</code></font> Enquanto/Entre
-    - Indica um intervalo.
+- <font size="5"><code><ruby>中<rt>なか</rt></ruby></code></font> Enquanto/Ao que
+- <font size="5"><code><ruby>間<rt>あいだ</rt></ruby></code></font> Enquanto/Entre
+    - <font size="5"><code><ruby>間<rt>あいだ</rt></ruby>に</code></font> Indica que o segundo evento começa e termina durante o intervalo do primeiro.
+        - Sem a partícula, geralmente nos referimos a hábitos.
+    - Indica um intervalo, um período específico em que algo acontece.
     - Indica que uma ação ocorre durante certo estado ou condição, diferente de `ながら`, que indica duas ações simultâneas.
     - Requer `の` após substantivos e `な` após adjetivos-な.
 - `うちに` Enquanto/Enquanto ainda
-    - Tem a nuance de algo acontecer durante um intervalo ou condição ideal.
+    - Tem a nuance de algo acontecer durante um intervalo ou condição ideal, ou seja, uma janela de oportunidade.
     - Ao que `間に` geralmente indica todo o intervalo, `うちに` costuma indicar um ponto específico de um intervalo.
     - `ないうちに` Antes que/Sem que
         - Usado com a forma negativa de verbos. É semelhante à `前に`, porém indica que o resultado é desfavorável.
-- `いったん` Por enquanto
+- `いったん` Um pouco (temporal)/Por enquanto/Uma vez que
 - <font size="5"><code><ruby>時<rt>じ</rt>間<rt>かん</rt>通<rt>どお</rt></ruby>り</code></font> Na hora (exata)
 - <font size="5"><code>いつの<ruby>間<rt>ま</rt></ruby>にか</code></font> Antes que alguém perceba/Antes que eu percebesse
 - <font size="5"><code><ruby>日<rt>ひ</rt>々<rt>び</rt></ruby></code></font> Cada dia/Dia após dia/Dia a dia
 - <font size="5"><code><ruby>年<rt>ねん</rt>々<rt>ねん</rt></ruby></code></font> Cada ano/Ano após ano
-- <font size="5"><code><ruby>先<rt>せん</rt>日<rt>じつ</rt></ruby></code></font> Outro dia/Esses dias/Um dia desses/Há poucos dias.
+- <font size="5"><code><ruby>先<rt>せん</rt>日<rt>じつ</rt></ruby></code></font> Outro dia/Esses dias/Um dia desses/Há poucos dias
 - `たびに` Cada vez que/Sempre que
 - <font size="5"><code><ruby>改<rt>あらた</rt></ruby>めて</code></font> De novo/Outra vez
     - Tem a nuance de realizar novamente, mas com uma nova perspectiva.
@@ -352,6 +394,8 @@
 - <font size="5"><code><ruby>一人<rt>ひとり</rt></ruby>で</code></font> Sozinho
 - <font size="5"><code><ruby>自<rt>じ</rt>分<rt>ぶん</rt></ruby>で</code></font> Sozinho/Por mim mesmo/Por si mesmo
 - <font size="5"><code><ruby>一<rt>いっ</rt>緒<rt>しょ</rt></ruby>に</code></font> Juntos
+- <font size="5"><code><ruby>共<rt>とも</rt></ruby>に</code></font> Juntos
+    - Geralmente formal, literário, ou quando se quer indicar um destino ou objetivo compartilhado.
 - <font size="5"><code><ruby>皆<rt>みな</rt></ruby>で</code></font> Todos juntos
 - `とちゅう` No caminho
 - `どうぞ` Gentilmente
@@ -367,6 +411,13 @@
 - `それぞれ` Cada um
 - `ついでに` Aproveitando que/Já que/Enquanto
 - `かえって` Pelo contrário/Em vez disso/Ao invés
+- `むしろ` Ao invés/Pelo contrário
+    - Usado no início de frases
+- `つまり` Em suma/Em outras palavras/Resumindo
+- `かえって` Pelo contrário/Ao invés disso/Na verdade
+    - Costuma ser usado para indicar que algo é o oposto do esperado.
+- `なんでも` Pelo que ouvi dizer/Aparentemente
+    - Usado no início de frases.
 
 ## Auxiliares
 
@@ -375,7 +426,8 @@
 - `はず` Deve/Deveria (lógico)
     - Indica algo lógico, ou seja, baseando-se nos fatos, deve acontecer.
     - Indica expectativa
-    - `はずがない` Não pode ser que/É improvável que/Dificilmente
+    - `はずがない` Não pode ser que/É improvável que/De jeito nenhum que/Dificilmente
+        - `はずない` Casual
 - `べき` Deve/Deveria (moral)
     - Indica um dever moral ou ético, ou seja, baseado no que se espera que seja feito. Costuma trazer um tom um pouco julgamental. Isso é diferente das outras formas que indicar "dever" como `なければ` e `なくては`, que geralmente indicam necessidades pessoais, regras ou obrigações e são baseadas em circunstâncias.
     - Usado após a forma de dicionário do verbo.
@@ -388,8 +440,10 @@
 - <font size="5"><code><ruby>通<rt>どお</rt></ruby>り</code></font> De acordo com/Assim como/Seguindo como
     - Indica concordância com um modelo. Não é utilizado para indicar uma fonte de informação.
 - <font size="5"><code><ruby>以<rt>い</rt>上<rt>じょう</rt></ruby></code></font> Mais de/Acima de (Inclusivo)
+    - Também é usado no fim de frases para indicar que não há mais nada a acrescentar, "é isso" ou "isso é tudo". Esse uso está relacionado à ideia de considerar o que foi escrito anteriormente como estando "acima".
 - <font size="5"><code><ruby>以<rt>い</rt>下<rt>か</rt></ruby></code></font> Menos de/Abaixo de/Até no máximo (Inclusivo)
     - Costuma indicar um limite superior.
+    - Também é usado para introduzir algo que segue, em relação à ideia do que vem "abaixo".
 - <font size="5"><code><ruby>未<rt>み</rt>満<rt>まん</rt></ruby></code></font> Menos de/Abaixo de (Exclusivo)
     - Costuma indicar um limite inferior.
 - <font size="5"><code><ruby>以<rt>い</rt>前<rt>ぜん</rt></ruby></code></font> Antes de
@@ -402,7 +456,7 @@
     - Indica algo que passou de um determinado valor ou limite.
     - Geralmente usado após contadores.
 - <font size="5"><code><ruby>中<rt>ちゅう・じゅう</rt></ruby></code></font> Durante/Enquanto/Por todo o(a)
-    - Pode ser usado para espaço e tempo.
+    - Pode ser usado para espaço e tempo, geralmente com substantivo.
     - Costuma ser usado com `に`.
     - Costuma ser lido como `ちゅう` quando indica um processo em que o espaço/tempo pode mudar dependendo da situação ou pessoa, como reuniões, aulas, visitas. "No processo de".
     - Costuma ser lido como `じゅう` quando indica que o espaço/tempo não muda, independente da situação, como um dia, um ano, casa, cidade, país.
@@ -421,12 +475,16 @@
     - Quando sufixado a nomes, geralmente indica algo que é característico da pessoa. Ex.: `リサ的` "de uma forma 'Lisa'", "isso é tão Lisa".
 - <font size="5"><code><ruby>全<rt>ぜん</rt>般<rt>ぱん</rt></ruby></code></font> Em geral/No geral
 - <font size="5"><code><ruby>街<rt>がい</rt></ruby></code></font> Área/Distrito/Rua
+- `あまり` Mais de/Mais que
+    - Usado após contadores.
+- `だらけ` Coberto de/Cheio de
+    - Utilizado com qualquer coisa que possa se espalhar.
 
 ## Prefixos
 
 **Não são considerados advérbios em japonês**
 
-- <font size="5"><code><ruby>真<rt>ま</rt></ruby></code></font> Completamente/Exatamente
+- <font size="5"><code><ruby>真<rt>ま</rt></ruby></code></font> Completamente/Exatamente/Precisamente
     - A leitura do kanji depende da coluna do primeiro kana da palavra a qual se liga:
         - Colunas `ま` e `な`: `まん`
         - Colunas `か` e `さ`: `まっ`
@@ -434,6 +492,9 @@
         - Cor `青い`: `まっ`, e o kanji `青` muda sua leitura de `あお` para `さお`
         - Cor `赤い`: `まっ`, e o kanji `赤` muda sua leitura de `あか` para `か`
 - <font size="5"><code><ruby>数<rt>すう</rt></ruby></code></font> Alguns/Vários/Uma quantidade de
-- <font size="5"><code><ruby>抗<rt>こう</rt></ruby></code></font> Anti
+- <font size="5"><code><ruby>抗<rt>こう</rt></ruby></code></font> Anti-
+    - Tem nuance de resistência, de ir contra.
+- <font size="5"><code><ruby>反<rt>はん</rt></ruby></code></font> Anti-
+    - Tem nuance de oposição ou reversão, de estar do outro lado.
 - <font size="5"><code><ruby>不<rt>ふ</rt></ruby></code></font> Não
 - <font size="5"><code><ruby>電<rt>でん</rt>子<rt>し</rt></ruby></code></font> Eletrônico

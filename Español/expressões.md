@@ -31,12 +31,27 @@
 - `Yo que tú` Se eu fosse você
 - `Resulta que` Acontece que
 - `A que no sabes...` Você não sabe...
+- `Pues nada` Pois é
+- `Ni papa` Bulhufas/Nada
+- `Valer la pena` Valer a pena
+    - `Merecer la pena` Alternativa
+- `Tirar la casa por la ventana` Não medir gastos
+- `Lo encuentro` Eu acho
+- `No lo dudes` Não hesite
+- `Subirse el vino a la cabeza` Ficar bêbado
+- `Pasarse el arroz` Ficar para a titia
+- `Ser un cielo` Ser um amor/Ser um anjo
+- `Estar como una cabra` Ser louco/Estar louco/Estar maluco
+- `Estar como un toro` Ser forte/Estar forte
+- `Ser un rata` Ser pão-duro/Ser mão-de-vaca
 
 ## Gírias
 
 - `Perro oso` Que vergonha/Vergonha alheia
 - `Un rato` Um pouco
 - `¡No manches!` Não acredito!/De jeito nenhum!
+- `La leche` Muito bom/Incrível (Espanha)
+- `Pan comido` Mamão com açúcar
 
 ### Gírias da internet
 

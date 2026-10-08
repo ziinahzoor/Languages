@@ -143,6 +143,8 @@
 - `Allez` Vamos lá
 - `C'est pas la peine` Não vale a pena
     - `Pas la peine` Abreviação
+- `Être logique` Fazer sentido
+- `Marché conclu` Negócio fechado
 
 ## Verlan
 

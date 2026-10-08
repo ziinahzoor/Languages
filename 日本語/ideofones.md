@@ -10,6 +10,7 @@
 - `きんきん` De forma estridente (Advérbio e verbo-する)
 - `ワイワイ` De forma barulhenta (Advérbio)
 - `もぐもぐ` Mastigando
+- `むにゃむにゃ` Balbuciando/Resmungando (Advérbio)
 
 ## <ruby>擬<rt>ぎ</rt>音<rt>おん</rt>語<rt>ご</rt></ruby> Sons da natureza ou objetos inanimados
 

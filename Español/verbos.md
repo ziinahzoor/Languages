@@ -6,9 +6,16 @@
 ## Los verbos -ar
 
 - `Estar`
-    - `Estar de acuerdo` Estar de acordo
+    - `Estar fabricado` Ser fabricado
     - `Estar listo` Estar pronto
+    - `Estar al tanto` Estar ciente/Estar a par
+    - `Estar de acuerdo` Estar de acordo
     - `Estar a tope` Estar lotado
+    - `Estar de baja` Estar de licença
+    - `Estar de moda` Estar na moda
+    - `Estar de suerte` Estar com sorte
+    - `Estar de broma` Estar brincando
+    - `Estar que trina` Estar furioso
 - `Hablar` Falar
 - `Necesitar` Necessitar
 - `Pagar`
@@ -31,6 +38,7 @@
 - `Practicar` Praticar
 - `Jugar` Brincar/Jogar/Tocar
 - `Tocar`
+    - `Tocar las palmas` Bater palmas
 - `Mirar` Olhar
 - `Cocinar` Cozinhar
 - `Usar`
@@ -55,12 +63,16 @@
 - `Cerrar` Fechar
 - `Pasar` Passar
     - `Pasárselo bien` Divertir-se/Passar bem
+    - `Pasar el rato` Passar o tempo
 - `Montar` Montar/Andar de
 - `Llegar` Chegar
 - `Derramar`
 - `Visitar`
 - `Ayudar` Ajudar
 - `Dar`
+    - `Dársele bien/mal` Ser bom/ruim em
+    - `Dar calabazas` Dar um fora
+    - `Dar igual` Dar na mesma/Ser indiferente
 - `Estornudar` Espirrar
 - `Probar` Provar/Experimentar
 - `Probarse` Experimentar
@@ -71,6 +83,7 @@
 - `Cantar`
 - `Quedar` Ficar/Juntar-se
     - `Quedarse` Manter
+    - `Quedarse en blanco` Dar branco
 - `Cambiar` Trocar
 - `Pensar`
 - `Ahogar` Afogar
@@ -174,6 +187,8 @@
 - `Picar` Picar/Coçar
     - Também pode ser "fazer um lanche"
 - `Importar`
+    - `Importar un huevo` Não dar a mínima
+        - Também encontrado na forma de diversos alimentos, como `pepino`, `comino`, `pimiento`, etc.
 - `Mezclar` Misturar
 - `Agregar` Adicionar
 - `Tumbarse` Deitar-se
@@ -239,7 +254,6 @@
 - `Mencionar`
 - `Sospechar` Suspeitar
 - `Multiplicar`
-- `Echarse la siesta` Tirar uma soneca
 - `Apuntarse` Topar/Estar dentro
 - `Peinarse` Pentear-se
 - `Alojar` Hospedar
@@ -247,15 +261,36 @@
 - `Exiliar` Exilar
 - `Pelar` Descascar
 - `Echar` Passar/Jogar/Lançar/Derramar/Despejar
+    - `Echarse la siesta` Tirar uma soneca
+    - `Echar de menos/Echar en falta` Sentir saudades (Espanha)
+- `Desechar` Descartar/Jogar fora
 - `Trocear` Cortar (em pedaços)/Retalhar
 - `Alegrarse` Alegrar-se
 - `Enamorarse` Apaixonar-se
 - `Enfadarse` Irritar-se/Zangar-se/Chatear-se
 - `Afeitarse` Barbear-se
+- `Contaminar` Poluir
+- `Trasladarse` Mudar-se
+- `Jubilarse` Aposentar-se
+- `Costarse` Ser difícil
+- `Callarse` Calar-se
+- `Fijarse` Perceber/Notar
+- `Caducar` Vencer/Passar da validade
+- `Derrochar` Desperdiçar
+- `Agotar` Esgotar
+- `Amenazar` Ameaçar
+- `Suministrar` Fornecer
+- `Licenciarse` Graduar-se/Formar-se
+- `Doctorarse` Terminar o doutorado
+- `Alabar` Elogiar
+- `Atascar` Obstruir/Travar
+- `Recaudar` Arrecadar
 
 ## Los verbos -er
 
 - `Ser`
+    - `Ser un plomo` Ser chato
+    - `Ser un hueso` Ser difícil/Ser osso
 - `Haber` Haver
 - `Comer`
 - `Beber`
@@ -263,9 +298,12 @@
     - `Tener éxito` Ter sucesso
     - `Tener ganas` Ter vontade
     - `Tener una avería` Enguiçar
+    - `Tener un lío` Ter um caso
+    - `Tener un flechazo` Ter uma queda por alguém
 - `Querer`
 - `Conocer` Conhecer
 - `Correr`
+- `Recorrer` Percorrer
 - `Saber`
     - `Saber a` Ter sabor de/Ter gosto de
 - `Leer` Ler
@@ -276,12 +314,18 @@
 - `Volver` Voltar
     - `Volverse` Tornar-se
 - `Hacer` Fazer
+    - `Hacer de` Interpretar/Atuar como
     - `Hacer clic` Clicar
     - `Hacer cola` Fazer fila
     - `Hacer caso` Prestar atenção
     - `Hacer burla` Zoar
-- `Hacerse` Tornar-se
-- `Creer` Acreditar
+    - `Hacer trampas` Enganar/Trair
+    - `Hacer bricolaje` Fazer trabalhos manuais
+    - `Hacerse de oro` Ganhar uma fortuna
+    - `Hacerse` Tornar-se
+    - `Hacerse la boca agua` Dar água na boca
+- `Creer` Acreditar/Crer (crenças, opiniões, considerações)
+    - `Creerse` Acreditar/Crer/Achar-se (opinião sobre si, descrença, surpresa)
 - `Toucher` Tocar
 - `Ver`
     - `Verse` Olhar/Parecer(-se)
@@ -290,6 +334,7 @@
     - É muito utilizado com pedidos em restaurantes. Ex.: `¿Qué le pongo?` "O que você gostaria (de pedir)?"
     - `Ponerse` Vestir/Calçar/Sentir-se
         - Usado com emoções para significar "ficar", "tornar-se".
+        - `Ponerse malo` Estragar
     - `Poner una película` Passar um filme
 - `Llover` Chover
 - `Poder`
@@ -331,18 +376,22 @@
 - `Suspender` Reprovar/Ser reprovado
 - `Cocer` Cozinhar
 - `Soler` Costumar
+- `Fallecer` Falecer
 
 ## Los verbos -ir
 
 - `Ir`
     - `Irse` Sair
     - `Ir de compras` Fazer compras
+    - `Ir con/Ir a` Funcionar com (instrumental)
 - `Venir` Vir
 - `Vivir` Viver
 - `Morir` Morrer
 - `Escribir` Escrever
 - `Salir` Sair
     - `Salir de copas` Sair para beber
+    - `Salir de juerga` Sair para se divertir
+    - `Salir de marcha` Sair para se divertir
 - `Dormir`
     - `Dormirse` Dormir demais
 - `Abrir`
@@ -386,3 +435,4 @@
 - `Competir`
 - Recibir
 - `Aburrirse` Entediar-se
+- `Invertir` Investir/Inverter

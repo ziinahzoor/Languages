@@ -52,11 +52,12 @@
     - Pode-se ligar a substantivos usando a forma de dicionário do verbo: `に対する`
 - <font size="5"><code>に<ruby>基<rt>もと</rt></ruby>づいて</code></font> Baseado em
 - `…とおり` Como esperado/Como prometido
-- `ところ` Acabar de.../Estar prestes a...
+- `ところ` Acabar de/Estar prestes a
     - Quando usado após a forma plana indica "estar prestes a".
     - Quando usado após o passado indica "acabar de".
     - Quando usado após a forma contínua indica "estar no meio de".
-- `ところだった` Quase/Prestes a
+    - `とこ` Abreviação
+    - `ところだった` Estava quase/Estava prestes a
 - `…として` Como.../Do ponto de vista de...
 - `それから` Depois disso
 - `…にとって` Do ponto de vista de.../Para (no que diz respeito)...
@@ -111,6 +112,7 @@
 - `ということは` Isso significa
 - `ということだ` É dito que/Significa que
 - `とのことだ` É dito que/Ouvi dizer que
+- `というわけだ` É por isso que/Essa é a razão para
 - `AというB` O/Um B chamado A.
 - `ごとに` Cada/A cada/Toda
     - Acontece todas as vezes, sem exceção
@@ -123,10 +125,15 @@
     - Quando o verbo está conjugado no passado, significa "acabar de", no sentido de ter finalizado a ação recentemente.
 - `じゃないか` Né?!/Não é?!
     - `じゃねー` Coloquial
-    - Também usado após o volicional para dar ênfase na solicitação.
+    - `んじゃないか・のじゃないか` Né?!/Não é?!/Eu diria que/Suponho que
+    - Também usado após o volicional para dar ênfase na solicitação. "Por que não...?", "Que tal se...?"
 - <font size="5"><code>...<ruby>必<rt>ひつ</rt>要<rt>よう</rt></ruby>がある</code></font> É preciso.../É necessário...
 - `AではなくてB・AじゃなくてB` Não A, mas B
+    - O `て` é opcional, mas removê-lo requer a utilização de uma vírgula antes de `B`: `Aではなく、B`.
+    - A partícula `は` é opcional, mas pelo aspecto contrastivo da expressão, é mais natural utilizar.
     - `AだけではなくてBも・AだけじゃなくてBも` Não somente A, mas também B
+        - As afirmações acima também são válidas aqui.
+        - Também é possível usar `ばかり` no lugar de `だけ`, mas soa mais formal.
 - <font size="5"><code><ruby>以<rt>い</rt>上<rt>じょう</rt></ruby></code></font> É só isso/Isso é tudo
 - <font size="5"><code><ruby>以<rt>い</rt>下<rt>か</rt></ruby></code></font> O restante/O seguinte
 - `のおかげで` Graças a/à
@@ -145,9 +152,6 @@
     - Informalmente, é mais comum usar `とき`.
 - <font size="5"><code>を<ruby>通<rt>とお</rt></ruby>して</code></font> Através de/Por meio de
 - <font size="5"><code><ruby>何<rt>なん</rt></ruby>と<ruby>言<rt>い</rt></ruby>えばいいかな</code></font> Como eu deveria dizer isso...?
-- `だけではなく` Não só... mas também
-    - `だけでなく` Abreviação
-    - Geralmente vem antes de uma vírgula. Se a vírgula não for utilizada, deve ser escrito como `だけではなくて`
 - <font size="5"><code><ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby></code></font> Muito tempo/Por muito tempo
 - `のせいで` Por causa de/Por culpa de
 - `なんとか` Alguma coisa/E tal/Fulano de tal
@@ -231,6 +235,7 @@
 - <font size="5"><code>XかはYによって<ruby>違<rt>ちが</rt></ruby>う</code></font> Se X, depende de Y
     - `XかはYによる` Abreviação
     - Indica possibilidades
+- `たとえ〜ても・たとえ〜でも` Supondo/Mesmo que seja o caso de
 - <font size="5"><code><ruby>訳<rt>わけ</rt></ruby>だ</code></font> Por isso/Por isso que/Então
 - <font size="5"><code><ruby>訳<rt>わけ</rt></ruby>ではない</code></font> Não é que/Não significa que/Não é como se
 - <font size="5"><code>と<ruby>同<rt>どう</rt>時<rt>じ</rt></ruby>に</code></font> Ao mesmo tempo/Ao mesmo tempo que
@@ -246,12 +251,30 @@
 - <font size="5"><code><ruby>構<rt>かま</rt></ruby>わない</code></font> Sem problema/Não importa/Não me importo
 - `からいうと・からいって・からいえば` Em termos de/Do ponto de vista de
     - Para usar com pessoas, costuma ser na forma <font size="5"><code>～の<ruby>立<rt>たち</rt>場<rt>ば</rt></ruby>からいうと</code></font> "posição", ou <font size="5"><code>～の<ruby>視<rt>し</rt>点<rt>てん</rt></ruby>からいうと</code></font> "ponto de vista".
+- `かというと・かといえば` O motivo de/A razão pela qual
+    - Usado com frases iniciadas por algum pronome interrogativo que indica motivo, como `どうして` ou `なぜ`.
+- `かというと・かといえば` Se eu dissesse que/Se me perguntar/Se eu tivesse que escolher
+    - Usado com frases iniciadas por algum pronome interrogativo, como `何で`, `何`, `どちら`, `誰` e `どの`.
+- `でいうと` Se dissermos que/Em termos de
+    - Costuma ser utilizado com `に当たる` "ser equivalente".
+- <font size="5"><code><ruby>一<rt>ひと</rt>言<rt>こと</rt></ruby>で<ruby>言<rt>い</rt></ruby>うと</code></font> Em uma só palavra/Resumindo
 - `ことから` Pelo fato de que/Devido ao fato de que
     - Vem depois da forma atributiva das palavras.
     - Indica um motivo baseado em um fato observado.
 - `ことだから` Já que.../Como se trata de...
     - Vem depois da forma atributiva das palavras.
     - Indica uma justificativa.
+- `というより` Em vez de/Ao invés de/Mais X que Y.
+- `AはもちろんB` Não somente A, mas (também) B.
+    - É bem formal.
+- <font size="5"><code>を<ruby>始<rt>はじ</rt></ruby>め</code></font> Não somente/Começando com
+- `まるで～ようだ・まるで～みたいだ` É como se fosse.../É como se estivesse...
+- `そこまで` Tão longe/Até esse ponto
+- <font size="5"><code>は<ruby>言<rt>い</rt></ruby>うまでもない</code></font> Nem é preciso dizer/É óbvio
+- `わけにはいかない` Não pode ser que/Não poder arriscar que/Não poder se dar ao luxo de
+- `ことか` Só Deus sabe/Quão
+    - Usado para indicar a magnitude de algo. Geralmente poético ou dramático.
+- `どうしても` Não importa o quê/Aconteça o que acontecer/De qualquer maneira/De todo jeito/A qualquer custo
 
 ## Provérbios
 

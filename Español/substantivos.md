@@ -31,6 +31,15 @@
 - `Catarata` Cachoeira
 - `Ola` Onda
 
+### Desastres
+
+- `Sequía` Seca
+- `Marea negra` Maré negra
+- `Desertización` Desertificação
+- `Maremoto`
+- `Inundación` Inundação
+- `Derrumbe` Deslizamento
+
 ### Los Materiales - Materiais
 
 - `Oro` Ouro
@@ -42,6 +51,7 @@
 - `Lana` Lã
 - `Algodón` Algodão
 - `Tela` Tecido 🚺
+- `Hierro` Ferro
 
 ## La Casa y Objetos - Casa e Objetos
 
@@ -234,6 +244,8 @@
 - `Jarabe` Xarope
 - `Aspiradora` Aspirador 🚺
 - `Fregona` Esfregão/Mop 🚺
+- `Vacuna` Vacina
+- `Portada` Capa (de álbum, revista, jornal, livro)
 
 ## Abstratos
 
@@ -353,6 +365,7 @@
 - `Deseo` Desejo
 - `Temperatura`
 - `Rebanada` Fatia
+- `Rodaja` Fatia circular
 - `Costo` Custo
 - `Colección` Coleção
 - `Pezado` Pedaço
@@ -435,6 +448,7 @@
 - `Inmigración` Imigração
 - `Reportaje` Reportagem
 - `Ley` Lei
+- `Caída` Queda
 - `Búsqueda` Busca
 - `Cultura`
 - `Sociedad` Sociedade
@@ -446,6 +460,25 @@
 - `Corte` Mico/Vergonha 🚹
 - `Cola` Fila
 - `Olor` Odor
+- `Contaminación` Poluição
+- `Guion` Roteiro
+- `Banda sonora` Trilha sonora
+- `Estreno` Estreia 🚹
+- `Indemnización` Indenização
+- `Titular` Manchete 🚹
+- `Riesgo` Risco
+- `Delincuencia` Criminalidade
+- `Argumento` Enredo/Narrativa/Trama 🚹
+- `Amenaza` Ameaça
+- `Obra maestra` Obra-prima
+- `Atasco` Obstrução/Trava/Congestionamento
+
+### Sentimentos
+
+- `Miedo` Medo
+- `Vergüenza` Vergonha
+- `Rabia` Raiva
+- `Incertidumbre` Incerteza
 
 ### Medidas
 
@@ -489,7 +522,8 @@
     - `Neumático` Pneu
 - `Bicicleta`
     - `Bici`
-- `Motocicleta` Moto
+- `Motocicleta`
+    - `Moto` Abreviação
 - `Avión` Avião
 - `Barco`
 - `Patineta` Skate
@@ -562,6 +596,14 @@
 - `Debate`
 - `Elección` Eleição
 - `Senderismo` Trilha/Caminhada 🚹
+- `Reciclaje` Reciclagem 🚹
+- `Bricolaje` Trabalho manual/Faça você mesmo
+- `Deterioro` Deterioração 🚹
+- `Timo` Golpe/Fraude 🚹
+- `Estafa` Fraude
+- `Subasta` Leilão 🚺
+- `Rodaje` Gravação 🚹
+- `Doblaje` Dublagem 🚹
 
 ### Compras
 
@@ -585,6 +627,7 @@
 - `Cajero automático` Caixa eletrônico
 - `Caja registradora` Caixa registradora
 - `Impuesto` Imposto
+- `Presupuesto` Orçamento
 
 ### La Escuela - Escola
 
@@ -592,6 +635,7 @@
 - `Estuche` Estojo
 - `Mochila`
 - `Asignatura` Matéria/Disciplina
+- `Tesis doctoral` Tese de doutorado
 
 ### Áreas de Estudo
 

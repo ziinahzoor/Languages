@@ -58,6 +58,7 @@
 
 ## La Casa - Casa
 
+- `Hogar` Lar
 - `Cocina` Cozinha
 - `Baño` Banheiro
     - `Servicios`
@@ -108,6 +109,7 @@
 - `Escuela` Escola
 - `Colegio` Escola 🚹
     - Na Espanha se refere especificamente à escola primária.
+    - `Cole` Abreviação
 - `Instituto` Instituto/Escola de ensino médio 🚹
 - `Ferrocarril` Ferrovia 🚹
 - `Estación` Estação
@@ -206,3 +208,9 @@
 - `Pirámide` Pirâmide
 - `Chalé`
 - `Peluquería` Cabelereiro 🚺
+- `Establecimiento` Estabelecimento
+- `Paso de cebra` Faixa de pedestres 🚹
+- `Bufete` Escritório de advocacia
+- `Chiringuito` Bar de praia/Quiosque/Barraca de praia 🚹
+- `Mesón` Taverna 🚹
+- `Taquilla` Bilheteria

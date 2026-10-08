@@ -68,15 +68,18 @@
 
 - `すみません` Com licença/Desculpa
     - Pode ser usado com a forma て para indicar "desculpa por...".
-    - `すまん` Casual/Masculina
-    - `ごめんなさい` Desculpa (Casual)
-        - `ごめん` Abreviação
-        - `ごめんね` Abreviação (geralmente feminina)
+    - `すいません` Abreviação (Casual/Falado)
+    - `すまない・すまん` Abreviação (Casual/Masculina)
+    - `すんまへん・すまへん・すいまへん・すまん` Kansai-ben
     - <font size="5"><code><ruby>失<rt>しつ</rt>礼<rt>れい</rt></ruby>します</code></font> Teineigo
         - Literalmente "estou sendo rude".
     - <font size="5"><code><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ありません</code></font> Sinto muito/Mil desculpas
         - <font size="5"><code><ruby>申<rt>もう</rt></ruby>し<ruby>訳<rt>わけ</rt></ruby>ございません</code></font> Kenjougo
-    - `すんまへん・すまへん・すいまへん・すまん` Kansai-ben
+- `ごめんなさい` Desculpa
+    - É mais casual que `すみません`, geralmente usado com pessoas mais próximas.
+    - Pode ser usado com a forma て para indicar "desculpa por...".
+    - `ごめん` Abreviação
+    - `ごめんね` Abreviação (geralmente feminina)
 - <font size="5"><code>お<ruby>気<rt>き</rt></ruby>の<ruby>毒<rt>どく</rt></ruby>に</code></font> Sinto muito em ouvir isso/Que pena
 
 ## Felicitações
@@ -109,6 +112,8 @@
 - <font size="5"><code>お<ruby>構<rt>かま</rt></ruby>いなく</code></font> Não precisava
     - Resposta humilde quando alguém oferece ou faz alguma coisa ou algum serviço.
 - <font size="5"><code>お<ruby>世<rt>せ</rt>話<rt>わ</rt></ruby>になりました</code></font> Obrigado por tudo/Estou em dívida com você
+    - <font size="5"><code>お<ruby>世<rt>せ</rt>話<rt>わ</rt></ruby>になっております</code></font> Obrigado pelo apoio contínuo
+        - É mais encontrado na abertura de e-mails para indicar algo no sentido de "espero que este e-mail o encontre bem".
 
 ## Concordância
 

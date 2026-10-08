@@ -7,11 +7,15 @@
 - <font size="5"><code><ruby>人<rt>ひと</rt></ruby></code></font> Pessoa
     - Também pode ser usado para referenciar "pessoas" em geral, ou seja, "outras pessoas".
     - <font size="5"><code><ruby>方<rt>かた</rt></ruby></code></font> Sonkeigo
+- <font size="5"><code><ruby>本<rt>ほん</rt>人<rt>にん</rt></ruby></code></font> A pessoa mesma/A pessoa em questão/Em pessoa
 - <font size="5"><code><ruby>人<rt>にん</rt>間<rt>げん</rt></ruby></code></font> Humano
 - <font size="5"><code><ruby>人<rt>じん</rt>類<rt>るい</rt></ruby></code></font> Humanidade
 - <font size="5"><code><ruby>皆<rt>みんな</rt></ruby></code></font> Todos/Pessoal/Todo mundo
     - <font size="5"><code><ruby>皆<rt>みな</rt></ruby></code></font> Quando usado com honoríficos.
-- <font size="5"><code><ruby>全<rt>ぜん</rt>員<rt>いん</rt></ruby></code></font> Todos (os membros de um grupo)
+- <font size="5"><code><ruby>員<rt>いん</rt></ruby></code></font> Membro
+    - Comumente encontrado como sufixo.
+    - <font size="5"><code><ruby>一<rt>いち</rt>員<rt>いん</rt></ruby></code></font> (Um) membro
+    - <font size="5"><code><ruby>全<rt>ぜん</rt>員<rt>いん</rt></ruby></code></font> Todos (os membros de um grupo)
 - <font size="5"><code><ruby>大<rt>おお</rt>勢<rt>ぜい</rt></ruby></code></font> Multidão
 - <font size="5"><code><ruby>人<rt>じん</rt>口<rt>こう</rt></ruby></code></font> População
 - <font size="5"><code><ruby>国<rt>こく</rt>民<rt>みん</rt></ruby></code></font> O Povo/A Nação
@@ -30,6 +34,7 @@
     - Também pode indicar um "companheiro", "camarada".
 - <font size="5"><code><ruby>観<rt>かん</rt>客<rt>きゃく</rt></ruby></code></font> Audiência
 - <font size="5"><code><ruby>歩<rt>ほ</rt>行<rt>こう</rt>者<rt>しゃ</rt></ruby></code></font> Pedestre
+- <font size="5"><code><ruby>通<rt>つう</rt>行<rt>こう</rt>人<rt>にん</rt></ruby></code></font> Transeunte
 
 ## Identidade
 
@@ -100,6 +105,7 @@
 - <font size="5"><code><ruby>人<rt>じん</rt>物<rt>ぶつ</rt></ruby></code></font> Personagem/Figura
 - <font size="5"><code><ruby>天<rt>てん</rt>才<rt>さい</rt></ruby></code></font> Gênio/Prodígio
 - <font size="5"><code><ruby>学<rt>がく</rt>者<rt>しゃ</rt></ruby></code></font> Estudioso/Erudito
+- <font size="5"><code><ruby>張<rt>ちょう</rt>本<rt>ほん</rt>人<rt>にん</rt></ruby></code></font> Pivô/Autor/Mandante
 
 ### Criminosos
 
@@ -118,7 +124,8 @@
     - Status formal.
 - `シングル` Solteiro
     - Indica mais o estilo de vida.
-- <font size="5"><code><ruby>住<rt>じゅう</rt>民<rt>みん</rt></ruby></code></font> Morador
+- <font size="5"><code><ruby>住<rt>じゅう</rt>民<rt>みん</rt></ruby></code></font> Habitante
+- <font size="5"><code><ruby>住<rt>じゅう</rt>人<rt>にん</rt></ruby></code></font> Morador
 - <font size="5"><code><ruby>犯<rt>はん</rt>人<rt>にん</rt></ruby></code></font> Culpado/Réu/Criminoso
 - <font size="5"><code><ruby>患<rt>かん</rt>者<rt>じゃ</rt></ruby></code></font> Paciente
 - <font size="5"><code><ruby>聞<rt>き</rt></ruby>き<ruby>手<rt>て</rt></ruby></code></font> Ouvinte/Entrevistador
@@ -126,13 +133,15 @@
 - <font size="5"><code><ruby>死<rt>し</rt>者<rt>しゃ</rt></ruby></code></font> Morto/Falecido
     - Também usado para se referir aos mortos em geral.
 - <font size="5"><code><ruby>死<rt>し</rt>体<rt>たい</rt></ruby></code></font> Cadáver
+- <font size="5"><code><ruby>病<rt>びょう</rt>人<rt>にん</rt></ruby></code></font> Enfermo
 
 ## Relacionais
 
 - <font size="5"><code><ruby>知<rt>し</rt></ruby>り<ruby>合<rt>あ</rt></ruby>い</code></font> Conhecido
 - <font size="5"><code><ruby>友<rt>とも</rt>達<rt>だち</rt></ruby></code></font> Amigo
     - <font size="5"><code><ruby>友<rt>ゆう</rt>人<rt>じん</rt></ruby></code></font> Formal
-- <font size="5"><code><ruby>親<rt>しん</rt>友<rt>ゆう</rt></ruby></code></font> Amigo próximo
+- <font size="5"><code><ruby>仲<rt>なか</rt>良<rt>よ</rt></ruby>し</code></font> Amigo próximo
+- <font size="5"><code><ruby>親<rt>しん</rt>友<rt>ゆう</rt></ruby></code></font> Amigo próximo/Melhor amigo
 - `パートナー` Parceiro/Companheiro
     - Tanto no sentido amistoso quanto romântico.
 - <font size="5"><code><ruby>同<rt>どう</rt>士<rt>し</rt></ruby></code></font> Companheiro/Camarada
@@ -156,12 +165,15 @@
     - <font size="5"><code><ruby>大<rt>おお</rt>家<rt>や</rt></ruby>さん</code></font> Sonkeigo
 - <font size="5"><code><ruby>年<rt>とし</rt>上<rt>うえ</rt></ruby></code></font> Mais velho
 - <font size="5"><code><ruby>年<rt>とし</rt>下<rt>した</rt></ruby></code></font> Mais novo
+- <font size="5"><code><ruby>目<rt>め</rt>上<rt>うえ</rt></ruby></code></font> Superior
+    - Qualquer relação em que a pessoa está acima: um superior no trabalho, professor, técnico, alguém mais velho.
 
 ## Profissões
 
 > [!NOTE]
 > Diversas profissões podem ser formadas por um substantivo + o sufixo <font size="5"><code><ruby>者<rt>しゃ</rt></ruby></code></font> "pessoa".
 
+- <font size="5"><code><ruby>社<rt>しゃ</rt>員<rt>いん</rt></ruby></code></font> Funcionário
 - <font size="5"><code><ruby>公<rt>こう</rt>務<rt>む</rt>員<rt>いん</rt></ruby></code></font> Funcionário público
 - <font size="5"><code><ruby>正<rt>せい</rt>社<rt>しゃ</rt>員<rt>いん</rt></ruby></code></font> Funcionário em tempo integral
 - `アルバイト` Funcionário em meio-período
@@ -170,6 +182,8 @@
 - `パート` Funcionário em meio-período
     - Geralmente donas de casa ou adultos retornando ao mercado
     - Costuma indicar trabalhos a longo-prazo.
+- <font size="5"><code><ruby>会<rt>かい</rt>社<rt>しゃ</rt>員<rt>いん</rt></ruby></code></font> Trabalhador de escritório
+- `サラリーマン` Trabalhador de escritório
 - <font size="5"><code><ruby>先<rt>せん</rt>生<rt>せい</rt></ruby></code></font> Professor/Doutor (Médico)/Advogado
     - É um título, mais generalizado como "mestre".
     - Não deve ser usado para falar de si.
@@ -188,8 +202,6 @@
 - <font size="5"><code><ruby>生<rt>せい</rt>徒<rt>と</rt></ruby></code></font> Pupilo/Aprendiz/Estudante (do fundamental ou médio)
 - `エンジニア` Engenheiro
 - `デザイナー` Designer
-- <font size="5"><code><ruby>会<rt>かい</rt>社<rt>しゃ</rt>員<rt>いん</rt></ruby></code></font> Trabalhador de escritório
-- `サラリーマン` Trabalhador de escritório
 - <font size="5"><code><ruby>駅<rt>えき</rt>員<rt>いん</rt></ruby></code></font> Atendente de trem
 - <font size="5"><code><ruby>警<rt>けい</rt>察<rt>さつ</rt>官<rt>かん</rt></ruby></code></font> Policial
     - <font size="5"><code><ruby>警<rt>けい</rt>官<rt>かん</rt></ruby></code></font> Abreviação mais comum
@@ -227,6 +239,10 @@
     - Geralmente um diretor de cinema ou treinador de esportes.
 - <font size="5"><code><ruby>会<rt>かい</rt>計<rt>けい</rt></ruby></code></font> Contador/Tesoureiro/Caixa
 - <font size="5"><code><ruby>市<rt>し</rt>長<rt>ちょう</rt></ruby></code></font> Prefeito
+- <font size="5"><code><ruby>詩<rt>し</rt>人<rt>じん</rt></ruby></code></font> Poeta
+- <font size="5"><code><ruby>博士<rt>はかせ</rt></ruby></code></font> Doutor/PhD/Especialista/Professor
+- <font size="5"><code><ruby>軍<rt>ぐん</rt>人<rt>じん</rt></ruby></code></font> Militar
+- <font size="5"><code><ruby>審<rt>しん</rt>判<rt>ぱん</rt></ruby></code></font> Árbitro/Juíz
 
 ### Profissões 士
 
@@ -290,13 +306,20 @@
 - <font size="5"><code><ruby>会<rt>かい</rt>長<rt>ちょう</rt></ruby></code></font> Diretor/Presidente (empresa)
 - <font size="5"><code><ruby>社<rt>しゃ</rt>長<rt>ちょう</rt></ruby></code></font> Diretor-executivo/Presidente-executivo/CEO (empresa)
 - <font size="5"><code><ruby>副<rt>ふく</rt>社<rt>しゃ</rt>長<rt>ちょう</rt></ruby></code></font> Vice-diretor/Vice-presidente (empresa)
+- <font size="5"><code><ruby>本<rt>ほん</rt>部<rt>ぶ</rt>長<rt>ちょう</rt></ruby></code></font> Diretor-geral/Gerente geral
 - <font size="5"><code><ruby>部<rt>ぶ</rt>長<rt>ちょう</rt></ruby></code></font> Chefe de departamento
 - <font size="5"><code><ruby>店<rt>てん</rt>長<rt>ちょう</rt></ruby></code></font> Gerente (de loja)
 - `マネージャー` Gerente (corporativo)
-- <font size="5"><code><ruby>課<rt>か</rt>長<rt>ちょう</rt></ruby></code></font> Gerente de seção
+- <font size="5"><code><ruby>課<rt>か</rt>長<rt>ちょう</rt></ruby></code></font> Gerente de departamento
 - <font size="5"><code><ruby>上<rt>じょう</rt>司<rt>し</rt></ruby></code></font> Superior/Chefe
 - <font size="5"><code><ruby>係<rt>かかり</rt></ruby>の<ruby>者<rt>もの</rt></ruby></code></font> Responsável/Encarregado
 - <font size="5"><code><ruby>部<rt>ぶ</rt>下<rt>か</rt></ruby></code></font> Subordinado
+- <font size="5"><code><ruby>隊<rt>たい</rt>長<rt>ちょう</rt></ruby></code></font> Capitão/Oficial comandante
+- <font size="5"><code><ruby>大<rt>たい</rt>将<rt>しょう</rt></ruby></code></font> General/Almirante
+    - Também usado para se referir a chefes ou líderes, inclusive em um contextos de exaltação ou brincadeira.
+- <font size="5"><code><ruby>主<rt>しゅ</rt>将<rt>しょう</rt></ruby></code></font> Capitão (de time)
+- <font size="5"><code><ruby>船<rt>せん</rt>長<rt>ちょう</rt></ruby></code></font> Capitão (de navio)
+- <font size="5"><code><ruby>機<rt>き</rt>長<rt>ちょう</rt></ruby></code></font> Capitão (de aeronave)
 
 ### Outras
 
@@ -413,6 +436,7 @@
     - <font size="5"><code><ruby>妻<rt>つま</rt></ruby></code></font> (Minha) esposa
         - <font size="5"><code><ruby>家<rt>か</rt>内<rt>ない</rt></ruby></code></font> Kenjougo, antiquado
         - <font size="5"><code><ruby>夫<rt>ふ</rt>人<rt>じん</rt></ruby></code></font> Sonkeigo, arcaico
+            - Também usado como um sufixo de tratamento, similar a "senhora" ou "madame".
 - <font size="5"><code><ruby>恋<rt>こい</rt>人<rt>びと</rt></ruby></code></font> Parceiro/Amante
 - <font size="5"><code><ruby>婿<rt>むこ</rt></ruby></code></font> Noivo/Genro
     - `しんろう` Noivo (Na cerimônia de casamento)
@@ -454,6 +478,7 @@
 - <font size="5"><code><ruby>人<rt>じん</rt>事<rt>じ</rt></ruby></code></font> Recursos Humanos
 - <font size="5"><code><ruby>軍<rt>ぐん</rt>隊<rt>たい</rt></ruby></code></font> Forças Armadas/Exército/Tropas
 - <font size="5"><code><ruby>議<rt>ぎ</rt>会<rt>かい</rt></ruby></code></font> Congresso/Parlamento/Assembleia Legislativa
+- <font size="5"><code><ruby>組<rt>くみ</rt>合<rt>あい</rt></ruby></code></font> Sindicato/Associação
 
 ## Conjuntos
 
@@ -471,6 +496,7 @@
 
 ## Figuras públicas e autoridades
 
+- <font size="5"><code><ruby>当<rt>とう</rt>局<rt>きょく</rt></ruby></code></font> Autoridade
 - <font size="5"><code><ruby>天<rt>てん</rt>皇<rt>のう</rt></ruby></code></font> Imperador do Japão
 - <font size="5"><code><ruby>大<rt>だい</rt>統<rt>とう</rt>領<rt>りょう</rt></ruby></code></font> Presidente
 - <font size="5"><code><ruby>首<rt>しゅ</rt>相<rt>しょう</rt></ruby></code></font> Primeiro-ministro/Chanceler/Premier
@@ -483,6 +509,7 @@
     - <font size="5"><code><ruby>征<rt>せい</rt>夷<rt>い</rt>大<rt>たい</rt>将<rt>しょう</rt>軍<rt>ぐん</rt></ruby></code></font> Termo oficial
         - "Comandante-chefe das Forças Expedicionárias contra os Bárbaros".
     - Líderes militares apontados pelo Imperador e líderes não-oficiais do Japão durante a maior parte do milênio 1000. Título hereditário.
+    - Tecnicamente significa "general", mas o termo se tornou intrínseco aos líderes militares do Japão, e portanto hoje não é utilizado para referenciar generais em um sentido moderno da palavra.
 - <font size="5"><code><ruby>大<rt>だい</rt>名<rt>みょう</rt></ruby></code></font> Daimiô
     - Senhores feudais subordinados aos xoguns.
 - <font size="5"><code><ruby>侍<rt>さむらい</rt></ruby></code></font> Samurai

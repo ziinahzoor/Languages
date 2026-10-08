@@ -131,6 +131,13 @@
         <td>どのような</td>
     </tr>
     <tr>
+        <th>Grau</th>
+        <td>こんなに</td>
+        <td>そんなに</td>
+        <td>あんなに</td>
+        <td>どんなに</td>
+    </tr>
+    <tr>
         <th>Símile (Antes de adjetivos)</th>
         <td>こんなにも</td>
         <td>そんなにも</td>
@@ -182,7 +189,8 @@
 - `どんな` Que (tipo)
     - `どない（な）` Kansai-ben
 - <font size="5"><code><ruby>何<rt>なに</rt></ruby></code></font> O que
-    - <font size="5"><code><ruby>何<rt>なん</rt></ruby></code></font> Usado com algum sufixo
+    - <font size="5"><code><ruby>何<rt>なん</rt></ruby></code></font> Usado com certos sufixos
+        - Geralmente contadores ou palavras começando com "d", "t" ou "n".
     - <font size="5"><code><ruby>何<rt>なん</rt>の</ruby></code></font> Que/Qual(is)/De que/De qual(is)
 - <font size="5"><code><ruby>誰<rt>だれ</rt></ruby></code></font> Quem
     - <font size="5"><code><ruby>何方<rt>どなた</rt></ruby></code></font> Honorífico (Sonkeigo)

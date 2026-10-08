@@ -211,3 +211,8 @@
     - É mais utilizado para indicar que um favor foi feito por terceiros.
     - "Eu gostaria que..." quando usado na forma de desejo (`たい`).
     - "Pode...?/Poderia...?" quando usado com a forma potencial ou negativa-interrogativa.
+
+<h2 id="var_constatativa">Forma て+はじめて - Constatativa</h2>
+
+- "Só depois que".
+- Em kanji: <font size="5"><code><ruby>初<rt>はじ</rt></ruby>めて</code></font>.

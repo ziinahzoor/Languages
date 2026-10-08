@@ -71,6 +71,7 @@
 - `Cereza` Cereja
 - `Durazno` Pêssego
     - `Melocotón` Espanha
+- `Aceituna` Azeitona
 
 ## Los Vegetales - Verduras
 
@@ -94,6 +95,7 @@
 - `Té` Chá
 - `Cerveza` Cerveja
 - `Alcohol` Álcool
+- `Vino espumoso` Espumante
 - `Champán` Champanhe
 - `Refresco` Refrigerante
 - `Limonada`
@@ -119,6 +121,7 @@
 - `Entrantes` Aperitivos de entrada
 - `Primer plato` Entrada 🚹
     - `Entrada` 🚺
+    - `Entremés` 🚹
 - `Segundo plato` Prato principal
 - `Postre` Sobremesa 🚹
 

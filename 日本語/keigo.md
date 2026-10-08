@@ -57,8 +57,10 @@
 ## <ruby>尊<rt>そん</rt>敬<rt>けい</rt>語<rt>ご</rt></ruby> - Discurso respeitoso
 
 - Tem o objetivo de exaltar a pessoa com quem se fala. Geralmente pessoas mais velhas, professores, superiores e clientes.
+    - Mas note que pelo tom formal, é mais comum usar com figuras superiores com as quais não se tem intimidade. Por exemplo, seria estranho utilizar o discurso respeitoso com seu chefe se vocês mantêm uma relação de amizade e conversam todo dia. Porém, ainda assim seria esperado usar o discurso educado, pela autoridade. Já com o CEO da empresa, por exemplo, seria adequado.
 - Não se usa para falar de si.
 - Geralmente usa os verbos na forma-い com os prefixos `お` (訓読み) e `ご` (音読み) e conjugação `〜になる` ou a forma passiva.
+    - Note que, apesar de gramaticalmente incorreto, é comum alguns nativos utilizarem uma combinação de ambos ou com algum verbo que já é por si, considerado respeitoso.
 - Alternativamente, pode-se usar verbo `なさる`.
 
 ## <ruby>謙<rt>けん</rt>譲<rt>じょう</rt>語<rt>ご</rt></ruby> - Discurso humilde
@@ -165,7 +167,7 @@
     <tr>
         <th><ruby>行<rt>い</rt></ruby>く</th>
         <td><ruby>行<rt>い</rt></ruby>きます</td>
-        <td rowspan="2">お<ruby>出<rt>い</rt></ruby>でになる・お<ruby>越<rt>こ</rt></ruby>しになる</td>
+        <td rowspan="2">いらっしゃる・お<ruby>出<rt>い</rt></ruby>でになる・お<ruby>越<rt>こ</rt></ruby>しになる</td>
         <td rowspan="2"><ruby>伺<rt>うかが</rt></ruby>う (Para lugares de respeito)・<ruby>参<rt>まい</rt></ruby>る</td>
     </tr>
     <tr>

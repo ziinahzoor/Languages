@@ -24,6 +24,8 @@
 - `Or` Ainda/Entretanto/Por acaso/Acontece que
 - `Sous prétexte que` Alegando que/Sob o pretexto de
 - `De crainte que` Por medo de que
+- `Vu que` Já que/Dado que/Visto que
+- `C'est pour ça que` É por isso que
 
 # Interjections - Interjeições
 
@@ -65,3 +67,4 @@
 - `Tant mieux` Ainda bem/Que bom
 - `Quel dommage` Que pena
 - `Comment ça?` Como assim?/Como é que é?
+- `Mince!` Droga!

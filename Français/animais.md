@@ -19,6 +19,7 @@
 - `Lapin` Coelho
 - `Baleine` Baleia
 - `Âne` Burro
+- `Écureuil` Esquilo
 
 ### Predadores
 
@@ -51,6 +52,7 @@
 
 - `Grenouille` Sapo 🚺
 - `Serpent` Cobra 🚹
+    - `Boa` Jiboia (família) 🚹
 
 ## Les Insectes et Les Arachnides - Insetos e Aracnídeos
 
@@ -78,6 +80,7 @@
 - `Fourrure` Pelo/Pele 🚺
 - `Aigrette` Penacho/Crista 🚺
 - `Arête` Espinha de peixe
+- `Queue` Cauda/Rabo 🚺
 
 ## Relacionado
 

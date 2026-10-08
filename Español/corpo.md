@@ -38,6 +38,14 @@
 - `Bulto` Caroço
 - `Llaga` Ferida/Úlcera
 
+## Sentidos
+
+- `Vista` Visão
+- `Oído` Audição 🚹
+- `Olfato`
+- `Gusto` Paladar
+- `Tacto` Tato
+
 ## Relacionado
 
 - `Peinado` Penteado

@@ -161,22 +161,40 @@
 > Mais intuitivo chamar de "forma receptiva".
 
 - `られる` para verbos ichidan e honoríficos.
-- Indica que algo está sofrendo a ação do verbo.
-- O agente causador geralmente é acompanhado pela partícula `に`.
+- O agente causador é marcado pela partícula `に`.
 - `ある` não possui forma passiva.
+
+<h4><ruby>直<rt>ちょく</rt>接<rt>せつ</rt>受<rt>うけ</rt>身<rt>み</rt></ruby> - Passiva direta</h4>
+
+- Forma mais comum, similar à forma passiva encontrada em outras línguas.
+- Indica que o sujeito está recebendo a ação do verbo. Ex.: `財布が盗まれた` "A carteira foi roubada".
+
+<h4><ruby>間<rt>かん</rt>接<rt>せつ</rt>受<rt>うけ</rt>身<rt>み</rt></ruby> - Passiva indireta</h4>
+
+- Forma exclusiva do japonês.
+- Aqui, o sujeito não está recebendo a ação do verbo, mas sim, sendo afetado por ele (podemos dizer que ele recebe somente a passividade da ação). O que sofre a ação do verbo é, na verdade, o objeto direto. Ex.: `(私が)財布を盗まれた` "Eu tive minha carteira roubada".
+- O sujeito nessa forma é afetado indiretamente (e geralmente negativamente) pela ação do verbo.
+    - É incomum usar a essa forma para ações positivas. Nesse caso, é mais comum usar a construção `てもらう`.
+- Note que esta é a única forma em que verbos intransitivos podem ser usados na forma passiva, já que não temos um objeto para transformar em sujeito. Ex.: `犬に死なれた` "O (meu) cachorro (me) morreu"
+    - Note também que a tradução em português acaba voltando à voz ativa pela impossibilidade de representar a nuance dessa construção. Tomando liberdade gramatical, a frase seria algo no sentido de "Fui afetado pelo cachorro estar morto/ter morrido".
+
+> [!TIP]
+> Pode-se dizer que o sujeito está literalmente _sofrendo_ a ação do verbo.
 
 <h3 id="var_causativa"><ruby>使<rt>し</rt>役<rt>えき</rt>形<rt>けい</rt></ruby> - Forma causativa (せる)</h3>
 
 - `させる` para verbos ichidan.
 - Geralmente significa obrigar ou permitir fazer algo. Ou nenhum, o agente causador pode ser estabelecido as condições para que a ação ocorra, por exemplo "fiz com que o cachorro tomasse o remédio (tendo colocado-o em sua comida)".
-- O agente que sofre a causa (ou realiza a ação) geralmente é acompanhado pela partícula `を` ou `に` dependendo se ele realiza a ação causada diretamente ou indiretamente. Ex.: `犬を食べさせる` (Fiz o cachorro comer) vs `犬に肉を食べさせる` (Fiz o cachorro comer carne).
-    - Geralmente a estrutura é `[Agente causador]は[Agente da ação]を[Verbo]` ou `[Agente causador]は[Agente da ação]に[Objeto da ação]を[Verbo]`
-    - Referindo ao agente da ação, `に` geralmente indica permissão e `を` indica obrigação.
+- O agente que sofre a causa (ou realiza a ação) geralmente é acompanhado pela partícula `を` ou `に` dependendo se ele realiza a ação causada diretamente ou indiretamente. Ex.: `犬を食べさせる・犬に食べさせる` (Fiz o cachorro comer) vs `犬に肉を食べさせる` (Fiz o cachorro comer carne).
+    - Geralmente a estrutura é `[Agente causador]は[Agente da ação](を・に)[Verbo]` ou `[Agente causador]は[Agente da ação]に[Objeto da ação]を[Verbo]`
+    - Ou seja, verbos transitivos não podem marcar o agente da ação com `を`, pois a partícula seria duplicada, enquanto que verbos intransitivos podem usar qualquer um dos dois.
+        - Referindo ao agente da ação, `に` geralmente indica permissão e `を` indica obrigação.
 - `ある` não possui forma causativa.
 - Exceções:
     - `する` → `させる`
     - `くる` → `こさせる`
 - A forma causativa pode ser ainda ligada com a forma-て a verbos de recebimento (como `もらう` e `いただく`) para indicar "tomar a liberdade de", "ter a honra de". Ex.: `手伝わせてもらう` "tomar a liberdade de ajudar"; `見させてもらう` "ter a honra de ver".
+- Casualmente abreviada para `す` (godan) e ``さす` (ichidan). Ex.: `食べさせる` → `食べさす`, `書かせる` → `書かす`.
 
 <h3 id="var_causativo-passiva"><ruby>使<rt>し</rt>役<rt>えき</rt>受<rt>うけ</rt>身<rt>み</rt>形<rt>けい</rt></ruby> - Forma causativo-passiva (せられる)</h3>
 
@@ -247,38 +265,38 @@
 
 - É a forma que indica a finalidade ou propósito de ir ou vir de algum lugar. Ex.: `勉強しに行く` "Ir (para) estudar", `買いに来る` "Vir (para) comprar".
 
-<h3 id="var_refazer"> Forma de refazer (<ruby>直<rt>なお</rt>す</ruby>)</h3>
+<h3 id="var_refazer"> Forma de refazer (直す)</h3>
 
 - É a forma utilizada para indicar que a ação será refeita. Ex.: `開け直す` "Reabrir"
 
-<h3 id="var_complexidade">Forma de complexidade</h3>
+<h3 id="var_complexidade">Forma de complexidade (やすい・にくい・づらい)</h3>
 
 - Indica que algo é fácil ou difícil de fazer.
 - Para indicar que algo é fácil de fazer, usa-se `やすい` e para indicar que algo é difícil de fazer, usa-se `にくい`.
-    - Para ser ainda mais específico, pode-se usar `づらい` quando algo é difícil de ser realizado em um nível físico, psicológico ou emocional.
+    - Para ser ainda mais específico, pode-se usar `づらい` quando algo é difícil de ser realizado em um nível físico, psicológico ou emocional. Ou seja, subjetivo.
 
-<h3 id="var_metodica">Forma metódica</h3>
+<h3 id="var_metodica">Forma metódica (方)</h3>
 
 - Descreve o jeito ou forma de realizar um verbo.
 - Usa-se <font size="5"><code><ruby>方<rt>かた</rt></ruby></code></font> com a base `い` de verbos e <font size="5"><code><ruby>仕<rt>し</rt>方<rt>かた</rt></ruby></code></font> com verbos-する. Ex.: <font size="5"><code><ruby>使<rt>つか</rt></ruby>い<ruby>方<rt>かた</rt></ruby></code></font> "Como usar"/"Forma de usar"
 
-<h3 id="var_inicio">Forma de início</h3>
+<h3 id="var_inicio">Forma de início (始める)</h3>
 
 - Descreve que algo vai começar a ser feito.
 - Adiciona-se uma conjugação de <font size="5"><code><ruby>始<rt>はじ</rt></ruby>める</code></font> à base `い` do verbo.
 
-<h3 id="var_inicio">Forma de início súbito</h3>
+<h3 id="var_inicio">Forma de início súbito (出す)</h3>
 
 - Como a forma de início, porém com a nuance da ação iniciada não ser intencional, inevitável, espontânea ou súbita.
 - Pode ser melhor interpretada como "pôr-se a", "desatar a".
 - Adiciona-se uma conjugação de <font size="5"><code><ruby>出<rt>だ</rt></ruby>す</code></font> à base `い` do verbo.
 
-<h3 id="var_fim">Forma de fim</h3>
+<h3 id="var_fim">Forma de fim (終わる)</h3>
 
 - Descreve que algo vai parar de ser feito.
 - Adiciona-se uma conjugação de <font size="5"><code><ruby>終<rt>お</rt></ruby>わる</code></font> à base `い` do verbo.
 
-<h3 id="var_continuidade">Forma de continuidade</h3>
+<h3 id="var_continuidade">Forma de continuidade (続ける)</h3>
 
 - Descreve que algo vai continuar sendo feito.
 - Adiciona-se uma conjugação de <font size="5"><code><ruby>続<rt>つづ</rt></ruby>ける</code></font> à base `い` do verbo.
@@ -310,6 +328,22 @@
 <h3 id="var_negativa-enfatica-excludente">Forma negativa enfática excludente (もしない)</h3>
 
 - Enfatiza que a ação nem mesmo é realizada. Ex.: `食べもしないよ` "Você nem mesmo vai comer".
+
+<h3 id="var_reciproca">Forma recíproca (合う)</h3>
+
+- Indica que a ação é feita mutualmente ou de forma recíproca. Ex.: `話し合う` "Conversar entre si/juntos".
+- Adiciona-se uma conjugação de <font size="5"><code><ruby>合<rt>あ</rt></ruby>う</code></font> à base `い` do verbo.
+
+<h3 id="var_completude">Forma de completude (切る)</h3>
+
+- Indica que a ação é feita por completo ou até o fim. Ex.: `使い切る` "Usar até o fim/até acabar".
+- Adiciona-se uma conjugação de <font size="5"><code><ruby>切<rt>き</rt></ruby>る</code></font> à base `い` do verbo.
+
+<h3 id="var_excesso">Forma de excesso (過ぎる)</h3>
+
+- Indica que a ação é feita em excesso. Ex.: `飲みすぎる` "Beber demais".
+- Também pode ser usado com a raíz de adjetivos.
+- Adiciona-se uma conjugação de <font size="5"><code><ruby>過<rt>す</rt></ruby>ぎる</code></font> à base `い` do verbo.
 
 <h3 id="var_composta">Forma composta</h3>
 
@@ -464,6 +498,7 @@
     - É mais voltada pro desejo do locutor do que a forma negativa + `か`, que é mais voltada pro desejo do ouvinte.
 - Pode ser utilizado com o auxiliar `ます`, se tornando `ましょう`.
     - Quando usado com a partícula interrogativa `か` ou um tom interrogativo geralmente indica proatividade e intenção de realizar alguma ação, como "Devo...?" ou "Devemos...?".
+- Pode-se usar `じゃないか・ではないか` após um verbo no volitivo para indicar uma sugestão, como "por que não...?", "que tal se...?".
 - Exceções:
     - `〜ます` → `〜ましょう`
     - `〜ない` → `〜なかろう`
@@ -478,7 +513,8 @@
 - Indica a possibilidade de algo ou que algo parece acontecer. Indica que tudo leva a crer que algo é verdade.
 - Também pode ser utilizado para confirmações, como a partícula `ね`. Porém, é mais utilizado para confirmar fatos do que para expressar um sentimento mútuo.
 - `だろう` pode ser abreviado para `だろ`, e `でしょう` para `でしょ`.
-- Para perguntas, pode ser utilizado como a expressão "eu me pergunto..." em `...のだろうか`, similar à partícula `かな`.
+- Para perguntas, pode ser utilizado como a expressão "eu me pergunto..." em `だろうか`, similar à partícula `かな`.
+    - Pode-se prefixar a partícula `の` (`なの` para substantivos e adjetivos-な) para dar um tom de inquietude ou preocupação.
 
 > [!TIP]
 > Tem um sentido parecido ao futuro do pretérito em português.
@@ -488,6 +524,15 @@
 
 > [!NOTE]
 > É volitivo pois sugere a opinião de quem fala, dizendo o que tem a intenção de acontecer. Deriva da ideia de "que aconteça" do volitivo: "que aconteça de ser assim" → "provavelmente".
+
+<h4>う/よう + と<ruby>思<rt>おも</rt></ruby>う - Forma de pensamento</h4>
+
+- Indica que você acha que vai fazer algo. Ex.: `帰ろうと思う` "Acho que vou voltar pra casa".
+
+<h4>う/よう + としない - Forma de má vontade</h4>
+
+- Indica que alguém não deseja realizar uma ação. Ex.: `誰の話も聞こうとしない` "Ele não quer ouvir ninguém".
+- Não costuma ser utilizado para falar de si mesmo. Nesse caso, é mais comum usar a forma de pensamento com o verbo `思う` no negativo.
 
 ---
 
@@ -552,6 +597,7 @@
 - A forma た pode ser utilizada com `ことがある` para indicar experiências passadas. Ex.: "eu já...", "você já...?".
     - No negativo, basta substituir `ある` por `ない` (sua forma negativa).
     - Note que quando `ことがある` é usado com um verbo no presente, significa "tem vezes que".
+- A forma た pode ser utilizada com `ものだ` para indicar uma ação que se costumava fazer no passado. Tem uma nuance de ser nostálgico ou introspectivo, não sendo muito utilizado para eventos comuns.
 - A forma た pode ser utilizada com <font size="5"><code><ruby>方<rt>ほう</rt></ruby>がいい</code></font> para aconselhar decisões. Ex.: "seria melhor se...", "você deveria...".
     - No negativo, usa-se somente a forma negativa do verbo, sem a necessidade da forma た.
 - A forma た pode ser utilizada com `ら`, formando a partícula `たら`, usada para formar condicionais no passado. Ex.: "Quando..., ..."
@@ -613,6 +659,7 @@
 - Quando usado com frases terminadas em adjetivos e substantivos, tem um senso de observar as coisas de um ponto de vista mais abstrato, menos urgente que o imediatismo de `の`.
 - Também deve ser usado para frases fixas, rotinas e regras (devido ao senso de afirmação).
     - `ことにする`, `ことになる` `ことがある`, `ことができる`.
+- `ことに` sozinho é usado após verbos e adjetivos (ou seja, é um advérbio) indicando "especialmente", "particularmente".
 
 > [!TIP]
 > Enquanto `こと` se refere à ideia da ação ou regras gerais (fatos, conceitos, hábitos), `の` se remete mais a ações expererienciadas ou instâncias específicas (o "imediatismo"). Ex.: `手伝うのが好き` gostar de ajudar em alguma situação, ajudar de forma concreta; `手伝うことが好き` gostar do ato de ajudar, da ideia abstrata de ajudar.

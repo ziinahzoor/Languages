@@ -12,10 +12,13 @@
 
 **<font size="5"><code><ruby>室<rt>しつ</rt></ruby></code></font> costuma indicar uma sala ou cômodo.**
 
+- `いたるところ` Em todo lugar
+    - Geralmente usado adverbialmente como `いたるところに`.
 - <font size="5"><code><ruby>現<rt>げん</rt>場<rt>ば</rt></ruby></code></font> Cena (de um evento, acidente, crime)
 - <font size="5"><code><ruby>置<rt>お</rt><ruby>き</ruby>場<rt>ば</rt></ruby></code></font> Lugar para colocar algo
 - <font size="5"><code><ruby>会<rt>かい</rt>場<rt>じょう</rt></ruby></code></font> Local/Ponto de encontro
 - <font size="5"><code><ruby>辺<rt>へん</rt></ruby></code></font> Área/Região
+- <font size="5"><code><ruby>区<rt>く</rt>域<rt>いき</rt></ruby></code></font> Zona/Área delimitada
 - <font size="5"><code><ruby>地<rt>ち</rt>域<rt>いき</rt></ruby></code></font> Região
 - <font size="5"><code><ruby>近<rt>きん</rt>所<rt>じょ</rt></ruby></code></font> Vizinhança
 - <font size="5"><code><ruby>辺<rt>あた</rt></ruby>り</code></font> Proximidades/Em volta
@@ -52,15 +55,14 @@
     - <font size="5"><code><ruby>幼<rt>よう</rt>稚<rt>ち</rt>園<rt>えん</rt></ruby></code></font> Jardim de infância
     - <font size="5"><code><ruby>小<rt>しょう</rt>学<rt>がっ</rt>校<rt>こう</rt></ruby></code></font> Fundamental 1 (6 séries)
     - <font size="5"><code><ruby>中<rt>ちゅう</rt>学<rt>がっ</rt>校<rt>こう</rt></ruby></code></font> Fundamental 2 (3 séries)
+        - <font size="5"><code><ruby>中<rt>ちゅう</rt>学<rt>がく</rt></ruby></code></font> Abreviação
     - <font size="5"><code><ruby>高<rt>こう</rt>等<rt>とう</rt>学<rt>がっ</rt>校<rt>こう</rt></ruby></code></font> Ensino Médio (3 séries)
         - <font size="5"><code><ruby>高<rt>こう</rt>校<rt>こう</rt></ruby></code></font> Abreviação
     - `スクール` Anglicanismo
         - Geralmente se refere a escolas fora do contexto acadêmico, como escola de direção, escola de conversação, etc.
 - <font size="5"><code><ruby>大<rt>だい</rt>学<rt>がく</rt></ruby></code></font> Universidade
-- <font size="5"><code><ruby>大<rt>だい</rt>学<rt>がく</rt>院<rt>いん</rt></ruby></code></font> Pós-graduação/Escola de pós-graduação
 - <font size="5"><code><ruby>塾<rt>じゅく</rt></ruby></code></font> Cursinho/Escola preparatória
 - <font size="5"><code><ruby>教<rt>きょう</rt>室<rt>しつ</rt></ruby></code></font> Sala de aula
-- <font size="5"><code><ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby></code></font> Biblioteca
 - `ギム` Academia
 - `レストラン` Restaurante
     - `ファミレス` Restaurante de família/Restaurante casual
@@ -101,8 +103,6 @@
 - <font size="5"><code><ruby>建<rt>たて</rt>物<rt>もの</rt></ruby></code></font> Edifício/Edificação/Imóvel
 - <font size="5"><code><ruby>二<rt>に</rt>階<rt>かい</rt>建<rt>だ</rt></ruby>て</code></font> Edifício de dois andares
 - `ビル` Prédio (com vários andares)
-- <font size="5"><code><ruby>美<rt>び</rt>容<rt>よう</rt>院<rt>いん</rt></ruby></code></font> Salão de beleza
-- <font size="5"><code><ruby>病<rt>びょう</rt>院<rt>いん</rt></ruby></code></font> Hospital
 - <font size="5"><code><ruby>海<rt>うみ</rt></ruby></code></font> Mar/Praia
 - <font size="5"><code><ruby>浜<rt>はま</rt>辺<rt>べ</rt></ruby></code></font> Praia
 - <font size="5"><code><ruby>海<rt>うみ</rt>辺<rt>べ</rt></ruby></code></font> Beira-mar/Litoral
@@ -110,26 +110,21 @@
 - <font size="5"><code><ruby>公<rt>こう</rt>園<rt>えん</rt></ruby></code></font> Parque público
 - `ゆうえんち` Parque temático
 - <font size="5"><code><ruby>動<rt>どう</rt>物<rt>ぶつ</rt>園<rt>えん</rt></ruby></code></font> Zoológico
-- `すいぞくかん` Aquário
 - <font size="5"><code><ruby>広<rt>ひろ</rt>場<rt>ば</rt></ruby></code></font> Praça
 - <font size="5"><code><ruby>温<rt>おん</rt>泉<rt>せん</rt></ruby></code></font> Fontes termais
 - <font size="5"><code><ruby>温<rt>おん</rt>泉<rt>せん</rt>宿<rt>やど</rt></ruby></code></font> Hotel termal
-- <font size="5"><code><ruby>旅<rt>りょ</rt>館<rt>かん</rt></ruby></code></font> Pousada/Hospedaria japonesa
 - <font size="5"><code><ruby>大<rt>だい</rt>浴<rt>よく</rt>場<rt>じょう</rt></ruby></code></font> Área de banho comunitária
-- <font size="5"><code><ruby>会<rt>かい</rt>社<rt>しゃ</rt></ruby></code></font> Empresa
+- <font size="5"><code><ruby>会<rt>かい</rt>社<rt>しゃ</rt></ruby></code></font> Empresa (local de trabalho)
+- <font size="5"><code><ruby>企<rt>き</rt>業<rt>ぎょう</rt></ruby></code></font> Empresa (entidade)
 - <font size="5"><code><ruby>本<rt>ほん</rt>社<rt>しゃ</rt></ruby></code></font> Sede/Matriz
 - <font size="5"><code><ruby>新<rt>しん</rt>聞<rt>ぶん</rt>社<rt>しゃ</rt></ruby></code></font> Jornal
 - `トンネル` Túnel
-- <font size="5"><code><ruby>博<rt>はく</rt>物<rt>ぶつ</rt>館<rt>かん</rt></ruby></code></font> Museu
-- <font size="5"><code><ruby>美<rt>び</rt>術<rt>じゅつ</rt>館<rt>かん</rt></ruby></code></font> Museu de arte
-- <font size="5"><code><ruby>平<rt>へい</rt>和<rt>わ</rt>記<rt>き</rt>念<rt>ねん</rt>資<rt>し</rt>料<rt>りょう</rt>館<rt>かん</rt></ruby></code></font> Museu Memorial da Paz
 - <font size="5"><code><ruby>城<rt>しろ</rt></ruby></code></font> Castelo
     - <font size="5"><code>お<ruby>城<rt>しろ</rt></ruby></code></font> Sonkeigo
 - `ロビー` Entrada/Portaria/Salão
 - <font size="5"><code><ruby>受<rt>うけ</rt>付<rt>つけ</rt></ruby></code></font> Recepção
 - <font size="5"><code><ruby>市<rt>いち</rt>場<rt>ば</rt></ruby></code></font> Feira/Mercado
 - `スーパー` Supermercado
-- <font size="5"><code><ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby></code></font> `としょかん` Biblioteca
 - `ジム` Ginásio
 - `アトラクション` Atração
 - `ショー` Show
@@ -142,9 +137,9 @@
 - `ちゅうかがい` Chinatown
 - `スパ` Spa
 - `おまつり` Festival
-- <font size="5"><code><ruby>映<rt>えい</rt>画<rt>が</rt>館<rt>かん</rt></ruby></code></font> Cinema
-- <font size="5"><code><ruby>歩<rt>ほ</rt>道<rt>どう</rt></ruby></code></font> Trilha/Caminho/Calçada
-- <font size="5"><code><ruby>道<rt>みち</rt></ruby></code></font> Rua/Estrada/Caminho (Geral)
+- <font size="5"><code><ruby>道<rt>みち</rt></ruby></code></font> Caminho/Rua/Estrada (Geral)
+- <font size="5"><code><ruby>歩<rt>ほ</rt>道<rt>どう</rt></ruby></code></font> Calçada
+- <font size="5"><code><ruby>道<rt>どう</rt>路<rt>ろ</rt></ruby></code></font> Estrada
 - <font size="5"><code><ruby>通<rt>とお</rt></ruby>り</code></font> Rua (Da cidade)
 - <font size="5"><code><ruby>車<rt>しゃ</rt>道<rt>どう</rt></ruby></code></font> Pista
 - <font size="5"><code><ruby>高<rt>こう</rt>速<rt>そく</rt></ruby></code></font> Rodovia
@@ -178,7 +173,7 @@
 - `おばけやしき` Casa assombrada
 - `ゲームセンター` Fliperama
 - `タワー` Torre
-- `おくじょう` Telhado/Cobertura
+- <font size="5"><code><ruby>屋<rt>おく</rt>上<rt>じょう</rt></ruby></code></font> Telhado/Cobertura
 - `マンション` Apartamento (de alto padrão)
     - Um prédio com vários apartamentos de padrão médio ou alto.
 - <font size="5"><code><ruby>交<rt>こう</rt>番<rt>ばん</rt></ruby></code></font> Posto policial
@@ -186,7 +181,6 @@
 - <font size="5"><code>スクランブル<ruby>交<rt>こう</rt>差<rt>さ</rt>点<rt>てん</rt></ruby></code></font> Cruzamento diagonal de pedestres
 - <font size="5"><code><ruby>環<rt>かん</rt>境<rt>きょう</rt></ruby></code></font> Ambiente/Meio-ambiente
     - <font size="5"><code><ruby>自<rt>し</rt>然<rt>ぜん</rt>環<rt>かん</rt>境<rt>きょう</rt></ruby></code></font> Meio ambiente
-- <font size="5"><code><ruby>大<rt>たい</rt>使<rt>し</rt>館<rt>かん</rt></ruby></code></font> Embaixada
 - <font size="5"><code><ruby>山<rt>やま</rt>道<rt>みち</rt></ruby></code></font> Trilha (montanhosa)
 - <font size="5"><code><ruby>改<rt>かい</rt>札<rt>さつ</rt></ruby></code></font> Bilheteria (de passagens)
 - <font size="5"><code><ruby>切<rt>きっ</rt>符<rt>ぷ</rt>売<rt>う</rt></ruby>り<ruby>場<rt>ば</rt></ruby></code></font> Bilheteria (de ingressos)
@@ -212,6 +206,7 @@
 - <font size="5"><code><ruby>下<rt>げ</rt>宿<rt>しゅく</rt></ruby></code></font> Alojamento/Hospedagem
 - `ガソリンスタンド` Posto de gasolina
 - <font size="5"><code><ruby>旅<rt>りょ</rt>行<rt>こう</rt>会<rt>がい</rt>社<rt>しゃ</rt></ruby></code></font> Agência de viagens
+- <font size="5"><code><ruby>局<rt>きょく</rt></ruby></code></font> Agência/Departamento
 - <font size="5"><code><ruby>大<rt>だい</rt>浴<rt>よく</rt>場<rt>じょう</rt></ruby></code></font> Banheira pública comunitária
 - `ワンルームマンション` Estúdio (apartamento)
 - <font size="5"><code><ruby>職<rt>しょく</rt>場<rt>ば</rt></ruby></code></font> Local de trabalho
@@ -220,6 +215,11 @@
 - <font size="5"><code><ruby>行方<rt>ゆくえ</rt></ruby></code></font> Paradeiro
 - `クラブ` Boate
 - <font size="5"><code><ruby>屋<rt>や</rt>台<rt>たい</rt></ruby></code></font> Banca/Barraquinha/Carrinho
+- <font size="5"><code><ruby>病<rt>びょう</rt>室<rt>しつ</rt></ruby></code></font> Enfermaria
+- <font size="5"><code><ruby>百<rt>ひゃく</rt>円<rt>えん</rt>均<rt>きん</rt>一<rt>いち</rt></ruby></code></font> Loja de 1,99
+    - <font size="5"><code><ruby>百<rt>ひゃっ</rt>均<rt>きん</rt></rt></ruby></code></font> Abreviação
+- <font size="5"><code><ruby>運<rt>うん</rt>動<rt>どう</rt>場<rt>じょう</rt></ruby></code></font> Campo esportivo
+- <font size="5"><code><ruby>市<rt>し</rt>役<rt>やく</rt>所<rt>しょ</rt></ruby></code></font> Prefeitura
 
 ## Estabelecimentos 屋
 
@@ -235,6 +235,25 @@
 - <font size="5"><code><ruby>八<rt>や</rt>百<rt>お</rt>屋<rt>や</rt></ruby></code></font> Verdureiro
 - <font size="5"><code><ruby>居<rt>い</rt>酒<rt>ざか</rt>屋<rt>や</rt></ruby></code></font> Pub japonês/Bar
     - <font size="5"><code><ruby>飲<rt>の</rt></ruby>み<ruby>屋<rt>や</rt></ruby></code></font> Alternativa
+- <font size="5"><code><ruby>酒<rt>さか</rt>屋<rt>や</rt></ruby></code></font> Loja de bebidas/Distribuidora
+- <font size="5"><code><ruby>家<rt>か</rt>具<rt>ぐ</rt>屋<rt>や</rt></ruby></code></font> Loja de móveis
+
+## Instituições 館
+
+- <font size="5"><code><ruby>水<rt>すい</rt>族<rt>ぞく</rt>館<rt>かん</rt></ruby></code></font> Aquário
+- <font size="5"><code><ruby>図<rt>と</rt>書<rt>しょ</rt>館<rt>かん</rt></ruby></code></font> Biblioteca
+- <font size="5"><code><ruby>旅<rt>りょ</rt>館<rt>かん</rt></ruby></code></font> Pousada/Hospedaria japonesa
+- <font size="5"><code><ruby>博<rt>はく</rt>物<rt>ぶつ</rt>館<rt>かん</rt></ruby></code></font> Museu
+- <font size="5"><code><ruby>美<rt>び</rt>術<rt>じゅつ</rt>館<rt>かん</rt></ruby></code></font> Museu de arte
+- <font size="5"><code><ruby>平<rt>へい</rt>和<rt>わ</rt>記<rt>き</rt>念<rt>ねん</rt>資<rt>し</rt>料<rt>りょう</rt>館<rt>かん</rt></ruby></code></font> Museu Memorial da Paz
+- <font size="5"><code><ruby>大<rt>たい</rt>使<rt>し</rt>館<rt>かん</rt></ruby></code></font> Embaixada
+- <font size="5"><code><ruby>映<rt>えい</rt>画<rt>が</rt>館<rt>かん</rt></ruby></code></font> Cinema
+
+## Instituições 院
+
+- <font size="5"><code><ruby>大<rt>だい</rt>学<rt>がく</rt>院<rt>いん</rt></ruby></code></font> Pós-graduação/Escola de pós-graduação
+- <font size="5"><code><ruby>美<rt>び</rt>容<rt>よう</rt>院<rt>いん</rt></ruby></code></font> Salão de beleza
+- <font size="5"><code><ruby>病<rt>びょう</rt>院<rt>いん</rt></ruby></code></font> Hospital
 
 ## <ruby>親<rt>しん</rt>戚<rt>せき</rt>所<rt>ところ</rt></ruby> - Lugares Relativos
 
@@ -267,10 +286,13 @@
 - <font size="5"><code><ruby>近<rt>ちか</rt></ruby>く</code></font> Perto
 - <font size="5"><code><ruby>遠<rt>とお</rt></ruby>く</code></font> Longe
 - <font size="5"><code><ruby>底<rt>そこ</rt></ruby></code></font> Fundo/Sola
-- <font size="5"><code><ruby>端<rt>はし</rt></ruby></code></font> Fim/Final/Borda/Beira
+- <font size="5"><code><ruby>端<rt>はし</rt></ruby></code></font> Fim/Final/Borda/Beira/Extremidade (linear)
+- <font size="5"><code><ruby>縁<rt>ふち</rt></ruby></code></font> Borda/Beira/Margem (área)
 - <font size="5"><code><ruby>地<rt>ち</rt>下<rt>か</rt></ruby></code></font> Subsolo
 - <font size="5"><code><ruby>頂<rt>ちょう</rt>上<rt>じょう</rt></ruby></code></font> Cume/Pico/Topo
-- <font size="5"><code><ruby>表<rt>ひょう</rt>面<rt>めん</rt></ruby></code></font> Superfície
+- <font size="5"><code><ruby>表<rt>おもて</rt></ruby></code></font> Superfície/Frente (lado visível)
+- <font size="5"><code><ruby>表<rt>ひょう</rt>面<rt>めん</rt></ruby></code></font> Superfície (camada externa)
+- <font size="5"><code><ruby>位<rt>い</rt>置<rt>ち</rt></ruby></code></font> Posição/Localização
 
 ### <ruby>方<rt>ほう</rt>向<rt>こう</rt></ruby> - Direções
 
@@ -335,6 +357,7 @@
 
 ## <ruby>家<rt>いえ</rt></ruby> - Casa
 
+- <font size="5"><code><ruby>番<rt>ばん</rt>地<rt>ち</rt></ruby></code></font> Número da casa/Lote
 - <font size="5"><code><ruby>民<rt>みん</rt>家<rt>か</rt></ruby></code></font> Casa particular
 - `うち` (Minha) Casa
 - <font size="5"><code><ruby>宅<rt>たく</rt></ruby></code></font> (Sua) Casa
@@ -389,6 +412,7 @@
 
 **O sufixo <font size="5"><code><ruby>人<rt>じん</rt></ruby></code></font> indica a nacionalidade da pessoa.**
 
+- <font size="5"><code><ruby>大<rt>たい</rt>陸<rt>りく</rt></ruby></code></font> Continente
 - <font size="5"><code><ruby>外<rt>がい</rt>国<rt>こく</rt></ruby></code></font> País estrangeiro
     - <font size="5"><code><ruby>外<rt>がい</rt>国<rt>こく</rt>語<rt>ご</rt></ruby></code></font> Língua estrangeira
 - <font size="5"><code><ruby>自<rt>じ</rt>国<rt>こく</rt></ruby></code></font> Próprio país

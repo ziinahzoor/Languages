@@ -77,6 +77,7 @@
 - `D'ici` Daqui
 - `Néanmoins` No entanto/Contudo
 - `Désormais` De agora em diante
+- `Sans doute` Sem dúvida
 
 ## Locutions adverbiales - Locuções adverbiais
 
@@ -103,6 +104,7 @@
     - Utiliza `de` para se ligar como determinante a substantivos. Ex.: `De plus en plus de gens.` "Cada vez mais pessoas."
 - `Tout à l'heure` Daqui a pouco
 - `Sans le vouloir` Sem querer
+- `À peine` Quase não/Mal
 - `À l'étage` Lá em cima
 - `À l'envers` Ao contrário
 - `À la fois` Por vez/De cada vez
@@ -143,6 +145,8 @@
 - `Contre toute attente` Contra todas as expectativas
 - `À la bonne franquette` Sem cerimônias/Informalmente
 - `À contrecœur` Relutantemente/De má vontade
+- `De nouveau` De novo
+- `Tout à fait` Totalmente/Inteiramente/Por completo
 
 ## De manière - De modo
 

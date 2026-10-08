@@ -114,7 +114,7 @@
 **O artigo é sempre necessário para substantivos no plural, seja `les` ou `des`.**
 
 > [!IMPORTANT]
-> Quando um adjetivo é prenominal (vem antes do substantivo), `des` se torna `de`.
+> Quando um adjetivo é prenominal (vem antes do substantivo), `des` se torna `de`. Na linguagem casual é comum não utilizar essa regra.
 
 ### Définis - Definidos
 
@@ -141,7 +141,7 @@
 **São utilizados para elementos incontáveis. Costumam ser bastante utilizados em frases onde no português o substantivo não acompanha artigo.**
 
 > [!IMPORTANT]
-> Em frases negativas, `du`, `de la` e `des` se tornam apenas `de` e `d'`.
+> Em negações `du`, `de la` e `des` se tornam apenas `de` e `d'`. Exceção: verbo `être` utilizado com `des`.
 
 - `Du (De le)`
 - `De la`
@@ -199,3 +199,5 @@
 - `Voiture` Carro
 - `Pourtant` Porém
 - `Crier` Gritar
+- `Pour` Para
+- `Par` Por

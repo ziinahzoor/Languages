@@ -50,6 +50,7 @@
     - `フライドチキン` Frango frito
 - `フライドポテト` Batata frita
 - `ポテトチップス` Chips de batata
+    - `ポテチ` Abreviação
 - `バニラ` Baunilha
 - `チョコミント` Chocomenta
 - `ステーキ` Steak
@@ -128,6 +129,7 @@
 - <font size="5"><code><ruby>人<rt>にん</rt>参<rt>じん</rt></ruby></code></font> Cenoura
 - `ネギ` Cebolinha
 - `ナス` Beringela
+- <font size="5"><code>ほうれん<ruby>草<rt>そう</rt></ruby></code></font> Espinafre
 
 ## <font size="5"><code><ruby>飲<rt>の</rt></ruby>み<ruby>物<rt>もの</rt></ruby></code></font> Bebidas
 

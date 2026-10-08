@@ -23,6 +23,8 @@
 - `Hasta` Até
 - `Hace` Há
     - Pode ser usado com `desde`
+- `A pesar de` Apesar de
+- `Aparte de` Além de
 
 > [!IMPORTANT]
 > As preposições `a` e `en` espacialmente indicam destino/posição associada a um ponto de referência e localização, respectivamente, mesmo quando em português usamos "em" para indicar direção.

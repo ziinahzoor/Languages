@@ -39,6 +39,7 @@
 - `D'ici` Até/Dentro de
     - Indica limite
 - `Suite à` Após/Em seguida a
+- `Par rapport à` Em relação a/Comparado a
 
 ## À
 

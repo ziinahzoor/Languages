@@ -61,6 +61,7 @@
 - `Bastante`
 - `Casi` Quase
 - `Mientras` Enquanto
+    - `Mientras tanto` Enquanto isso
 - `Alrededor` Ao redor
 - `Recién` Recentemente
 - `Etcétera`
@@ -99,6 +100,18 @@
     - Acompanha o subjuntivo
 - `En cuanto` Assim que
     - `Tan pronto como` Alternativa
+- `Ojalá` Espero que/Desejo que
+    - Acompanha o subjuntivo.
+- `De pronto` De repente
+- `Por cierto` A propósito
+- `En definitiva` Em geral/Em suma
+- `Desde luego` Certamente
+- `Asimismo` Da mesma forma/Além disso
+- `Por lo tanto` Portanto
+- `Al parecer` Ao que parece
+- `Por lo visto` Pelo visto
+- `De hecho` De fato/Na verdade
+- `De lo más/De los más` Extremamente/Do mais/Dos mais
 
 ## De modo
 
@@ -125,3 +138,9 @@
 - `Recientemente`
 - `Actualmente` Atualmente
 - `Total, que` Resumidamente/Basicamente (coloquial)
+- `A diario` Diariamente
+- `Deprisa` Depressa
+
+## Prefixos
+
+- `Requete` Muito/Bastante

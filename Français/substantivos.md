@@ -36,6 +36,7 @@
 - `Énergie` Energia
 - `Dune` Duna
 - `Mousse` Espuma
+- `Atmosphère` Atmosfera
 
 ### Les Arbres et les Plantes - Árvores 🚹 e Plantas
 
@@ -55,6 +56,8 @@
 - `Métal` Metal
 - `Verre` Vidro
 - `Paillette` Lantejoula/Glitter 🚺
+- `Velours` Veludo
+- `Charbon` Carvão
 
 ### Les Catastrophes - Desastres 🚺
 
@@ -285,6 +288,16 @@
 - `Marque-page` Marcador de página
 - `Accoudoir` Braço/Apoio de braço
 - `Haut-parleur` Alto-falante
+- `Cadenas` Cadeado
+- `Colle` Cola
+- `Vis` Parafuso 🚺
+- `Équerre` Esquadro 🚺
+- `Vernis` Verniz
+- `Serre-joint` Sargento (ferramenta)
+- `Ruban` Fita 🚹
+- `Mouchoir` Lenço
+- `Trousse` Kit/Estojo 🚺
+- `Sac de couchage` Saco de dormir
 
 ### Les Appareils Électriques et Électroniques - Elétricos e Eletrônicos
 
@@ -297,6 +310,7 @@
 - `Jeu vidéo` Videogame
 - `Manette` Controle/Joystick
 - `Portable` Celular
+- `Tablette` Tablet 🚺
 - `Téléphone` Telefone
 - `Radio` Rádio 🚺
 - `Réfrigérateur` Refrigerador
@@ -319,6 +333,7 @@
 - `Câble` Cabo
 - `Chargeur` Carregador
 - `Écouteur` Fone de ouvido
+- `Perceuse` Furadeira
 
 #### L'Informatique - Computação
 
@@ -413,6 +428,7 @@
 - `Liaison` Ligação/Vínculo 🚺
 - `Renseignement` Informação/Pista 🚹
 - `Vie` Vida
+    - `Vraie vie` Vida real
 - `Souvenir` Lembrança
 - `Fin` Fim 🚺
 - `Écriture` Escrita
@@ -483,6 +499,7 @@
 - `Différence` Diferença
 - `Morceau` Pedaço/Bocado
     - Tem uma nuance de irregularidade
+    - Também é utilizado para se referir a uma canção/música.
 - `Part` Fatia/Parte/Pedaço
 - `Bout` Ponta/Migalha/Pedaço
 - `Commentaire` Comentário
@@ -490,6 +507,8 @@
 - `Détail` Detalhe
 - `Danger` Perigo
 - `Son` Som
+- `Sonnerie` Toque (som)
+    - Também se refere a um toque de telefone ou campainha.
 - `Loyer` Aluguel
 - `Culture` Cultura
 - `Accent` Sotaque
@@ -726,6 +745,15 @@
 - `Victoire` Vitória
 - `Défaite` Derrota
 - `Chaleur` Calor 🚺
+- `Faute` Culpa/Erro 🚺
+- `Tour` Vez 🚹
+- `Relevé` Declaração/Extrato 🚹
+- `Chapitre` Capítulo
+- `Pli` Dobra 🚹
+- `Croqui` Esboço
+- `Piqûre` Picada/Agulhada
+- `Sagesse` Sabedoria
+- `Suite` Continuação/Sequência
 
 ### Les figures de style - Figuras de linguagem
 
@@ -774,6 +802,7 @@
     - `Ras-le-bol` Informal
 - `Joie` Alegria
 - `Symptôme` Sintoma
+- `Méfiance` Desconfiança
 
 ### Unidades de medida
 
@@ -921,6 +950,10 @@
 - `Appel` Chamada 🚹
 - `Promenade` Passeio/Caminhada
 - `Balade` Caminhada/Volta
+- `Tour` Passeio/Caminhada/Volta 🚹
+- `Tri` Ordenação/Classificação 🚹
+- `Plongée` Mergulho 🚺
+- `Vide-grenier` Brechó/Venda de garagem 🚹
 
 ### Le Travail - Trabalho
 
@@ -1012,6 +1045,7 @@
     - `RIB` Acrônimo
 - `Bail` Arrendamento/Contrato de aluguel
 - `Dépot de garantie` Caução
+- `Bonne affaire` Bom negócio 🚺
 
 ### L'Étude - Estudo 🚺
 

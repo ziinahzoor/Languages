@@ -83,6 +83,7 @@
 - `Loin` Longe
 - `Devant` Em frente/Na frente
 - `Derrière` Atrás
+- `Arrière` Traseira 🚹
 - `En haut` Pra cima/Em cima/No alto
 - `En bas` Pra baixo/Embaixo
 - `Au-dessus` Acima
@@ -306,3 +307,6 @@
 - `Secteur` Setor
 - `Galerie` Galeria
 - `Raccourci` Atalho
+- `Banlieue` Subúrbio 🚺
+- `Aire de jeux` Parquinho 🚺
+- `Établissement` Estabelecimento
