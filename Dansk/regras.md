@@ -3,7 +3,7 @@
 <table>
 	<tr>
 		<th>Estrutura</th>
-		<td>SVO</td>
+		<td>V2: Geralmente SVO</td>
 	</tr>
 	<tr>
 		<th>Caracteres especiais</th>
@@ -35,11 +35,11 @@
 	</tr>
 	<tr>
 		<th>Adjetivos</th>
-		<td>São flexionados em gênero e número; Precedem o substantivo</td>
+		<td>São flexionados em gênero, número e definitude; Precedem o substantivo</td>
 	</tr>
 	<tr>
 		<th>Verbos</th>
-		<td>Conjugados apenas em tempo; Terminam em <code>-e</code></td>
+		<td>Conjugados em tempo, modo e voz, mas não em pessoa; Terminam geralmente em <code>-e</code> (verbos curtos terminam em outra vogal: <code>bo</code>, <code>gå</code>, <code>se</code>)</td>
 	</tr>
 	<tr>
 		<th>Cópula</th>
@@ -51,7 +51,7 @@
 	</tr>
 	<tr>
 		<th>Tempos verbais</th>
-		<td>2: Presente e pretérito</td>
+		<td>2: Presente e pretérito (o futuro e os tempos compostos usam auxiliares)</td>
 	</tr>
 	<tr>
 		<th>Vozes verbais</th>
@@ -59,12 +59,30 @@
 	</tr>
 </table>
 
+- Perguntas são feitas invertendo o verbo e o sujeito: `Du er` → `Er du?`.
+- A negação `ikke` vem depois do verbo na oração principal, mas antes dele na oração subordinada.
+
+## Udtalen - Pronúncia
+
+- `d` [ð] depois de vogal, como em `mad` "comida"
+- `g` costuma ser mudo depois de vogal, como em `pige` "menina"
+- `r` [ʁ]
+- `æ` [ɛ]
+- `ø` [ø]
+- `å` [ɔ]
+- `y` [y]
+- O `stød` é uma leve oclusão glotal que diferencia palavras: `hun` "ela" e `hund` "cachorro".
+
 ## Kønnene - Gênero ✴️
 
 - O dinamarquês possui o `fælleskøn` (comum) e o `intetkøn` (neutro).
 - Neste repositório, apenas os neutros serão explicitamente indicados.
 
 ## Flertallet - Plural
+
+- A maioria dos plurais recebe `-er` ou `-e`: `bil` → `biler`, `hus` → `huse`.
+- Alguns não mudam: `år` → `år`.
+- Alguns mudam a vogal: `mand` → `mænd`.
 
 ## Artiklerne - Artigos
 
@@ -74,6 +92,15 @@
 
 - `-en/-n` Singular comum
 - `-et/-t` Singular neutro
+- `-ene/-ne` Plural
+
+#### Med adjektiv - Com adjetivo
+
+**Quando o substantivo leva adjetivo, o artigo definido vem antes, separado, e o substantivo perde o sufixo: `den store bil` "o carro grande".**
+
+- `Den` Singular comum
+- `Det` Singular neutro
+- `De` Plural
 
 ### Ubestemt - Indefinidos
 
