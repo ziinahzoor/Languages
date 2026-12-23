@@ -8,6 +8,11 @@
 - `USA` Estados Unidos
     - `Engelsk` Linguagem
 - `Sverige` Suécia
+    - `Svensk` Linguagem
+- `Danmark` Dinamarca
+    - `Dansk` Linguagem
+- `Brasil`
+    - `Portugisisk` Linguagem
 
 ### Norge - Noruega
 

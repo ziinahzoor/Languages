@@ -15,8 +15,10 @@
 - `Lege` Médico
 - `Tannlege` Dentista
 - `Professor`
-- `Lærer` Professor (primário)
+    - Universitário.
+- `Lærer` Professor (escolar)
 - `Sykepleier` Enfermeiro
+    - `Sjukepleiar` Nynorsk
 - `Advokat` Advogado
 - `Journalist` Jornalista
 

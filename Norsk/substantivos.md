@@ -16,4 +16,4 @@
 ### Musikken - Música 🚹
 
 - `Piano` ✴️
-- `Gitar` Guitarra 🚹
+- `Gitar` Violão/Guitarra

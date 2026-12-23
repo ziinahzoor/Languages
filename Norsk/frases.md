@@ -3,19 +3,21 @@
 - `Hei` Oi/Olá
 - `Hallo` Olá
 - `Vær så snill` Por favor
-- `Takk` Por favor/Obrigado
+- `Takk` Obrigado
 - `Tusen takk` Muito obrigado
 - `Bare hyggelig` De nada
 - `Velkommen` Bem-vindo
 - `Ha det` Tchau
 - `Å nei` Ah não
-- `God morgen` Bom dia
-- `God dag` Boa tarde
+- `God morgen` Bom dia (de manhã)
+- `God dag` Bom dia/Olá (formal)
+- `God ettermiddag` Boa tarde
 - `God kveld` Boa noite (ao anoitecer)
+- `God natt` Boa noite (ao dormir)
 - `Går det bra?` Tudo bem?
 - `Det går bra` Tudo bem
 - `Hvordan går det?` Como vai?
 - `Beklager` Desculpa
-- `Unnskyld` Com licença
-- `Ha det bra` Tchau
+- `Unnskyld` Com licença/Desculpe
+- `Ha det bra` Tchau (lit. "tenha-o bem")
 - `Hyggelig å møte deg` Prazer em conhecer
