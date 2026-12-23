@@ -12,6 +12,7 @@
 - `¿Qué tal?` Como vai?
     - `¿Qué tal estás?`
 - `¿Cómo te va?` Como vai?
+    - `¿Cómo le va?` Formal
 - `¿Cómo estás?` Como está?
 - `¿Qué onda?` Como vai? (México)
 - `¿Qué pasa?` Como vai?
