@@ -108,7 +108,7 @@
     </tr>
 </table>
 
-- Alguns verbos sofrem alterações na raíz ao conjugar no presente, exceto para a primeira e segunda pessoas do plural:
+- Alguns verbos sofrem alterações na raiz ao conjugar no presente, exceto para `nosotros`, `vosotros` e `vos`:
     - `e` → `i`. Ex.: `pedir` → `pido`
     - `e` → `ie`. Ex.: `cerrar` → `cierro`
     - `i` → `ie`. Ex.: `adquirir` → `adquiero`
@@ -126,13 +126,13 @@
 | Tú                  | eres  | estás   | has           | tienes  | vas   |
 | Vos                 | sos   | estás   | has           | tenés   | vas   |
 | Él/Ella/Usted       | es    | está    | ha/hay        | tiene   | va    |
-| Nosotros            | somos | estamos | hemos/habemos | tenemos | vamos |
+| Nosotros            | somos | estamos | hemos         | tenemos | vamos |
 | Vosotros            | sois  | estáis  | habéis        | tenéis  | vais  |
 | Ellos/Ellas/Ustedes | son   | están   | han           | tienen  | van   |
 
 <h2 id="var_presente-progressivo">El Presente Progressivo/Contínuo - Presente Contínuo</h2>
 
-- Formado pelo verbo `estar` + particípio do presente
+- Formado pelo verbo `estar` + gerúndio. Ex.: `Estoy comiendo` "Estou comendo".
 
 <h2 id="var_preterito-imperfecto">El Pretérito Imperfecto/Copretérito - Pretérito Imperfeito</h2>
 
@@ -165,24 +165,24 @@
     </tr>
     <tr>
         <th>Nosotros</th>
-        <td>-abamos</td>
-        <td colspan="3">-íamos</td>
+        <td>-ábamos</td>
+        <td colspan="2">-íamos</td>
     </tr>
     <tr>
         <th>Vosotros</th>
         <td>-abais</td>
-        <td colspan="3">-íais</td>
+        <td colspan="2">-íais</td>
     </tr>
     <tr>
         <th>Ellos/Ellas/Ustedes</th>
         <td>-aban</td>
-        <td colspan="3">-ían</td>
+        <td colspan="2">-ían</td>
     </tr>
 </table>
 
 <h2 id="var_imperfecto-progressivo">El Pretérito Imperfecto Progressivo/Contínuo - Pretérito Imperfeito Contínuo</h2>
 
-- Formado pelo pretérito imperfeito de `haber` + gerúndio.
+- Formado pelo pretérito imperfeito de `estar` + gerúndio. Ex.: `Estaba comiendo` "Estava comendo".
 
 <h2 id="var_preterito-perfecto-simple">El Pretérito Perfecto Simple - Pretérito Perfeito</h2>
 
@@ -216,17 +216,17 @@
     <tr>
         <th>Nosotros</th>
         <td>-amos</td>
-        <td colspan="3">-imos</td>
+        <td colspan="2">-imos</td>
     </tr>
     <tr>
         <th>Vosotros</th>
         <td>-asteis</td>
-        <td colspan="3">-isteis</td>
+        <td colspan="2">-isteis</td>
     </tr>
     <tr>
         <th>Ellos/Ellas/Ustedes</th>
         <td>-aron</td>
-        <td colspan="3">-ieron</td>
+        <td colspan="2">-ieron</td>
     </tr>
 </table>
 
@@ -242,7 +242,7 @@
 
 <h2 id="var_preterito-pluscuamperfecto">El Pretérito Pluscuamperfecto o Antecopretérito - Pretérito Mais-que-perfeito</h2>
 
-- Formar pelo verbo `haber` no imperfeito + particípio do pretérito.
+- Formado pelo verbo `haber` no imperfeito + particípio do pretérito.
 
 <h2 id="var_futuro-simple">El Futuro Simple - Futuro Simples</h2>
 
@@ -286,11 +286,11 @@
 
 <h2 id="var_futuro-progressivo">El Futuro Progressivo/Contínuo - Futuro Contínuo</h2>
 
-- Formar pelo verbo `estar` no futuro + gerúndio.
+- Formado pelo verbo `estar` no futuro + gerúndio.
 
 <h2 id="var_futuro-informal">El Futuro Informal - Futuro Imediato</h2>
 
-- Poder ser formado por uma conjugação de `ir` + a + infinitivo.
+- Pode ser formado por uma conjugação de `ir` + `a` + infinitivo. Ex.: `Voy a comer` "Vou comer".
 
 <h2 id="var_futuro-compuesto">El Futuro Compuesto - Futuro Perfeito</h2>
 
@@ -302,7 +302,7 @@
 
 <h2 id="var_presente-subjuntivo">El Presente - Presente</h2>
 
-**A raíz do verbo geralmente é a mesma raíz da primeira pessoa do singular no presente do indicativo.**
+**A raiz do verbo geralmente é a mesma raiz da primeira pessoa do singular no presente do indicativo.**
 
 <table>
     <thead>
@@ -336,25 +336,25 @@
     <tr>
         <th>Nosotros</th>
         <td>-emos</td>
-        <td colspan="3">-amos</td>
+        <td colspan="2">-amos</td>
     </tr>
     <tr>
         <th>Vosotros</th>
         <td>-éis</td>
-        <td colspan="3">-áis</td>
+        <td colspan="2">-áis</td>
     </tr>
     <tr>
         <th>Ellos/Ellas/Ustedes</th>
         <td>-en</td>
-        <td colspan="3">-an</td>
+        <td colspan="2">-an</td>
     </tr>
 </table>
 
 <h2 id="var_imperfecto-subjuntivo">El Imperfecto - Pretérito Imperfeito</h2>
 
-**A raíz do verbo geralmente é a mesma raíz da terceira pessoa do plural no pretérito do indicativo.**
+**A raiz do verbo geralmente é a mesma raiz da terceira pessoa do plural no pretérito do indicativo.**
 
-- Indica que a ação foi finalizada no passado.
+- Usado em orações que pedem o subjuntivo quando a oração principal está no passado ou no condicional, e em hipóteses. Ex.: `Si tuviera dinero, viajaría` "Se eu tivesse dinheiro, viajaria".
 - O pretérito imperfeito possui duas conjugações e ambas estão corretas, mas a primeira é mais comum.
 
 <table>
@@ -413,7 +413,7 @@
 <h1 id="var_imperativo">El Imperativo - Imperativo</h1>
 
 - Para `tú`, utilizar a conjugação da terceira pessoa do singular do indicativo. Em negativos, continuar com a segunda pessoa, mas no subjuntivo.
-- Para `vos`, utilizar a conjugação da terceira pessoa do singular do indicativo com acento na última sílaba. O imperativo de `ir` é `andá`. Em negativos, usar a forma tú dos presente do subjuntivo.
+- Para `vos`, remover o "r" do infinitivo e acentuar a última vogal. Ex.: `hablá`, `comé`, `viví`. O imperativo de `ir` é `andá`. Em negativos, usar a forma `tú` do presente do subjuntivo.
 - Para `nosotros`, é a mesma forma do subjuntivo.
 - Para `usted` e `ustedes`, utilizar a conjugação da terceira pessoa do subjuntivo, no singular e plural, respectivamente.
 - Para `vosotros`, trocar o "r" do infinitivo por `d`. Em reflexivos, trocar por `os`. Em negativos, usar a forma vosotros do presente do subjuntivo.
@@ -422,11 +422,11 @@
 
 <h1 id="var_condicional">El Condicional o Pospretérito - Condicional</h1>
 
-- Utiliza a mesma conjugação dos verbos -er/-ir do pretérito imperfeito. Porém se afixa ao verbo no infinitivo, e não à raíz.
+- Utiliza as mesmas terminações dos verbos -er/-ir do pretérito imperfeito. Porém se afixa ao verbo no infinitivo, e não à raiz. Ex.: `hablaría`, `comería`.
 
 <h2 id="var_condicional-progressivo">El Condicional Progressivo/Contínuo - Condicional Contínuo</h2>
 
-- Formar pelo verbo `estar` no condicional + gerúndio.
+- Formado pelo verbo `estar` no condicional + gerúndio.
 
 <h2 id="var_condicional-compuesto">El Condicional Compuesto o Antepospretérito - Condicional Perfeito</h2>
 
@@ -436,7 +436,7 @@
 
 <h1 id="var_gerundio">El Gerundio - Gerúndio</h1>
 
-**Também se refere ao particípio do presente.**
+**Equivale ao gerúndio português (-ando, -endo, -indo).**
 
 <table>
     <thead>
@@ -453,17 +453,18 @@
         <td colspan="2">-iendo</td>
     </tr>
     <tr>
-        <th>Raíz terminada em vogal</th>
+        <th>Raiz terminada em vogal</th>
         <td colspan="2">-yendo</td>
     </tr>
     <tr>
-        <th>Raíz terminada em ll/ñ</th>
+        <th>Raiz terminada em ll/ñ</th>
         <td colspan="2">-endo</td>
     </tr>
 </table>
 
 > [!NOTE]
 > O gerúndio de `ir` é `yendo`.
+> Verbos -ir com alteração de raiz `e` → `ie`/`i` e `o` → `ue` mudam para `i` e `u` no gerúndio. Ex.: `pedir` → `pidiendo`, `dormir` → `durmiendo`.
 
 ---
 
@@ -495,6 +496,9 @@
             <td>Escribir</td>
             <td>Ver</td>
             <td>Volver</td>
+            <td>Abrir</td>
+            <td>Romper</td>
+            <td>Morir</td>
         </tr>
     </thead>
     <tr>
@@ -505,6 +509,9 @@
         <td>Escrito</td>
         <td>Visto</td>
         <td>Vuelto</td>
+        <td>Abierto</td>
+        <td>Roto</td>
+        <td>Muerto</td>
     </tr>
 </table>
 

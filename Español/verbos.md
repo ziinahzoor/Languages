@@ -8,7 +8,7 @@
 - `Estar`
     - `Estar fabricado` Ser fabricado
     - `Estar listo` Estar pronto
-    - `Estar por` Estar quase
+    - `Estar por` Estar prestes a/Estar a favor de
     - `Estar al tanto` Estar ciente/Estar a par
     - `Estar de acuerdo` Estar de acordo
     - `Estar a tope` Estar lotado
@@ -25,8 +25,8 @@
 - `Interesar` Interessar
 - `Gustar` Gostar
     - `Molar` Coloquial (Espanha)
-- `Encantar` Amar/Encantar
-    - Geralmente não é usado com pessoas.
+- `Encantar` Adorar/Encantar
+    - Funciona como `gustar`. Ex.: `Me encanta` "Eu adoro". Geralmente não é usado com pessoas.
 - `Amar`
 - `Llamar` Chamar
     - `Llamarse` Chamar-se
@@ -34,32 +34,33 @@
 - `Caminar` Caminhar
 - `Comprar`
 - `Estudiar` Estudar
-- `Tomar` Pegar (Take)/Beber
-- `Manejar` Dirigir
+- `Tomar` Tomar/Pegar/Beber
+- `Manejar` Dirigir (América Latina)
 - `Empezar` Começar
+    - `Comenzar` Alternativa
 - `Practicar` Praticar
-- `Jugar` Brincar/Jogar/Tocar
-- `Tocar`
+- `Jugar` Brincar/Jogar
+- `Tocar` Tocar/Encostar
+    - Também usado para instrumentos e músicas.
     - `Tocar las palmas` Bater palmas
 - `Mirar` Olhar
 - `Cocinar` Cozinhar
 - `Usar`
 - `Bailar` Dançar
 - `Disfrutar` Aproveitar
-- `Cuestar` Custar
+- `Costar` Custar
+    - Também significa "ser difícil" para alguém. Ex.: `Me cuesta entenderlo` "Tenho dificuldade em entender isso".
 - `Enseñar` Ensinar/Mostrar
 - `Limpiar` Limpar
 - `Nadar`
 - `Dibujar` Desenhar
-- `Diseñar` Projetar/Planejar
-- `Ducharse` Banhar-se
+- `Diseñar` Projetar/Desenhar (design)
+- `Ducharse` Tomar banho (de chuveiro)
 - `Lavar`
 - `Lavarse` Lavar-se
     - `Lavarse los dientes` Escovar os dentes
 - `Levantarse` Levantar-se
 - `Pintar`
-- `Empezar` Começar (Espanha)
-- `Comenzar` Começar (América Latina)
 - `Escuchar` Escutar
 - `Buscar` Procurar
 - `Cerrar` Fechar
@@ -77,24 +78,24 @@
     - `Dar igual` Dar na mesma/Ser indiferente
 - `Estornudar` Espirrar
 - `Probar` Provar/Experimentar
-- `Probarse` Experimentar
+- `Probarse` Experimentar (roupas)
 - `Reprobar` Reprovar
 - `Almorzar` Almoçar
 - `Nevar`
 - `Viajar`
 - `Cantar`
-- `Quedar` Ficar/Juntar-se
+- `Quedar` Ficar/Combinar (um encontro)
     - `Quedarse` Ficar/Manter-se
     - `Quedarse en blanco` Dar branco
-- `Cambiar` Trocar
+- `Cambiar` Trocar/Mudar
 - `Pensar`
 - `Ahogar` Afogar
 - `Desayunar` Tomar café da manhã
 - `Cenar` Jantar
 - `Volar` Voar
-- `Acordarse` Lembrar
+- `Acordarse` Lembrar-se
 - `Recordar` Lembrar
-    - Remete mais à situações nostálgicas
+    - Remete mais a situações nostálgicas. Também significa "lembrar alguém de algo".
 - `Encontrar`
 - `Esperar`
 - `Mandar`
@@ -108,7 +109,7 @@
 - `Sentarse` Sentar-se
 - `Preocuparse` Preocupar-se
 - `Parar`
-    - `Pararse` Levantar
+    - `Pararse` Levantar-se (América Latina)
 - `Estrellar` Bater (contra alguma coisa)
 - `Invitar` Convidar
 - `Despertarse` Acordar
@@ -125,16 +126,16 @@
 - `Conversar`
 - `Charlar` Bater papo
 - `Apagar` Apagar/Desligar
-- `Pintar`
 - `Descansar`
 - `Cuidar`
 - `Enviar`
-- `Aprobar` Passar/Ser aprovado
+- `Aprobar` Aprovar/Passar (em uma prova)
 - `Ganar` Ganhar
 - `Surfear` Surfar
 - `Rezar`
 - `Intentar` Tentar
-- `Tratar` Tentar
+- `Tratar` Tratar
+    - `Tratar de` Tentar
 - `Llorar` Chorar
 - `Planear` Planejar
 - `Reservar`
@@ -159,13 +160,12 @@
 - `Patinar`
 - `Empacar` Fazer as malas
 - `Ahorrar` Economizar
-- `Sueñar` Sonhar
 - `Terminar`
 - `Cancelar`
 - `Secar`
 - `Gritar`
 - `Enterarse` Descobrir/Inteirar-se
-- `Casar`
+- `Casarse` Casar-se
 - `Aconsejar` Aconselhar
 - `Significar`
 - `Adivinar` Adivinhar
@@ -181,7 +181,6 @@
 - `Llenar` Encher/Preencher
 - `Guardar`
 - `Desear` Desejar
-- `Tocar`
 - `Quitar` Tirar/Remover
     - Também usado como "tomar" quando se refere a furtos e roubos.
 - `Saltar` Pular
@@ -210,8 +209,8 @@
 - `Grabar` Gravar
 - `Golpear` Acertar/Bater
 - `Dejar` Deixar
-    - `Dejarse` Emprestar
-- `Secar`
+    - Também pode significar "emprestar". Ex.: `¿Me dejas tu lápiz?` "Você me empresta seu lápis?"
+    - `Dejarse` Esquecer (algo em algum lugar)/Deixar-se
 - `Bajarse` Descer
 - `Funcionar`
 - `Firmar` Assinar/Autografar
@@ -228,19 +227,17 @@
 - `Causar`
 - `Escapar`
 - `Publicar`
-- `Apruebar` Aprovar/Passar
 - `Contar`
 - `Memorizar`
 - `Evitar`
 - `Quemarse` Queimar-se
-- `Enfermarse` Adoecer-se
-- `Importar`
+- `Enfermarse` Adoecer/Ficar doente
 - `Faltar`
 - `Explorar`
 - `Guiar`
 - `Renovar`
 - `Cobrar`
-- `Fregar` Esfregar
+- `Fregar` Lavar (louça)/Esfregar
     - Mais comum no México e Espanha
     - `Trapear` América Latina
 - `Planchar` Passar roupa
@@ -276,7 +273,6 @@
 - `Contaminar` Poluir
 - `Trasladarse` Mudar-se
 - `Jubilarse` Aposentar-se
-- `Costarse` Ser difícil
 - `Callarse` Calar-se
 - `Fijarse` Perceber/Notar
     - `Fijarse en` Prestar atenção em
@@ -295,6 +291,7 @@
 - `Trasnochar` Virar a noite
 - `Desembocar` Desaguar
 - `Estropearse` Estragar-se
+- `Agrandar` Aumentar/Ampliar
 
 ## Los verbos -er
 
@@ -317,7 +314,7 @@
 - `Saber`
     - `Saber a` Ter sabor de/Ter gosto de
 - `Leer` Ler
-- `Comprender` Entender
+- `Comprender` Compreender/Entender
 - `Entender`
 - `Tender` Estender
 - `Aprender`
@@ -336,15 +333,15 @@
     - `Hacerse la boca agua` Dar água na boca
 - `Creer` Acreditar/Crer (crenças, opiniões, considerações)
     - `Creerse` Acreditar/Crer/Achar-se (opinião sobre si, descrença, surpresa)
-- `Toucher` Tocar
 - `Ver`
-    - `Verse` Olhar/Parecer(-se)
+    - `Verse` Ver-se/Parecer(-se)/Encontrar-se
 - `Doler` Doer
 - `Poner` Por/Colocar
     - É muito utilizado com pedidos em restaurantes. Ex.: `¿Qué le pongo?` "O que você gostaria (de pedir)?"
     - `Ponerse` Vestir/Calçar/Sentir-se
         - Usado com emoções para significar "ficar", "tornar-se".
-        - `Ponerse malo` Estragar
+        - `Ponerse malo` Ficar doente
+            - Na Espanha, também usado para comida que estraga.
     - `Poner una película` Passar um filme
 - `Llover` Chover
 - `Poder`
@@ -353,20 +350,19 @@
 - `Coger` Pegar
     - Usado com esse sentido apenas na Espanha.
     - Na América Latina, possui conotação pejorativa.
-- `Recoger` Limpar/Arrumar (um quarto)
+- `Recoger` Recolher/Buscar (alguém)/Arrumar (um cômodo)
 - `Traer` Trazer
 - `Esconder`
 - `Encender` Acender/Ligar
-- `Querer`
 - `Responder`
-- `Caerse` Cair
-    - `Caerse bien` Gostar
-        - Também vale para pessoas.
-    - `Caerse mal` Desgostar
-        - Também vale para pessoas.
+- `Caer` Cair
+    - `Caerse` Cair (levar um tombo)
+    - `Caer bien` Simpatizar/Ir com a cara
+        - Funciona como `gustar`, geralmente com pessoas. Ex.: `Me cae bien` "Gosto dele/dela".
+    - `Caer mal` Antipatizar/Não ir com a cara
 - `Mover` Mover/Mexer
 - `Romper` Quebrar
-    - `Romper por` Irromper em/Começar a
+    - `Romper a` Começar a (de repente). Ex.: `Romper a llorar` "Cair no choro".
 - `Nacer` Nascer
 - `Vender`
 - `Suceder` Acontecer
@@ -376,7 +372,7 @@
 - `Pertenecer` Pertencer
 - `Escoger` Escolher
 - `Devolver`
-- `Ascender` Promover
+- `Ascender` Subir/Ser promovido
 - `Suponer` Supor
 - `Mantener` Manter
 - `Deber` Dever
@@ -388,13 +384,14 @@
 - `Cocer` Cozinhar
 - `Soler` Costumar
 - `Fallecer` Falecer
-- `Aborrecer` Aborrecer
+- `Aborrecer` Detestar
+    - Falso cognato. "Aborrecer" em espanhol é `aburrir` ou `molestar`.
 - `Distraerse` Distrair-se
 
 ## Los verbos -ir
 
 - `Ir`
-    - `Irse` Sair
+    - `Irse` Ir embora
     - `Ir de compras` Fazer compras
     - `Ir con/Ir a` Funcionar com (instrumental)
 - `Venir` Vir
@@ -406,12 +403,13 @@
     - `Salir de juerga` Sair para se divertir
     - `Salir de marcha` Sair para se divertir
 - `Dormir`
-    - `Dormirse` Dormir demais
+    - `Dormirse` Adormecer/Pegar no sono
+        - Também usado para "perder a hora".
 - `Abrir`
 - `Decir` Dizer
 - `Seguir`
 - `Elegir` Escolher
-- `Sentirse` Sentir
+- `Sentirse` Sentir-se
 - `Oír` Ouvir
 - `Preferir`
 - `Pedir`
@@ -419,7 +417,6 @@
     - `Pedir hora` Marcar hora/Marcar consulta
     - `Pedir una cita` Marcar uma consulta
 - `Servir`
-- `Pedir`
 - `Repetir`
 - `Ocurrir` Acontecer/Ocorrer
 - `Decidir`
@@ -432,9 +429,9 @@
     - `Subirse` Subir/Entrar (em algum veículo)
     - Também pode significar "fazer upload".
 - `Imprimir`
-- `Conducir` Dirigir
+- `Conducir` Dirigir (Espanha)
 - `Cubrir` Cobrir
-- `` Receber
+- `Recibir` Receber
 - `Construir`
 - `Describir` Descrever
 - `Incluir`
@@ -446,8 +443,6 @@
 - `Batir` Bater
 - `Divertirse` Divertir-se
 - `Competir`
-- Recibir
 - `Aburrirse` Entediar-se
 - `Invertir` Investir/Inverter
-- `Agrandir` Ampliar/Alargar
 - `Sufrir` Sofrer
