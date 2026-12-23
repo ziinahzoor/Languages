@@ -6,11 +6,11 @@
 | Árabe       | ALPT, CIMA             |
 | Coreano     | TOPIK                  |
 | Dinamarquês | PD(1, 2, 3)            |
-| Espanhol    | DELE                   |
+| Espanhol    | DELE, SIELE            |
 | Esperanto   | UEA-KER                |
 | Finlandês   | YKI                    |
-| Francês     | DELF                   |
-| Holândes    | NT2                    |
+| Francês     | DELF, DALF             |
+| Holandês    | NT2                    |
 | Inglês      | TOEFL, IELTS           |
 | Irlandês    | TEG                    |
 | Italiano    | CELI                   |
@@ -18,6 +18,6 @@
 | Mandarim    | HSK, HSKK              |
 | Norueguês   | Bergentest, Norskprøve |
 | Português   | Celpe-Bras             |
-| Romeno      | IRL                    |
+| Romeno      | ILR                    |
 | Russo       | TORFL                  |
 | Sueco       | TISUS, Swedex          |

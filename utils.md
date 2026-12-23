@@ -38,7 +38,7 @@
 <table>
 	<tr>
 		<td><a href="https://wiktionary.org/wiki">Dicionário</a> ◆</td>
-		<td><a href="duome.eu/tips">Dicas do Duome</a> ❖</td>
+		<td><a href="https://duome.eu/tips">Dicas do Duome</a> ❖</td>
 		<td><a href="https://www.linguno.com/wordComparisons/">Comparações de palavras</a> ⬙</td>
 		<td><a href="https://www.fabulang.com/pt-br">Histórias</a></td>
 		<td><a href="https://fonologia.org/wp-content/uploads/2021/07/IPA_Kiel_2019_full_por-br_Brazilian_Portuguese_Portugues_brasileiro.pdf">IPA</a></td>
@@ -227,35 +227,6 @@
 	</tr>
 </table>
 
-## Klingon
-
-<table>
-	<tr>
-		<td><a href="https://klingon.wiki">Aprender</a></td>
-		<td><a href="https://klingonska.org/">Dicionário</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://kli.org">@Kli</a></td>
-		<td><a href="https://en.wiktionary.org/wiki/Appendix:Klingon/">Dicionário 2</a> ◆</td>
-	</tr>
-</table>
-
-◆ Usar `https://en.wiktionary.org/wiki/Appendix:Klingon/[palavra]`
-
-## Mandarim
-
-<table>
-	<thead>
-		<th>Dicionário</th>
-	</thead>
-	<tr>
-		<td><a href="https://dictionary.writtenchinese.com/">@Written Chinese</a></td>
-	</tr>
-	<tr>
-		<td><a href="https://hanzii.net">@Hanzii</a></td>
-	</tr>
-</table>
-
 ## Japonês
 
 <table>
@@ -299,6 +270,21 @@
 	</tr>
 </table>
 
+## Klingon
+
+<table>
+	<tr>
+		<td><a href="https://klingon.wiki">Aprender</a></td>
+		<td><a href="https://klingonska.org/">Dicionário</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://kli.org">@Kli</a></td>
+		<td><a href="https://en.wiktionary.org/wiki/Appendix:Klingon/">Dicionário 2</a> ◆</td>
+	</tr>
+</table>
+
+◆ Usar `https://en.wiktionary.org/wiki/Appendix:Klingon/[palavra]`
+
 ## Latim
 
 <table>
@@ -320,6 +306,20 @@
 <table>
 	<tr>
 		<td><a href="https://www.handtalk.me/">Aplicativo</a></td>
+	</tr>
+</table>
+
+## Mandarim
+
+<table>
+	<thead>
+		<th>Dicionário</th>
+	</thead>
+	<tr>
+		<td><a href="https://dictionary.writtenchinese.com/">@Written Chinese</a></td>
+	</tr>
+	<tr>
+		<td><a href="https://hanzii.net">@Hanzii</a></td>
 	</tr>
 </table>
 
@@ -377,7 +377,7 @@
 	</tr>
 	<tr>
 		<td><a href="https://wiki.languageinvention.com/index.php?title=Meereenese_Valyrian_language">Valiriano de Meereen</a></td>
-		<td><a href="valyrian-dictionary.com">@Valyrian Dictionary</a></td>
+		<td><a href="https://valyrian-dictionary.com">@Valyrian Dictionary</a></td>
 	</tr>
 </table>
 
