@@ -1,4 +1,4 @@
-# Pessoas
+# लोग - Pessoas 🚹
 
 - `औरत` Mulher
 - `आदमी` Homem

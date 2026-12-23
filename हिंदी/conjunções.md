@@ -1,3 +1,3 @@
-# Conjunções
+# समुच्चयबोधक - Conjunções 🚹
 
 - `और` E
