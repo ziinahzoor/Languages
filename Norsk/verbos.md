@@ -4,9 +4,9 @@
 > Em Nynorsk os verbos podem ter terminação `-e`, `-a`, ou ambas ("Kløyvd infinitiv").
 
 - `Å være` Ser/Estar
-- `Å har` Ter
+- `Å ha` Ter
 - `Å vite` Saber
-- `Å sitte` Sentar
+- `Å sitte` Estar sentado
 - `Å gå` Ir/Andar
 - `Å lese` Ler
 - `Å male` Pintar
@@ -16,8 +16,8 @@
     - `Å svemja` Nynorsk (alternativa)
 - `Å høre` Ouvir
     - `Å høyra` Nynorsk
-    - Costuma acompanhar a preposição `på`.
-- `Å lage` Fazer/Fabricar
+    - `Å høre på` Escutar
+- `Å lage` Fazer/Fabricar/Cozinhar
 - `Å spille` Jogar/Tocar
 - `Å komme` Vir
     - `Å koma` Nynorsk
@@ -25,3 +25,10 @@
 - `Å hete` Chamar-se
 - `Å snakke` Falar
 - `Å forstå` Entender
+- `Å gjøre` Fazer
+- `Å spise` Comer
+- `Å drikke` Beber
+- `Å like` Gostar
+- `Å jobbe` Trabalhar
+- `Å se` Ver
+- `Å si` Dizer

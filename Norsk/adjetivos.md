@@ -6,7 +6,7 @@
 	<thead>
 		<tr>
 			<th rowspan="3"></th>
-			<th colspan="4">Afirmativo</th>
+			<th colspan="4">Positivo</th>
 			<th rowspan="3">Comparativo</th>
 			<th colspan="2" rowspan="2">Superlativo</th>
 		</tr>
@@ -57,4 +57,5 @@
 - `Interessant` Interessante
 - `Stor` Grande
 - `Liten` Pequeno
+    - Irregular: `lita` 🚺, `lite` ✴️, `små` (plural).
 - `Dyr` Caro
