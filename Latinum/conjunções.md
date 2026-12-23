@@ -1,17 +1,17 @@
 # Coniunctiones - Conjunções
 
 - `Et` E
-    - `Et... et` Ambos
+    - `Et... et` Tanto... quanto
 - `Aut` Ou
 - `Sed` Mas
 - `Autem` Entretanto
-- `At` Ao que/Mas
+- `At` Mas/Por outro lado
     - Introduz uma ideia diferente, mas não totalmente oposta.
 - `Ut` Como
     - "Que" quando usado com o subjuntivo.
 - `Ne` Que não
 - `-que` E
-    - Sufixada a palavras. Mais encontrada no latim mais arcaico, sendo mais utilizada que `et` nesse caso.
+    - Sufixada à segunda palavra ligada. Comum no latim clássico, principalmente para unir pares de palavras. Ex.: `Senatus Populusque Romanus` "O Senado e o Povo Romano".
 - `Neque` Nem/E não/Também não
     - `Nec` Abreviação
 - `Neque... neque` Nem... nem

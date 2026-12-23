@@ -1,8 +1,8 @@
 # Adverbia - Advérbios
 
-**Vêm antes do verbo.**
+**Geralmente vêm antes do verbo.**
 
-**Advérbios formados a partir de adjetivos das duas primeiras declensões terminam em `-e`.**
+**Advérbios formados a partir de adjetivos das duas primeiras declinações terminam em `-e`, e os da terceira declinação em `-iter` (ou `-ter`).**
 
 ## Comparativo e Superlativo
 
@@ -11,7 +11,7 @@
 
 ## Vocabulário
 
-- `Ita` Sim/Então
+- `Ita` Assim/Sim
     - "Sim" também pode ser dito com "est".
 - `Tum` Então
 - `Paulum` Pouco
@@ -32,8 +32,8 @@
     - Usado para perguntas em que se espera uma resposta positiva.
 - `Bene` Bem
 - `Male` Mal
-- `Celeriter` Rapidamente
-    - `Celerrime` Mais rapidamente
+- `Celeriter` Rapidamente/Velozmente
+    - `Celerrime` Muito rapidamente (superlativo)
 - `Falso` Falsamente
 - `Libere` Livremente
 - `Ibidem` No mesmo lugar/No mesmo instante
@@ -44,7 +44,7 @@
 - `In perpetuum` Para sempre
 - `Saepe/Sepe` Frequentemente
 - `Sicut` Como/Da mesma forma
-- `Tandem` Finalmente/No fim das contas
+- `Tandem` Finalmente/Por fim/No fim das contas
 - `Videlicet` Isto é/Ou seja
 - `Quandocumque` Em qualquer momento/Sempre que
 - `Qualitercumque` De qualquer forma/Seja como for
@@ -62,9 +62,8 @@
 - `Sine dubio` Sem dúvida
 - `Lente` Lentamente/Vagarosamente
 - `Rapide` Rapidamente
-- `Celeriter` Velozmente/Imediatamente
 - `Statim` Imediatamente/Para já
-- `Languide` Tenuemente
+- `Languide` Languidamente/Fracamente
 - `Suaviter` Docemente/Gentilmente/Suavemente
 - `Prope` Perto/Próximo
 - `Subito` De repente/Subitamente
@@ -75,7 +74,6 @@
 - `Mox` Logo
 - `Ante` Antes/Na frente
 - `Post` Depois/Atrás
-- `Necesse` Inevitavelmente
 - `Facile` Facilmente
 - `Etiamnum/Etiamnunc` Ainda
 - `Iterum` De novo
@@ -84,13 +82,10 @@
 - `Fortiter` Fortemente/Corajosamente
 - `Contra`
 - `Paene` Quase
-- `Tandem` Por fim/Finalmente
-- `Neque` Nem/E não/Também não
-    - `Nec` Abreviação
-- `Foras` De fora
+- `Foras` Para fora
 - `Modo` Só/Somente
-- `Huc` A isto
-- `Diu` Por muito tempo/O dia inteiro
+- `Huc` Para cá
+- `Diu` Por muito tempo
 - `Ad tempus` Por um tempo/Na hora
 - `Ut` Como (relativo)
 - `Cur` Por que/Por quê

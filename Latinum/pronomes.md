@@ -69,7 +69,7 @@
 		<tr>
 		<th>Terceira ✴️</th>
 		<td colspan="2">Ea</td>
-		<td rowspan="2">Eorum/Eum</td>
+		<td rowspan="2">Eorum</td>
 		<td rowspan="3" colspan="2">Eis/Iis</td>
 		<td rowspan="3">Se/Sese (Acusativo e Ablativo); Sui (Genitivo); Sibi (Dativo)</td>
 	</tr>
@@ -86,7 +86,7 @@
 	</tr>
 </table>
 
-**Os pronomes da terceira pessoa do singular são demonstrativos na verdade, e são comumente utilizados para formar o possessivo.**
+**Os pronomes da terceira pessoa (`is`, `ea`, `id`) são demonstrativos na verdade, e seu genitivo (`eius`, `eorum`, `earum`) é usado como possessivo não reflexivo.**
 
 **O comitativo é formado acrescentando `cum` ao ablativo.**
 
@@ -187,7 +187,9 @@
 ## Possessivos
 
 > [!NOTE]
-> Para os adjetivos possessivos, costuma-se usar a forma dativa do pronome ao invés da genitiva.
+> Os possessivos declinam como adjetivos e concordam em gênero, número e caso com a coisa possuída, não com o possuidor.
+>
+> `Suus` é reflexivo, ou seja, se refere ao sujeito da frase. Para um possuidor de terceira pessoa que não é o sujeito, usa-se o genitivo `eius` (singular) ou `eorum`/`earum` (plural). Ex.: `Marcus filium suum amat` "Marco ama o (próprio) filho"; `Marcus filium eius amat` "Marco ama o filho dele (de outra pessoa)".
 
 <table>
 	<thead>
@@ -239,7 +241,7 @@
 ## Relativos/Interrogativos
 
 **Também declinam em caso.**
-**Os pronomes relativos e interrogativos podem ser referir tanto a pessoas quanto a objetos ou conceitos.**
+**Os pronomes relativos e interrogativos podem se referir tanto a pessoas quanto a objetos ou conceitos.**
 
 <table>
 	<thead>
@@ -317,7 +319,7 @@
 - `Unde` De onde
 - `Quo` Para onde
 - `Quomodo` Como
-    - `Ut` Alternativa
+    - `Ut` Alternativa (mais usado em exclamações e comparações)
 - `Quot` Quantos
 - `Quantus` Quanto
     - Declinável
@@ -327,10 +329,11 @@
 ## Indefinidos
 
 > [!IMPORTANT]
-> Os pronomes indefinidos para "algum", "alguém", "alguns", ou qualquer outro que indica existência são formados por acrescentar o sufixo `-dam` aos pronomes relativos. Se o pronome relativo termina em `-m`, pode-se alterar este final para `-n`.
+> O sufixo `-dam` acrescentado ao pronome relativo forma o indefinido `quidam` "um certo/alguém (específico)": `quoddam`, `quidam`, `quaedam`. Quando o pronome relativo termina em `-m`, este final muda para `-n`. Ex.: `quendam`, `quandam`.
 
 - `Nemo` Ninguém
 - `Nihil/Nil` Nada
+- `Quidam` Um certo/Alguém (específico)
 - `Aliquis` Alguém
 - `Aliquot` Alguns/Vários
 
@@ -348,9 +351,9 @@
 		<td>Todo</td>
 	</tr>
 	<tr>
-		<td colspan="2">Omnis</td>
 		<td>Omne</td>
-		<td>Todos</td>
+		<td colspan="2">Omnis</td>
+		<td>Todo/Cada/Todos</td>
 	</tr>
 	<tr>
 		<td>Ullum</td>
@@ -367,7 +370,7 @@
 	<tr>
 		<td>Quodlibet</td>
 		<td>Quilibet</td>
-		<td>Quelibit</td>
+		<td>Quelibet</td>
 		<td>Qualquer um (enfático)</td>
 	</tr>
 	<tr>

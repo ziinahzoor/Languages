@@ -35,7 +35,7 @@
 		<td rowspan="2">-a</td>
 		<td rowspan="3">-a</td>
 		<td rowspan="2">-i</td>
-		<td rowspan="2">-e</td>
+		<td rowspan="2">-ae</td>
 	</tr>
 	<tr>
 		<th>Vocativo</th>
@@ -51,7 +51,7 @@
 	<tr>
 		<th>Genitivo</th>
 		<td colspan="2">-i</td>
-		<td rowspan="2">-e/-ae</td>
+		<td rowspan="2">-ae</td>
 		<td colspan="2">-orum</td>
 		<td>-arum</td>
 	</tr>
@@ -66,7 +66,7 @@
 	</tr>
 </table>
 
-- Adjetivos masculinos terminados em `-er` costumam perder o "e".
+- Alguns adjetivos masculinos terminados em `-er` perdem o "e" nas outras formas. Ex.: `pulcher`, `pulchra`, `pulchrum`; mas `miser`, `misera`, `miserum`.
 
 ### Terceira declinação
 
@@ -75,17 +75,20 @@
     - `-ium` no genitivo plural;
     - `-e` no nominativo, vocativo e acusativo singular neutro;
     - `-ia` no nominativo, vocativo e acusativo plural neutro.
-- Se dividem em dois tipos:
-    - Masculinos e femininos são conjugados iguais e o neutro diferente. A maioria segue `-is`, `-is`, `-e`.
-    - Os três são iguais no nominativo.
+- Se dividem em três tipos, de acordo com o nominativo singular:
+    - Três terminações: masculino, feminino e neutro diferentes. Ex.: `acer`, `acris`, `acre`.
+    - Duas terminações: masculino e feminino são declinados iguais e o neutro diferente. A maioria segue `-is`, `-is`, `-e`. Ex.: `fortis`, `forte`.
+    - Uma terminação: os três são iguais no nominativo. Ex.: `ingens`, `sapiens`.
 
 ## Comparativo e Superlativo
 
 - O comparativo é formado por trocar o final do adjetivo por `-ior` (masculino e feminino) e `-ius` (neutro).
     - Esses declinam como substantivos de terceira declinação.
     - Os que terminam em vogal + `-us` podem formar o comparativo usando a palavra `magis` antes do adjetivo.
-- O superlativo é formado por trocar o final do adjetivo por `-imus` (masculino), `-imas` (feminino) e `-imum` (neutro).
-    - Os que terminam em vogal + `-us` podem formar o comparativo usando a palavra `maxime` antes do adjetivo.
+- O superlativo é formado por trocar o final do adjetivo por `-issimus` (masculino), `-issima` (feminino) e `-issimum` (neutro). Ex.: `altus` → `altissimus`.
+    - Adjetivos terminados em `-er` usam `-rimus`. Ex.: `pulcher` → `pulcherrimus`.
+    - Alguns terminados em `-lis` usam `-limus`. Ex.: `facilis` → `facillimus`.
+    - Os que terminam em vogal + `-us` podem formar o superlativo usando a palavra `maxime` antes do adjetivo.
 
 ## Vocabulário
 
@@ -121,7 +124,7 @@
 - `Predictus` Supracitado
 - `Quietus` Quieto
 - `Sanctus` Santo
-- `Alius` O outro
+- `Alius` Outro
 - `Alter` O outro (de duas coisas)
 - `Solus` Sozinho/Só
 - `Communis` Comum
@@ -132,7 +135,7 @@
 - `Totalis` Total
 - `Ingens` Imenso
 - `Presens` Presente
-- `Sapiens` Sábio
+- `Sapiens` Sábio/Perspicaz/Sagaz
 - `Natus` Nascido
 - `Benignus` Gentil/Bondoso
 - `Severus` Severo/Rigoroso
@@ -147,7 +150,7 @@
     - `Pulcer` Alternativa
 - `Laetus` Feliz
     - `Letus` Alternativa
-- `Miser` Triste
+- `Miser` Infeliz/Miserável
 - `Ebrius` Bêbado
 - `Sollicitus` Preocupado
     - `Solicitus` Alternativa
@@ -168,20 +171,21 @@
     - `Farctus` Alternativa
 - `Semisomnus` Meio adormecido
 - `Stultus` Estúpido
-- `Callidus` Sábio
-- `Sapiens` Perspicaz/Sagaz/Sábio
+- `Callidus` Esperto/Astuto
+    - `Callidissimus` Espertíssimo
+        - Superlativo de `callidus`
 - `Sordidus` Sujo
 - `Periculosus` Perigoso
 - `Obscurus` Escuro
-- `Ceterus/Ceter` Outro
+- `Ceterus/Ceter` Restante/Outro
 - `Omnis` Cada/Todo/Todos
 - `Barbarus` Estrangeiro/Bárbaro
 - `Pallidus` Pálido
-- `Probus` Bondoso
+- `Probus` Honesto/Bom
 - `Improbus` Malvado
-- `Callidissimus` Espertíssimo
 - `Navalis` Naval
-- `Necesse` Necessário
+- `Necesse` Necessário/Inevitável
+    - Indeclinável. Geralmente usado em `necesse est` "é necessário".
 - `Venenatus` Venenoso
 - `Vivus` Vivo
 - `Fractus` Quebrado
@@ -195,7 +199,7 @@
 - `Dulcis` Doce
 - `Mortuus` Morto
 - `Inferus` Baixo
-    - No neutro plural costuma indicar o inferno.
+    - No masculino plural (`inferi`) indica os mortos e o submundo.
 - `Carus` Caro/Querido
 - `Iustus` Justo
 - `Verus` Verdadeiro
@@ -208,15 +212,15 @@
 - `Americanus` Americano
 - `Hispanus` Espanhol
 - `Anglicus` Inglês
-- `Germanus` Germânico
-- `Germanicus` Alemão
+- `Germanus` Alemão/Germano
+- `Germanicus` Germânico
 - `Romanus` Romano
 - `Latinus` Latino
 - `Carthaginiensis` Cartaginês
 - `Etruscus` Etrusco
     - `Tuscus` Toscano
 
-### Linguagem
+### Línguas
 
 **Para dizer que alguém fala alguma língua, é mais comum usar a forma adverbial. Ex.: `hispanice loquitur` "ele fala (em) espanhol".**
 
