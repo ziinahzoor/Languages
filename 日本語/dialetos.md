@@ -1,13 +1,13 @@
 # Dialetos
 
 > [!NOTE]
-> O <font size="5"><code><ruby>標<rt>ひょう</rt>準<rt>じゅん</rt>語<rt>ご</rt></ruby></code></font> ou <font size="5"><code><ruby>東<rt>とう</rt>京<rt>きょう</rt>弁<rt>べん</rt></ruby></code></font>, dialeto de Tóquio, é considerado o dialeto oficial e padrão do Japão.
+> O <font size="5"><code><ruby>標<rt>ひょう</rt>準<rt>じゅん</rt>語<rt>ご</rt></ruby></code></font>, língua padrão do Japão, é baseado no <font size="5"><code><ruby>東<rt>とう</rt>京<rt>きょう</rt>弁<rt>べん</rt></ruby></code></font>, dialeto de Tóquio. É a forma ensinada nas escolas e usada na mídia, apesar de não ser oficial por lei.
 
 ## <ruby>関<rt>かん</rt>西<rt>さい</rt>弁<rt>べん</rt></ruby> - Dialeto de Kansai
 
 - O `す` no final das palavras costuma ser mais pronunciado ao invés de um sibilo.
-- `いい`, `えい`, `おい`, `あい` ⇒ `ええ`
-    - É comum trocar `い`s por `ええ`s.
+- `いい` ⇒ `ええ`
+    - Ex.: `ええやん` "Que bom!/Tá ótimo!"
 - Homens costumam utilizar a partícula `わい` no fim de frases para indicar emoção.
 
 ### Partículas
@@ -31,7 +31,7 @@
     - `ちゃう` é abreviação de `違う` e não tem kana substituído nas conjugações.
     - `やない` segue a conjugação de `ない`.
 - <font size="5"><code>と<ruby>思<rt>おも</rt></ruby>う</code></font> ⇒ <font size="5"><code><ruby>思<rt>おも</rt></ruby>う</code></font>
-- `する` ⇒ `せえ`
+- `しろ` ⇒ `せえ` (imperativo de `する`)
 - `いる` ⇒ `おる`
     - `いない` ⇒ `おらん`
 - `違う` ⇒ `ちゃう`

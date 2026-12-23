@@ -8,7 +8,7 @@
     - <font size="5"><code><ruby>単<rt>たん</rt>漢<rt>かん</rt>字<rt>じ</rt></ruby></code></font> Isolados.
     - <font size="5"><code><ruby>熟<rt>じゅく</rt>語<rt>ご</rt></ruby></code></font>: Composto de kanji, ou seja, uma palavra com mais de um kanji.
     - Com <font size="5"><code><ruby>送<rt>おく</rt></ruby>り<ruby>仮<rt>が</rt>名<rt>な</rt></ruby></code></font>: 送り仮名 é um sufixo em hiragana que acompanha um kanji.
-        - Tanto kanji isolados quanto compostos ser acompanhados.
+        - Tanto kanji isolados quanto compostos podem ser acompanhados.
 - Kanji possuem leituras <font size="5"><code><ruby>訓<rt>くん</rt>読<rt>よ</rt></ruby>み</code></font> (japonesa) e <font size="5"><code><ruby>音<rt>おん</rt>読<rt>よ</rt></ruby>み</code></font> (chinesa).
     - <font size="5"><code><ruby>国<rt>こっ</rt>訓<rt>くん</rt></ruby></code></font> se refere à leitura japonesa do kanji ou palavra quando esta difere do sentido original da leitura chinesa.
     - As leituras chinesas podem chegar a três formas vindas de diferentes períodos, chamadas <font size="5"><code><ruby>呉<rt>ご</rt>音<rt>おん</rt></ruby></code></font>, <font size="5"><code><ruby>漢<rt>かん</rt>音<rt>おん</rt></ruby></code></font> e <font size="5"><code><ruby>唐<rt>とう</rt>音<rt>おん</rt></ruby></code></font>.
@@ -22,16 +22,16 @@
     - Existem ainda os <font size="5"><code><ruby>略<rt>りゃく</rt>字<rt>じ</rt></ruby>・<ruby>筆<rt>ひっ</rt>写<rt>しゃ</rt>略<rt>りゃく</rt>字<rt>じ</rt></ruby></code></font>, abreviações coloquiais de diversos kanji, e também os <font size="5"><code><ruby>拡<rt>かく</rt>張<rt>ちょう</rt>新<rt>しん</rt>字<rt>じ</rt>体<rt>たい</rt></ruby></code></font>, formas simplificadas não-oficiais.
 - Os kanji de uso comum são chamados <font size="5"><code><ruby>常<rt>じょう</rt>用<rt>よう</rt>漢<rt>かん</rt>字<rt>じ</rt></ruby></code></font>.
     - Existem 2136 常用漢字 e todos são 新字体. Destes, cerca de 10 são 国字.
-    - São os únicos kanji que podem ser escritos em documentos oficiais.
-    - São ensinados no ensino fundamental.
+    - São os kanji recomendados para documentos oficiais e para a mídia.
+    - São ensinados ao longo da educação básica.
     - No ensino primário são ensinados 1026 destes, chamados <font size="5"><code><ruby>教<rt>きょう</rt>育<rt>いく</rt>漢<rt>かん</rt>字<rt>じ</rt></ruby></code></font>. Os outros 1110 são ensinados no ensino secundário.
-- Além os kanji de uso comum, existem os <font size="5"><code><ruby>人<rt>じん</rt>名<rt>めい</rt>用<rt>よう</rt>漢<rt>かん</rt>字<rt>じ</rt></ruby></code></font>, que só podem ser utilizados para nomes pessoais.
+- Além dos kanji de uso comum, existem os <font size="5"><code><ruby>人<rt>じん</rt>名<rt>めい</rt>用<rt>よう</rt>漢<rt>かん</rt>字<rt>じ</rt></ruby></code></font>, que só podem ser utilizados para nomes pessoais.
     - Destes, 212 são formas 旧字体 dos 常用漢字.
 - Qualquer outro kanji que não pertença às classes anteriores faz parte dos <font size="5"><code><ruby>表<rt>ひょう</rt>外<rt>がい</rt>漢<rt>かん</rt>字<rt>じ</rt></ruby>・<ruby>表<rt>ひょう</rt>外<rt>がい</rt>字<rt>じ</rt></ruby></code></font>.
 - <font size="5"><code><ruby>々<rt>のま</rt></ruby></code></font> é conhecido como marca de repetição de kanji (<font size="5"><code><ruby>同<rt>どう</rt></ruby>の<ruby>字<rt>じ</rt>点<rt>てん</rt></ruby></code></font>), e é usado para repetir, com o mesmo som, um kanji já utilizado em um 熟語. Ex.: <font size="5"><code><ruby>時<rt>とき</rt>々<rt>どき</rt></ruby></code></font> é usado no lugar de <font size="5"><code><ruby>時<rt>とき</rt>時<rt>どき</rt></ruby></code></font>.
 - Os kanji são desenhados utilizando uma ordem específica dos traços.
 - Os kanji são construídos através de radicais, que são como peças unitárias.
-    - Existem 214 [radicais](radicais.md) derivados do mandarim chamados <font size="5"><code><ruby>康<rt>こう</rt>熙<rt>き</rt>部<rt>ぶ</rt>首<rt>しゅ</rt></ruby></code></font> "Radicais de Kangxi".
+    - Existem 214 [radicais](radicais.md) derivados do dicionário chinês Kangxi, chamados <font size="5"><code><ruby>康<rt>こう</rt>熙<rt>き</rt>部<rt>ぶ</rt>首<rt>しゅ</rt></ruby></code></font> "Radicais de Kangxi".
     - Os radicais são posicionados precisamente para formar cada kanji.
 
 ## <ruby>筆<rt>ひっ</rt>画<rt>かく</rt></ruby> - Traços
@@ -65,7 +65,7 @@
 ## Ordem dos traços
 
 - A ordem de traços é:
-    - Esqueda para direita, cima para baixo;
+    - Esquerda para direita, cima para baixo;
     - Horizontal primeiro
     - Em caixas, traço superior e direito são um só.
     - Em caixas, o traço inferior deve ser o último, vindo depois do que está dentro da caixa.
@@ -85,7 +85,7 @@
 - <font size="5"><code><ruby>繞<rt>にょう</rt></ruby></code></font>: Radical que fica na parte de baixo e na esquerda do kanji.
 - <font size="5"><code><ruby>構<rt>かまえ</rt></ruby></code></font>: Radical que envolve o kanji.
 
-<img src="../assets/images/bushu.png" alt="Classificação gramatical" style="width:15rem; background-color: #E8F9FD; border-radius: 10px; padding: 5px;border: 5px black solid;
+<img src="../assets/images/bushu.png" alt="Posicionamento dos radicais" style="width:15rem; background-color: #E8F9FD; border-radius: 10px; padding: 5px;border: 5px black solid;
 "/>
 
 - Palavras com dois ou mais kanji são chamadas <font size="5"><code><ruby>熟<rt>じゅく</rt>語<rt>ご</rt></ruby></code></font>.
