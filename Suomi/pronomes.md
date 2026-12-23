@@ -1,4 +1,4 @@
-# Pronomes
+# Pronominit - Pronomes
 
 - `Minä` Eu
 - `Sinä` Tu

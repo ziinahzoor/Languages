@@ -1,3 +1,3 @@
-# Adjetivos
+# Adjektiivit - Adjetivos
 
 - `Mukava` Legal (Nice)
