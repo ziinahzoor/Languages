@@ -9,4 +9,9 @@
 - `Ankaŭ` Também
 - `Nur` Só/Somente
     - É uma partícula
-- `Ĉar` Porque
+- `Nun` Agora
+- `Ĉi tie` Aqui
+- `Tie` Lá/Aí
+- `Ĉiam` Sempre
+- `Neniam` Nunca
+- `Ofte` Frequentemente

@@ -1,6 +1,6 @@
 # La Konjugacioj - Conjugações
 
-**Todas as conjugações são regulares.**
+**Todas as conjugações são regulares e não variam em pessoa nem número: `mi estas`, `vi estas`, `ili estas`.**
 
 **As conjugações no pretérito usam terminações baseadas em `i`, no presente `a` e no futuro `o`.**
 
@@ -44,3 +44,13 @@
 		<td colspan="3">-i</td>
 	</tr>
 </table>
+
+## Esti - Ser/Estar
+
+- Pretérito: `estis`
+- Presente: `estas`
+- Futuro: `estos`
+- Condicional: `estus`
+- Volitivo: `estu`
+
+**Os particípios formam tempos compostos com `esti`: `mi estas skribanta` "estou escrevendo", `la letero estis skribita` "a carta foi escrita".**

@@ -2,4 +2,8 @@
 
 - `Kaj` E
 - `Aŭ` Ou
-- `Ol` Que
+- `Ol` Que (comparação)
+- `Sed` Mas
+- `Ĉar` Porque
+- `Ke` Que
+- `Se`

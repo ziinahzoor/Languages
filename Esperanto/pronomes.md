@@ -60,6 +60,11 @@
 	</tr>
 </table>
 
+- O acusativo é formado com `-n`: `min`, `vin`, `lin`, `ŝin`, `ĝin`, `nin`, `ilin`.
+- `Vi` serve tanto para o singular quanto para o plural.
+
+**Os pronomes abaixo são correlativos e seguem um padrão: `ki-` interrogativo/relativo, `ti-` demonstrativo, `i-` indefinido, `ĉi-` coletivo e `neni-` negativo.**
+
 ## Reflexivos
 
 - `Si` Se
@@ -70,19 +75,33 @@
 - `Ĉi tio` Isto
 - `Tiu` Esse/Essa
 - `Tio` Isso
+- `Tiom` Tanto/Tantos
+- `Tiam` Então/Naquele momento
 
 ## Interrogativos
 
-- `Kiu` Quem
+- `Kiu` Quem/Qual
+- `Kio` O que
+    - `Kion` Acusativo
 - `Kiel` Como
-- `Kion` Que
 - `Kie` Onde
+- `Kiam` Quando
+- `Kial` Por que
 - `Kiom` Quanto/Quantos
+
+## Relativos
+
+- `Kiu` Que/O qual
+- `Kio` O que
 
 ## Indefinidos
 
-- `Oni` Alguém
-    - Impessoal
+- `Oni` A gente/Se (sujeito indeterminado)
 - `Ambaŭ` Ambos
-- `Iom` Alguns
-- `Tiom` Tanto/Tantos
+- `Iom` Um pouco/Alguma quantidade
+- `Iu` Alguém
+- `Io` Algo
+- `Ĉiu` Cada/Todos
+- `Ĉio` Tudo
+- `Neniu` Ninguém
+- `Nenio` Nada

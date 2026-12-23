@@ -5,7 +5,7 @@
 - `Veni` Vir
 - `Labori` Trabalhar
 - `Dormi` Dormir
-- `Loĝi` Viver/Morar
+- `Loĝi` Morar/Residir
 - `Diri` Dizer
 - `Pluvi` Chover
 - `Neĝi` Nevar
@@ -15,3 +15,15 @@
 - `Ami` Amar
 - `Renkontiĝi` Encontrar-se
 - `Danci` Dançar
+- `Havi` Ter
+- `Fari` Fazer
+- `Iri` Ir
+- `Manĝi` Comer
+- `Trinki` Beber
+- `Paroli` Falar
+- `Legi` Ler
+- `Skribi` Escrever
+- `Scii` Saber
+- `Povi` Poder
+- `Voli` Querer
+- `Vivi` Viver
