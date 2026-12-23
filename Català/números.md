@@ -5,7 +5,7 @@
 **Na casa dos 20, os números requerem um `i` no meio, com hífen. Ex.: "23" `vint-i-tres`.**
 
 > [!NOTE]
-> O numeral um é apenas `u`. `Un` é artigo.
+> Ao contar ou dizer o número isolado, usa-se `u`. Antes de substantivos, usa-se `un`/`una`.
 
 - `U/Un` Um
     - `Una` Uma
@@ -13,3 +13,9 @@
     - `Dues` Duas
 - `Tres` Três
 - `Quatre` Quatro
+- `Cinc` Cinco
+- `Sis` Seis
+- `Set` Sete
+- `Vuit` Oito
+- `Nou` Nove
+- `Deu` Dez

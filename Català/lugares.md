@@ -27,7 +27,7 @@
 ## Países
 
 - `França`
-- `Suïssa` Suiça
+- `Suïssa` Suíça
 - `Colòmbia` Colômbia
 - `Xina` China
 - `Índia`

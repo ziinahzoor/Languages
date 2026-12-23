@@ -3,7 +3,7 @@
 - `Home` Homem/Marido
 - `Dona` Mulher/Esposa
 - `Nen` Menino
-- `Nene` Menina
+- `Nena` Menina
 - `Amic` Amigo
 
 ## Profissões
@@ -11,7 +11,7 @@
 - `Metge` Médico
 - `Mestre` Professor
 - `Dentista`
-- `Director`
+- `Director` Diretor
 
 ## Família
 

@@ -9,7 +9,7 @@
 - `Plat` Prato
 - `Carta`
 - `Diari` Jornal/Diário
-- `LLibre` Livro
+- `Llibre` Livro
 
 ## Abstratos
 
@@ -24,7 +24,7 @@
 
 - `Cotxe` Carro
 - `Autobús` Ônibus
-- `Ciclomotor` Motocicleta 🚹
+- `Ciclomotor` Ciclomotor/Mobilete
 - `Avió` Avião
 - `Tren` Trem
 - `Taxi` Táxi

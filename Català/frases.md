@@ -13,8 +13,8 @@
 - `Tant de gust` Prazer em conhecer
 - `Molt de gust` Prazer em conhecer
 - `Encantat` Encantado
-- `Com prova?` Como vai?
-- `Com estás?` Como vai?
+- `Com va?` Como vai?
+- `Com estàs?` Como vai?
 - `Fins després` Até mais tarde
 - `Fins aviat` Até logo
 - `Fins demà` Até amanhã

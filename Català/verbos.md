@@ -3,10 +3,10 @@
 ## Irregulares
 
 - `Ser/Ésser` Ser
+- `Estar`
 
 ## Verbos -ar
 
-- `Estar`
 - `Buscar`
 - `Menjar` Comer
 - `Necessitar`
