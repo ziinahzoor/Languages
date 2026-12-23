@@ -132,7 +132,10 @@
     - `Quiénes` Plural
 - `Cuál` Qual
 - `Cuántos` Quantos
+- `Cuándo` Quando
 - `Dónde` Onde
+- `Adónde` Aonde
+- `Por qué` Por que/Por quê
 
 ## Reflexivos
 
@@ -184,3 +187,5 @@
 - 1ᵃ pessoa: `nos`
 - 2ᵃ pessoa: `os`
 - 3ᵃ pessoa: `se`
+- `El uno al otro` Um ao outro
+    - Usado para reforçar ou desfazer ambiguidades. Concorda em gênero e número: `la una a la otra`, `los unos a los otros`.

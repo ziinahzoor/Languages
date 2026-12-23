@@ -114,6 +114,7 @@
     - `Televisor`
     - `Tele` TV
 - `Sillón` Poltrona
+- `Sofá`
 
 ### Externo
 
@@ -130,7 +131,6 @@
     - `Móvil` Espanha
 - `Maleta` Mala
 - `Ventilador`
-- `Camisa`
 - `LLave` Chave
 - `Regalo` Presente
     - `Obsequio` Alternativa
@@ -225,7 +225,6 @@
 - `Hoja de papel` Folha de papel
 - `Ratón` Mouse
 - `Cadena` Corrente
-- `Monumento`
 - `Cable` Cabo
 - `Antibiótico`
 - `Fuente` Fonte
@@ -310,7 +309,6 @@
 - `Aventura`
 - `Premio` Prêmio
 - `Luz`
-- `Sofá`
 - `Dolor` Dor
 - `Salud` Saúde
 - `Accidente` Acidente
@@ -481,6 +479,8 @@
 - `Vergüenza` Vergonha
 - `Rabia` Raiva
 - `Incertidumbre` Incerteza
+- `Cariño` Carinho
+    - Também usado como termo carinhoso, como "querido".
 
 ### Medidas
 

@@ -4,10 +4,6 @@
 
 - `No` Não
 - `Sí` Sim
-- `Dónde` Onde
-- `Adónde` Aonde
-- `Pero` Mas
-- `Sin embargo` Porém/Entretanto
 - `Muy` Muito (Intensidade)
 - `Mucho` Muito (Quantidade)
 - `Demasiado` Muito/Demais/Excessivamente
@@ -15,15 +11,9 @@
 - `Más` Mais
 - `Menos`
 - `También` Também
-- `Conmigo` Comigo
-- `Contigo`
-- `Por qué` Por que/Por quê
-- `Porque` Porque
 - `Bien` Bem
 - `Mal`
 - `Todavía` Ainda (Yet)
-- `Cuándo` Quando
-    - Para frases no futuro, o verbo deve vir no subjuntivo.
 - `Luego` Depois/Logo
 - `A menudo` Frequentemente
 - `Siempre` Sempre
@@ -33,7 +23,6 @@
 - `Juntos`
 - `Todo` Tudo/Todo
 - `Ya` Já
-- `Mayor` Maior
 - `De verdad` De verdade/Realmente
 - `Mejor` Melhor
 - `Peor` Pior
@@ -53,15 +42,12 @@
 - `A lo mejor` Talvez
 - `Tal vez` Talvez
 - `Quizás` Talvez/Quiçá
-- `Donde` Onde
-- `Excepto` Exceto
 - `Así` Assim
 - `Por fin` Por fim
 - `Tanto`
 - `Bastante`
 - `Casi` Quase
-- `Mientras` Enquanto
-    - `Mientras tanto` Enquanto isso
+- `Mientras tanto` Enquanto isso
 - `Alrededor` Ao redor
 - `Recién` Recentemente
 - `Etcétera`
@@ -75,8 +61,6 @@
 - `A la venta` À venda
 - `Igual`
     - O comparativo é feito com `igual de`
-- `Contra`
-- `A través` Através
 - `Por el momento` Por ora
 - `Por suerte` Por sorte
 - `Por ciento` Por cento
@@ -98,10 +82,6 @@
 - `Al final` No fim/No final
 - `Puede que` Pode ser que
     - Acompanha o subjuntivo
-- `En cuanto` Assim que
-    - `Tan pronto como` Alternativa
-- `Ojalá` Espero que/Desejo que
-    - Acompanha o subjuntivo.
 - `De pronto` De repente
 - `Por cierto` A propósito
 - `En definitiva` Em geral/Em suma

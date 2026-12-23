@@ -218,3 +218,5 @@
 - `Acuífero` Aquífero
 - `Cauce` Leito/Canal (de rio)
 - `Marisma` Marisma/Pântano salgado 🚺
+- `Inmobiliaria` Imobiliária
+- `Monumento`

@@ -9,18 +9,12 @@
 - `¿En serio?` Sério?
 - `¡Ajá!` Ahá!
 - `De niño` Quando pequeno
-- `¿Cómo te va?` Como vai?
-    - `¿Cómo le va?` Formal
-- `¡Buen provecho!` Bom apetite
-- `Oye` Ei
 - `¿Qué te parece?` O que você acha?
 - `¡Qué pena!` Que pena
 - `Sin duda` Sem dúvida
 - `¡Auxilio!` Ajuda!/Socorro!
 - `Por cierto` Falando nisso/A propósito
-- `El uno al otro` Um ao outro
 - `¡Cómo no!` Claro!/Sem dúvidas!
-- `Ni... ni...` Nem... nem...
 - `Incluso en` Até mesmo em
 - `En tu lugar` Se eu fosse você
 - `Me han salido...` Estou com...
@@ -67,7 +61,6 @@
 ## Gírias
 
 - `Perro oso` Que vergonha/Vergonha alheia
-- `Un rato` Um pouco
 - `¡No manches!` Não acredito!/De jeito nenhum!
 - `La leche` Muito bom/Incrível (Espanha)
 - `Pan comido` Mamão com açúcar

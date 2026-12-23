@@ -2,7 +2,6 @@
 
 - `Con` Com
 - `Sin` Sem
-- `Y` E
 - `En` Em/No/Na/Dentro
 - `A` Para (To)
 - `Para` Para (For, By)
@@ -18,6 +17,8 @@
 - `A lo largo de` Ao longo de
 - `Según` Segundo
 - `Contra`
+- `Excepto` Exceto
+- `A través de` Através de
 - `Desde`
     - Também usado em situações em que usaríamos "de" para destacar o ponto de partida. Ex.: `Veo la playa desde la ventana` "Vejo a praia da janela".
 - `Hasta` Até

@@ -63,6 +63,8 @@
     - Inteligente (Com `ser`)
 - `Verde` Imaturo
 - `Ocupado`
+- `Mayor` Maior/Mais velho
+    - Também usado para pessoas idosas. Ex.: `Una persona mayor` "Uma pessoa idosa".
 - `Nervioso` Nervoso
 - `Simpático`
 - `Preocupado`
@@ -214,7 +216,6 @@
 - `Libre` Livre
 - `Perdido` Perdido/Desaparecido
 - `Clásico` Clássico
-- `Cariño` Querido
 - `Cariñoso` Carinhoso
 - `Individual`
 - `Recto` Reto

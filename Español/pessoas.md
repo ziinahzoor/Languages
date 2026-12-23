@@ -59,7 +59,6 @@
 - `Dueño` Dono
 - `Héroe` Herói
 - `Heroína`
-- `Inmobiliaria` Imobiliária
 - `Bailaor` Dançarino de flamenco
 - `Huésped` Hóspede
 

@@ -53,6 +53,7 @@
 - `Mostaza` Mostarda
 - `Mayonesa` Maionese
 - `Vinagre`
+- `Pescado` Peixe (como alimento)
 
 ## Las Frutas
 
