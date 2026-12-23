@@ -4,7 +4,7 @@
 
 **Quando a consoante não utiliza nenhum diacrítico, assume-se que sua vogal associada é `अ` "a". Exceto no fim da palavra, onde só se pronuncia a consoante.**
 
-**No hindi, enquanto devanagari se refere à escrita, os sons (alfabeto) da língua é referido como `वर्णमाला` "Varnamala".**
+**No hindi, enquanto devanagari se refere à escrita, os sons (alfabeto) da língua são referidos como `वर्णमाला` "Varnamala".**
 
 ## व्यंजन - Consoantes
 
@@ -282,7 +282,7 @@
 </table>
 
 - As vogais marcadas são consideradas vogais apenas no Hindi tradicional.
-- Vogais nasalizadas (pronunciadas como se houvese um "nh" antes) são marcadas pelo diacrítico `ँ`.
+- Vogais nasalizadas (pronunciadas como se houvesse um "nh" antes) são marcadas pelo diacrítico `ँ`.
 
 ## Números
 

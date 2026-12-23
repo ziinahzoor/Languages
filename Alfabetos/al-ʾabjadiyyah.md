@@ -238,12 +238,13 @@
 > ◆ A segunda forma é utilizada somente no fim de algumas palavras.
 
 > [!IMPORTANT]
-> As letras que possuem a mesma representação nas formas medial e final são ditas "letras hostis". As letras hostis quebram a cursividade da palavra, fazendo com o que a próxima letra seja escrita na sua forma inicial (ou isolada se for a única letra restante da palavra).
+> As letras que possuem a mesma representação nas formas medial e final são ditas "letras hostis". As letras hostis quebram a cursividade da palavra, fazendo com que a próxima letra seja escrita na sua forma inicial (ou isolada se for a única letra restante da palavra).
 
 > [!NOTE]
 > As consoantes que possuem diacríticos nas "curvas", quando precedidas por outras da mesma forma, devem mover os diacríticos para a "barra" da letra.
 
-> [!NOTE] > `Waaw` é "w" quando acompanhado de uma vogal, e "uu" do contrário. A letra `yaa`, de forma similar, é "y" e "ii".
+> [!NOTE]
+> `Waaw` é "w" quando acompanhado de uma vogal, e "uu" do contrário. A letra `yaa`, de forma similar, é "y" e "ii".
 
 ## Vogais
 
@@ -304,9 +305,9 @@
 
 **Derivam do sistema indiano. São chamados "numerais arábicos orientais".**
 
-**Também usa-se os numerais arábicos ocidentais em alguns lugares.**
+**Também se usam os numerais arábicos ocidentais em alguns lugares.**
 
-**Diferente do resto do alfabeto, os números são lidos da esquerda pra direita.s**
+**Diferente do resto do alfabeto, os números são lidos da esquerda pra direita.**
 
 | 0   | 1   | 2   | 3   | 4   | 5   | 6   | 7   | 8   | 9   |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

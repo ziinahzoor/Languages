@@ -3,8 +3,8 @@
 > [!NOTE]
 > O silabário japonês é chamado <font size="5"><code><ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt>図<rt>ず</rt></ruby></code></font> ou, mais simplesmente, <font size="5"><code><ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt></ruby></code></font>.
 > As linhas de consoantes são chamadas <font size="5"><code><ruby>行<rt>ぎょう</rt></ruby></code></font>. Ex.: A linha `か` é dita <font size="5"><code>か<ruby>行<rt>ぎょう</rt></ruby></code></font>
-> As colunas das vogais são chamadas <font size="5"><code><ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code><ruby>列<rt>れつ</rt></ruby></code></font>. Ex.: A coluna `い` é dita <font size="5"><code>い<ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code>い<ruby>烈<rt>れつ</rt></ruby></code></font>.
-> Os kana escrito sobre os kanji são chamados `ふりがな`.
+> As colunas das vogais são chamadas <font size="5"><code><ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code><ruby>列<rt>れつ</rt></ruby></code></font>. Ex.: A coluna `い` é dita <font size="5"><code>い<ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code>い<ruby>列<rt>れつ</rt></ruby></code></font>.
+> Os kana escritos sobre os kanji são chamados `ふりがな`.
 
 | **あ** | **い** | **う** | **え** | **お** |
 | :----: | :----: | :----: | :----: | :----: |
@@ -31,13 +31,14 @@
 |   n    |
 
 > [!IMPORTANT]
-> O kana `を` É sempre pronunciado "o". Hoje em dia é usado quase exclusivamente como partícula.
+> O kana `を` é sempre pronunciado "o". Hoje em dia é usado quase exclusivamente como partícula.
 
 **O `ん` é chamado <font size="5"><code><ruby>撥<rt>はつ</rt>音<rt>おん</rt></ruby></code></font>.**
 
 ## <ruby>濁<rt>だく</rt>点<rt>てん</rt></ruby>と<ruby>半<rt>はん</rt>濁<rt>だく</rt>点<rt>てん</rt></ruby> - Marcas de vocalização
 
 - Alteram a fonética das sílabas não-vocalizadas para vocalizadas.
+    - O <font size="5"><code><ruby>半<rt>はん</rt>濁<rt>だく</rt>点<rt>てん</rt></ruby></code></font> só é usado na linha `は`, que passa a soar com `p`.
 - O <font size="5"><code><ruby>濁<rt>だく</rt>点<rt>てん</rt></ruby></code></font> se refere ao símbolo `゛`. O <font size="5"><code><ruby>半<rt>はん</rt>濁<rt>だく</rt>点<rt>てん</rt></ruby></code></font> se refere ao símbolo `゜`.
 
 | **が** | **ぎ** | **ぐ** | **げ** | **ご** |
@@ -53,7 +54,7 @@
 |   pa   |   pi   |   pu   |   pe   |   po   |
 
 > [!TIP]
-> No dialeto de Kansai, `じ` e `ず` costumam ser pronunciados como `ji` e `zu`, ao invés de `dji` e `dzu`.
+> No japonês padrão, `じ`/`ぢ` e `ず`/`づ` têm o mesmo som: `dji`/`dzu` no início da palavra e `ji`/`zu` entre vogais. Alguns dialetos, como os de Kōchi e de Kyūshū, ainda diferenciam os pares.
 
 ## <ruby>拗<rt>よう</rt>音<rt>おん</rt></ruby> - Dígrafos
 
@@ -88,8 +89,10 @@
     - Funciona de forma similar às reticências no que diz respeito a indicar um trecho incompleto de texto, algo a ser encaixado na posição, como um "X".
     - Também é usado para demarcar intervalos, similar a um traço.
     - Quando usado no final do trecho de texto, costuma indicar um alongamento do último kana, dando ênfase.
-- `「」`: <font size="5"><code><ruby>鉤<rt>かぎ</rt>括<rt>かっ</rt>弧<rt>こ</rt></ruby>・<ruby>二<rt>に</rt>重<rt>じゅう</rt>鉤<rt>かぎ</rt></ruby></code></font>
+- `「」`: <font size="5"><code><ruby>鉤<rt>かぎ</rt>括<rt>かっ</rt>弧<rt>こ</rt></ruby></code></font>
     - Funciona como as aspas.
+- `『』`: <font size="5"><code><ruby>二<rt>に</rt>重<rt>じゅう</rt>鉤<rt>かぎ</rt>括<rt>かっ</rt>弧<rt>こ</rt></ruby></code></font>
+    - Funciona como as aspas dentro de aspas. Também marca títulos de obras.
 - `・`: <font size="5"><code><ruby>中<rt>なか</rt>点<rt>てん</rt></ruby>・<ruby>中<rt>なか</rt>黒<rt>ぐろ</rt></ruby></code></font>
     - Funciona como a barra.
     - Também usado para indicar espaços em nomes estrangeiros.

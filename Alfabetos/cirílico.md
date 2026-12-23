@@ -4,7 +4,7 @@
 
 **Derivou-se do grego.**
 
-| Maíscula | Minúscula | Transliteração | Nome                                      |
+| Maiúscula | Minúscula | Transliteração | Nome                                      |
 | -------- | --------- | -------------- | ----------------------------------------- |
 | А        | а         | a              | А (A)                                     |
 | Б        | б         | b              | Бэ (Be)                                   |
@@ -33,7 +33,7 @@
 | Ч        | ч         | ch/č           | Че (Che)                                  |
 | Ш        | ш         | sh/š           | Ша (Sha)                                  |
 | Щ        | щ         | shch/sch/šč    | Ща (Shcha)                                |
-| Ъ        | ъ         | "              | Твёрдый знак (Tvördý znak [Sinal rígido]) |
+| Ъ        | ъ         | "              | Твёрдый знак (Tvyordyy znak [Sinal rígido]) |
 | Ы        | ы         | y/i            | Ы/Еры (Y/Yery)                            |
 | Ь        | ь         | '              | Мягкий знак (Myagkiy znak [Sinal brando]) |
 | Э        | э         | e/è/é          | Э (E)                                     |

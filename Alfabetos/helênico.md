@@ -1,6 +1,6 @@
 # Alfabeto Helênico
 
-| Maíscula | Minúscula | Transliteração | Nome               | Nome em Grego   |
+| Maiúscula | Minúscula | Transliteração | Nome               | Nome em Grego   |
 | -------- | --------- | -------------- | ------------------ | --------------- |
 | Α        | α         | a              | Alfa               | Άλφα            |
 | Β        | β         | b              | Beta               | Βήτα            |
@@ -30,7 +30,7 @@
 - As vogais são `α`, `ε`, `η`, `ι`, `ο`, `υ` e `ω`.
 
 > [!IMPORTANT]
-> O sigma minúsculo tem duas variações minúsculas. `ς` é usada no fim da palavra e `σ` em qualquer outra posição.
+> O sigma tem duas formas minúsculas. `ς` é usada no fim da palavra e `σ` em qualquer outra posição.
 
 > [!IMPORTANT]
 > Só se usa acento em letras minúsculas. Quanto às maiúsculas, o acento só pode aparecer se for na primeira letra da palavra.

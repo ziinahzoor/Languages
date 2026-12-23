@@ -125,7 +125,7 @@
 	</tr>
 	<tr>
 		<td colspan="14">
-			<p style="color: #fdf800">Indica o som da consoante na posição inicial da sílaba. No início de PALAVRAS, têm o mesmo som das suas contrapartes aspiradas.</p>
+			<p style="color: #fdf800">Indica o som da consoante na posição inicial da sílaba. No início da palavra, <code>ㄱ</code>, <code>ㄷ</code>, <code>ㅂ</code> e <code>ㅈ</code> soam surdas (quase k, t, p e ch), mas com menos ar que as aspiradas.</p>
 			<p style="color: #0abdc6">Indica o som da consoante em uma posição final da sílaba.</p>
 		</td>
 	</tr>
@@ -146,7 +146,7 @@
 
 - `eo` é similar a "ó".
 - `o` é similar a "ô".
-- `eu` é quase um "ã", mas pronunciando um "u".
+- `eu` é um "u" pronunciado sem arredondar os lábios.
 - `e` e `ae` são similares a "é/e".
 - `oe` é similar a "we".
 - `ㄹ` é pronunciado como "r" entre duas vogais.
@@ -287,6 +287,9 @@
 			<li>ㄺ e ㄳ pronunciam somente o ㄱ</li>
 			<li>ㄵ e ㄶ pronunciam somente o ㄴ</li>
 			<li>ㄼ, ㄾ, ㄽ e ㅀ pronunciam somente o ㄹ</li>
+			<li>ㅄ pronuncia somente o ㅂ</li>
+			<li>ㄻ pronuncia somente o ㅁ</li>
+			<li>ㄿ pronuncia somente o ㅍ</li>
 		</ul>
 	</ul>
 	<li><span style="color:#ea00d9"><code>V</code></span> é a vogal do bloco (중성).</li>

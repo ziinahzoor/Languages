@@ -3,7 +3,7 @@
 > [!NOTE]
 > O silabário japonês é chamado <font size="5"><code><ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt>図<rt>ず</rt></ruby></code></font> ou, mais simplesmente, <font size="5"><code><ruby>五<rt>ご</rt>十<rt>じゅう</rt>音<rt>おん</rt></ruby></code></font>.
 > As linhas de consoantes são chamadas <font size="5"><code><ruby>行<rt>ぎょう</rt></ruby></code></font>. Ex.: A linha `カ` é dita <font size="5"><code>カ<ruby>行<rt>ぎょう</rt></ruby></code></font>
-> As colunas das vogais são chamadas <font size="5"><code><ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code><ruby>列<rt>れつ</rt></ruby></code></font>. Ex.: A coluna `イ` é dita <font size="5"><code>イ<ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code>イ<ruby>烈<rt>れつ</rt></ruby></code></font>.
+> As colunas das vogais são chamadas <font size="5"><code><ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code><ruby>列<rt>れつ</rt></ruby></code></font>. Ex.: A coluna `イ` é dita <font size="5"><code>イ<ruby>段<rt>だん</rt></ruby></code></font> ou <font size="5"><code>イ<ruby>列<rt>れつ</rt></ruby></code></font>.
 
 | **ア** | **イ** | **ウ** | **エ** | **オ** |
 | :----: | :----: | :----: | :----: | :----: |
@@ -30,16 +30,17 @@
 |   n    |
 
 > [!IMPORTANT]
-> O kana `ヲ` É sempre pronunciado "o". Hoje em dia, é muito raro usá-lo em katakana.
+> O kana `ヲ` é sempre pronunciado "o". Hoje em dia, é muito raro usá-lo em katakana.
 
 > [!NOTE]
-> Em katakana, o "v" pode ser representado tanto usando sons de "b", quanto `ウ`.
+> Em katakana, o "v" pode ser representado tanto usando sons de "b", quanto `ヴ`.
 
-**O `ん` é chamado <font size="5"><code><ruby>撥<rt>はつ</rt>音<rt>おん</rt></ruby></code></font>.**
+**O `ン` é chamado <font size="5"><code><ruby>撥<rt>はつ</rt>音<rt>おん</rt></ruby></code></font>.**
 
 ## <ruby>濁<rt>だく</rt>点<rt>てん</rt></ruby>と<ruby>半<rt>はん</rt>濁<rt>だく</rt>点<rt>てん</rt></ruby> - Marcas de vocalização
 
 - Alteram a fonética das sílabas não-vocalizadas para vocalizadas.
+    - O <font size="5"><code><ruby>半<rt>はん</rt>濁<rt>だく</rt>点<rt>てん</rt></ruby></code></font> só é usado na linha `は`, que passa a soar com `p`.
 - O <font size="5"><code><ruby>濁<rt>だく</rt>点<rt>てん</rt></ruby></code></font> se refere ao símbolo `゛`. O <font size="5"><code><ruby>半<rt>はん</rt>濁<rt>だく</rt>点<rt>てん</rt></ruby></code></font> se refere ao símbolo `゜`.
 
 | **ガ** | **ギ** | **グ** | **ゲ** | **ゴ** |
@@ -55,7 +56,7 @@
 |   pa   |   pi   |   pu   |   pe   |   po   |
 
 > [!TIP]
-> No dialeto de Kansai, `じ` e `ず` costumam ser pronunciados como `ji` e `zu`, ao invés de `dji` e `dzu`.
+> No japonês padrão, `ジ`/`ヂ` e `ズ`/`ヅ` têm o mesmo som: `dji`/`dzu` no início da palavra e `ji`/`zu` entre vogais. Alguns dialetos, como os de Kōchi e de Kyūshū, ainda diferenciam os pares.
 
 ## <ruby>拗<rt>よう</rt>音<rt>おん</rt></ruby> - Dígrafos
 
@@ -68,7 +69,7 @@
 - Para consoantes, adiciona-se um pequeno <ruby>`ツ`<rt>tsu</rt></ruby> (<code><ruby>促<rt>そく</rt>音<rt>おん</rt></ruby></code>) antes da consoante que se deseja dobrar. Usado para _k_, _s_, _t_ e _p_.
 - Para vogais, utiliza-se `ー` após a vogal.
 
-## <ruby>特<rt>とく</rt>殊<rt>しゅ</rt>音<rt>おと</rt></ruby> - Sons especiais
+## <ruby>特<rt>とく</rt>殊<rt>しゅ</rt>音<rt>おん</rt></ruby> - Sons especiais
 
 - Usados exclusivamente no Katakana para representar sons que não existem originalmente no japonês.
 - Os mais comuns utilizam variações pequenas das vogais para formar sons como: <code><ruby>ティ<rt>ti</rt></ruby></code>, <code><ruby>ドゥ<rt>du</rt></ruby></code>, <code><ruby>ファ<rt>fa</rt></ruby></code>, etc.
@@ -94,8 +95,10 @@
     - Funciona de forma similar às reticências no que diz respeito a indicar um trecho incompleto de texto, algo a ser encaixado na posição, como um "X".
     - Também é usado para demarcar intervalos, similar a um traço.
     - Quando usado no final do trecho de texto, costuma indicar um alongamento do último kana, dando ênfase.
-- `「」`: <font size="5"><code><ruby>鉤<rt>かぎ</rt>括<rt>かっ</rt>弧<rt>こ</rt></ruby>・<ruby>二<rt>に</rt>重<rt>じゅう</rt>鉤<rt>かぎ</rt></ruby></code></font>
+- `「」`: <font size="5"><code><ruby>鉤<rt>かぎ</rt>括<rt>かっ</rt>弧<rt>こ</rt></ruby></code></font>
     - Funciona como as aspas.
+- `『』`: <font size="5"><code><ruby>二<rt>に</rt>重<rt>じゅう</rt>鉤<rt>かぎ</rt>括<rt>かっ</rt>弧<rt>こ</rt></ruby></code></font>
+    - Funciona como as aspas dentro de aspas. Também marca títulos de obras.
 - `・`: <font size="5"><code><ruby>中<rt>なか</rt>点<rt>てん</rt></ruby>・<ruby>中<rt>なか</rt>黒<rt>ぐろ</rt></ruby></code></font>
     - Funciona como a barra.
     - Também usado para indicar espaços em nomes estrangeiros.
