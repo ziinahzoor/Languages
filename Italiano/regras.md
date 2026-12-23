@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <th>Pronomes</th>
-        <td>11: Pessoais (nominativos, acusativos, dativos, genitivos e instrumentais), possessivos, relativos, demonstrativos, indefinidos, interrogativos e adverbiais</td>
+        <td>11: Pessoais (sujeito, objeto direto, objeto indireto e tônicos), reflexivos, possessivos, relativos, demonstrativos, indefinidos, interrogativos e adverbiais (<code>ci</code> e <code>ne</code>)</td>
     </tr>
     <tr>
         <th>Omissão de pronomes</th>
@@ -35,7 +35,7 @@
     </tr>
     <tr>
         <th>Verbos</th>
-        <td>Conjugados em tempo, pessoa e voz; Terminam em <code>-are</code>, <code>-ere</code> ou <code>-ire</code></td>
+        <td>Conjugados em pessoa, número, tempo, modo e voz; Terminam em <code>-are</code>, <code>-ere</code> ou <code>-ire</code></td>
     </tr>
     <tr>
         <th>Cópula</th>
@@ -47,7 +47,7 @@
     </tr>
     <tr>
         <th>Tempos verbais</th>
-        <td>21: Presente, imperfeito, pretérito recente, pretérito composto, pretérito remoto, futuro simples, futuro perfeito, etc</td>
+        <td>14 (8 no indicativo, 4 no subjuntivo e 2 no condicional): Presente, imperfeito, pretérito próximo, pretérito remoto, mais-que-perfeito, futuro simples, futuro anterior, etc</td>
     </tr>
     <tr>
         <th>Vozes verbais</th>
@@ -56,19 +56,19 @@
 </table>
 
 > [!TIP]
-> Acentos são obrigatórios apenas em determinadas palavras oxítonas. Em dicionários, acentos podem ser encontrados em outras sílabas das palavras, mas servem apenas para indicar a tonicidade, não sendo obrigatórios.
+> Acentos são obrigatórios apenas em palavras oxítonas terminadas em vogal (ex.: `città`, `perché`) e em alguns monossílabos (ex.: `è`, `più`). Em dicionários, acentos podem ser encontrados em outras sílabas das palavras, mas servem apenas para indicar a tonicidade, não sendo obrigatórios.
 
-- Verbos terminados em `-arre`, `-orre` e `-urre` fazem parte dos verbos `-ere`. Os terminados em `-isc` fazem parte dos verbos `-ire`.
-- Prato + `di` + ingrediente significa que o ingrediente é o principal ou o único do prato. Prato + `à` + indrediente significa que o prato tem sabor do ingrediente.
-- Adjetivos terminados em `-o` geralmente são conjugados em `-o` (masculino singular), `-a` (feminino singular), `-i` (masculino plural) e `-e` (feminino plural). Os terminados em `-e` só se conjugam em `-i` no plural.
-- Para dizer a profissão: `fare` + artigo definido + profissão.
+- Verbos terminados em `-arre`, `-orre` e `-urre` fazem parte dos verbos `-ere`. Os que recebem `-isc-` em algumas conjugações (ex.: `finire` → `finisco`) fazem parte dos verbos `-ire`.
+- Prato + `di` + ingrediente significa que o ingrediente é o principal ou o único do prato. Ex.: `torta di mele` "torta de maçã". Prato + `a` com artigo (`al`, `alla`, etc.) + ingrediente significa que o prato tem sabor do ingrediente ou é feito à maneira de algo. Ex.: `gelato al cioccolato` "sorvete de chocolate", `spaghetti alla carbonara`.
+- Adjetivos terminados em `-o` geralmente são flexionados em `-o` (masculino singular), `-a` (feminino singular), `-i` (masculino plural) e `-e` (feminino plural). Os terminados em `-e` só se flexionam em `-i` no plural.
+- Para dizer a profissão: `fare` + artigo definido + profissão, ou `essere` + profissão. Ex.: `Faccio il medico` ou `Sono medico` "Sou médico".
 - Para frases impessoais, como instruções ou regras, se utiliza `si`, ex.: `Si mangia`. Para verbos reflexivos se usa `ci` antes, ex.: `Ci si alza`.
 - Quando a preposição `a` ou as conjunções `e` e `o` precedem uma palavra que começa com a mesma letra, adiciona-se um `d` antes da palavra (d eufônico), exceto com palavras iniciadas em "ad", "ed" ou "od".
 
 ## Sons complexos
 
-- Em italiano, existem alguns sons que se tornam complexos após determinadas palavras, e portanto costumam modificá-las. Geralmente ocorrem somente com palavras masculinas.
-- O sons complexos são formados pelas letras `x`, `y`, `z`, `s` + consoante, `i` + vogal, `gn`, `pn` e `ps`.
+- Em italiano, palavras iniciadas por alguns sons exigem formas especiais dos artigos e de algumas palavras que vêm antes delas (ex.: `lo`, `gli`, `uno`, `dello`, `quello`). Isso afeta apenas palavras masculinas.
+- Os sons complexos são formados pelas letras `x`, `y`, `z`, `s` + consoante, `i` + vogal, `gn`, `pn` e `ps`.
 
 ## Gli Articoli - Artigos
 

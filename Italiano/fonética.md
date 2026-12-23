@@ -1,6 +1,6 @@
 # Fonética e Fonologia
 
-**O acento agudo costuma indicar vogais abertas como "ó" e o acento grave costuma indicar vogais fechadas como "ô".**
+**O acento grave costuma indicar vogais abertas como "ó" (ex.: `è`) e o acento agudo costuma indicar vogais fechadas como "ô" (ex.: `perché`).**
 
 ## Sons
 
@@ -9,10 +9,10 @@
 - `h` não costuma ser pronunciado.
 - `q` [kw]
 - `r` [r]
-- `z` [dz]
+- `z` [ts/dz]
 - `ch` [k]
 - `gh` [g]
-- `gn` [nj]
-- `gli` [lj]
+- `gn` [ɲ] (Como o "nh")
+- `gli` [ʎ] (Como o "lh")
 - `sci` [ʃi]
 - `sce` [ʃe]

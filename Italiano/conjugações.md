@@ -13,12 +13,12 @@
         <th rowspan="2"><a href="#indicativo">Indicativo</a></th>
         <td rowspan="2"><a href="#presente">Simples</a></td>
         <td><a href="#passato-prossimo">Recente</a></td>
-        <td><a href="#imperffeto">Imperfeito</a></td>
+        <td><a href="#imperfetto">Imperfeito</a></td>
         <td rowspan="2"><a href="#futuro-semplice">Simples</a></td>
         <td rowspan="2"><a href="#futuro-anteriore">Perfeito</a></td>
     </tr>
     <tr>
-        <td><a href="#trapassato-prossimo">Perfeito</a></td>
+        <td><a href="#trapassato-prossimo">Mais-que-perfeito</a></td>
         <td><a href="#passato-remoto">Remoto</a></td>
     </tr>
     <tr>
@@ -47,7 +47,7 @@
     </tr>
 </table>
 
-<h1 id="var_indicativo">L'Indicativo</h1>
+<h1 id="var_indicativo">L'Indicativo - Indicativo</h1>
 
 <h2 id="var_presente">Il Presente - Presente</h2>
 
@@ -75,13 +75,13 @@
     </tr>
     <tr>
         <th>Noi</th>
-        <td colspan="3">-iàmo</td>
+        <td colspan="3">-iamo</td>
     </tr>
     <tr>
         <th>Voi</th>
-        <td>-àte</td>
-        <td>-ète</td>
-        <td>-ìte</td>
+        <td>-ate</td>
+        <td>-ete</td>
+        <td>-ite</td>
     </tr>
     <tr>
         <th>Loro</th>
@@ -89,6 +89,8 @@
         <td colspan="2">-ono</td>
     </tr>
 </table>
+
+- Alguns verbos `-ire` recebem `-isc-` antes da terminação em `io`, `tu`, `lui/lei` e `loro`. Ex.: `finire` → `finisco`, `finisci`, `finisce`, `finiscono`.
 
 ### I Verbi Irregolari - Verbos Irregulares
 
@@ -103,11 +105,11 @@
 
 <h2 id="var_passato-prossimo">Il Passato Prossimo - Pretérito Recente</h2>
 
-- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` + partícipio do pretérito. Ex.: `Ho finito`
+- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` + particípio do pretérito. Ex.: `Ho finito`
     - Verbos de movimento e reflexivos utilizam `essere`.
-    - Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
+    - Ao usar `essere` como verbo auxiliar, o particípio deve ser flexionado.
 
-<h2 id="var_imperffeto">L'Imperffeto - Pretérito Imperfeito</h2>
+<h2 id="var_imperfetto">L'Imperfetto - Pretérito Imperfeito</h2>
 
 <table>
     <thead>
@@ -156,15 +158,15 @@
     </tr>
 </table>
 
-<h2 id="var_trapassato-prossimo">Il Trapassato Prossimo - Pretérito Perfeito</h2>
+<h2 id="var_trapassato-prossimo">Il Trapassato Prossimo - Pretérito Mais-que-perfeito</h2>
 
-- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no pretérito imperfeito + partícipio do pretérito. Ex.: `Avevo finito`
+- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no pretérito imperfeito + particípio do pretérito. Ex.: `Avevo finito`
     - Verbos de movimento e reflexivos utilizam `essere`.
-    - Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
+    - Ao usar `essere` como verbo auxiliar, o particípio deve ser flexionado.
 
 <h2 id="var_passato-remoto">Il Passato Remoto - Pretérito Remoto</h2>
 
-- Indica coisas que aconteceram há certa quantidade de tempo.
+- Indica ações concluídas em um passado distante, sem ligação com o presente.
 - É bastante irregular.
 - É mais usado na literatura e no sul da Itália.
 
@@ -262,13 +264,13 @@
 
 | Verbo | Essere | Andare | Stare | Venire | Avere |
 | ----- | ------ | ------ | ----- | ------ | ----- |
-| Raíz  | Sar-   | Andr-  | Star- | Verr-  | Avr-  |
+| Raiz  | Sar-   | Andr-  | Star- | Verr-  | Avr-  |
 
 <h2 id="var_futuro-anteriore">Il Futuro Anteriore - Futuro Perfeito</h2>
 
-- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no futuro simples + partícipio do pretérito. Ex.: `Avrò finito`
+- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no futuro simples + particípio do pretérito. Ex.: `Avrò finito`
     - Verbos de movimento e reflexivos utilizam `essere`.
-    - Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
+    - Ao usar `essere` como verbo auxiliar, o particípio deve ser flexionado.
 
 <h1 id="var_congiuntivo">Il Congiuntivo - Subjuntivo</h1>
 
@@ -309,7 +311,7 @@
         <th>Loro</th>
         <td>-ino</td>
         <td>-ano</td>
-        <td>-ano/iscano</td>
+        <td>-ano/-iscano</td>
     </tr>
 </table>
 
@@ -365,7 +367,9 @@
 
 <h2 id="var_condizionale-presente">Il Presente - Presente (Futuro do Pretérito)</h2>
 
-**Costuma ser utilizado sozinho ou acompanhado dos verbos auxiliares `potere` e `devere` em suas conjugações condicionais.**
+**Costuma ser utilizado sozinho ou acompanhado dos verbos auxiliares `potere` e `dovere` em suas conjugações condicionais.**
+
+**As terminações são adicionadas à raiz do futuro simples. Ex.: `parlare` → `parlerei`, `finire` → `finirei`.**
 
 <table>
     <thead>
@@ -402,17 +406,18 @@
 
 <h2 id="var_condizionale-passato">Il Passato - Pretérito (Futuro do Pretérito)</h2>
 
-- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no presente do condicional + partícipio do pretérito. Ex.: `Avrei finito`
+- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no presente do condicional + particípio do pretérito. Ex.: `Avrei finito`
     - Verbos de movimento e reflexivos utilizam `essere`.
-    - Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
+    - Ao usar `essere` como verbo auxiliar, o particípio deve ser flexionado.
 - Similar ao "would have" do inglês.
 - Costuma ser mais utilizado que o `condizionale presente` quando se trata da função de futuro do pretérito do português.
 
 <h1 id="var_imperativo">L'Imperativo - Imperativo</h1>
 
-- Só pode ser utilizado para `tu`, `noi` e `voi`.
-- Basta conjugar o verbo no presente sem incluir o pronome. Ex.: `Vous arrêtez` → `Arrêtez!`.
-    - Exceto a conjugação `tu` dos verbos `-are`, que perde o "i".
+- Só pode ser utilizado para `tu`, `noi` e `voi`. Para `Lei` (formal), usa-se o subjuntivo presente. Ex.: `Venga!` "Venha!"
+- Basta conjugar o verbo no presente sem incluir o pronome. Ex.: `Voi mangiate` → `Mangiate!`.
+    - Exceto a conjugação `tu` dos verbos `-are`, que termina em `-a`. Ex.: `Parla!` "Fale!"
+- No negativo, a conjugação `tu` usa `non` + infinitivo. Ex.: `Non parlare!` "Não fale!"
 - Os pronomes são sufixados ao verbo.
 
 | Pronome | Essere | Andare  | Fare     | Dire    | Dare  | Stare  | Sapere   | Avere   |
@@ -422,6 +427,9 @@
 | Voi     | siate  | andate  | fate     | dite    | date  | state  | sappiate | abbiate |
 
 <h1 id="var_gerundio">Il Gerundio - Gerúndio</h1>
+
+- Verbos `-are` terminam em `-ando` e verbos `-ere` e `-ire` em `-endo`. Ex.: `parlando`, `leggendo`, `dormendo`.
+- Com o verbo `stare`, indica uma ação em andamento. Ex.: `Sto mangiando` "Estou comendo".
 
 <h1 id="var_participio">Il Participio - Particípio</h1>
 
