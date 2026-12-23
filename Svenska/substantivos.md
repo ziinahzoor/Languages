@@ -4,6 +4,10 @@
 
 - `Bord` Mesa ✴️
 - `Glas` Copo ✴️
+- `Hus` Casa ✴️
+- `Stol` Cadeira
+- `Bok` Livro
+- `Dator` Computador
 
 ## Compras
 

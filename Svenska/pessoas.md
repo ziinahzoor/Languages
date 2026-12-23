@@ -1,9 +1,19 @@
 # Människorna - Pessoas
 
+- `Man` Homem/Marido
+- `Kvinna` Mulher
+- `Pojke` Menino
+- `Flicka` Menina
+- `Barn` Criança ✴️
+- `Vän` Amigo
+
+## Yrkena - Profissões ✴️
+
 - `Skådespelare` Ator
 - `Chef` Chefe
 - `Advokat` Advogado
-- `Student` Aluno
+- `Student` Estudante (universitário)
+- `Elev` Aluno
 - `Läkare` Médico
 - `Lärare` Professor
 - `Servitör` Garçom
@@ -19,4 +29,4 @@
 - `Dotter` Filha
 - `Son` Filho
 - `Fru` Esposa
-- `Man` Marido
+- `Make` Marido
