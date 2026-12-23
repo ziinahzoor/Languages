@@ -17,7 +17,7 @@
 - `Крова́ть` Cama
 - `Каранда́ш` Lápis
 - `Две́рь` Porta
-- `Бага́ж` Bagagem
+- `Бага́ж` Bagagem 🚹
 
 ## Abstratos
 

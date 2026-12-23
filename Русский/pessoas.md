@@ -3,11 +3,12 @@
 - `Челове́к` Pessoa
 - `Мужчи́на` Homem
 - `Же́нщина` Mulher
+- `Ма́льчик` Menino
 - `Де́вочка` Menina
 - `Ребёнок` Criança 🚹
     - `Де́ти` Crianças
 - `Учи́тель` Professor
-- `До́ктор` Doutor
+- `До́ктор` Doutor/Médico
 - `Инжене́р` Engenheiro
 - `Актёр` Ator
 - `Тре́нер` Treinador

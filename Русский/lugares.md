@@ -10,9 +10,9 @@
 - `Банк` Banco
 - `Аэропо́рт` Aeroporto
 - `Вы́ход` Saída 🚹
-- `Остано́вке` Ponto de ônibus 🚺
+- `Остано́вка` Ponto de ônibus 🚺
 - `Оте́ль` Hotel
-- `Ста́нция` Estação 🚺
+- `Ста́нция` Estação
 - `Магази́н` Loja 🚹
 
 ## Дом - Casa 🚹
@@ -23,13 +23,13 @@
 
 - `Кана́да` Canadá 🚺
 - `Брази́лия` Brasil 🚺
-- `Аме́рика` Estados Unidos 🚺
+- `Аме́рика` América/Estados Unidos (coloquial) 🚺
 - `Ита́лия` Itália
 - `И́ндия` Índia
-- `Герма́нии` Alemanha
+- `Герма́ния` Alemanha
     - `Берли́н` Berlim 🚹
 - `Украи́на` Ucrânia
-- `белору́ссия` Bielorrúsia
+- `Белору́ссия` Bielorrússia
     - `Минск` Minsk 🚹
 - `Нидерла́нды` Holanda 🚹
     - `Амстерда́м` Amsterdã

@@ -1,14 +1,14 @@
 # Живо́тные - Animais
 
-- `кот` Gato
-    - `Котёнок` Filhote
+- `Кот` Gato
+    - `Котёнок` Gatinho/Filhote de gato
 - `Ко́шка` Gata
 - `Соба́ка` Cachorro 🚺
-- `Ло́шадь` Cavalo
-- `Му́ха` Mosquito 🚺
+- `Ло́шадь` Cavalo 🚺
+- `Му́ха` Mosca
 - `Сова́` Coruja
 - `Волк` Lobo
-- `Бе́лка` Esquilo
+- `Бе́лка` Esquilo 🚺
 - `Слон` Elefante
 - `Мышь` Rato 🚺
 - `Ку́рица` Galinha
@@ -16,7 +16,7 @@
 - `За́яц` Lebre 🚹
 - `Крокоди́л` Crocodilo
 - `Лиса́` Raposa
-- `Оле́нь` Rena 🚹
+- `Оле́нь` Cervo/Veado
 - `Ёж` Ouriço
 - `Лев` Leão
 - `У́тка` Pato 🚺
