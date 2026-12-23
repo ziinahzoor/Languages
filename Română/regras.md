@@ -35,19 +35,19 @@
     </tr>
     <tr>
         <th>Adjetivos</th>
-        <td>São flexionados em gênero e número (e caso no dativo/genitivo feminino singular); Sucedem o substantivo, exceto em casos</td>
+        <td>São flexionados em gênero e número (e caso no dativo/genitivo feminino singular); Sucedem o substantivo, exceto em alguns casos (por ênfase ou estilo)</td>
     </tr>
     <tr>
         <th>Verbos</th>
-        <td>Conjugados em tempo, pessoa e voz; Terminam em <code>-a</code>, <code>-ea</code>, <code>-e</code> ou <code>-i/–î</code></td>
+        <td>Conjugados em tempo, modo, pessoa, número e voz; Terminam em <code>-a</code>, <code>-ea</code>, <code>-e</code>, <code>-i</code> ou <code>-î</code></td>
     </tr>
     <tr>
         <th>Cópula</th>
-        <td>Verbo <code>a fi/fire</code></td>
+        <td>Verbo <code>a fi</code> (infinitivo longo <code>fire</code>)</td>
     </tr>
     <tr>
         <th>Formas verbais</th>
-        <td>5 finitas: Indicativo, subjuntivo, imperativo, presuntiva e optativa/condicional; 4 não-finitas: Infinitivo, gerúndio, particípio e supino</td>
+        <td>5 finitas: Indicativo, subjuntivo, imperativo, presuntivo e condicional-optativo; 4 não-finitas: Infinitivo, gerúndio, particípio e supino</td>
     </tr>
     <tr>
         <th>Tempos verbais</th>
@@ -61,16 +61,17 @@
 
 > [!TIP]
 > Vlad III era chamado "Drácula" devido ao seu pai, Vlad II, chamado de `Vlad Dracul`, "Vlad, o Dragão". Em tempos medievais, os romenos usavam o patronímico eslávico `-ea`, então `Vlad Drăculea` é "Vlad, filho do Dragão". `Drac` atualmente significa "diabo".
-> Outro nome pelo qual era conhecido é `Vlad Tepes`. `Țepeș` é "impalador".
+> Outro nome pelo qual era conhecido é `Vlad Țepeș`. `Țepeș` é "impalador".
 
 ## Artigos
 
-## Indefinidos
+### Indefinidos
 
 - `Un` Um
 - `O` Uma
+- `Niște` Uns/Umas
 
-## Definidos
+### Definidos
 
 **São sufixados ao substantivo.**
 
@@ -80,3 +81,5 @@
 - `-ii/-i` Os
 - `-ua/-a` A
 - `-le/-ele` As
+
+**No dativo/genitivo, os definidos viram `-lui` (masculino singular), `-i` (feminino singular) e `-lor` (plural): `băiatului` "do menino", `fetei` "da menina", `copiilor` "das crianças".**
