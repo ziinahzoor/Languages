@@ -10,6 +10,8 @@
 - `Sa` Que (Para cláusulas relativas)
 - `Ha` O qual/A qual/Qual
 - `Lan` Enquanto
+- `Qui` Se
+- `Laqui` A menos que
 
 ## Interjeições
 

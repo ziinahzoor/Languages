@@ -1,6 +1,6 @@
 # Pronomes
 
-**Os pronomes podem ser independentes (objetos de verbos e preposições), sujeitos (sufixais), enfáticos (discriminam o sujeito ou objeto) e possessivos (sufixais)**
+**Os pronomes podem ser independentes (objetos de verbos e preposições), sujeitos (sufixais), enfáticos (discriminam o sujeito ou objeto) e possessivos (sufixais).**
 
 <table>
 	<thead>
@@ -156,7 +156,7 @@
 > ◆ Denota formas especulativas.
 
 > [!CAUTION]
-> Os sufixos pronomiais se ligam à substantivos/verbos terminados em consoante através da vogal conectiva `e`. Exceto na primeira pessoa do singular, que utiliza `i`.
+> Os sufixos pronominais se ligam a substantivos/verbos terminados em consoante através da vogal conectiva `e`. Exceto na primeira pessoa do singular, que utiliza `i`.
 
 ## Demonstrativos
 

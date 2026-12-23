@@ -1,12 +1,11 @@
 # Advérbios
 
-- `Cé` Talvez
 - `Nai` Que seja que.../Espero que...
     - Expressa um desejo.
 - `En/Ena` Ainda
 - `Rongo` Logo
 - `Yallumë` Enfim
-- `Ompa` Em frente
+- `Ompa` Para frente/Em frente
 - `Uo` Junto(s)
 - `Ata(-)` De novo
     - Como um prefixo, significa "re-".
@@ -14,28 +13,24 @@
 - `Rië` Só/Somente
 - `Íta` Muito/Excessivamente
 - `Náto` Verdade/Verdadeiramente/Sim
-- `þá` Sim (para pedidos)/Ok
+- `Þá` Sim (para pedidos)/Ok
 - `Naitië` Realmente/Verdadeiramente
 - `Quiquië` Em qualquer momento/Sempre que
 - `Tensi` Já/Até agora
 - `Langë` Muito/Excessivamente/Extremamente
-- `Ompa` Para frente
 - `Lasir` Pelo contrário
 - `Yú` Também
 - `Ava` De fora
-- `Hequa` Exceto
 - `Marrë` Em casa
 - `Uman` Uma vez
 - `Illumë` Sempre
-- `Qui` Se
 - `Cé/Cë` Talvez
 - `Céla/Quila` Talvez não/Se não
-- `Laqui` A menos que
 - `Cenasta/Cenasit` Talvez
 - `Cénai/Cenai` Se for isso/Se for assim
 - `Ai/Aicë` Supostamente
 - `Li-/Lin-` Muitos/Multi-/Poli-
-- `Yá` Atrás (tempo)
+- `Yá` Atrás (no tempo, como em "há dois anos")
 - `Aqua` Totalmente/Absolutamente
 - `Holmo` De coração/Com prazer
 - `Andanéya` Há muito tempo
