@@ -71,7 +71,7 @@
 
 - `De acuerdo` De acordo/Combinado
 - `Vale` Ok/Certo (Espanha)
-- `Claro` Claro
+- `Claro`
 
 ## Dúvida
 

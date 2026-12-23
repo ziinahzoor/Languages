@@ -88,9 +88,9 @@
     - `Vorstellungsgespräch` Mais comum ✴️
 - `Party` Festa
 - `Picknick` Piquenique ✴️
-- `Hobby` Hobby/Passatempo ✴️
+- `Hobby` ✴️
 - `Film` Filme
-- `Podcast` Podcast
+- `Podcast`
 - `Videospiel` Videogame ✴️
 
 ### Esporte
@@ -115,7 +115,7 @@
 - `Geldautomat` Caixa eletrônico
 - `Reservierung` Reserva
 - `Dollar` Dólar
-- `Euro` Euro
+- `Euro`
 - `Tüte` Sacola
 - `Kreditkarte` Cartão de crédito 🚺
 
@@ -125,7 +125,7 @@
 
 ### Música
 
-- `Jazz` Jazz
+- `Jazz`
 
 #### Die Instrumente - Instrumentos ✴️
 

@@ -33,7 +33,7 @@
 
 - `Obstsalat` Salada de frutas 🚹
 - `Orange` Laranja
-- `Tomate` Tomate 🚺
+- `Tomate` 🚺
 - `Erdbeere` Morango 🚺
 
 ## Refeições

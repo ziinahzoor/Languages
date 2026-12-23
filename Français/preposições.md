@@ -14,7 +14,7 @@
 - `Près de` Próximo de
 - `Loin de` Longe de
 - `Chez` Na casa de/No lugar de
-- `Entre` Entre
+- `Entre`
     - Duas coisas ou um grupo uniforme (ex.: mulheres)
 - `Parmi` Entre
     - Mais de duas coisas.

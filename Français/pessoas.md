@@ -243,7 +243,7 @@
 ## Grupos e Instituições
 
 - `Police` Polícia
-- `SAMU` SAMU
+- `SAMU`
     - `Service d'Aide Médicale Urgente`
 - `Orchestre` Orquestra 🚹
 - `Compagnie aérienne` Companhia aérea

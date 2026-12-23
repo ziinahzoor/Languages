@@ -96,7 +96,7 @@
 - `Meu`
 - `Meva` Minha
     - `Meua` Valência
-- `Teu` Teu
+- `Teu`
 - `Teva` Tua
     - `Teua` Valência
 

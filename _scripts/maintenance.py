@@ -7,6 +7,7 @@ Usage (from the repository root or anywhere inside it):
 Automatic fixes (--fix):
     - List items written as "-   item" (dash + 3 spaces) become "- item"; same for "1.  item".
     - Trailing spaces/tabs at the end of non-empty lines are removed.
+    - Entries whose translation is identical to the term keep only the term: "- `Rosa` Rosa" → "- `Rosa`".
     - assets/js/languages.js: pages missing from a language's menu are added (in alphabetical
       position), links to files that no longer exist are removed and duplicate links are dropped.
 
@@ -44,6 +45,8 @@ TENGWAR_TD = re.compile(r"<td style=\"font-family: '[^']*'[^>]*>.*?</td>")
 LINE_TAGS = ('ruby', 'code', 'font', 'a', 'b', 'i')
 # Pages that list example letters/forms on purpose: no duplicate-entry check there.
 NO_DUP_CHECK = ('regras', 'fonética', 'conjugações', 'dialetos', 'partículas', 'keigo', 'kanji', 'radicais')
+# "- `Rosa` Rosa" (translation identical to the term): only the term is kept, "- `Rosa`".
+SAME_TRANSLATION = re.compile(r'^(\s*- `([^`]+)`) ([^/`]+?)(\s*[🚹🚺✴️]*)$')
 
 
 def tracked_markdown():
@@ -72,6 +75,9 @@ def fix_markdown(text):
     for line in lines:
         new = re.sub(r'^((?:>\s*)?[ \t]*)-   (?=\S)', r'\1- ', line)
         new = re.sub(r'^([ \t]*\d+\.)  (?=\S)', r'\1 ', new)
+        same = SAME_TRANSLATION.match(new)
+        if same and same.group(2).strip().lower() == same.group(3).strip().lower():
+            new = same.group(1) + same.group(4)
         if new.strip():
             new = new.rstrip(' \t')
         out.append(new)
@@ -199,7 +205,7 @@ def main():
         text, crlf = read(path)
         fixed, changed = fix_markdown(text)
         if changed:
-            report(f'{path}: {changed} line(s) with list spacing or trailing whitespace', fixable=True)
+            report(f'{path}: {changed} line(s) with list spacing, trailing whitespace or a repeated translation', fixable=True)
             if apply:
                 write(path, fixed, crlf)
                 text = fixed

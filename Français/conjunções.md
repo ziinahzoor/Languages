@@ -2,7 +2,7 @@
 
 - `Et` E
 - `Mais` Mas
-- `Ou` Ou
+- `Ou`
 - `Soit... soit` Ou... ou/Seja... seja
 - `Comme` Como (comparativo)/Como/Já que (causal, no início da frase)
 - `Quand` Quando

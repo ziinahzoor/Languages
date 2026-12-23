@@ -1129,7 +1129,7 @@
     - `Volley` Coloquial
 - `Handball` Handebol
 - `Tennis` Tênis
-- `Boxe` Boxe 🚺
+- `Boxe` 🚺
 - `Footing` Corrida leve/Cooper 🚹
 - `Course` Corrida
 - `Rugby` Rúgbi

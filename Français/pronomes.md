@@ -219,7 +219,7 @@
 
 - `Où` Onde/Quando
     - Serve tanto para situações espaciais quanto temporais.
-- `Que` Que
+- `Que`
     - É o objeto direto. Vem sempre antes de um sujeito.
     - `Ce que` O que
 - `Qui` Que (Quem)

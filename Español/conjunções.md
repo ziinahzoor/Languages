@@ -7,7 +7,7 @@
 - `Pero` Mas
     - `Mas` Literário
 - `Sin embargo` Porém/Entretanto/No entanto
-- `Porque` Porque
+- `Porque`
 - `Cuando` Quando
     - Para ações no futuro, o verbo deve vir no subjuntivo. Ex.: `Cuando llegues, llámame` "Quando você chegar, me ligue".
 - `Mientras` Enquanto

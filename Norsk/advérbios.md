@@ -18,4 +18,4 @@
 - `Hvorfor` Por que
     - `Korfor` Nynorsk
     - `Kvifor` Nynorsk (alternativa)
-- `OK` Ok
+- `OK`

@@ -458,7 +458,7 @@
 - `Montón` Montão
 - `Estancia` Estadia
 - `Remojo` Molho/Imersão
-- `Corte` Corte
+- `Corte`
     - Na Espanha, `dar corte` significa "dar vergonha".
     - `La corte` Corte/Tribunal
 - `Cola` Fila

@@ -234,7 +234,7 @@
 - `Centre-ville` Centro
 - `Bar`
 - `Stade` Estádio
-- `Alpe` Alpe 🚺
+- `Alpe` 🚺
 - `Bureau de change` Casa de câmbio
 - `Boîte de nuit` Boate
 - `Île` Ilha

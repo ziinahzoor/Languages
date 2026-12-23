@@ -134,7 +134,7 @@
 - `Surfear` Surfar
 - `Rezar`
 - `Intentar` Tentar
-- `Tratar` Tratar
+- `Tratar`
     - `Tratar de` Tentar
 - `Llorar` Chorar
 - `Planear` Planejar
@@ -420,7 +420,7 @@
 - `Repetir`
 - `Ocurrir` Acontecer/Ocorrer
 - `Decidir`
-- `Vestir` Vestir
+- `Vestir`
     - `Vestirse` Vestir-se
 - `Reírse` Rir
 - `Compartir` Compartilhar

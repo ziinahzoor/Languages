@@ -73,7 +73,7 @@
 - `A la vez` Ao mesmo tempo/De uma só vez
 - `De nuevo` De novo
 - `De pronto` De repente
-- `De repente` De repente
+- `De repente`
 - `De buena gana` Voluntariamente
 - `De memoria` De cabeça/De cor
 - `Por desgracia` Infelizmente
