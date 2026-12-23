@@ -6,9 +6,9 @@
 - Na escrita, se deixa um espaço antes de "?", "!", ":" e ";". Também antes de símbolos monetários e "#" e "%". Virtualmente, deve ser um espaço sem quebra (ALT+255).
 - Na escrita, há um espaço entre as aspas "« »" e o seu conteúdo.
 - Símbolos monetários vêm depois do valor.
-- Ao invés de ponto para separar casas decimais, usa-se um espaço. Ex.: "120 000,99".
+- Para separar as casas de milhar usa-se um espaço (em vez de ponto) e para as casas decimais, vírgula. Ex.: "120 000,99".
 - Para usar o vocativo com um grupo de pessoas, é comum usar `les` além de `mes`. Ex.: `Les amis,...` "Meus amigos,..."
-- Ao falar de filmes, `regarder` geralmente indicar ver em casa e `voir` no cinema.
+- Ao falar de filmes, `regarder` geralmente indica ver em casa e `voir` no cinema.
 
 ## Conversa informal
 

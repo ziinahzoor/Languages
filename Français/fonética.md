@@ -1,6 +1,6 @@
 # Fonética e Fonologia
 
-- A sílaba tônica, exceto quando denotada por acentos, é a última.
+- A sílaba tônica é sempre a última pronunciada da palavra (ou do grupo rítmico). Os acentos gráficos não indicam tonicidade.
 - Geralmente não se pronuncia a última letra da palavra.
     - Algumas exceções são: "b", "c", "f", "g", "k", "l", "m", "q" e "r". Exceções dentro dessas:
         - "c" não é pronunciado em "-nc";
@@ -11,20 +11,21 @@
         - Outras palavras específicas.
     - O "e" quando última letra é pronunciado quando é acentuado.
     - O "e" no meio da palavra também não é pronunciado quando é precedido e sucedido de uma única consoante.
-- Élisions (Elisões): Contração em que duas palavras são combinadas através de um apóstrofe. Ex.: `Je me appelle` → `Je m'appelle`.
+- Élisions (Elisões): Contração em que duas palavras são combinadas através de um apóstrofo. Ex.: `Je me appelle` → `Je m'appelle`.
     - São obrigatórias.
     - A condição principal é que a segunda palavra se inicia em vogal, "h" mudo ou é o pronome `y`.
-    - Salvo exceções, ocorrem quando a segunda palavra segue uma das condições descritar acima e a primeira palavra é:
+    - Salvo exceções, ocorrem quando a segunda palavra segue uma das condições descritas acima e a primeira palavra é:
         - O artigo `le` ou `la`;
         - Monossilábica terminando em "e" mudo. Ex.: `ce`, `de`, `je`, `me`, `ne`, `se`, `te`, `que`.
             - Outras palavras terminando em "que". Ex.: `jusque`, `lorsque`, `puisque`, `quoique`. `Presque` é uma exceção.
             - `Je` invertido não sofre elisão. Ex: `Puis-je aller?`.
+        - `Si` antes de `il` e `ils`: `s'il`, `s'ils`.
         - `Tu` no discurso informal. No discurso informal também é comum contrair `je` para `j'` antes de qualquer palavra, até as que iniciam em consoante.
-- Liaisons (Ligações): Ao pronunciar, quando uma palavra termina em consoante e a próxima em vogal, carrega-se a consoante para a pronúncia da próxima palavra.
+- Liaisons (Ligações): Quando uma palavra termina em consoante muda e a próxima começa com som de vogal, a consoante passa a ser pronunciada junto com a próxima palavra. Ex.: `les amis` [le.za.mi].
     - "s" e "x" são carregados como "z".
     - "d" é carregado como "t".
-    - Não lá ligações com a palavra `et`.
-- Enchaînements (Encadeamentos) Similar à ligação, mas acontece quando a palavra termina em vogal mas se carrega o som da última consoante para a próxima palavra.
+    - Não há ligações depois da palavra `et`.
+- Enchaînements (Encadeamentos): Similar à ligação, mas com uma consoante final que já é pronunciada normalmente e que passa a ser encadeada com a vogal da próxima palavra. Ex.: `elle arrive` [ɛ.la.ʁiv].
 - O "h" mudo requer elisões e ligações, enquanto que o "h" aspirado as proíbe.
 
 ## Acentos
@@ -44,7 +45,8 @@
 
 ## Sons
 
-- `x` [ks] (no fim da palavra ou na frente de consoantes)
+- `x` [ks] (na frente de consoantes e em algumas palavras, como `taxi`)
+    - Geralmente mudo no fim da palavra.
     - [s] no fim de números.
     - [gz] no início da palavra ou entre vogais.
     - [z] numa liaison ou enchaînement.
@@ -55,7 +57,7 @@
 - `ê` [ɛ]
 - `ô` [o]
 - `u` [y]
-    - [w] no início da palavra.
+    - [ɥ] antes de vogal. Ex.: `nuit`.
 - `r` [ʁ]
 - `t` [s] em terminações com `i` + vogal. Ex.: `-tion`, `-tience`.
 - `au` [o]
@@ -97,6 +99,7 @@
 - `and` [ɑ̃]
 - `eau` [o]
 - `ent` [ɑ̃]
+    - Mudo na terminação verbal da terceira pessoa do plural. Ex.: `ils parlent`.
 - `ien` [ɛ̃]
 - `ois` [wɑ]
 - `ont` [ɔ̃]
