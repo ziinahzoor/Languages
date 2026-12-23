@@ -8,17 +8,17 @@
 - `Ecco` Aqui está
 - `Quanto`
 - `Molto` Muito
-- `Troppo` Muito/Demais (Too much)
+- `Troppo` Demais/Excessivamente
 - `Poco` Pouco
-- `Vicino` Próximo
+- `Vicino` Perto
 - `Dietro` Atrás
 - `Più` Mais
 - `Meno` Menos
-- `Perché` Por que/Por quê
+- `Perché` Por que/Por quê/Porque
 - `Come` Como
 - `Sotto` Embaixo
 - `Solo` Só
-- `In` Em
+- `Anche` Também
 - `In ritardo` Atrasado
 - `Di solito` Geralmente
 - `Subito` Imediatamente

@@ -45,7 +45,7 @@
         <td rowspan="3">Si</td>
         <td rowspan="2">La</td>
         <td rowspan="2">Le</td>
-        <td>Tuo/Tua/Tuoi/Tue</td>
+        <td>Suo/Sua/Suoi/Sue</td>
     </tr>
     <tr>
         <th rowspan="2">Terza</th>
@@ -86,11 +86,11 @@
     </tr>
 </table>
 
-**Todos os pronomes formais da segunda pessoal são escritos em maiúscula.**
+**Os pronomes formais da segunda pessoa costumam ser escritos em maiúscula.**
 
 **Os oblíquos `la` e `lo` se tornam `l'` antes de `avere` quando usado como verbo auxiliar.**
 
-**Os tônicos também possuem o reflexivo `sé`, que pode ser usado com todas as flexões, exceto na primeira pessoa.**
+**Os tônicos também possuem o reflexivo `sé`, usado apenas na terceira pessoa e na segunda pessoa formal.**
 
 > [!TIP]
 > No italiano moderno, usar a segunda pessoa formal do plural é bastante incomum até em casos mais formais. É mais comum usar a segunda pessoa informal do plural em maiúscula.
@@ -171,7 +171,7 @@
 
 **`Questo` e `questa` podem ser opcionalmente abreviados para `quest'` antes de vogais.**
 
-**`Quegli` pode ser opcionalmente abreviados para `quegl'` antes de substantivos no plural iniciados em "i".**
+**`Quegli` pode ser opcionalmente abreviado para `quegl'` antes de substantivos no plural iniciados em "i".**
 
 ## Determinante
 
@@ -179,7 +179,8 @@
 
 ## Relativos
 
-- `Chi` Que (Quem)
+- `Che` Que/Qual
+- `Chi` Quem (Aquele que)
 
 ## Indeterminati - Indeterminados
 
@@ -194,7 +195,7 @@
 
 **Devem vir sempre antes do verbo, exceto no imperativo.**
 
-- `Ne` Os/As/Lhes/Deles/Delas
-    - Substitui uma parte da frase introduzida pela proposição `di` ou derivados.
+- `Ne` Disso/Daquilo/Dele(s)/Dela(s)
+    - Substitui uma parte da frase introduzida pela preposição `di` ou derivados. Também indica quantidade. Ex.: `Ne voglio due` "Quero dois (deles)".
 - `Ci` Aqui/Lá
-    - Substitui uma parte da frase introduzida pelas proposições `a` ou `in` ou derivados.
+    - Substitui uma parte da frase introduzida pelas preposições `a` ou `in` ou derivados.

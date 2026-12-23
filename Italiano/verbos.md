@@ -35,8 +35,12 @@
 ## Verbi -ere
 
 - `Volere` Querer
+- `Essere` Ser/Estar
 - `Avere` Ter
     - `Avere bisogno` Precisar
+- `Esserci` Haver/Existir
+    - `C'è` Há (singular)
+    - `Ci sono` Há (plural)
 - `Vivere` Viver
 - `Piacere` Gostar
     - Funciona ao contrário do português: `lei me piace` é "eu gosto dela"

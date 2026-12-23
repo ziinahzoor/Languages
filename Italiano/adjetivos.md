@@ -16,9 +16,9 @@
 - `Urgente`
 - `Malato` Doente
 - `Carino` Bonito/Gracioso
-- `Bello` Belo
+- `Bello` Bonito/Belo
 - `Elegante`
-- `Bravo` Hábil/Competente
+- `Bravo` Hábil/Competente/Bom (em algo)
 - `Interessante`
 - `Intelligente` Inteligente
 - `Delizioso` Delicioso
