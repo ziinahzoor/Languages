@@ -117,6 +117,7 @@
 - <font size="5"><code><ruby>温<rt>おん</rt>泉<rt>せん</rt></ruby></code></font> Fontes termais
 - <font size="5"><code><ruby>温<rt>おん</rt>泉<rt>せん</rt>宿<rt>やど</rt></ruby></code></font> Hotel termal
 - <font size="5"><code><ruby>大<rt>だい</rt>浴<rt>よく</rt>場<rt>じょう</rt></ruby></code></font> Área de banho comunitária
+- <font size="5"><code><ruby>職<rt>しょく</rt>場<rt>ば</rt></ruby></code></font> Local de trabalho
 - <font size="5"><code><ruby>会<rt>かい</rt>社<rt>しゃ</rt></ruby></code></font> Empresa (local de trabalho)
 - <font size="5"><code><ruby>企<rt>き</rt>業<rt>ぎょう</rt></ruby></code></font> Empresa (entidade)
 - <font size="5"><code><ruby>本<rt>ほん</rt>社<rt>しゃ</rt></ruby></code></font> Sede/Matriz

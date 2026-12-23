@@ -132,6 +132,7 @@
     - <font size="5"><code><ruby>明<rt>あ</rt>日<rt>す</rt></ruby></code></font> Formal
 - <font size="5"><code><ruby>明<rt>みょう</rt>朝<rt>ちょう</rt></ruby></code></font> Amanhã de manhã
 - <font size="5"><code><ruby>明<rt>あ</rt>後日<rt>さって</rt></ruby></code></font> Depois de amanhã
+- <font size="5"><code><ruby>初<rt>しょ</rt>日<rt>にち</rt></ruby></code></font> Primeiro dia
 
 ### Relativo ao ano
 
@@ -189,6 +190,7 @@
 - <font size="5"><code><ruby>長<rt>なが</rt>年<rt>ねん</rt></ruby></code></font> Muito tempo
 - <font size="5"><code><ruby>日<rt>にち</rt>常<rt>じょう</rt></ruby></code></font> Diário/Rotineiro/Ordinário
 - <font size="5"><code><ruby>日<rt>にっ</rt>数<rt>すう</rt></ruby></code></font> Alguns dias
+- <font size="5"><code><ruby>時<rt>じ</rt>期<rt>き</rt></ruby></code></font> Tempo/Hora/Período/Época
 
 ## <ruby>月<rt>つき</rt></ruby> - Meses
 
@@ -244,7 +246,7 @@
 ## <ruby>日<rt>ひ</rt>付<rt>づけ</rt></ruby> - Datas
 
 > [!NOTE]
-> A palavra <font size="5"><code><ruby>日<rt>ひ</rt>付<rt>づけ</rt></ruby></code></font> se refere a uma data marcada ou registrada, enquanto <font size="5"><code><ruby>日<rt>ひ</rt></ruby>にち</code></font> é uma data em que algum evento acontece, geralmente associada com organização de agenda.
+> A palavra <font size="5"><code><ruby>日<rt>ひ</rt>付<rt>づけ</rt></ruby></code></font> se refere a uma data marcada ou registrada, enquanto <font size="5"><code><ruby>日<rt>ひ</rt></ruby>にち</code></font> é uma data em que algum evento acontece, geralmente associada com organização de agenda. Já <font size="5"><code><ruby>年<rt>ねん</rt>月<rt>がっ</rt>日<rt>ぴ</rt></ruby></code></font> se refere a uma data como ano/mês/dia.
 
 - <font size="5"><code><ruby>生<rt>せい</rt>年<rt>ねん</rt>月<rt>がっ</rt>日<rt>ぴ</rt></ruby></code></font> Data de nascimento
 - <font size="5"><code><ruby>元<rt>がん</rt>旦<rt>たん</rt></ruby></code></font> Ano Novo (primeiro dia)

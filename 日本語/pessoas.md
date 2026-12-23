@@ -286,7 +286,7 @@
 - <font size="5"><code><ruby>芸<rt>げい</rt>者<rt>しゃ</rt></ruby></code></font> Gueixa
     - Artistas tradicionais profissionais mulheres, treinadas em dança, música e canto.
     - <font size="5"><code><ruby>舞<rt>まい</rt>妓<rt>こ</rt></ruby></code></font> Maiko/Aprendiz de gueixa
-
+- <font size="5"><code><ruby>記<rt>き</rt>者<rt>しゃ</rt></ruby></code></font> Repórter
 ### Profissões 家
 
 **Indica a ocupação. Geralmente trabalho criativo ou intelectual, ligado à identidade da pessoa.**

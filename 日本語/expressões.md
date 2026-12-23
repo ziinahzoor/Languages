@@ -287,6 +287,7 @@
 - <font size="5"><code>に<ruby>限<rt>かぎ</rt></ruby>る</code></font> Não há nada melhor que
 - <font size="5"><code>とは<ruby>限<rt>かぎ</rt></ruby>らない</code></font> Não necessariamente/Não é garantido que
 - `そうもない` É bem improvável que/Não parece que
+- <font size="5"><code>と<ruby>共<rt>とも</rt></ruby>に</code></font> Ao que/Junto com/Ao mesmo tempo que
 
 ## Provérbios
 

@@ -485,6 +485,7 @@
 - <font size="5"><code><ruby>質<rt>しつ</rt>問<rt>もん</rt></ruby></code></font> Pergunta
 - <font size="5"><code><ruby>問<rt>と</rt></ruby>い</code></font> Pergunta/Indagação/Consulta
     - Geralmente usada em provas, testes e pesquisas.
+- <font size="5"><code><ruby>問<rt>と</rt></ruby>い<ruby>合<rt>あ</rt></ruby>わせ</code></font> Consulta/Inquérito/Investigação/Averiguação
 - <font size="5"><code><ruby>疑<rt>ぎ</rt>問<rt>もん</rt></ruby></code></font> Dúvida
 - <font size="5"><code><ruby>答<rt>こた</rt></ruby>え</code></font> Resposta/Solução
 - <font size="5"><code><ruby>返<rt>へん</rt>事<rt>じ</rt></ruby></code></font> Resposta/Réplica
@@ -579,6 +580,7 @@
 - `レベル` Nível
 - <font size="5"><code><ruby>一<rt>ひと</rt></ruby>つ<ruby>目<rt>め</rt></ruby></code></font> Primeiro (em uma série)
 - <font size="5"><code><ruby>元<rt>もと</rt></ruby></code></font> Origem/Fonte/Início
+- <font size="5"><code><ruby>初<rt>はじ</rt></ruby>め</code></font> Começo/Início
 - `スタート` Começo/Início
 - <font size="5"><code><ruby>最<rt>さい</rt>初<rt>しょ</rt></ruby></code></font> Começo/Primeiro (antes)
 - <font size="5"><code><ruby>最<rt>さい</rt>後<rt>ご</rt></ruby></code></font> Fim/Último
@@ -619,6 +621,7 @@
 - <font size="5"><code><ruby>点<rt>てん</rt></ruby></code></font> Ponto/Pontuação
     - Em diversos contextos: ponto gráfico, pontuação ou nota, aspecto ou parte de algum conceito.
     - <font size="5"><code><ruby>満<rt>まん</rt>点<rt>てん</rt></ruby></code></font> Pontuação perfeita
+- <font size="5"><code><ruby>点<rt>てん</rt>数<rt>すう</rt></ruby></code></font> Pontos/Pontuação/Nota
 - <font size="5"><code><ruby>節<rt>ふし</rt></ruby></code></font> Ponto/Marca/Seção
 - <font size="5"><code><ruby>記<rt>き</rt>入<rt>にゅう</rt></ruby></code></font> Preenchimento/Entrada
     - De formulários, diários, registros, etc.
@@ -1030,6 +1033,7 @@
 - <font size="5"><code><ruby>放<rt>ほう</rt>送<rt>そう</rt></ruby></code></font> Transmissão/Emissão
 - <font size="5"><code><ruby>基<rt>き</rt>本<rt>ほん</rt></ruby></code></font> Fundamento/O básico
 - <font size="5"><code><ruby>資<rt>し</rt>格<rt>かく</rt></ruby></code></font> Qualificação
+- <font size="5"><code><ruby>形<rt>けい</rt>式<rt>しき</rt></ruby></code></font> Formalidade
 
 ### <ruby>気<rt>き</rt>持<rt>も</rt>ち</ruby> - Sentimentos e Sensações
 

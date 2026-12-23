@@ -666,6 +666,8 @@
 - Também deve ser usado para frases fixas, rotinas e regras (devido ao senso de afirmação).
     - `ことにする`, `ことになる` `ことがある`, `ことができる`.
 - `ことに` sozinho é usado após verbos e adjetivos (ou seja, é um advérbio) indicando "especialmente", "particularmente".
+- `ことだ` é utilizado no fim de frases para dar conselhos com um grau de confiança alto.
+- `こと` no fim de frases por si só costuma ser utilizado para regras. Soa bem rígido, então é comumente encontrado em placas, ou usado por pais ou professores para dar instruções. Ex.: `走らないこと` "Não correr".
 
 > [!TIP]
 > Enquanto `こと` se refere à ideia da ação ou regras gerais (fatos, conceitos, hábitos), `の` se remete mais a ações expererienciadas ou instâncias específicas (o "imediatismo"). Ex.: `手伝うのが好き` gostar de ajudar em alguma situação, ajudar de forma concreta; `手伝うことが好き` gostar do ato de ajudar, da ideia abstrata de ajudar.
