@@ -62,10 +62,10 @@
     - `Velmanna` Filho(a) da irmã mais velha do pai/Primo(a) 🌙
 - `Ñāmar` Irmã mais nova do pai/Tia paterna 🌊
     - `Ñābranna` Filho(a) da irmã mais nova do pai/Primo(a) 🌙
-- `Iāpa` Irmão mais velho da mãe/Tio 🌙
+- `Iāpa` Irmão mais velho da mãe/Tio materno 🌙
     - `Iāpanna` Filho(a) do irmão mais velho da mãe/Primo(a) 🌙
 - `Qȳbor` Irmão mais novo da mãe/Tio materno 🌊
-    - `Qȳbranna` Filho(a) do irmão mias novo da mãe/Primo(a) 🌙
+    - `Qȳbranna` Filho(a) do irmão mais novo da mãe/Primo(a) 🌙
 
 ## As Crônicas de Gelo e Fogo
 
@@ -96,7 +96,7 @@
     - `Iēmi` Jaime 🌙
     - `Sersi` Cersei 🌙
     - `Tyrion` 🌱
-- Stark
+- `Stark`
     - `Edardi` Eddard 🌙
     - `Kātelin` Catelyn 🌙
     - `Iōnos` Jon/Jonos ☀️
@@ -104,7 +104,7 @@
     - `Aria` Arya 🌙
     - `Brandon` 🌱
     - `Rikon` Rickon 🌱
-- Baratheon
+- `Baratheon`
     - `Roberti` Robert 🌙
 - `Darklin` Darklyn 🌙
     - `Stefan` Steffon 🌙

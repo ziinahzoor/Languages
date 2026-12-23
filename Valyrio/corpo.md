@@ -1,7 +1,7 @@
 # Mēny - Corpo 🌙
 
 - `Bartos` Cabeça ☀️
-    - `О̄ghar` Cabelo 🌊
+    - `Ōghar` Cabelo 🌊
     - `Naejītsos` Testa ☀️
     - `Laes` Olho ☀️
     - `Eleks` Orelha ☀️
@@ -19,7 +19,7 @@
         - `Pogry` Unha 🌙
     - `Pālemio` Punho 🌙
     - `Ñōghybon` Cotovelo 🌱
-- `Iemny` Barriga 🌙
+- `Iemny` Barriga/Estômago 🌙
 - `Grevion` Cintura 🌱
 - `Kris` Perna ☀️
     - `Ybon` Joelho 🌱
@@ -31,7 +31,6 @@
 
 - `Qablos` Fígado ☀️
 - `Prūmia` Coração 🌙
-- `Iemny` Estômago 🌙
 - `Kyndrir` Intestino 🌊
 - `Ānogar` Sangue 🌊
 - `Īby` Osso 🌙

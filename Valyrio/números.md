@@ -1,6 +1,6 @@
 # Verdor - Números 🌱
 
-- `Mēre ` Um
+- `Mēre` Um
 - `Lanta` Dois
 - `Hāre` Três
 - `Izula` Quatro

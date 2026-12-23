@@ -147,7 +147,7 @@
     - Acompanha o que é nomeado no instrumental.
 - `Jomīsagon` Vestir/Usar
     - Acompanha o que é vestido no instrumental.
-    - Também pode ser usado pra equipamento.
+    - Também pode ser usado para equipamento.
 - `Jollōragon` Estudar
 - `Pikībagon` Ler
 - `Tymagon` Brincar/Jogar
@@ -155,7 +155,7 @@
 - `Onduragon` Segurar/Pegar
 - `Pamagon` Esfregar
     - Acompanha com o que se esfrega no dativo.
-- `О̄dragon` Machucar
+- `Ōdragon` Machucar
 - `Memēbagon` Marchar
 - `Sēnagon` Matar
     - `Asēnagon` Instrumental-passivo
@@ -170,7 +170,7 @@
 - `Jehikagon` Brilhar
 - `Buqagon` Odiar
 - `Mundagon` Estar triste
-    - `Imundagon` Simpatizar com (Oblíquio-aplicativo)
+    - `Imundagon` Simpatizar com (Oblíquo-aplicativo)
 - `Jaelagon` Querer/Desejar/Esperar
 - `Ozmijegon` Sentir saudade
     - Acompanha uma pessoa no comitativo ou alguma coisa no instrumental.

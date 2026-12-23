@@ -4,12 +4,11 @@
 
 - `Gryves` Urso ☀️
 - `Zaldrīzes` Dragão ☀️
-- `Hobres` Cabra ☀️
+- `Hobres` Cabra/Cabrito ☀️
 - `Ñombes` Elefante ☀️
 - `Beqes` Porco (Fêmea) ☀️
-- `Qryldes` Porco (Macho) ☀️
+- `Qryldes` Porco (Macho)/Javali ☀️
 - `Epses` Cabra ☀️
-- `Hobres` Cabrito ☀️
 - `Genes` Rato ☀️
 - `Grēges` Piolho ☀️
 - `Hontes` Pássaro ☀️
@@ -22,9 +21,8 @@
 - `Ubles` Enguia ☀️
 - `Uēs` Lula ☀️
 - `Vaokses` Aranha ☀️
-- `Vōljes` Corvo (Raven) ☀️
+- `Vōljes` Corvo ☀️
 - `Vandis` Touro ☀️
-- `Qryldes` Javali ☀️
 
 ## Lunares
 
@@ -34,7 +32,7 @@
 - `Kēlio` Leão 🌙
 - `Anne` Cavalo 🌙
 - `Bianor` Ovelha 🌙
-- `Lāra` Corvo (Crow) 🌙
+- `Lāra` Gralha 🌙
 - `Massa` Morcego 🌙
 - `Myrdys` Veado 🌙
 - `Velkrys` Veado (Macho) 🌙
@@ -49,7 +47,7 @@
 ## Aquáticos
 
 - `Bēgor` Truta 🌊
-- `О̄tor` Carneiro 🌊
+- `Ōtor` Carneiro 🌊
 - `Qaedar` Baleia 🌊
 - `Qintir` Tartaruga 🌊
 

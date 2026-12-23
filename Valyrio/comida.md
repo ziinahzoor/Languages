@@ -9,7 +9,7 @@
 - `Prūbres` Maçã ☀️
 - `Melvo` Pera 🌙
 - `Drōmon` Ovo 🌱
-- `Krēgo` Betteraba 🌙
+- `Krēgo` Beterraba 🌙
 - `Lōtinty` Torta 🌙
 - `Lopon` Sal 🌱
 - `Ajesurilaros` Tempero/Condimento ☀️
@@ -23,7 +23,7 @@
 - `Avero` Uva 🌙
 - `Hōzita gerpa` Tomate 🌙
 
-## Bebida
+## Bebidas
 
 - `Iēdar` Água 🌊
 - `Averilla` Vinho 🌊
