@@ -1,4 +1,4 @@
-# Lugares
+# الأماكن - Lugares
 
 ## بَيت - Casa
 

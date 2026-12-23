@@ -1,3 +1,3 @@
-# Conjunções
+# حروف العطف - Conjunções
 
 - `وَ` E

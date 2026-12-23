@@ -1,4 +1,4 @@
-# Adjetivos
+# الصفات - Adjetivos
 
 - `جَديد` Novo
 - `مُمتاز` Incrível
