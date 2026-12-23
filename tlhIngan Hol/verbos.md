@@ -1,4 +1,4 @@
-# Verbos
+# wotmey - Verbos
 
 - `van` Saudar
 - `nab` Planejar
