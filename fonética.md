@@ -8,7 +8,7 @@
         - Sistema Articulatório: Onde os articuladores se movem para definir as propriedades dos sons. Composto pelo nariz, lábios, dentes, língua, faringe e laringe.
             - É constituído das cavidades nasal, oral e faringal.
         - Sistema Fonatório: Onde os sons são produzidos. Composto somente pela laringe, que envolve a glote e as cordas vocais.
-    - Sistema Respiratório: Onde o ar trafega antes de ser expelido para a produção de som. Compost por traqueia, pulmões, brônquios e diafragma.
+    - Sistema Respiratório: Onde o ar trafega antes de ser expelido para a produção de som. Composto por traqueia, pulmões, brônquios e diafragma.
 - No topo da cavidade oral existem três partes relevantes na produção de consoantes:
     - Alvéolos ou crista alveolar (Alveolar ridge): são as cavidades responsáveis por segurar os dentes, ou seja, a parte teciduosa logo acima destes.
     - Palato duro (Hard palate): Parte óssea do céu da boca.
@@ -16,7 +16,7 @@
 
 ## Vogais
 
-**Vogais se referem aos sons produzidos sem obstruções no trato vocal, ou seja, com a língua em repouso e sendo definidas principalmente pelo posicionament da boca/lábios.**
+**Vogais se referem aos sons produzidos sem obstruções no trato vocal, sendo definidas principalmente pela posição da língua e dos lábios.**
 
 ### Posicionamento vertical/Altura
 
@@ -27,7 +27,7 @@
 ### Posicionamento horizontal/Avanço
 
 - `Anterior/Avançada (Front)`: A língua fica um pouco à frente da posição central, tendendo aos dentes.
-- `Central`: A língua fica um pouco distante da garganta e ainda mais dos dentes.
+- `Central`: A língua fica entre as posições anterior e posterior.
 - `Posterior/Recuada (Back)`: A língua fica próxima à garganta.
 
 ### Arredondamento
@@ -48,7 +48,7 @@
 - Articuladores passivos: lábio superior, dentes superiores, alvéolos, palato duro, palato mole (ou véu palatino), úvula.
 - Articuladores ativos: lábio inferior, língua, véu palatino, pregas vocais.
     - O véu palatino pode ser articulador ativo na articulação de consoantes nasais e articulador passivo na articulação de consoantes velares.
-- A língua é ser dividida em: ponta, lâmina (topo, logo antes da ponta), parte anterior (antes da lâmina), parte central, parte posterior (próximo à garganta).
+- A língua pode ser dividida em: ponta, lâmina (logo atrás da ponta), parte anterior (atrás da lâmina), parte central, parte posterior (próxima à garganta).
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/e/e6/IPA-euler-manners-features.svg" width="350px" style="background-color: #E8F9FD; border-radius: 10px; border: 5px purple solid;"/>
 
@@ -60,10 +60,10 @@
 - Labiodental: o lábio inferior se move em direção aos dentes superiores.
 - Dental: a ponta/lâmina da língua se move em direção aos dentes superiores.
 - Alveolar: a ponta/lâmina da língua se move em direção aos alvéolos.
-- Pós-alveolar/Alveopalatal/Alvéolo-palatai/Pré-palatal (Postalveolar): a parte anterior da língua se move na direção entre os alvéolos e o palato duro.
+- Pós-alveolar/Alveopalatal/Alvéolo-palatal/Pré-palatal (Postalveolar): a parte anterior da língua se move na direção entre os alvéolos e o palato duro.
 - Retroflexo: similar ao pós-alveolar, mas com a ponta da língua curvada para trás.
 - Palatal: a parte central da língua se move em direção ao palato duro.
-- Velar: a parte posterior da língua se move na direção ao véu palatino.
+- Velar: a parte posterior da língua se move em direção ao véu palatino.
 - Glotal: as cordas vocais se movem entre si, funcionando como articuladores ativos e passivos.
 
 <table>
@@ -100,12 +100,12 @@
 
 **É como os articuladores interagem durante a formação do som.**
 
-- Oclusiva (Oclusive): ocorre a completa oclusão da passagem da corrente de ar, tanto oral quanto nasal.
+- Oclusiva (Occlusive/Stop): ocorre a completa oclusão da passagem da corrente de ar, tanto oral quanto nasal.
     - Também chamada "plosiva" (plosive).
     - Em consoantes sonoras, a vibração é o único som produzido. Em surdas, nenhum som é produzido até que o ar seja expelido "explodindo" para a pronúncia de uma vogal.
 - Nasal (Nasal): também é oclusiva, mas envolve a passagem de ar pelo nariz. O ar tem acesso à cavidade nasal sendo expelido pelas narinas e também pela boca após a soltura da oclusão.
-- Fricativa (Fricative): ocorre fricção durante a produção das consoantes. A língua fica muito próxima ao outro articulador, mas não o toca. O fluxo de ar é turbulento.
-    - Sibilante (Sibilant): dirige-se o ar através da língua em direção aos dentes superiores, criando um som agudo .
+- Fricativa (Fricative): ocorre fricção durante a produção das consoantes. Os articuladores ficam muito próximos, mas não se tocam. O fluxo de ar é turbulento.
+    - Sibilante (Sibilant): dirige-se o ar através da língua em direção aos dentes superiores, criando um som agudo.
 - Africada (Affricate): ocorre inicialmente oclusão total da passagem da corrente de ar e em seguida ocorre fricção.
     - Geralmente são representadas por dois símbolos juntos: um para a parte oclusiva e outro para a parte fricativa.
 - Aproximante (Approximant): há pouca oclusão entre os articuladores, ainda menos que nas fricativas (de forma com que não sejam turbulentas), mas ainda mais que em uma posição neutra.
