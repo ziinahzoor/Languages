@@ -39,7 +39,7 @@
 	</tr>
 	<tr>
 		<th>Verbos</th>
-		<td>Conjugados em tempo, pessoa e voz; Terminam em <code>-ть</code> ou <code>-ти</code></td>
+		<td>Conjugados em tempo, pessoa e número (e em gênero no passado); Possuem aspecto perfectivo e imperfectivo; Terminam em <code>-ть</code>, <code>-ти</code> ou <code>-чь</code></td>
 	</tr>
 	<tr>
 		<th>Cópula</th>
@@ -51,7 +51,7 @@
 	</tr>
 	<tr>
 		<th>Tempos verbais</th>
-		<td>2: Pretérito e não-pretérito</td>
+		<td>3: Passado, presente e futuro</td>
 	</tr>
 	<tr>
 		<th>Vozes verbais</th>
@@ -60,8 +60,8 @@
 </table>
 
 - O acento agudo indica a tonicidade da palavra, mas geralmente só utilizado em contextos didáticos, não sendo empregado na escrita diária do Russo.
-- `И...и...` é usado para indicar "ambos".
+- `И... и...` é usado para indicar "tanto... quanto".
 
 ## Genitivo
 
-- Apesar do verbo "ter" existir no russo, geralmente se usa `У [genitivo] есть [substantivo]` "Em [pronome] existe [substantivo]".
+- Apesar do verbo "ter" existir no russo, geralmente se usa `У [genitivo] есть [substantivo]`, literalmente "junto a [alguém] existe [substantivo]". Ex.: `У меня есть кот` "Eu tenho um gato".
