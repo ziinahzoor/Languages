@@ -7,7 +7,7 @@
 	</tr>
 	<tr>
 		<th>Caracteres especiais</th>
-		<td>å, ä, ö</td>
+		<td>ä, ö (å só em nomes suecos)</td>
 	</tr>
 	<tr>
 		<th>Pronomes</th>
@@ -35,11 +35,11 @@
 	</tr>
 	<tr>
 		<th>Adjetivos</th>
-		<td>São flexionados em caso e número; Predecem o substantivo</td>
+		<td>São flexionados em caso e número; Precedem o substantivo</td>
 	</tr>
 	<tr>
 		<th>Verbos</th>
-		<td>Conjugados em tempo, pessoa e voz</td>
+		<td>Conjugados em tempo, modo, pessoa, número e voz; Terminam em <code>-a</code>/<code>-ä</code> (com variações como <code>-da</code>, <code>-la</code> e <code>-ta</code>)</td>
 	</tr>
 	<tr>
 		<th>Cópula</th>
@@ -58,3 +58,18 @@
 		<td>2: Ativa e passiva</td>
 	</tr>
 </table>
+
+- Há harmonia vocálica: uma palavra não mistura `a`, `o`, `u` com `ä`, `ö`, `y`; `e` e `i` são neutros. Os sufixos se adaptam: `talossa` "na casa", `metsässä` "na floresta".
+- A negação é um verbo conjugado em pessoa (`en`, `et`, `ei`, `emme`, `ette`, `eivät`) seguido do verbo principal sem desinência: `en ymmärrä` "não entendo".
+- Perguntas de sim ou não usam o sufixo `-ko`/`-kö` na primeira palavra: `Puhutko suomea?` "Você fala finlandês?".
+
+## Pronúncia
+
+- A sílaba tônica é sempre a primeira.
+- Letras dobradas são longas: `tuli` "fogo", `tuuli` "vento", `tulli` "alfândega".
+- `ä` [æ]
+- `ö` [ø]
+- `y` [y]
+- `j` [j]
+- `h` [h]
+- `r` [r]
