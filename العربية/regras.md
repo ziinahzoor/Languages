@@ -7,7 +7,7 @@
 	</tr>
 	<tr>
 		<th>Alfabeto</th>
-		<td>Al'abjadiyyah</td>
+		<td>Abjad árabe (<code>الأبجدية</code>)</td>
 	</tr>
 	<tr>
 		<th>Pronomes</th>
@@ -31,7 +31,7 @@
 	</tr>
 	<tr>
 		<th>Artigos</th>
-		<td>2: Definidos e indefinidos</td>
+		<td>1: Definido (<code>ال</code>); o indefinido é marcado pela nunação (<code>ـٌ</code>, <code>ـً</code>, <code>ـٍ</code>)</td>
 	</tr>
 	<tr>
 		<th>Adjetivos</th>
@@ -39,7 +39,7 @@
 	</tr>
 	<tr>
 		<th>Verbos</th>
-		<td>Conjugados em tempo, pessoa e voz; Terminam em <code>-a</code></td>
+		<td>Conjugados em aspecto, modo, pessoa, gênero, número e voz; A forma de dicionário termina em <code>-a</code>: <code>كَتَبَ</code></td>
 	</tr>
 	<tr>
 		<th>Cópula</th>
@@ -47,11 +47,11 @@
 	</tr>
 	<tr>
 		<th>Formas verbais</th>
-		<td>6 finitas: Indicativo, subjuntivo, jussivo, imperativo, energético curto e energético longo; 2 não-finitas: Infinitivo e particípio</td>
+		<td>6 finitas: Indicativo, subjuntivo, jussivo, imperativo, energético curto e energético longo; 2 não-finitas: Masdar (substantivo verbal) e particípio</td>
 	</tr>
 	<tr>
 		<th>Tempos verbais</th>
-		<td>3: Pretérito, presente e futuro</td>
+		<td>2 aspectos: Perfeito (pretérito) e imperfeito (presente); o futuro usa o prefixo <code>سَـ</code> ou <code>سَوْفَ</code></td>
 	</tr>
 	<tr>
 		<th>Vozes verbais</th>
@@ -59,4 +59,9 @@
 	</tr>
 </table>
 
-- Não há infinitivo, a forma de dicionário dos verbos é a da terceira pessoa do singular do presente do indicativo.
+- Não há infinitivo: a forma de dicionário dos verbos é a 3ª pessoa do masculino singular do pretérito: `كَتَبَ` "ele escreveu".
+- A escrita vai da direita para a esquerda, e as vogais curtas geralmente não são escritas. Os sinais de vogal (`ـَ`, `ـِ`, `ـُ`) aparecem em textos didáticos e no Alcorão.
+- As palavras são formadas a partir de raízes de três consoantes: `ك ت ب` "escrever" → `كِتاب` "livro", `كاتِب` "escritor", `مَكْتَب` "escritório".
+- O `ل` do artigo `ال` é assimilado antes das "letras solares" (`ت`, `د`, `ر`, `س`, `ش`, `ن`...): `الشَّمس` [aʃ.ʃams] "o sol".
+- O feminino costuma ser marcado por `ـة`: `كَبير` → `كَبيرة`.
+- O plural de coisas e animais concorda no feminino singular.
