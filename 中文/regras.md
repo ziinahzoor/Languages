@@ -47,7 +47,7 @@
     </tr>
     <tr>
         <th>Formas verbais</th>
-        <td>3 finitas: Indicativo, subjuntivo e imperativo; 2 não-finitas: Infinitivo e gerúndio (são a mesma forma)</td>
+        <td>Nenhuma: os verbos não se flexionam</td>
     </tr>
     <tr>
         <th>Tempos verbais</th>
@@ -55,7 +55,7 @@
     </tr>
     <tr>
         <th>Vozes verbais</th>
-        <td>2 equivalentes: Ativa e passiva</td>
+        <td>2: Ativa e passiva (formada com <code>被</code>)</td>
     </tr>
     <tr>
         <th>Espaço</th>
@@ -68,7 +68,8 @@
 - Para perguntar preços, basta falar o que se quer seguido de <font size="6"><code><ruby>多少<rt>duōshao</rt>钱<rt>qián</rt></ruby></code></font>. Para afirmar preços, também usa-se o que se quer seguido do número cardinal e <font size="6"><code><ruby>块<rt>kuài</rt></ruby></code></font>.
 - Idade, dias e horas não requerem verbos para serem especificados: `现在三点` "Agora são três horas".
     - Ao explicitar os verbos, costuma-se dar certa ênfase ou formalidade: `现在是三点` "Agora são TRÊS horas".
-- Advérbios vêm antes ou depois do sujeito (coloquialmente mais comum depois). Caso haja um verbo auxiliar, deve ainda vir depois dele.
+- A maioria dos advérbios vem depois do sujeito e antes do verbo. Caso haja um verbo auxiliar, o advérbio vem antes dele: `我也会说` "Eu também sei falar".
+    - Palavras de tempo, como `今天`, podem vir antes ou depois do sujeito.
 - As coisas costumam partir das mais gerais para específicas: ano → mês → dia → semana → período do dia → hora → minuto.
 
 ## Perguntas
@@ -82,4 +83,4 @@
 
 - A negação nos tempos presente e futuro é feita com o advérbio <font size="6"><code><ruby>不<rt>bù</rt></ruby></code></font> antes do verbo e de preposições.
     - Exceção: com o verbo <font size="6"><code><ruby>有<rt>yǒu</rt></ruby></code></font> se usa <font size="6"><code><ruby>没<rt>méi</rt></ruby></code></font>.
-- No passado, é feita com o verbo <font size="6"><code><ruby>没<rt>méi</rt>有<rt>yǒu</rt></ruby></code></font> e geralmente é abreviada para <font size="6"><code><ruby>没<rt>méi</rt></ruby></code></font>.
+- No passado, é feita com o advérbio <font size="6"><code><ruby>没<rt>méi</rt>有<rt>yǒu</rt></ruby></code></font> e geralmente é abreviada para <font size="6"><code><ruby>没<rt>méi</rt></ruby></code></font>.

@@ -5,8 +5,8 @@
 > No mandarim padrão, algumas palavras utilizam o erhua, como `哪儿`, `一点儿` e `好玩儿`.
 > O erhua é extremamente raro em Singapura e no Taiwan.
 
-- Palavras são compostas de sílabas são compostas de um som inicial, um som final e um tom.
-    - <font size="6"><code><ruby>声<rt>shēng</rt>母<rt>mǔ</rt></ruby></code></font> (Sons iniciais) são compostos de 1 a 2 consoantes.
+- Palavras são compostas de sílabas, que são compostas de um som inicial (opcional), um som final e um tom.
+    - <font size="6"><code><ruby>声<rt>shēng</rt>母<rt>mǔ</rt></ruby></code></font> (Sons iniciais) são formados por uma consoante, escrita com 1 ou 2 letras (como `zh`, `ch` e `sh`).
     - <font size="6"><code><ruby>韵<rt>yùn</rt>母<rt>mǔ</rt></ruby></code></font> (Sons finais) iniciam em uma vogal e podem ter de 1 a 4 letras. Terminam em vogal ou em um som nasal.
     - Todas as 409 combinações de sons iniciais com finais podem ser verificadas [aqui](https://yoyochinese.com/chinese-learning-tools/Mandarin-Chinese-pronunciation-lesson/pinyin-chart-table).
 
@@ -53,11 +53,19 @@
     - Entre um "b" e um "p".
 - `d` [t]
     - Entre um "d" e um "t".
+- `g` [k]
+    - Entre um "g" e um "k".
+- `k` [kʰ]
+    - Como um "k" aspirado, com um sopro de ar.
+- `p` [pʰ]
+    - Como um "p" aspirado, com um sopro de ar.
+- `h` [x]
+    - Como o "r" de "rato".
 - `j` [t͡ɕ]
 - `q` [t͡ɕʰ]
     - Como um "ti", com o "i" bem curto
-- `t` [d/t]
-    - Entre um "t" e um "d".
+- `t` [tʰ]
+    - Como um "t" aspirado, com um sopro de ar.
 - `x` [ɕ]
 - `z` [t͡s]
     - Como um "tz"
@@ -67,6 +75,10 @@
     - Como um "tj"
 - `ch` [ʈ͡ʂʰ]
     - Como um "tch"
+- `sh` [ʂ]
+    - Como um "ch" com a língua curvada para trás.
+- `r` [ɻ~ʐ]
+    - Como o "r" do inglês americano, ou um "j" com a língua curvada para trás.
 
 ## Dialetos chineses
 
