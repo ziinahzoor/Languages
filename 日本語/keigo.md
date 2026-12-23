@@ -1,17 +1,17 @@
 # <ruby>敬<rt>けい</rt>語<rt>ご</rt></ruby> - Linguagem honorífica
 
-**A cortesia da frase é demarcada no fim dela. Portanto, se um verbo está no meio de uma frase honorífica, ele obrigatoriamente deve estar na forma plana.**
+**A cortesia da frase é demarcada no fim dela. Portanto, se um verbo está no meio de uma frase honorífica, ele geralmente fica na forma plana.**
 
 > [!CAUTION]
-> Sempre usar honoríficos para se referir às pessoas.
+> Sempre usar honoríficos para se referir a outras pessoas, nunca a si mesmo.
 
 **Usada com os conceitos de <font size="5"><code><ruby>内<rt>うち</rt></ruby></code></font> e <font size="5"><code><ruby>外<rt>そと</rt></ruby></code></font>, que são, respectivamente, um círculo social do qual se faz parte e outro externo.**
 
 - Gramaticalmente, no japonês existem três graus de educação:
     - <font size="5"><code><ruby>普<rt>ふ</rt>通<rt>つう</rt>体<rt>たい</rt></ruby>・<ruby>常<rt>じょう</rt>体<rt>たい</rt></ruby></code></font> (Linguagem plana ou direta): usada com amigos ou pessoas próximas.
-        - A linguagem direta formal é marcada pelo usado de `である` como cópula.
-    - <font size="5"><code><ruby>丁<rt>てい</rt>寧<rt>ねい</rt></ruby>・<ruby>敬<rt>けい</rt>体<rt>たい</rt></ruby></code></font> (Linguagem distal ou educada): usada com superiores, estranhos ou conhecidos.
-        - A linguagem distal formal é marcada pelo usado de `であります` como cópula.
+        - A linguagem direta formal é marcada pelo uso de `である` como cópula.
+    - <font size="5"><code><ruby>丁<rt>てい</rt>寧<rt>ねい</rt>体<rt>たい</rt></ruby>・<ruby>敬<rt>けい</rt>体<rt>たい</rt></ruby></code></font> (Linguagem distal ou educada): usada com superiores, estranhos ou conhecidos.
+        - A linguagem distal formal é marcada pelo uso de `であります` como cópula.
     - <font size="5"><code><ruby>敬<rt>けい</rt>語<rt>ご</rt></ruby>・<ruby>最<rt>さい</rt>敬<rt>けい</rt>体<rt>たい</rt></ruby></code></font> (Linguagem honorífica ou formal): mais usada na escrita e em discursos.
 
 > [!NOTE]
@@ -37,10 +37,10 @@
 - <font size="5"><code>〜<ruby>君<rt>くん</rt></ruby></code></font> Amigos, meninos, colegas de trabalho menos experientes
     - Instituições estão tentando cada vez mais substituir por `ーさん` para ser mais neutros em relação ao gênero.
 - `〜ちゃん` Crianças, amigas, avó, namorada, namorado
-- <font size="5"><code>〜<ruby>殿<rt>どの</rt></ruby></code></font> Se assemelha a mestre/lorde (Teineigo) [Se usava mais antigamente]
+- <font size="5"><code>〜<ruby>殿<rt>どの</rt></ruby></code></font> Se assemelha a mestre/lorde. Hoje é usado principalmente em documentos oficiais e correspondências formais
 - <font size="5"><code><ruby>先<rt>せん</rt>輩<rt>ぱい</rt></ruby></code></font> Superiores/Seniores (trabalho/escola ou qualquer grupo)
 - <font size="5"><code><ruby>後<rt>こう</rt>輩<rt>はい</rt></ruby></code></font> Inferiores/Juniores (trabalho/escola ou qualquer grupo)
-    - Não é recomendável usar.
+    - Não é usado como título ao chamar alguém.
 
 ## <ruby>丁<rt>てい</rt>寧<rt>ねい</rt>語<rt>ご</rt></ruby> - Discurso educado
 
@@ -52,11 +52,11 @@
 
 - Também chamado de "embelezamento de palavras".
 - Adiciona-se os prefixos `お` (訓読み) e `ご` (音読み) antes do substantivo.
-    - Geralmente subentende-se que se está falando a algo que pertence à outra pessoa ou simplesmente demonstra-se respeito por quem se fala.
+    - Geralmente subentende-se que se está falando de algo que pertence a outra pessoa ou simplesmente demonstra-se respeito por quem se fala.
 
 ## <ruby>尊<rt>そん</rt>敬<rt>けい</rt>語<rt>ご</rt></ruby> - Discurso respeitoso
 
-- Tem o objetivo de exaltar a pessoa com quem se fala. Geralmente pessoas mais velhas, professores, superiores e clientes.
+- Tem o objetivo de exaltar a pessoa com quem ou de quem se fala. Geralmente pessoas mais velhas, professores, superiores e clientes.
     - Mas note que pelo tom formal, é mais comum usar com figuras superiores com as quais não se tem intimidade. Por exemplo, seria estranho utilizar o discurso respeitoso com seu chefe se vocês mantêm uma relação de amizade e conversam todo dia. Porém, ainda assim seria esperado usar o discurso educado, pela autoridade. Já com o CEO da empresa, por exemplo, seria adequado.
 - Não se usa para falar de si.
 - Geralmente usa os verbos na forma-い com os prefixos `お` (訓読み) e `ご` (音読み) e conjugação `〜になる` ou a forma passiva.
@@ -68,10 +68,10 @@
 > [!NOTE]
 > Também é encontrada grafada como <font size="5"><code><ruby>謙<rt>けん</rt>遜<rt>そん</rt>語<rt>ご</rt></ruby></code></font>.
 
-- Tem o objetivo de se rebaixar. Usada para falar de si ou de um grupo a qual pertence de maneira humilde.
+- Tem o objetivo de se rebaixar. Usada para falar de si ou de um grupo ao qual pertence de maneira humilde.
     - Fala-se de suas ações, e não especificamente de si.
 - Geralmente usa os verbos com os prefixos `お` (訓読み) e `ご` (音読み) e conjugação `〜する`.
-  – Verbos-する, salvo exceções, usam o prefixo `ご`.
+    - Verbos-する, salvo exceções, usam o prefixo `ご`.
 - Não se usam os títulos honoríficos para falar de alguém do seu `内`.
 - Alternativamente, pode-se usar verbo `いたす`.
 
@@ -164,7 +164,7 @@
     <tr>
         <th>もらう</th>
         <td>もらいます</td>
-        <td>くださる</td>
+        <td>お<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>りになる</td>
         <td>いただく・<ruby>頂<rt>ちょう</rt>戴<rt>だい</rt></ruby>する</td>
     </tr>
     <tr>

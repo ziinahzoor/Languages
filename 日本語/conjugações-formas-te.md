@@ -16,11 +16,11 @@
 	<tr>
         <td><a href="#proibitiva">Proibitiva (て+は+いけない)</a></td>
         <td><a href="#obrigativa">Obrigativa (なく+て+は+いけない)</a></td>
-        <td><a href="#solicitativa">Solicitativa (て+いい)</a></td>
+        <td><a href="#solicitativa-permissiva">Solicitativa (て+いい)</a></td>
         <td><a href="#solicitativa-optativa">Solicitativa optativa (て+もいい)</a></td>
 	</tr>
 	<tr>
-        <td><a href="#desiderativa">Solicitativa desiderativa (て+ほしいい)</a></td>
+        <td><a href="#solicitativa-desiderativa">Solicitativa desiderativa (て+ほしい)</a></td>
         <td><a href="#antecipativa">Antecipativa (て+おく)</a></td>
         <td><a href="#sequencial">Sequencial (て+から)</a></td>
         <td><a href="#completa">Não-intencional/Completa (て+しまう)</a></td>
@@ -42,11 +42,11 @@
     - A forma resultativa diz respeito a um estado resultante de uma ação concluída. É interessante pensar como um "efeito persistente" ou "remanescente".
         - Utilizada com verbos que indicam uma ação instantânea, como "desligar" e "morrer". Ou seja, descreve o resultado de uma mudança.
         - Muitas das vezes esses verbos são intransitivos.
-        - É como se transformassemos o verbo em um particípio (algo está...ado/ido).
+        - É como se transformássemos o verbo em um particípio (algo está...ado/ido).
         - Tem o sentido de "existir no estado da ação". "Fiz algo e continuo fazendo/estando assim".
-    - Alguns verbos com ações instantâneas podem ter pequenas durações, e portanto a forma pode ser tanto progressiva quando resultativa. Por padrão, exceto quando explícito pelo contexto, sempre assume-se a forma resultativa.
+    - Alguns verbos com ações instantâneas podem ter pequenas durações, e portanto a forma pode ser tanto progressiva quanto resultativa. Por padrão, exceto quando explícito pelo contexto, sempre assume-se a forma resultativa.
         - Ou seja, `開いている` pode ser tanto "abrindo" quanto "está aberto" (existir no estado aberto), porém se não estiver explícito pelo contexto, presume-se o último caso.
-        - Outro exemplo: `水を飲んでいます` pode ser tanto "Estou bebendo água" quanto "A água está bebida (por mim)". Nestes casos, o sentido é dado pelos advérbios, como `もう` indicaria o último caso.
+        - Outro exemplo: `服を着ている` pode ser tanto "Está se vestindo" quanto "Está vestido/Está usando roupa". Nestes casos, o sentido é dado pelo contexto ou por advérbios, como `今` indicaria o primeiro caso.
         - É comum o estado progressivo desses verbos ser expresso por outras construções, como a forma `てくる`, base-い + `かける` e também `ようになる`.
 - Também indica hábitos e atividades que se repetem.
     - Neste caso costuma acompanhar expressões de tempo.
@@ -80,14 +80,14 @@
 <h2 id="var_tentativa-imperativa">Forma て+ごらん - Tentativa imperativa</h2>
 
 - Similar à forma `てみる`, porém é utilizada para incentivar ou sugerir alguém a tentar ou a olhar alguma coisa.
-- É um comando leve a tem a nuance de haver urgência em realizar a ação, sendo realizada quando a pessoa sentir vontade.
-- É honorífica, portanto não é utilizada com as próprias ações.
+- É um comando leve e não tem a nuance de haver urgência em realizar a ação, podendo ser realizada quando a pessoa sentir vontade.
+- Deriva do honorífico `ご覧になる`, portanto não é utilizada com as próprias ações.
 - Costuma ser utilizada como `てごらんなさい` por superiores ou pessoas mais velhas.
 
 <h2 id="var_concessiva">Forma て+も - Concessiva</h2>
 
-- Significa "mesmo se/apesar de/tanto quanto" + ação do verbo ou descrição do adjetivo.
-- Tem sentido permissivo.
+- Significa "mesmo se/mesmo que/apesar de" + ação do verbo ou descrição do adjetivo.
+- Acompanhado de `いい`, ganha sentido permissivo.
 
 <h2 id="var_causal">Forma なく+て - Causal</h2>
 
@@ -99,10 +99,10 @@
 
 <h2 id="var_implicativa">Forma て+は - Implicativa</h2>
 
-- Significa "tampouco quanto" + ação do verbo.
-- Melhor de ser analisado como uma implicação lógica: Se o que está antes de て+わ é verdadeiro, o que vem depois também é.
+- Significa "se (fizer)..." + ação do verbo, geralmente levando a uma consequência indesejada.
+- Melhor de ser analisado como uma implicação lógica: Se o que está antes de て+は é verdadeiro, o que vem depois também é.
     - `そんなに食べては太るよ`: Comendo dessa forma → Engordar. Se você comer dessa forma vai engordar.
-- Geralmente é associado com resultados negativos, tendo sentido proibitivo (principalmente pela função constrastiva de `は`).
+- Geralmente é associado com resultados negativos, tendo sentido proibitivo (principalmente pela função contrastiva de `は`).
     - `死んではダメ`: Morrer → Não bom. Não morra!
     - Em casos onde o resultado negativo fica implícito ou óbvio é possível omitir a segunda frase. Ex.: `私も頑張らなくては` "Se eu não der o meu melhor também..." (Ao ver alguém ser demitido).
     - Comumente usado com `だめ`, `いけない` e `ならない`.
@@ -162,7 +162,7 @@
 - Indica ao ouvinte que a ação não é necessária, dando-o permissão para realizá-la somente se quiser.
 - No discurso casual, `も` pode ser omitido.
 
-<h3 id="var_solicitativa-optativa">Forma て+もかまわない - Permissiva indiferente</h3>
+<h3 id="var_permissiva-indiferente">Forma て+もかまわない - Permissiva indiferente</h3>
 
 - Indica que o falante não se importa com ou não toma como problema a ação do ouvinte, ou seja, que ele pode fazer o que quiser.
 
@@ -172,7 +172,7 @@
 - Também pode-se usar `て`+`もらえない`.
 - A partícula interrogativa `か` é opcional.
 
-<h2 id="var_solicitativa-desiderativa">Forma て+ほしいい - Solicitativa desiderativa</h2>
+<h2 id="var_solicitativa-desiderativa">Forma て+ほしい - Solicitativa desiderativa</h2>
 
 - Indica que o locutor deseja que o ouvinte ou outra parte realize uma ação. "Quero que você.../Quero que ele...".
 - A pessoa que deseja-se que realize a ação é demarcada com a partícula `に`. Se omitida, pressupõe-se que seja o ouvinte.
@@ -180,7 +180,7 @@
 <h2 id="var_antecipativa">Forma て+おく - Antecipativa</h2>
 
 - Indica que a ação foi feita com antecedência, em preparação ou antecipação a alguma coisa, seja para facilitar, prevenir ou por qualquer outro motivo, como a construção "deixar feito" ou "fazer de antemão".
-- Em mangás e programas de TV costuma ser abreviado para `とく` e `どく`.
+- Coloquialmente costuma ser abreviado para `とく` e `どく`.
 - Costuma ser bastante utilizada em tarefas, principalmente ao solicitar que alguém faça algo para você, como "Faça isso para mim".
 
 <h2 id="var_sequencial">Forma て+から - Sequencial</h2>
@@ -194,14 +194,14 @@
 - Indica que algo foi feito acidentalmente ou de forma não-intencional, como a construção "acabar fazendo".
 - Também indica que uma ação foi feita completamente. As funções só podem ser diferenciadas pelo contexto.
 - Se colocarmos em um sentido único, é dizer que algo chegou em um ponto em que não é possível voltar atrás, mesmo que seja algo temporário.
-    - Ou seja, similar ao "ficou" ou ao "acabar [verbo]" do português. Ex.: `彼は恐怖で青くなってしまった` "Ele ficou (completamente ou não intencionalmente) azul de medo".
+    - Ou seja, similar ao "ficou" ou ao "acabar [verbo]" do português. Ex.: `彼は恐怖で青くなってしまった` "Ele ficou (completamente ou não intencionalmente) pálido de medo".
     - No presente ou volitivo, tem mais o sentido de "terminar de [verbo]".
-- `しまう` é um verbo que significa "terminar" ou "acabar".
+- `しまう` é um verbo que significa "terminar", "acabar" ou "guardar".
 - Pode ser abreviada para `ちゃう` (て) ou `じゃう` (で).
 
 <h2 id="var_benefactiva">Forma て+Verbo de transferência - Benefactiva/De favor</h2>
 
-- Ao usar a forma `て` com algum verbo de transferência como `あげる`, `やる`, `くださる`, `もらう` e `いただく`, indica-se que se está fazendo algo para alguém ou vice-versa, para si mesmo ou alguém está fazendo algo para outra pessoa. Ex.: `…花を買ってくれた` "...comprou flores para mim".
+- Ao usar a forma `て` com algum verbo de transferência como `あげる`, `やる`, `くれる`, `くださる`, `もらう` e `いただく`, indica-se que se está fazendo algo para alguém ou vice-versa, para si mesmo ou alguém está fazendo algo para outra pessoa. Ex.: `…花を買ってくれた` "...comprou flores para mim".
 - Ao fazer algo para alguém: `て` + `あげる`.
     - `て` + `やる`: Mais casual.
 - Quando alguém faz algo para você ou seu 内: `て` + `くれる`.

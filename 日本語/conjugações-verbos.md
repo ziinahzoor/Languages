@@ -61,7 +61,7 @@
             - Dica: verbos ichidan costumam ter mais de um okurigana além de `る`.
         - Em todas as formas o radical `る` é substituído pelo radical da forma.
     - Verbos `ごだん` terminam em algum radical kana da forma `う`. Também chamados de "Grupo 1".
-        - Nas formas que usam o radical kana `あ`, se o verbo com o kana `う`, substitui-se por `わ` ao invés de `あ`.
+        - Nas formas que usam o radical kana `あ`, se o verbo termina com o kana `う`, substitui-se por `わ` ao invés de `あ`.
         - Verbos godan, assim como os ichidan, também podem terminar em `る`.
             - Se o radical kana antes de `る` é `あ`, `う` ou `お`, então o verbo só pode ser godan. É importante reafirmar que alguns verbos godan tem radical `え` e `い`.
         - As tabelas abaixo mostram os sufixos utilizados em determinadas formas, mas também deve-se considerar a modificação do radical de cada forma.
@@ -174,7 +174,7 @@
 - Forma exclusiva do japonês.
 - Aqui, o sujeito não está recebendo a ação do verbo, mas sim, sendo afetado por ele (podemos dizer que ele recebe somente a passividade da ação). O que sofre a ação do verbo é, na verdade, o objeto direto. Ex.: `(私が)財布を盗まれた` "Eu tive minha carteira roubada".
 - O sujeito nessa forma é afetado indiretamente (e geralmente negativamente) pela ação do verbo.
-    - É incomum usar a essa forma para ações positivas. Nesse caso, é mais comum usar a construção `てもらう`.
+    - É incomum usar essa forma para ações positivas. Nesse caso, é mais comum usar a construção `てもらう`.
 - Note que esta é a única forma em que verbos intransitivos podem ser usados na forma passiva, já que não temos um objeto para transformar em sujeito. Ex.: `犬に死なれた` "O (meu) cachorro (me) morreu"
     - Note também que a tradução em português acaba voltando à voz ativa pela impossibilidade de representar a nuance dessa construção. Tomando liberdade gramatical, a frase seria algo no sentido de "Fui afetado pelo cachorro estar morto/ter morrido".
 
@@ -184,8 +184,8 @@
 <h3 id="var_causativa"><ruby>使<rt>し</rt>役<rt>えき</rt>形<rt>けい</rt></ruby> - Forma causativa (せる)</h3>
 
 - `させる` para verbos ichidan.
-- Geralmente significa obrigar ou permitir fazer algo. Ou nenhum, o agente causador pode ser estabelecido as condições para que a ação ocorra, por exemplo "fiz com que o cachorro tomasse o remédio (tendo colocado-o em sua comida)".
-- O agente que sofre a causa (ou realiza a ação) geralmente é acompanhado pela partícula `を` ou `に` dependendo se ele realiza a ação causada diretamente ou indiretamente. Ex.: `犬を食べさせる・犬に食べさせる` (Fiz o cachorro comer) vs `犬に肉を食べさせる` (Fiz o cachorro comer carne).
+- Geralmente significa obrigar ou permitir fazer algo. Ou ainda, o agente causador pode estabelecer as condições para que a ação ocorra, por exemplo "fiz com que o cachorro tomasse o remédio (tendo-o colocado em sua comida)".
+- O agente que sofre a causa (ou realiza a ação) geralmente é acompanhado pela partícula `を` ou `に` dependendo se ele realiza a ação causada diretamente ou indiretamente. Ex.: `犬を走らせる・犬に走らせる` (Fiz/Deixei o cachorro correr) vs `犬に肉を食べさせる` (Fiz/Deixei o cachorro comer carne).
     - Geralmente a estrutura é `[Agente causador]は[Agente da ação](を・に)[Verbo]` ou `[Agente causador]は[Agente da ação]に[Objeto da ação]を[Verbo]`
     - Ou seja, verbos transitivos não podem marcar o agente da ação com `を`, pois a partícula seria duplicada, enquanto que verbos intransitivos podem usar qualquer um dos dois.
         - Referindo ao agente da ação, `に` geralmente indica permissão e `を` indica obrigação.
@@ -200,8 +200,8 @@
 
 - `させられる` para verbos ichidan.
     - Verbos godan, exceto os terminados em `す`, podem ser abreviados de `せられる` → `される`. Ex.: `書かせられる` → `書かされる`.
-- Junção da forma passiva à forma causativa, o que significa "ser feito a fazer algo".
-- A pessoa forçada é o sujeito da frase e a pessoa que força é objeto indireto. Ou seja, as partículas se invertem em relação à forma causativa.
+- Junção da forma passiva à forma causativa, o que significa "ser obrigado a fazer algo".
+- A pessoa forçada é o sujeito da frase e a pessoa que força é o objeto indireto (marcado por `に`). Ou seja, as partículas se invertem em relação à forma causativa.
 
 ---
 
@@ -216,7 +216,7 @@
 - Usa apenas a forma do verbo com o radical `い`.
 - Indica uma palavra composta. Isto é, um verbo que acompanha outro verbo ou um substantivo.
 - Indica o ato do verbo em si. Ex.: `買い` Ato de comprar.
-- Pode acompanhar particulas. Ex.: `買いに行く` Vou para comprar.
+- Pode acompanhar partículas. Ex.: `買いに行く` Ir comprar.
 - Para verbos ichidan, consiste apenas de retirar a terminação `る`.
 - As formas nominais de `する` e `来る` são `し` e `き`, respectivamente.
 
@@ -226,7 +226,7 @@
 <h3 id="var_educada"><ruby>丁<rt>てい</rt>寧<rt>ねい</rt>形<rt>けい</rt></ruby> - Forma educada (ます)</h3>
 
 - `ます` é um verbo auxiliar que serve somente para o <font size="5"><code><ruby>丁<rt>てい</rt>寧<rt>ねい</rt>語<rt>ご</rt></ruby></code></font> (discurso educado).
-- Usa o radical negativo `せん` ao invés de `さない` pois deriva do japonês antigo.
+- Sua forma negativa é `ません` (e não `まさない`), pois deriva do japonês antigo.
 - No imperativo, torna-se `ませ`. Geralmente é utilizado para aumentar a cortesia de um cumprimento.
 
 <h3 id="var_pejorativa"> Forma pejorativa (やがる)</h3>
@@ -239,15 +239,15 @@
 
 - `たい` é um adjetivo auxiliar que significa "querer".
 - Serve para expressar o desejo de fazer alguma ação.
-- É um sufixo intransitivo, portanto, se o verbo que o acompanha for intransitivo, pode usar ambas a partículas `が` e `を`. A primeira só dá um pouco mais ênfase no quanto se quer.
-- Só serve para se referir a si, pois é direto. Para se referir ao que outra pessoa quer, usar `た` + `がる` "dar a impressão de querer".
-- Pode usar a cópula para o discurso honorífico.
+- É um sufixo adjetival, portanto, se o verbo que o acompanha for transitivo, pode usar ambas as partículas `が` e `を`. A primeira só dá um pouco mais ênfase no quanto se quer.
+- Só serve para se referir a si, pois é direto. Para se referir ao que outra pessoa quer, usar `たがる` "dar a impressão de querer".
+- Pode-se acrescentar `です` para o discurso educado.
 - Para ser ainda mais educado, pode-se usar a forma de desejo + `のですが・んですが` para dizer algo como "Eu gostaria de...".
 - Não serve para convidar. Neste caso, usa-se `～ませんか`.
 
 <h3 id="var_aparente">そう<ruby>形<rt>けい</rt></ruby> - Forma aparente (そう)</h3>
 
-- Indica que a parece que alguma ação vai acontecer (nuance visual).
+- Indica que parece que alguma ação vai acontecer (nuance visual).
 - Aceita `です` no fim.
 
 > [!CAUTION]
@@ -286,7 +286,7 @@
 - Descreve que algo vai começar a ser feito.
 - Adiciona-se uma conjugação de <font size="5"><code><ruby>始<rt>はじ</rt></ruby>める</code></font> à base `い` do verbo.
 
-<h3 id="var_inicio">Forma de início súbito (出す)</h3>
+<h3 id="var_inicio-subito">Forma de início súbito (出す)</h3>
 
 - Como a forma de início, porém com a nuance da ação iniciada não ser intencional, inevitável, espontânea ou súbita.
 - Pode ser melhor interpretada como "pôr-se a", "desatar a".
@@ -314,9 +314,9 @@
     - Para verbos `する`, basta acrescentar o prefixo honorífico do substantivo.
     - A forma humilde de `する` é `いたす`, então é possível ser ainda mais humilde utilizando esta forma. Ex.: `書く` → `お書きいたします`.
 
-<h3 id="var_pedido-humilde">Forma de pedido humilde</h3>
+<h3 id="var_pedido-humilde">Forma de pedido respeitoso</h3>
 
-- Usada para se rebaixar ao realizar um pedido a outra pessoa.
+- Usada para realizar um pedido de forma respeitosa a outra pessoa.
 - Consiste de `お` + verbo na base `い` + conjugação de `ください`. Ex.: `書く` → `お書きください`.
 - Pode ser usada com pessoas de maior status, diferente da forma instrucional `なさい`.
 
@@ -332,7 +332,7 @@
 
 <h3 id="var_reciproca">Forma recíproca (合う)</h3>
 
-- Indica que a ação é feita mutualmente ou de forma recíproca. Ex.: `話し合う` "Conversar entre si/juntos".
+- Indica que a ação é feita mutuamente ou de forma recíproca. Ex.: `話し合う` "Conversar entre si/juntos".
 - Adiciona-se uma conjugação de <font size="5"><code><ruby>合<rt>あ</rt></ruby>う</code></font> à base `い` do verbo.
 
 <h3 id="var_completude">Forma de completude (切る)</h3>
@@ -343,14 +343,14 @@
 <h3 id="var_excesso">Forma de excesso (過ぎる)</h3>
 
 - Indica que a ação é feita em excesso. Ex.: `飲みすぎる` "Beber demais".
-- Também pode ser usado com a raíz de adjetivos.
+- Também pode ser usado com a raiz de adjetivos.
 - Adiciona-se uma conjugação de <font size="5"><code><ruby>過<rt>す</rt></ruby>ぎる</code></font> à base `い` do verbo.
 
 <h3 id="var_composta">Forma composta</h3>
 
 - Usada para juntar um verbo com outro verbo ou um substantivo.
 - Não é explicitamente uma forma.
-- Usada principalmente com "coisa" para tornar um verbo um substantivo. Ex.: `買い物` Compras, `飲み物` Bebida, `食べ物` Comida.
+- Usada principalmente com <font size="5"><code><ruby>物<rt>もの</rt></ruby></code></font> "coisa" para tornar um verbo um substantivo. Ex.: `買い物` Compras, `飲み物` Bebida, `食べ物` Comida.
 
 ---
 
@@ -371,8 +371,8 @@
 - É a forma em que se descreve um substantivo adjetivamente. Ex.: `学ぶ学生` "Estudante que estuda"
 - É como se formam as orações relativas: basta usar o verbo na forma plana antes de um substantivo, fazendo com que o verbo o descreva.
     - Em orações relativas não se usa a forma educada. Costuma-se usar o passado ou a forma continuativa.
-    - As orações relativas sempre vêm depois da partícula `が`, que muitas das vezes pode ser substituída por `の`. Em orações relativas não se usa a partícula `は`.
-    - Ex.: `ウサギは服を着ている` significa "O coelho usa roupa". Para dizer "O coelho que usa roupa", inverte-se: `服をきているうさぎ`.
+    - O sujeito de orações relativas é marcado pela partícula `が`, que muitas vezes pode ser substituída por `の`. Em orações relativas não se usa a partícula `は`.
+    - Ex.: `ウサギは服を着ている` significa "O coelho usa roupa". Para dizer "O coelho que usa roupa", inverte-se: `服を着ているウサギ`.
 
 <h4>Forma de intenção</h4>
 
@@ -385,7 +385,7 @@
 - Forma atributiva + <font size="5"><code><ruby>方<rt>ほう</rt></ruby>がいい</code></font>.
     - É mais comum utilizar a forma-た + <font size="5"><code><ruby>方<rt>ほう</rt></ruby>がいい</code></font>. A nuance é que na forma atributiva a sugestão é mais geral ("seria bom", "é melhor se"), enquanto que na forma-た é mais opinativa ("eu/você deveria").
     - Para situações negativas, usa-se a negação do verbo no não-passado.
-- Usada tanto para opiniões gerais sobre como decisões. "É melhor...".
+- Usada tanto para opiniões gerais quanto para decisões. "É melhor...".
 
 <h4>Forma de expectativa</h4>
 
@@ -394,7 +394,7 @@
 
 <h4>Forma de relato</h4>
 
-- Forma atributiva + `ときいた`. Também pode ser usado com adjetivos e substantivos.
+- Forma atributiva + `と聞いた`. Também pode ser usado com adjetivos e substantivos.
 - Indica que uma informação foi relatada. "Ouvi que...".
 
 <h4>Forma imperativa negativa</h4>
@@ -417,7 +417,7 @@
 - `れば` para verbos ichidan.
 - Exceções:
     - `〜ない` → `〜なければ` (Reduzido coloquialmente para `なきゃ`, `なけりゃ` (mais masculino) ou `なくちゃ`)
-- Torna a ação do verbo uma condição para o que vem a seguir na frase. Ex.: `見れば分かる` "Se você ver, você vai entender"
+- Torna a ação do verbo uma condição para o que vem a seguir na frase. Ex.: `見れば分かる` "Se você vir, vai entender"
 - É utilizado para verdades universais, hábitos "sempre que...".
 - Geralmente indica resultados positivos.
 - Para o futuro, é comumente usado com `だろう・でしょう`.
@@ -436,13 +436,13 @@
 
 <h3 id="var_potencial"><ruby>可<rt>か</rt>能<rt>のう</rt>形<rt>けい</rt></ruby> - Forma potencial</h3>
 
-- Forma-se outro verbo, adicionando o verbo ichidan aulixiar `る`.
-    - `られる` para verbos ichidan. Na conversação, o `ら` geralmente não é dito, o que é chamado de <font size="5"><code>ら<ruby>抜<rt>ぬ</rt></ruby>き<ruby>言<rt>こと</rt>葉<rt>ば</rt></ruby></code></font>. Também se aplica ao verbo `来る`.
+- Forma-se outro verbo, adicionando o verbo ichidan auxiliar `る`.
+    - `られる` para verbos ichidan. Na conversação, o `ら` frequentemente é omitido, o que é chamado de <font size="5"><code>ら<ruby>抜<rt>ぬ</rt></ruby>き<ruby>言<rt>こと</rt>葉<rt>ば</rt></ruby></code></font>. Também se aplica ao verbo `来る`.
 - Este verbo é a forma potencial: demonstra a capacidade da ação ser feita.
 - Verbos na forma potencial acompanham as partículas `を` ou `が`, sendo a última mais comum.
 - Em contextos formais, utiliza-se a forma plana + `ことができる`.
     - Essa forma também é utilizada para indicar que uma situação é possível. Ex.: `この部屋は使うことができる` "Este quarto pode ser usado".
-- Verbos-する intuitivamente devem usam a forma potencial de `する`: `できる`. Ex.: `運転ができる` "Eu posso dirigir".
+- Verbos-する usam a forma potencial de `する`: `できる`. Ex.: `運転ができる` "Eu posso dirigir".
     - `Substantivo-verbo` + `することができる` em contextos formais. Ex.: `運転することができる` "Eu posso dirigir".
 - `分かる` (entender) já expressa potencial, portanto sua forma potencial não é usada.
 - `ある` não possui forma potencial.
@@ -454,7 +454,7 @@
 
 - Como se dá comandos.
 - Percebida como confrontacional ou agressiva.
-    - Para ser menos rude, pode-se usar acrescentar a partícula `よ`, a construção `って` ou usar a formas `て（ください）` e `なさい`.
+    - Para ser menos rude, pode-se acrescentar a partícula `よ`, a construção `って` ou usar as formas `て（ください）` e `なさい`.
 - Para verbos godan basta usar o verbo com o radical `え`.
 - Para verbos ichidan o kana é substituído por `ろ` na conversação e `よ` na escrita.
 - Para comandos negativos (forma proibitiva), pode-se usar a forma de dicionário + `な`. Para ser menos rígido, pode-se usar a forma `ない`＋`で`+`ください`.
@@ -509,7 +509,7 @@
 - São as formas volicionais de `だ` e `です`.
 - Tem a função de supor, especular ou conjecturar, como "eu acho que" ou "pode ser que". A tradução mais utilizada é "provavelmente".
     - Ou seja, é como o verbo "poder" com o sentido de possibilidade, inclusive significando "poderia...?" em perguntas.
-- Demonstra o julgamento do falante sobre alguma coisa, ou seja, uma sugestão. Consequentemente, não é utilizado para falar das próprias ações.
+- Demonstra o julgamento do falante sobre alguma coisa, ou seja, uma suposição. Consequentemente, não é utilizado para falar das próprias ações.
 - É mais assertivo do que uma dúvida total, mais "deve ser" do que "pode ser"
 - Indica a possibilidade de algo ou que algo parece acontecer. Indica que tudo leva a crer que algo é verdade.
 - Também pode ser utilizado para confirmações, como a partícula `ね`. Porém, é mais utilizado para confirmar fatos do que para expressar um sentimento mútuo.
@@ -606,12 +606,12 @@
 - A forma た pode ser utilizada com `ものだ` para indicar uma ação que se costumava fazer no passado. Tem uma nuance de ser nostálgico ou introspectivo, não sendo muito utilizado para eventos comuns.
 - A forma た pode ser utilizada com <font size="5"><code><ruby>方<rt>ほう</rt></ruby>がいい</code></font> para aconselhar decisões. Ex.: "seria melhor se...", "você deveria...".
     - No negativo, usa-se somente a forma negativa do verbo, sem a necessidade da forma た.
-- A forma た pode ser utilizada com `ら`, formando a partícula `たら`, usada para formar condicionais no passado. Ex.: "Quando..., ..."
+- A forma た pode ser utilizada com `ら`, formando a partícula `たら`, usada para formar condicionais e orações temporais. Ex.: "Se..., ...", "Quando..., ..."
 
 <h3 id="var_forma-te">て<ruby>形<rt>けい</rt></ruby> - Forma て</h3>
 
 > [!IMPORTANT]
-> A forma て é utilizada em diversas estruturais gramaticais, que podem ser encontradas [aqui](conjugações-formas-te.md).
+> A forma て é utilizada em diversas estruturas gramaticais, que podem ser encontradas [aqui](conjugações-formas-te.md).
 
 - Similar à forma た, apenas alterando para `て` e `で`.
 - Serve para conectar diversos verbos como uma sequência de eventos ou um "e". Tais eventos ocorrem em ordem.
@@ -664,13 +664,13 @@
     - `だ`, `です` e `である` estão inclusos, para que não haja confusão com a forma explicativa.
 - Quando usado com frases terminadas em adjetivos e substantivos, tem um senso de observar as coisas de um ponto de vista mais abstrato, menos urgente que o imediatismo de `の`.
 - Também deve ser usado para frases fixas, rotinas e regras (devido ao senso de afirmação).
-    - `ことにする`, `ことになる` `ことがある`, `ことができる`.
-- `ことに` sozinho é usado após verbos e adjetivos (ou seja, é um advérbio) indicando "especialmente", "particularmente".
+    - `ことにする`, `ことになる`, `ことがある`, `ことができる`.
+- `ことに` após verbos e adjetivos expressa o sentimento do falante sobre o que vem a seguir. Ex.: `残念なことに` "Infelizmente", `驚いたことに` "Para minha surpresa".
 - `ことだ` é utilizado no fim de frases para dar conselhos com um grau de confiança alto.
 - `こと` no fim de frases por si só costuma ser utilizado para regras. Soa bem rígido, então é comumente encontrado em placas, ou usado por pais ou professores para dar instruções. Ex.: `走らないこと` "Não correr".
 
 > [!TIP]
-> Enquanto `こと` se refere à ideia da ação ou regras gerais (fatos, conceitos, hábitos), `の` se remete mais a ações expererienciadas ou instâncias específicas (o "imediatismo"). Ex.: `手伝うのが好き` gostar de ajudar em alguma situação, ajudar de forma concreta; `手伝うことが好き` gostar do ato de ajudar, da ideia abstrata de ajudar.
+> Enquanto `こと` se refere à ideia da ação ou regras gerais (fatos, conceitos, hábitos), `の` se remete mais a ações experienciadas ou instâncias específicas (o "imediatismo"). Ex.: `手伝うのが好き` gostar de ajudar em alguma situação, ajudar de forma concreta; `手伝うことが好き` gostar do ato de ajudar, da ideia abstrata de ajudar.
 
 > [!CAUTION]
 > Note que `聞く` "ouvir" é uma armadilha. Quando se refere a realmente ouvir um som, é um verbo perceptivo e utiliza `の`, mas quando se refere a uma informação passada (como em "ouvir dizer"), é um verbo de conhecimento e utiliza `こと`. `気づく` "perceber" é similar: pode-se perceber algo concreto ou algo abstrato, como "perceber que esqueceu".
@@ -725,12 +725,12 @@
 - Quando usado com um verbo na forma plana tem a mesma função de "decidir" de `にする`.
     - Porém tem uma nuance mais focada no resultado do que no processo de fazer.
     - Tem-se menos controle do resultado, como se a escolha fosse dada e não inteiramente livre.
-- Serve para dizer que algo é considerado como outra coisa. Ex.: `かばんをまくらとする` (Usar a mochila como travesseiro).
+- Serve para dizer que algo é considerado como outra coisa. Ex.: `かばんをまくらとする` (Usar a bolsa como travesseiro).
 
 #### として
 
 - Sentido parecido com とする, porém tem o intuito de analisar sob uma perspectiva. Ex.: `彼は学生として優秀です` "Ele é excelente COMO (na condição de) estudante".
-- É mais utilizado para indicar papéis. `レストランの店員として働く` "Ele trabalha como garçom em um restaurante".
+- É mais utilizado para indicar papéis. `レストランの店員として働く` "Trabalhar como atendente em um restaurante".
 
 ##### としては
 
@@ -743,7 +743,7 @@
 ##### にしては
 
 - Diferente de `にして`, é utilizado fora de contextos formais e literários.
-- É semelhante a `としては`, porém com o contraste sendo ainda mais acentuado, gerando uma expectativa contrariada. Ex.: `子どもにしてはおとなしい('` "CONSIDERANDO QUE é uma criança, ele é quieto (diferente do que se espera de uma criança)".
+- É semelhante a `としては`, porém com o contraste sendo ainda mais acentuado, gerando uma expectativa contrariada. Ex.: `子どもにしてはおとなしい` "CONSIDERANDO QUE é uma criança, ele é quieto (diferente do que se espera de uma criança)".
 - É analisar o fato ao invés de sob uma perspectiva. `としては` "considerando COMO X" vs `にしては` "considerando QUE é X".
 
 ##### にしても

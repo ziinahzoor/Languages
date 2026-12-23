@@ -16,7 +16,7 @@
 
 **O final se modifica trocando `い` por `く`.**
 
-**Se dividem em duas classes: `い` e `しい`. A última consiste em adjetivos subjetivos e portanto existem verbos correspondentes para se referir à outras pessoas.**
+**Se dividem em duas classes: `い` e `しい`. A última consiste em adjetivos subjetivos e portanto existem verbos correspondentes para se referir a outras pessoas.**
 
 <table>
     <thead>
@@ -62,7 +62,7 @@
 
 **Também conhecidos como adjetivos nominais ou substantivos-adjetivo por serem sintaticamente substantivos.**
 
-**Necessitam do "sufixo" `な` para se ligar a substantivos (forma atributiva). Essa é a forma conectiva de `だ`.**
+**Necessitam do "sufixo" `な` para se ligar a substantivos (forma atributiva). Essa é a forma atributiva de `だ`.**
 
 - Como funcionam como substantivos, o `な` é como uma substituição da partícula `の`.
 - Às vezes `の` é utilizado com estes adjetivos. `の` categoriza um substantivo, enquanto `な` descreve um substantivo.
@@ -81,7 +81,7 @@
 
 **São exatamente como os adjetivos nominais, porém terminam em `なる・たる` ao invés de `な`. Caíram em desuso e só são encontrados em alguns casos fósseis, ou para dar um tom mais antiquado ao discurso.**
 
-- São contrações de `のある` e `とある`.
+- São contrações de `にある` e `とある`, respectivamente.
     - A forma conectiva/adverbial de `たる` usa `と` ao invés de `に`.
     - A nuance é que em `なる` o verbo `ある` é realizado pelo adjetivo nominal, enquanto que em `たる`, o verbo `ある` é realizado pelo substantivo ao qual ele descreve.
 - Devem modificar um substantivo ou verbo, não podendo ser utilizados de forma predicativa, nem mesmo se ligar à cópula.
@@ -137,7 +137,7 @@
         <td colspan="2">み</td>
     </tr>
     <tr>
-        <th>Forma pronomial</th>
+        <th>Forma pronominal</th>
         <td colspan="2">の</td>
     </tr>
     <tr>
@@ -156,7 +156,7 @@
 - Também é chamada conjuntiva ou continuativa pois permite o adjetivo se conectar com outros elementos, como a forma て e a forma negativa.
 - A forma adverbial também costuma ser utilizada para tratar alguns adjetivos como substantivos no português (de certa forma como preposições). Ex: `遅く` "tarde" (literalmente "tardemente"), `近く` "perto" (literalmente "pertamente").
 - Outro uso é `〜くは…ない` para dizer que algo não é necessariamente ou particularmente o adjetivo.
-    - Note que de forma positiva, é mais comum utilizar `必ず` do que esta construção.
+    - Pode ser reforçado com o advérbio `必ずしも`: `必ずしも〜ない` "não necessariamente".
 - Ao encadear adjetivos para descrever um substantivo, podemos usar tanto a forma continuativa quanto a forma base do adjetivo. Ex.: `広くてきれいな家` ou `広いきれいな家`. Não é possível usar a forma base para encadear adjetivos se eles não forem ligados a um substantivo.
 - Usada com `する` para indicar "fazer/tornar [ADJETIVO]".
 
@@ -167,7 +167,7 @@
 
 - A forma `て` conecta dois estados, como um "e".
 - Pode ligar tanto adjetivos quanto orações.
-- A forma continuativa `く` faz a mesma coisa de maneira mais honorífica e intrínseca, sem poder ligar dois estados ou frases desconexos, enquanto a anterior pode.
+- A forma continuativa `く` faz a mesma coisa de maneira mais formal, típica da escrita, sem poder ligar dois estados ou frases desconexos, enquanto a anterior pode.
 
 > Ao conectar adjetivos な com `で`, o `な` só deve ser utilizado no último adjetivo.
 
@@ -185,7 +185,7 @@
 > [!TIP]
 > A diferença, no geral, é que a forma subjetiva é mais metafórica, enquanto a objetiva é mais literal. Ex.: `甘さ` "doçura" (literalmente "o quão doce") e `甘み` "doçura" (subjetivamente "o sabor doce").
 
-### Forma pronomial
+### Forma pronominal
 
 - Serve para se referir a um elemento previamente mencionado, utilizando somente sua caracterização por meio de um adjetivo.
 - Para dizer "o (adjetivo)" (Ex.: "o vermelho"), usa-se a forma atributiva + `の`. Ex.: `赤いの...` "O vermelho..."; `カラフルなの...` "O colorido...".
