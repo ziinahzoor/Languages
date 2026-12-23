@@ -1,4 +1,4 @@
-# Comida
+# 음식 - Comida
 
 - `오이` Pepino
 - `도넛` Donut

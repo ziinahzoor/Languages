@@ -1,4 +1,4 @@
-# Lugares
+# 장소 - Lugares
 
 - `입구` Entrada
 

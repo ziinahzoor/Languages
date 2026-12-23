@@ -1,4 +1,4 @@
-# Substantivos
+# 명사 - Substantivos
 
 ## Casa e objetos
 

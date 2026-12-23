@@ -1,6 +1,6 @@
-# Conjunções
+# 접속사 - Conjunções
 
-# Interjeições
+# 감탄사 - Interjeições
 
 - `여우` Uau
 - `어` Oh
