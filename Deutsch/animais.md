@@ -1,4 +1,4 @@
-# Animais
+# Die Tiere - Animais
 
 - `Hund` Cachorro
 - `Eule` Coruja

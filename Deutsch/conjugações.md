@@ -1,4 +1,4 @@
-# Conjugações
+# Die Konjugationen - Conjugações
 
 <table>
 	<thead>

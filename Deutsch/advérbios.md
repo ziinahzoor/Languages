@@ -1,4 +1,4 @@
-# Advérbios
+# Die Adverbien - Advérbios
 
 - `Ja` Sim
 - `Nein` Não (Interjeição)

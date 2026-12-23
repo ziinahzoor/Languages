@@ -1,4 +1,4 @@
-# Leute - Pessoas
+# Die Leute - Pessoas
 
 - `Person` Pessoa
 - `Mann` Homem

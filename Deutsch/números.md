@@ -1,4 +1,4 @@
-# Die Nummern - Números 🚺
+# Die Zahlen - Números 🚺
 
 **A ordem dos números é invertida em relação a outras línguas. Primeiro as unidades, depois dezenas. Ex.: `fünfzehn` "quinze".**
 

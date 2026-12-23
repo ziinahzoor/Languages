@@ -1,4 +1,4 @@
-# Conjunções
+# Die Konjunktionen - Conjunções
 
 - `Oder` Ou
 - `Und` E
@@ -6,6 +6,6 @@
 - `Denn` Porque/Por causa
 - `Also` Então
 
-# Interjeições
+# Die Interjektionen - Interjeições
 
 - `Ähm` Uh/Ã

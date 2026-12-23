@@ -1,4 +1,4 @@
-# Adjetivos
+# Die Adjektive - Adjetivos
 
 - `Groß` Grande/Alto
 - `Klein` Pequeno

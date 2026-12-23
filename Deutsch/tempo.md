@@ -55,7 +55,7 @@
 - `November` Novembro
 - `Dezember` Dezembro
 
-# Wetter - Clima ✴️
+# Das Wetter - Clima ✴️
 
 ## Estações
 

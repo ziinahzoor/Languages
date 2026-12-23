@@ -1,4 +1,4 @@
-# Verben - Verbos ✴️
+# Die Verben - Verbos ✴️
 
 - `Sein` Ser/Estar
 - `Sehen` Ver

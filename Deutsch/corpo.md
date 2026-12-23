@@ -1,3 +1,3 @@
-# Corpo
+# Der Körper - Corpo
 
 - `Fuß` Pé
