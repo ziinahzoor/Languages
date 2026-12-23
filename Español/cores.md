@@ -6,8 +6,8 @@
 - `Rojo` Vermelho
 - `Gris` Cinza
 - `Marrón` Marrom
-    - `Castaño` Para cabelo e pele
-- `Azul`
+    - `Castaño` Castanho
+        - Usado para cabelos e olhos.
 - `Morado` Roxo
 - `Blanco` Branco
 - `Negro` Preto

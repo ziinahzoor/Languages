@@ -24,8 +24,8 @@
 - `Allí` Ali
 - `Allá` Lá
 - `Al lado` Ao lado
-- `Cerca` Próximo
 - `Frente` 🚹
+    - Também significa "frente" no sentido militar ou meteorológico.
 - `Enfrente` Em frente
 - `Adelante` Adiante
 - `Delante` Na frente/Diante
@@ -39,16 +39,16 @@
 - `Cerca` Perto
 - `Lejos` Longe
 - `Dentro`
-    - `Adentro` Direção
+    - `Adentro` Para dentro (indica direção)
 - `Fuera` Fora
-    - `Afuera` Direção
+    - `Afuera` Para fora (indica direção)
 - `Centro`
 - `Esquina`
 
 ### Las Direcciones - Direções
 
-- `Recto` Reto
-- `Derecho` Reto
+- `Recto` Reto/Em frente
+- `Derecho` Reto/Em frente
 - `Derecha` Direita
 - `Izquierda` Esquerda
 - `Norte`
@@ -61,15 +61,15 @@
 - `Hogar` Lar
 - `Cocina` Cozinha
 - `Baño` Banheiro
-    - `Servicios`
-    - `Cuarto de baño`
-    - `Aseo`
+    - `Servicios` Banheiro público
+    - `Cuarto de baño` Alternativa
+    - `Aseo` Espanha
 - `Habitación` Quarto/Cômodo
-    - Geralmente ao se falar de hóteis ou hospedagens.
-- `Dormitório` Quarto
+    - Geralmente ao se falar de hotéis ou hospedagens.
+- `Dormitorio` Quarto
     - Mais utilizado para se referir ao quarto pessoal.
 - `Cuarto` Quarto
-- `Patio` Quintal
+- `Patio` Pátio/Quintal
 - `Jardín` Jardim
 - `Sala`
 - `Salón` Sala de estar/Salão
@@ -81,20 +81,20 @@
 - `Pasillo` Corredor
 - `Corredor`
 - `Terraza` Terraço/Varanda (mais comunitário) 🚺
-    - `Azotea` Terraço/Varanda (mais particular) 🚺
+    - `Azotea` Terraço (na cobertura de um edifício) 🚺
 
 ## Outros
 
 - `Sitio` Lugar
 - `Hotel`
-- `Hostal` Hostel
+- `Hostal` Pousada/Hostel
 - `Aeropuerto` Aeroporto
 - `Banco`
 - `Hospital`
 - `Museo` Museu
 - `Ruta` Rota
-- `Calle` Rua 🚺
-    - `C` Abreviação
+- `Calle` Rua
+    - `C/` Abreviação
 - `Carretera` Estrada
 - `Autopista` Rodovia
 - `Avenida`
@@ -103,8 +103,8 @@
 - `Supermercado`
 - `Restaurante`
 - `Tienda` Loja
-- `Ciudad` Cidade (City)
-- `Pueblo` Cidade (Town)
+- `Ciudad` Cidade
+- `Pueblo` Cidade pequena/Povoado
 - `Aldea` Aldeia
 - `Municipio` Município
 - `Escuela` Escola
@@ -116,8 +116,8 @@
 - `Estación` Estação
     - `Estación de tren` Estação de trem
     - `Estación de ferrocarril` Estação ferroviária
-- `Estacionamento` Estacionamento
-    - `Aparcamiento` Alternativa
+- `Estacionamiento` Estacionamento
+    - `Aparcamiento` Espanha
 - `Parque`
 - `Oficina` Escritório 🚺
 - `Taller` Oficina 🚹
@@ -145,12 +145,11 @@
 - `Teatro`
 - `Iglesia` Igreja
 - `Bar`
-- `Barra` Bar (local de preparação de drinks) 🚺
+- `Barra` Balcão (de bar) 🚺
 - `Campamento` Acampamento
     - `Camping` Alternativa
-- `Fábrica`
 - `Castillo` Castelo
-- `Campo`
+- `Campo` Campo/Interior
 - `Isla` Ilha
 - `Catedral`
 - `Ópera`
@@ -190,7 +189,6 @@
 - `Oficina de correos` Correios 🚺
 - `Galería` Galeria
 - `Región` Região
-- `Campo`
 - `Costa`
 - `Salida de emergencia` Saída de emergência
 - `Frontera` Fronteira
@@ -199,16 +197,16 @@
 - `Agencia` Agência
 - `Ruina` Ruína
 - `Sección` Seção
-- `Sauna` 🚹
-    - Na Espanha é feminino.
+- `Sauna`
+    - Em partes da América Latina é masculino (`el sauna`).
 - `Planeta`
 - `Comunidad` Comunidade
 - `Consulta` Consultório 🚺
-- `Passeo` Calçadão
+- `Paseo` Passeio/Calçadão
     - `P.º` Abreviação
 - `Pirámide` Pirâmide
 - `Chalé`
-- `Peluquería` Cabelereiro 🚺
+- `Peluquería` Cabeleireiro/Salão de beleza 🚺
 - `Establecimiento` Estabelecimento
 - `Paso de cebra` Faixa de pedestres 🚹
 - `Bufete` Escritório de advocacia

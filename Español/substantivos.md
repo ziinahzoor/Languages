@@ -26,8 +26,8 @@
 - `Humo` Fumaça 🚹
 - `Rosa`
 - `Terremoto`
-- `Suelo` Solo
-- `Polvo` Pó
+- `Suelo` Solo/Chão
+- `Polvo` Pó/Poeira
 - `Catarata` Cachoeira
 - `Ola` Onda
 
@@ -79,7 +79,8 @@
     - `Frigorífico` Espanha 🚹
         - `Frigo`
     - `Heladera` Argentina/Uruguai/Paraguai
-- `Estufa` Fogão
+- `Estufa` Fogão (América Latina)
+    - Na Espanha, significa "aquecedor". O fogão é `cocina`.
 - `Cafetera` Cafeteira
 - `Juego` Jogo (de talheres, etc)
 - `Microondas` Micro-ondas
@@ -91,9 +92,9 @@
     - `Lavabo` 🚹
 - `Toalla` Toalha
 - `Ducha` Chuveiro 🚺
-- `Jabón` Sabão
+- `Jabón` Sabão/Sabonete
 - `Maquillaje` Maquiagem 🚹
-- `Champú` Xampú
+- `Champú` Xampu
 - `Hilo dental` Fio dental
 
 ### Quarto
@@ -102,7 +103,7 @@
 - `Cama`
     - `Cama de matrimonio` Cama de casal
 - `Cómoda` Cômoda
-- `Armario` Guarda-roupas
+- `Armario` Armário/Guarda-roupa
 - `Manta` Cobertor 🚺
 - `Almohada` Travesseiro 🚺
 - `Despertador`
@@ -113,13 +114,13 @@
 - `Televisión` Televisão
     - `Televisor`
     - `Tele` TV
-- `Sillón` Poltrona
+- `Sillón` Poltrona 🚹
 - `Sofá`
 
 ### Externo
 
 - `Buzón` Caixa de correio 🚹
-- `Parrilla` Grelha
+- `Parrilla` Grelha/Churrasqueira
 
 ### Outros
 
@@ -131,11 +132,11 @@
     - `Móvil` Espanha
 - `Maleta` Mala
 - `Ventilador`
-- `LLave` Chave
+- `Llave` Chave
 - `Regalo` Presente
     - `Obsequio` Alternativa
 - `Cortina`
-- `Joya` Jóia
+- `Joya` Joia
 - `Libro` Livro
 - `Tableta` Tablet 🚺
 - `Bolígrafo` Caneta 🚹
@@ -143,20 +144,20 @@
 - `Computadora` Computador 🚺
     - `PC` 🚺
     - `Ordenador` Espanha 🚹
-- `Portátil` Laptop
+- `Portátil` Notebook/Laptop
 - `Silla` Cadeira
 - `Retrato`
 - `Videojuego` Videogame
 - `Mostrador` Bancada 🚹
 - `Película` Filme 🚺
     - `Peli` Abreviação
-- `Escritorio` Mesa 🚹
+- `Escritorio` Escrivaninha 🚹
 - `Periódico` Jornal
 - `Estantería` Estante
 - `Estante` Prateleira 🚹
 - `Pelota` Bola
 - `Muñeca` Boneca
-- `Diario` Jornal
+- `Diario` Jornal (diário)/Diário
 - `Foto`
 - `Pintura`
 - `Radio` Rádio 🚺
@@ -168,7 +169,7 @@
 - `Paquete` Pacote
 - `Papel`
 - `Caja` Caixa
-- `Piso`
+- `Piso` Chão/Piso
 - `Pared` Parede
 - `Cómic` Quadrinho
 - `Lámpara` Lâmpada/Abajur 🚺
@@ -187,22 +188,22 @@
 - `Máquina`
 - `Cuaderno` Caderno
 - `Prueba` Prova
-- `Sortija` Aliança
+- `Sortija` Anel (com pedra)
 - `Asiento` Assento
 - `Paraguas` Guarda-chuva
 - `Cajón` Gaveta 🚹
-- `Diario` Diário
 - `Carpeta` Pasta
 - `Peine` Pente
 - `Lata`
-- `Calendario` Calendario
+- `Calendario` Calendário
 - `Postal` Cartão Postal 🚺
 - `Carta`
 - `Raqueta` Raquete
 - `Estampilla` Selo 🚺
+    - `Sello` Espanha
 - `Teclado`
 - `Impresora` Impressora
-- `Pizzarón` Quadro branco
+- `Pizarrón` Quadro/Lousa
 - `Correo` Correio
 - `Perfume`
 - `Vendaje` Curativo/Bandagem
@@ -220,6 +221,7 @@
 - `Ascensor` Elevador
 - `Pila` Pilha
 - `Parlante` Alto-falante
+    - `Altavoz` Espanha
 - `Gabinete` Armário
 - `Pantalla` Tela
 - `Hoja de papel` Folha de papel
@@ -228,8 +230,8 @@
 - `Cable` Cabo
 - `Antibiótico`
 - `Fuente` Fonte
-- `Documento de identidad` Documento de identidade
 - `Visa` Visto 🚺
+    - `Visado` Espanha 🚹
 - `Currículum` Currículo
 - `Aire acondicionado` Ar-condicionado
 - `Botón` Botão
@@ -245,7 +247,7 @@
 - `Fregona` Esfregão/Mop 🚺
 - `Vacuna` Vacina
 - `Portada` Capa (de álbum, revista, jornal, livro)
-- `Grada` Degrau 🚺
+- `Grada` Degrau/Arquibancada 🚺
 
 ## Abstratos
 
@@ -260,7 +262,7 @@
 - `Ayuda` Ajuda
 - `Pregunta` Pergunta
 - `Respuesta` Resposta
-- `Clase` Classe
+- `Clase` Classe/Aula
 - `Espacio` Espaço
 - `Porqué` Porquê
 - `Hambre` Fome
@@ -276,7 +278,6 @@
 - `Parte`
 - `Fiebre` Febre
 - `Sueño` Sono/Sonho
-- `Miedo` Medo
 - `Estornudo` Espirro
 - `Conversación` Conversa
 - `Arte` 🚹
@@ -286,25 +287,25 @@
 - `Lengua` Língua/Idioma
 - `Tipo`
 - `Par`
-- `Vergüenza` Vergonha
 - `Imagen` Imagem
 - `Plan` Plano
 - `Ruido` Barulho
 - `Vida`
 - `Anuncio` Anúncio
-- `Oración` Frase
+- `Oración` Oração/Frase
 - `Nacionalidad` Nacionalidade
 - `Ejemplo` Exemplo
 - `Suspenso` Suspense
+    - Na Espanha, também significa "reprovação" (nota).
 - `Proyecto` Projeto
 - `Reunión` Reunião
-- `Broma` Piada
+- `Broma` Piada/Brincadeira
 - `Descanso`
 - `Tradición` Tradição
 - `Casualidad` Coincidência
 - `Especial`
 - `Sorpresa` Surpresa
-- `Recuerdo` Lembrança
+- `Recuerdo` Lembrança/Recordação/Souvenir
 - `Cuento` Conto
 - `Aventura`
 - `Premio` Prêmio
@@ -321,9 +322,9 @@
 - `Vista`
 - `Magia`
 - `Vez`
-- `Charla` Conversa
+- `Charla` Conversa/Palestra
 - `Principio` Princípio
-- `Nacimento` Nascimento
+- `Nacimiento` Nascimento
 - `Medio` Meio
 - `Variedad` Variedade
 - `Lista`
@@ -335,8 +336,9 @@
 - `Estreno` Estreia 🚹
 - `Peligro` Perigo
 - `Electricidad` Eletricidade
-- `Norma` Regra
+- `Norma` Regra/Norma
 - `Cambio` Mudança 🚹
+    - Também significa "troco" e "câmbio".
 - `Cuidado`
 - `Resto`
 - `Práctica` Prática
@@ -349,14 +351,15 @@
 - `Objetivo`
 - `Retraso` Atraso
 - `Diploma`
-- `Título` Diploma
+- `Título` Título/Diploma
 - `Suerte` Sorte
 - `Error` Erro
 - `Ortografía` Ortografia
 - `Vocabulario` Vocabulário
-- `Cancelatión` Cancelamento
+- `Cancelación` Cancelamento
 - `Manera` Maneira
-- `Fila`
+- `Fila` Fileira
+    - "Fila" (de espera) é `cola`.
 - `Indicación` Direção/Indicação
 - `Alquiler` Aluguel
 - `Tráfico` Tráfego/Trânsito
@@ -367,12 +370,13 @@
 - `Rodaja` Fatia circular
 - `Costo` Custo
 - `Colección` Coleção
-- `Pezado` Pedaço
+- `Pedazo` Pedaço
 - `Trozo` Pedaço
 - `Modelo`
 - `Lado`
 - `Carrera` Carreira/Curso/Formação 🚺
-- `Lunar` Bolinha (padrão de bolinhas) 🚹
+- `Lunar` Pinta/Bolinha (estampa) 🚹
+    - Também significa "pinta" ou "sinal" na pele.
 - `Uso`
 - `Mayoría` Maioria
 - `Contraseña` Senha
@@ -385,16 +389,14 @@
 - `Humor`
 - `Beso` Beijo
 - `Romance`
-- `Amor`
 - `Carácter` Caráter/Personalidade
 - `Relación` Relação
-- `Excusa` Desculpa
+- `Excusa` Desculpa (justificativa)
 - `Estado civil`
 - `Divorcio`
 - `Artículo` Artigo
 - `Daño` Dano
 - `Causa`
-- `Título`
 - `Crisis` Crise
 - `Paz`
 - `Situación` Situação
@@ -452,17 +454,18 @@
 - `Cultura`
 - `Sociedad` Sociedade
 - `Línea` Linha
-- `Acento` Sotaque
+- `Acento` Sotaque/Acento
 - `Montón` Montão
 - `Estancia` Estadia
 - `Remojo` Molho/Imersão
-- `Corte` Mico/Vergonha 🚹
+- `Corte` Corte
+    - Na Espanha, `dar corte` significa "dar vergonha".
+    - `La corte` Corte/Tribunal
 - `Cola` Fila
 - `Olor` Odor
 - `Contaminación` Poluição
 - `Guion` Roteiro
 - `Banda sonora` Trilha sonora
-- `Estreno` Estreia 🚹
 - `Indemnización` Indenização
 - `Titular` Manchete 🚹
 - `Riesgo` Risco
@@ -470,7 +473,7 @@
 - `Argumento` Enredo/Narrativa/Trama 🚹
 - `Amenaza` Ameaça
 - `Obra maestra` Obra-prima
-- `Atasco` Obstrução/Trava/Congestionamento
+- `Atasco` Congestionamento/Engarrafamento/Obstrução
 - `Titulación` Qualificação
 
 ### Sentimentos
@@ -486,17 +489,17 @@
 
 - `Litro`
 - `Metro`
-- `Gramo` Grama 🚹
+- `Gramo` Grama
 - `Centímetro`
 - `Kilómetro` Quilômetro
-- `Kilogramo` Quilograma 🚹
+- `Kilogramo` Quilograma
     - `Kilo` Quilo
 - `Libra`
 - `Grado` Grau
 - `Mitad` Metade
 - `Milla` Milha
 
-### Formas abstratas
+### Formas geométricas
 
 - `Cuadrado` Quadrado
 - `Círculo`
@@ -505,7 +508,7 @@
 ## Transporte
 
 - `Boleto` Passagem 🚹
-    - `Passaje` Alternativa
+    - `Pasaje` Alternativa
     - `Billete` Espanha
 - `Equipaje` Bagagem
 - `Taxi` Táxi
@@ -519,6 +522,7 @@
     - `Auto` Alternativa
     - `Coche` Espanha
     - `Baúl` Porta-malas
+        - `Maletero` Espanha
     - `Motor`
     - `Rueda` Roda
     - `Neumático` Pneu
@@ -570,7 +574,6 @@
 - `Bádminton` Badminton
 - `Cometa` Pipa
 - `Hockey` Hóquei
-- `Programa`
 - `Sitio` Site
     - `Sitio web` Website
     - `Página web`
@@ -604,7 +607,6 @@
 - `Deterioro` Deterioração 🚹
 - `Timo` Golpe/Fraude 🚹
 - `Estafa` Fraude
-- `Subasta` Leilão 🚺
 - `Rodaje` Gravação 🚹
 - `Doblaje` Dublagem 🚹
 - `Oposiciones` Concurso público 🚺
@@ -614,9 +616,9 @@
 - `Cheque`
 - `Dinero` Dinheiro
     - `Efectivo` Espécie/Dinheiro vivo
-    - `Euro` Euro
+    - `Euro`
 - `Centavo`
-- `Tarjeta` Cartão
+- `Tarjeta` Cartão 🚺
 - `Tarjeta de crédito` Cartão de crédito 🚺
 - `Cuenta` Conta
 - `Recibo`
@@ -652,7 +654,6 @@
 - `Física`
 - `Biología` Biologia
 - `Matemáticas` Matemática
-- `Literatura`
 - `Informática`
 - `Estadística` Estatística
 - `Religión` Religião
@@ -687,7 +688,7 @@
 
 ## Música
 
-- `Canción` Música
+- `Canción` Canção/Música
 - `Pop`
 - `Rock`
 - `Rap`
@@ -696,9 +697,9 @@
 ### Instrumentos musicales - Instrumentos musicais
 
 - `Violín` Violino
-- `Tambor` Tambor
+- `Tambor`
 - `Batería` Bateria
 - `Piano`
-- `Guitarra`
+- `Guitarra` Violão/Guitarra
 
 ## Outros

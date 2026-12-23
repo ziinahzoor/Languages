@@ -1,6 +1,6 @@
 # Frases
 
-# Los saludos - Saudações
+## Los Saludos - Saudações
 
 ### Ao chegar
 
@@ -13,11 +13,11 @@
     - `¿Qué tal estás?`
 - `¿Cómo te va?` Como vai?
 - `¿Cómo estás?` Como está?
-- `¿Qué onda?` Como vai?
+- `¿Qué onda?` Como vai? (México)
 - `¿Qué pasa?` Como vai?
 - `Oye` Ei
 - `¿En qué andas?` O que está fazendo ultimamente?
-- `¿Qué más?` O que conta de novo?
+- `¿Qué más?` O que conta de novo? (Colômbia)
 - `¿Qué hay de nuevo?` O que conta de novo?
 - `¿A qué te dedicas?` O que você faz da vida?
 
@@ -26,10 +26,12 @@
 - `Adiós` Adeus
 - `Hasta mañana` Até amanhã
 - `Hasta luego` Até logo
-- `Hasta entonces` Até então
-- `Nos vemos`
-- `Que le vaya bien` Tenha um bom dia
-- `Cuidese` Cuide-se
+- `Hasta entonces` Até lá
+- `Nos vemos` A gente se vê/Até mais
+- `Que le vaya bien` Que tudo corra bem
+    - `Que te vaya bien` Informal
+- `Cuídese` Cuide-se
+    - `Cuídate` Informal
 
 ### Apresentação
 
@@ -46,14 +48,17 @@
 ## Arrependimento
 
 - `Perdón` Me desculpe
-- `Disculpe` Com licença, desculpa
+- `Disculpe` Com licença/Desculpe
 - `Lo siento` Lamento
 
 ## Felicitações
 
 - `¡Felicitaciones!` Parabéns!
     - `¡Felicidades!` Alternativa
-- `Buen provecho!` Bom apetite!
+
+## Desejos
+
+- `¡Buen provecho!` Bom apetite!
     - `¡Que aproveche!` Alternativa
 
 ## Agradecimento
@@ -62,6 +67,10 @@
 - `De nada`
 
 ## Concordância
+
+- `De acuerdo` De acordo/Combinado
+- `Vale` Ok/Certo (Espanha)
+- `Claro` Claro
 
 ## Dúvida
 

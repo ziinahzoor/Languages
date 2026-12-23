@@ -1,7 +1,7 @@
 # Las Personas/La Gente - Pessoas
 
 - `Humano`
-- `Pareja` Casal 🚺
+- `Pareja` Casal/Parceiro 🚺
 - `Multitud` Multidão
 - `Población` População
 - `Grupo`
@@ -9,7 +9,7 @@
 - `Habitante`
 - `Adulto`
 - `Niño` Menino
-- `Chico` Rapaz
+- `Chico` Garoto/Rapaz
 - `Muchacho` Rapaz
 - `Niña` Menina
 - `Chica` Moça
@@ -23,7 +23,6 @@
 - `Amigo`
 - `Señor` Senhor
 - `Señorita` Senhorita
-- `Amigo`
 - `Jefe` Chefe
 - `Jugador` Jogador
 - `Vecino` Vizinho
@@ -66,18 +65,19 @@
 
 - `Doctor` Doutor
 - `Médico`
-- `Maestro` Professor (Teacher)
+- `Maestro` Professor (do ensino fundamental)/Mestre
 - `Profesor` Professor
 - `Mesero` Garçom
     - `Camarero` Espanha
 - `Secretario` Secretário
-- `Salvavida` Salva-vidas
+- `Salvavidas` Salva-vidas
+    - `Socorrista` Espanha
 - `Chef` Chefe (de cozinha)
 - `Mecánico` Mecânico
 - `Enfermero` Enfermeiro
 - `Dentista`
 - `Ingeniero` Engenheiro
-- `Agricultor` Fazendeiro
+- `Agricultor` Agricultor/Lavrador
 - `Policía` Polícia/Policial
 - `Artista`
 - `Bailarín` Bailarino
@@ -96,7 +96,7 @@
 - `Payaso` Palhaço
 - `Escritor`
 - `Taxista`
-- `Juez` Juíz
+- `Juez` Juiz
 - `Asistente` Assistente
 - `Empleado` Funcionário
 - `Reportero` Repórter
@@ -117,7 +117,7 @@
 - `Marido`
     - `Esposo`
 - `Esposa`
-- `Novio` Namorado
+- `Novio` Namorado/Noivo
     - `Exnovio` Ex-namorado
 - `Primo`
 - `Tío` Tio
@@ -126,8 +126,10 @@
 - `Suegra` Sogra
 - `Madrastra` Madrasta
 - `Padrastro` Padrasto
-- `Hermanastro` Meio-irmão
+- `Hermanastro` Irmão de criação
+    - Filho do padrasto ou da madrasta, sem laço de sangue.
 - `Medio hermano` Meio-irmão
+    - Possui apenas um dos pais em comum.
 - `Cuñado` Cunhado
 - `Yerno` Genro
 - `Nuera` Nora

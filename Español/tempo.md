@@ -26,7 +26,7 @@
 - `Anteayer` Anteontem
 - `Ayer` Ontem
 - `Hoy` Hoje
-- `Anoche` Noite passada
+- `Anoche` Ontem à noite
 - `Mediodía` Meio-dia
 - `Medianoche` Meia-noite
 - `Horario` Horário
@@ -37,7 +37,7 @@
 - `De noche` De noite
 - `Tiempo libre` Tempo livre
 
-## La Semaña - Semana
+## La Semana - Semana
 
 - `Domingo`
 - `Lunes` Segunda-feira
@@ -67,7 +67,7 @@
 - `Nublado`
 - `Calor`
 - `Frío` Frio
-- `LLuvia` Chuva
+- `Lluvia` Chuva
 - `Llovizna` Garoa
 - `Huracán` Furacão
 - `Ráfaga` Rajada/Lufada
@@ -82,8 +82,8 @@
 ## Días Especiales - Dias Especiais
 
 - `Día de San Valentín` Dia de São Valentim/Dia dos Namorados (14 de fevereiro)
-- `Día de Todos Los Santos` Dia de Todos os Santos (1 de novembro)
-    - `Día de Los Muertos` México
+- `Día de Todos los Santos` Dia de Todos os Santos (1 de novembro)
+    - `Día de Muertos` México
         - Também comemorado no dia 2.
 - `Acción de Gracias` Ação de Graças
 - `Navidad` Natal 🚺

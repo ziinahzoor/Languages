@@ -1,7 +1,7 @@
-# Expressões
+# Las Expresiones - Expressões
 
 - `¡Me encanta...!` Eu amo...!
-- `¡Qué bién!` Que bom!
+- `¡Qué bien!` Que bom!
 - `Por supuesto` É claro
 - `No sé` Não sei
 - `¿Sabes qué?` Quer saber?
@@ -30,7 +30,8 @@
 - `Valer la pena` Valer a pena
     - `Merecer la pena` Alternativa
 - `Tirar la casa por la ventana` Não medir gastos
-- `Lo encuentro` Eu acho
+- `Encontrar` + [algo] + [adjetivo] Achar [algo] [adjetivo]
+    - Ex.: `Lo encuentro interesante` "Acho isso interessante".
 - `No lo dudes` Não hesite
 - `Subirse el vino a la cabeza` Ficar bêbado
 - `Pasarse el arroz` Ficar para a titia
@@ -46,11 +47,11 @@
 - `¡Y tanto!` Pode crer!/E como!
 - `Siempre que no` Desde que não/Contanto que não
 - `Ni pensarlo` Nem pensar
-- `Com miras a` Visando
+- `Con miras a` Visando
 - `No sea que/No vaya a ser que` Para o caso de/Para que não/Vai que
 - `Huir de los patrones` Fugir dos padrões
 - `Lo que pasa es que` O que acontece é que
-- `Ponérselo los pelos de punta` Ficar arrepiado/Ficar com os cabelos em pé
+- `Ponérsele los pelos de punta` Ficar arrepiado/Ficar com os cabelos em pé
 - `De justicia` Justo
 - `¡Lo que hay que oír!` É cada uma que a gente escuta!
 - `A mi juicio` Na minha opinião
@@ -61,7 +62,7 @@
 ## Gírias
 
 - `Perro oso` Que vergonha/Vergonha alheia
-- `¡No manches!` Não acredito!/De jeito nenhum!
+- `¡No manches!` Não acredito!/De jeito nenhum! (México)
 - `La leche` Muito bom/Incrível (Espanha)
 - `Pan comido` Mamão com açúcar
 

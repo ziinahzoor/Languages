@@ -1,9 +1,10 @@
 # La Comida - Comida
 
-- `Pan` Pão 🚹
-- `Ensalada` Salada 🚺
+- `Pan` Pão
+- `Ensalada` Salada
 - `Sándwich` Sanduíche
     - `Bocadillo` Espanha
+        - Em alguns países da América Latina, significa "petisco/lanche".
 - `Queso` Queijo
 - `Carne`
     - `Bistec` Bife
@@ -12,26 +13,25 @@
 - `Sal` 🚺
 - `Miel` Mel 🚺
 - `Helado` Sorvete
-- `Aceite` Azeite
+- `Aceite` Óleo
+    - `Aceite de oliva` Azeite
 - `Huevo` Ovo
 - `Chocolate`
 - `Pastel` Bolo
     - `Tarta` Espanha 🚺
 - `Bebida`
 - `Sopa`
-- `Postre` Sobremesa
 - `Frito`
 - `Mantequilla` Manteiga
 - `Chorizo` Linguiça 🚹
 - `Harina` Farinha
 - `Masa` Massa
 - `Pasta` Macarrão/Massa 🚺
-- `Fideo` Macarrão (Lámen)
+- `Fideo` Macarrão fino/Noodle
 - `Salsa` Molho 🚺
 - `Vainilla` Baunilha
-- `Galleta` Biscoito
+- `Galleta` Biscoito 🚺
 - `Cereal`
-- `Aceite` Óleo
 - `Verdura`
 - `Dulce` Doce
 - `Tostada` Torrada
@@ -41,9 +41,10 @@
 - `Cebolla` Cebola
 - `Yogur` Iogurte
 - `Pimienta` Pimenta
-- `Champiñon` Cogumelo
+- `Champiñón` Cogumelo
 - `Zanahoria` Cenoura
 - `Tortilla` Omelete
+    - Na Espanha, `tortilla (de patatas)` é uma omelete de batatas. No México, é o disco de massa de milho ou trigo.
 - `Crema` Creme 🚺
 - `Ajo` Alho
 - `Salchicha` Salsicha
@@ -55,12 +56,13 @@
 - `Vinagre`
 - `Pescado` Peixe (como alimento)
 
-## Las Frutas
+## Las Frutas - Frutas
 
-- `Manzana` Maçã 🚺
+- `Manzana` Maçã
 - `Naranja` Laranja
 - `Banana`
-- `Plátano`
+    - `Plátano` Espanha
+        - Em vários países da América Latina, significa "banana-da-terra".
 - `Tomate`
 - `Mango` Manga 🚹
 - `Pera`
@@ -68,7 +70,8 @@
 - `Melón` Melão
 - `Uva`
 - `Aguacate` Abacate
-- `Fresa` Morango
+- `Fresa` Morango 🚺
+    - `Frutilla` Argentina/Chile/Uruguai
 - `Cereza` Cereja
 - `Durazno` Pêssego
     - `Melocotón` Espanha
@@ -77,22 +80,24 @@
 ## Los Vegetales - Verduras
 
 - `Patata` Batata
-    - `Papa`
-- `Frijole` Feijão
+    - `Papa` América Latina
+- `Frijol` Feijão
+    - `Judía` Espanha
 - `Lenteja` Lentilha
-- `Pimienta` Pimenta
+- `Pimiento` Pimentão
 - `Arroz`
 - `Lechuga` Alface 🚺
 - `Brócoli` Brócolis
 - `Maíz` Milho
 
-## Las Bebidas
+## Las Bebidas - Bebidas
 
 - `Agua` Água
 - `Leche` Leite 🚺
 - `Café`
 - `Jugo` Suco
-- `Batido` Milkshake
+    - `Zumo` Espanha
+- `Batido` Milkshake/Vitamina
 - `Té` Chá
 - `Cerveza` Cerveja
 - `Alcohol` Álcool
@@ -101,13 +106,12 @@
 - `Refresco` Refrigerante
 - `Limonada`
 
-## Refeições
+## Las Comidas - Refeições
 
 - `Desayuno` Café da manhã
 - `Almuerzo` Almoço
-- `Cena` Janta
+- `Cena` Jantar
 - `Merienda` Lanche 🚺
-- `Bocadillo` Lanche/Aperitivo
 - `Aperitivo`
     - `Tapa` 🚺
     - `Picada` 🚺
@@ -121,7 +125,7 @@
 - `Ración` Porção
 - `Entrantes` Aperitivos de entrada
 - `Primer plato` Entrada 🚹
-    - `Entrada` 🚺
+    - `Entrada`
     - `Entremés` 🚹
 - `Segundo plato` Prato principal
 - `Postre` Sobremesa 🚹

@@ -4,13 +4,14 @@
 
 ## La Cabeza - Cabeça
 
-- `Gorra` Boné/Gorro 🚺
-- `Gorro` Boné/Gorro
+- `Gorra` Boné 🚺
+- `Gorro` Gorro/Touca
 - `Sombrero` Chapéu
 - `Lentes` Óculos 🚹
     - `Gafas` Espanha 🚺
 - `Gafas de sol` Óculos de sol
 - `Arete` Brinco
+    - `Pendiente` Espanha
 - `Capucha` Capuz 🚺
 
 ## El Cuerpo - Corpo
@@ -25,7 +26,7 @@
 - `Bufanda` Cachecol 🚺
 - `Corbata` Gravata
     - `Corbatín` Gravata-borboleta 🚹
-- `Traje de baño` Traje de banho
+- `Traje de baño` Roupa de banho/Maiô
 - `Cinturón` Cinto
 - `Traje` Terno
 - `Suéter`
@@ -37,15 +38,14 @@
 - `Tirante` Suspensório
 - `Chaleco` Colete
 - `Peto` Macacão
-- `Pijama`
-- `Bata` Roupão 🚺
+- `Bata` Roupão/Jaleco 🚺
 
 ## Los Brazos - Braços
 
 - `Reloj` Relógio
 - `Brazalete` Bracelete
 - `Guante` Luva
-- `Manopla`
+- `Manopla` Mitene (luva sem separação entre os dedos)
 - `Anillo` Anel
 
 ## Las Piernas - Pernas
@@ -56,16 +56,16 @@
 - `Pantalón corto` Short
     - Geralmente usado no plural
 - `Vaqueros` Calças jeans
-- `Cinturón` Cinto
 
 ## Los Pies - Pés
 
-- `Media` Meia
-- `Calcetín` Meia 🚹
+- `Media` Meia (América Latina)
+    - Na Espanha, `medias` são meias-calças.
+- `Calcetín` Meia (Espanha) 🚹
 - `Zapato` Sapato
     - `Zapato deportivo` Tênis
-- `Botas`
-- `Patín` Patins
+- `Bota`
+- `Patín` Patim/Patins
 - `Sandalia` Sandália
 - `Chancla/Chancleta` Chinelo 🚺
 - `Tacón` Salto
@@ -75,10 +75,10 @@
 
 - `Billetera` Carteira
     - `Cartera` Espanha
-- `Cartera` Bolsa
+- `Cartera` Bolsa (América Latina)
 - `Bolsa`
-- `Bolso` Bolsa 🚹
-- `Monedero` Bolsa de moedas
+- `Bolso` Bolsa (Espanha) 🚹
+- `Monedero` Porta-moedas
 - `Collar` Colar
-- `Bolsillo` Bolso
+- `Bolsillo` Bolso (da roupa)
 - `Pulsera` Pulseira

@@ -1,7 +1,7 @@
 # El Cuerpo - Corpo
 
-- `Pelo`
 - `Cabeza` Cabeça
+    - `Pelo` Cabelo/Pelo
     - `Cabello` Cabelo
         - `Cana` Cabelo grisalho 🚺
     - `Cara` Rosto
@@ -9,7 +9,7 @@
     - `Oreja` Orelha
     - `Nariz` 🚺
     - `Boca`
-        - `Diente`
+        - `Diente` Dente
     - `Barba`
 - `Cuello` Pescoço
 - `Pecho` Peito
@@ -24,7 +24,7 @@
         - `Tobillo` Tornozelo
 - `Piel` Pele
 
-## Internos
+## Los Órganos Internos - Órgãos internos
 
 - `Cerebro` Cérebro
 - `Estómago` Estômago
@@ -38,10 +38,10 @@
 - `Bulto` Caroço
 - `Llaga` Ferida/Úlcera
 
-## Sentidos
+## Los Sentidos - Sentidos
 
 - `Vista` Visão
-- `Oído` Audição 🚹
+- `Oído` Audição/Ouvido 🚹
 - `Olfato`
 - `Gusto` Paladar
 - `Tacto` Tato
