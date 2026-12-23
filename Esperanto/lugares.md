@@ -12,6 +12,12 @@
 - `Usono` Estados Unidos
 - `Anglio` Inglaterra
     - `Londono` Londres
-- `Francia` França
+- `Francio` França
     - `Parizo` Paris
 - `Germanio` Alemanha
+- `Brazilo` Brasil
+- `Portugalio` Portugal
+- `Eŭropo` Europa
+- `Ameriko` América
+- `Azio` Ásia
+- `Afriko` África
