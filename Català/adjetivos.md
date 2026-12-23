@@ -1,4 +1,4 @@
-# Adjetivos
+# Els Adjectius - Adjetivos
 
 - `Junt` Junto
 - `Preocupat` Preocupado

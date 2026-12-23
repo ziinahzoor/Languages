@@ -1,4 +1,4 @@
-# Advérbios
+# Els Adverbis - Advérbios
 
 - `Sempre`
 - `Junt` Junto/Juntos

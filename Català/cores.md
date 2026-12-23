@@ -1,4 +1,4 @@
-# Colors - Cores 🚹
+# Els Colors - Cores 🚹
 
 - `Negre` Preto
 - `Blanc` Branco

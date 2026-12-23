@@ -1,4 +1,4 @@
-# Números
+# Els Nombres - Números
 
 **Usam hífen entre dezenas e unidades e também entre unidades e centenas. Ex.: "32" `trenta-dos`; "200" `dos-cents`.**
 

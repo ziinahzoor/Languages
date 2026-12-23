@@ -1,4 +1,4 @@
-# Verbos
+# Els Verbs - Verbos
 
 ## Irregulares
 

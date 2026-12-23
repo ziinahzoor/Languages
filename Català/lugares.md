@@ -1,4 +1,4 @@
-# Lugares
+# Els Llocs - Lugares
 
 - `Restaurant` Restaurante
 - `Parc` Parque
