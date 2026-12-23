@@ -51,7 +51,7 @@
     - `Architecton` Alternativa
 - `Histrio` Ator
 - `Pictor` Pintor/Bordador
-- `Pistor` Confeiteiro
+- `Pistor` Padeiro/Moleiro
 - `Tabellarius` Carteiro
 - `Coquus` Cozinheiro
 - `Poeta`
@@ -81,7 +81,7 @@
 ## Familia - Família
 
 - `Paterfamilias/Pater familias` Pai de família/Patriarca
-- `Familiaris` Parente
+- `Familiaris` Familiar/Parente/Amigo íntimo
 - `Parens` Pai(s)
 - `Pater` Pai
 - `Mater` Mãe
@@ -96,7 +96,7 @@
     - Usado quase exclusivamente no plural `liberi` "filhos".
 - `Filius` Filho
 - `Filia` Filha
-- `Ava` Avó
+- `Avia` Avó
 - `Avus` Avô
 
 ## Instituições
@@ -126,3 +126,5 @@
 ## Figuras mitológicas
 
 - `Umbra` Fantasma 🚺
+- `Musa`
+    - Cada uma das nove deusas das artes e das ciências.

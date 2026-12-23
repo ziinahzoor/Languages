@@ -7,7 +7,7 @@
 - `Pavo` Pavão
 - `Canis` Cachorro
 - `Mus` Rato
-- `Mustela` Furão 🚺
+- `Mustela` Doninha
 - `Bubo` Coruja 🚹
     - `Bufus` Alternativa
 - `Lupus` Lobo

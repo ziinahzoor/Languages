@@ -1,6 +1,6 @@
 # Numeri - Números
 
-**Exceto por "um", "dois" e "três", números não declinam.**
+**Os números cardinais não declinam, exceto `unus`, `duo`, `tres`, as centenas de 200 a 900 e `milia` (plural de `mille`). Os ordinais declinam como adjetivos de primeira e segunda declinação.**
 
 - `Unus` Um
 - `Duo` Dois

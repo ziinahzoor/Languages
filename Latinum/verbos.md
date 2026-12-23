@@ -1,7 +1,7 @@
 # Verba - Verbos
 
 > [!NOTE]
-> A forma de dicionário costuma ser dada pelo conjunto das conjugações da `primeira pessoa do singular do presente do indicativo`, `presente do infinitivo`, `perfeito ativo` e `supino`. Para simplificação, utilizaremos apenas o presente do infitivo.
+> A forma de dicionário costuma ser dada pelo conjunto das conjugações da `primeira pessoa do singular do presente do indicativo`, `presente do infinitivo`, `perfeito ativo` e `supino`. Para simplificação, utilizaremos apenas o presente do infinitivo.
 
 > [!NOTE]
 > Verbos depoentes serão marcados em negrito.
@@ -14,22 +14,28 @@
 - `Ire` Ir
 - `Posse/Potesse` Poder
 - `Nolle` Não querer
-    - Verbo muito utilizado como "não" para formar o negativo imperativo, principalmete `noli` no singular e `nolite` no plural.
+    - Verbo muito utilizado como "não" para formar o negativo imperativo, principalmente `noli` no singular e `nolite` no plural.
 - `Inquam` Dizer
     - Não possui infinitivo e nem gerúndio.
 - `Exire` Sair
 - `Adire` Aproximar
 - `Abire` Partir/Ir embora/Sair
-- `Mori/Moriri` Morrer
+- `Obire` Morrer
+- `Redire` Voltar/Retornar
+- **`Mori/Moriri`** Morrer
 - `Memini/Meminisse` Lembrar/Relembrar
+    - Possui apenas as formas do perfeito, com sentido de presente.
+- `Odisse` Odiar
+    - Assim como `meminisse`, possui apenas as formas do perfeito, com sentido de presente.
 
 ## Verbos -are
 
 - `Confirmare` Confirmar
 - `Dare` Dar
-- `Edificare` Construir
+- `Aedificare` Construir
+    - `Edificare` Alternativa
 - `Laborare` Trabalhar
-- `Legare` Deixar
+- `Legare` Legar/Deixar (em testamento)/Enviar (como embaixador)
 - `Orare` Orar
 - `Vocare` Chamar
 - `Habitare` Morar
@@ -75,7 +81,6 @@
 - **`Mirari`** Ficar surpreso
 - `Adiuvare` Ajudar
 - `Stare` Ficar/Remanescer
-- `Respondere` Responder
 - `Provocare` Suscitar/Evocar/Provocar
 - `Errare` Errar/Vagar
 - `Cogitare` Cogitar
@@ -84,6 +89,7 @@
 - `Temptare` Tentar
 - `Advocare` Chamar/Convocar/Convidar
 - `Lacrimare` Chorar
+- `Spectare` Observar
 
 ## Verbos -ēre
 
@@ -108,18 +114,21 @@
 - `Timere` Temer
 - `Remanere` Remanescer
 - `Iubere` Ordenar/Comandar/Autorizar
-- `Gaudere` Alegrar-se/Regojizar-se
+- `Gaudere` Alegrar-se/Regozijar-se
 - `Terrere` Assustar/Aterrorizar
 - `Valere` Ter força
 - `Commiscere` Misturar
 - `Mordere` Morder
 - `Flere` Chorar (por)
+- `Respondere` Responder
+- `Iacere` Estar deitado/Jazer
+    - Não confundir com `iacere` (terceira conjugação) "lançar".
 
 ## Verbos -ere
 
 - `Agere` Fazer/Agir
 - `Scribere` Escrever
-- `Iacere` Deitar-se/Lançar/Jogar
+- `Iacere` Lançar/Jogar
 - `Facere` Fazer
     - `Impetus facere` Atacar
 - `Cognoscere` Conhecer
@@ -129,7 +138,7 @@
 - `Ostendere` Mostrar
 - `Petere` Pedir
 - `Reddere` Devolver
-- `Solvere` Pagar
+- `Solvere` Soltar/Desatar/Pagar
 - `Legere` Ler
 - `Discere` Aprender
 - `Condere` Construir/Estabelecer
@@ -152,14 +161,13 @@
 - `Canere` Cantar/Recitar
 - `Currere` Correr
 - `Regere` Governar
-- `Gerere` Carregar/Conduzir/Vestir
-- `Concupiscere` Ansear/Desejar muito
+- `Gerere` Carregar/Levar/Conduzir/Vestir
+- `Concupiscere` Ansiar/Desejar muito
 - `Tradere` Entregar/Dar
 - `Aspicere` Olhar (para)
 - `Circumspicere` Olhar em volta
-- `Spectare` Observar
 - `Quaerere` Procurar/Buscar
-- `Cedere` Ir/Prosseguir
+- `Cedere` Ceder/Ir/Retirar-se
 - `Accedere` Aproximar/Alcançar
 - `Praecedere` Preceder/Ir antes
 - `Procedere` Proceder/Avançar
@@ -167,7 +175,6 @@
 - `Capere` Pegar/Capturar
 - `Accipere` Receber/Aceitar
 - `Comprehendere` Compreender
-- `Gerere` Carregar/Levar
 - `Neglegere` Negligenciar
 - `Ponere` Colocar
 - `Imponere` Colocar/Impor
@@ -179,15 +186,15 @@
 - `Relinquere` Abandonar/Desistir
 - `Defendere` Defender
 - `Rumpere` Quebrar
-- `Resistere` Recuar/Resistir
-- `Conicere` Arremesar/Lançar/Jogar
+- `Resistere` Parar/Resistir
+- `Conicere` Arremessar/Lançar/Jogar
 - `Inicere` Arremessar/Lançar/Jogar
 - `Surgere` Levantar/Subir/Surgir
-- **`Sequor`** Seguir
+- **`Sequi`** Seguir
 - `Nubere` Casar (realizado por uma mulher)
 - `In matrimonium ducere` Casar (realizado por um homem)
 - `Vivere` Viver
-- `Tendere` Prosseguir
+- `Tendere` Estender/Dirigir-se/Prosseguir
 - `Sinere` Permitir
 - `Convertere` Virar/Girar
 - `Recedere` Receder/Recuar/Retroceder
@@ -197,17 +204,13 @@
 
 - `Dormire` Dormir
 - `Audire` Ouvir
-- `Scire` Saber
+- `Scire` Saber/Ser capaz
 - `Venire` Vir
 - `Advenire` Chegar
-- `Obire` Morrer
-- `Scire` Saber/Ser capaz
 - `Invenire` Achar
 - `Esurire` Estar com fome
 - `Exhaurire` Exaurir/Esgotar/Drenar
-- `Odire` Odiar
 - `Nescire` Não saber
-- `Redire` Voltar/Retornar
 - `Revenire` Voltar/Retornar
-- `Aperire` Descobrir
+- `Aperire` Abrir/Descobrir
 - **`Mentiri`** Mentir

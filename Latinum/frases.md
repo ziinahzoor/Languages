@@ -19,6 +19,6 @@
 
 ## Outros
 
-- `Bene me habeo` Me sinto bem
+- `Bene me habeo` Estou bem/Me sinto bem
 - `Quid pro quo` Isto por aquilo
-- `Et cetera` E os outros
+- `Et cetera` E assim por diante/E as demais coisas

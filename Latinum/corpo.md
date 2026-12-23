@@ -2,6 +2,8 @@
 
 - `Oculus` Olho
 - `Os` Boca ✴️
-- `Ossum` Osso ✴️
+- `Os` Osso ✴️
+    - `Ossum` Alternativa
+    - Não confundir com `os` "boca": no genitivo, `ossis` (osso) e `oris` (boca).
 - `Manus` Mão
 - `Pes` Pé

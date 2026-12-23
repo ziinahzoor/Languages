@@ -1,7 +1,9 @@
 # Tempus - Tempo ✴️
 
 > [!NOTE]
-> Dias do mês usam o ablativo. Os dias 1, 2 e 3 usam a forma ordinal.
+> Datas usam o ablativo com números ordinais. Ex.: `die quinto mensis Maii` "no dia cinco de maio".
+>
+> No sistema romano clássico, os dias eram contados a partir das `Kalendae` (dia 1), `Nonae` (dia 5 ou 7) e `Idus` (dia 13 ou 15).
 
 - `Nunc` Agora
 - `Prius` Antes/Previamente
@@ -36,7 +38,7 @@
 - `Tempori` Na hora
 - `Ante` Antes
 - `Post` Após/Depois
-- `Sero` Muito tarde/Tarde demais
+- `Sero` Tarde/Tarde demais
 
 ## Menses anni - Meses
 
@@ -60,10 +62,10 @@
 - `November` Novembro
 - `December` Dezembro
 
-## Hebdomadis Dies - Dias da semana
+## Dies Hebdomadis - Dias da semana
 
 > [!NOTE]
-> A palavra `Feria` significa "Dia Santo".
+> A palavra `Feria` significa "dia de festa/feriado". No latim eclesiástico, passou a designar os dias da semana.
 
 - `Dies Solis/Dies Dominica` Domingo 🚺
     - `Dies Dominicus` Alternativa 🚹
@@ -75,9 +77,9 @@
 - `Dies Mercurii` Quarta-feira
     - `Feria Quarta/Quarta Feria` Eclesiástico
 - `Dies Iovis` Quinta-feira
-    - `Dies Jovis` Alternativa 🚹
-        - `Feria Quinta/Quinta Feria` Eclesiástico
+    - `Dies Jovis` Alternativa
+    - `Feria Quinta/Quinta Feria` Eclesiástico
 - `Dies Veneris` Sexta-feira
     - `Feria Sexta/Sexta Feria` Eclesiástico
-- `Dies Saturni/Dies Sabbati` Sábado 🚺
+- `Dies Saturni/Dies Sabbati` Sábado
     - `Sabbatum` Eclesiástico ✴️

@@ -1,6 +1,6 @@
 # Cibi - Comida 🚹
 
-- `Panus` Pão
+- `Panis` Pão
 - `Oliva` Azeitona
 - `Crustum` Bolo/Torta ✴️
     - Qualquer confeito assado

@@ -53,8 +53,8 @@
 - `Venenum` Veneno ✴️
 - `Antidotum` Antídoto ✴️
 - `Puteus` Poço/Fonte/Cisterna 🚹
-- `Ianua` Entrada (porta dupla, portão duplo)
-- `Porta`
+- `Ianua` Porta (de casa)/Entrada
+- `Porta` Portão/Porta (de cidade ou muralha)
 
 ### Quarto
 
@@ -70,7 +70,8 @@
 - `Testamentum` Testamento ✴️
 - `Escambium` Troca ✴️
 - `Marca`
-- `Etas` Idade
+- `Aetas` Idade
+    - `Etas` Alternativa
 - `Pars` Parte
 - `Anima` Alma
 - `Gens` Clã/Família 🚺
@@ -79,13 +80,13 @@
     - Se refere à estrutura de nomeação de pessoas na Roma Antiga, baseada em `praenomen`, `nomen` e `cognomen`.
 - `Praenomen` Primeiro nome/Nome ✴️
 - `Nomen` Nome/Nome de clã ✴️
-    - Em nomes romanos costumava indicar um dos sobrenomes na verdade, indicando o `gens` da pessoa.
+    - Em nomes romanos costumava indicar um dos sobrenomes na verdade, indicando a `gens` da pessoa.
 - `Cognomen` Sobrenome ✴️
     - Distinguia indivíduos ou famílias dentro da `gens`, e costumava ter base em alguma característica do indivíduo.
 - `Agnomen` Sobrenome (relacionado a título)/Apelido ✴️
     - Era encontrado principalmente após o `cognomen`, e geralmente relacionado a algum feito do indivíduo.
 - `Lingua` Língua/Linguagem
-- `Lectio` Capítulo 🚺
+- `Lectio` Leitura/Lição
 - `Iter` Rota/Viagem/Jornada ✴️
 - `Salutatio` Saudação
     - Também pode ser uma visita de um cliente ao seu patrono.
@@ -144,15 +145,15 @@
 
 - `Colloquium` Conversa/Discussão ✴️
     - `Conloquium` Alternativa
-- `Litteris` Literatura
-- `Carminum` Canção/Poema ✴️
+- `Litterae` Literatura/Carta
+    - Plural de `littera` "letra".
 - `Proelium` Batalha/Combate ✴️
 - `Medicina`
 
 ### Música
 
-- `Carmen` Canção ✴️
-- `Musa` Música/Canção
+- `Carmen` Canção/Poema ✴️
+- `Musica` Música
 - `Cantus` Canto/Música
 
 #### Instrumentos

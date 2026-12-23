@@ -8,7 +8,8 @@
 - `Civitas` Estado 🚺
 - `Domus` Casa
 - `Regnum` Reino ✴️
-- `Mercatum` Mercado ✴️
+- `Mercatus` Mercado
+    - `Mercatum` Alternativa (medieval) ✴️
 - `Manerium` Mansão ✴️
 - `Universitas` Universidade
 - `Ludus` Escola 🚹
@@ -28,7 +29,7 @@
 - `Pons` Ponte 🚹
 - `Via` Rua/Estrada
 - `Platea` Rua/Pátio/Praça
-- `Piscina` Lago 🚺
+- `Piscina` Piscina/Viveiro de peixes
 - `Villa` Casa de campo/Vila/Propriedade/Fazenda
 - `Insula` Ilha/Prédio de apartamentos 🚺
 - `Caverna`
@@ -37,8 +38,9 @@
     - Encontrado apenas no plural.
 - `Tentorium` Tenda ✴️
 - `Mare` Mar ✴️
-- `Campus` Campo/Planícia 🚹
-- `Inferos` Submundo/Inferno
+- `Campus` Campo/Planície 🚹
+- `Inferi` Submundo/Mundo dos mortos
+    - Encontrado apenas no plural. Literalmente "os que estão embaixo".
 - `Fovea` Buraco/Poço/Fosso 🚺
 
 ## Domus - Casa
@@ -53,7 +55,8 @@
 - `Balneum` Banheiro ✴️
 - `Tablinum` Escritório/Varanda/Terraço ✴️
     - `Tabulinum` Alternativa
-- `Lararium` Sala de adoração ✴️
+- `Lararium` Santuário doméstico ✴️
+    - Dedicado aos `lares`, os deuses protetores do lar.
 - `Cubiculum` Quarto ✴️
 - `Culina` Cozinha
 - `Atrium` Saguão/Átrio ✴️
@@ -62,6 +65,12 @@
 
 - `Laeva` Esquerda
 - `Dextra/Dextera` Direita
+- `Hic` Aqui
+    - `Huc` Para cá
+- `Ante` Na frente/Em frente
+- `Post` Atrás
+- `Prope` Perto
+- `Sub` Embaixo/Sob (com o ablativo; com o acusativo indica movimento)
 
 ## Cidades e Países
 
@@ -115,7 +124,7 @@
 - `Syria` Síria
 - `Arabia` Arábia
 
-### Fluvii - Rios
+## Fluvii - Rios
 
 - `Nilus` Nilo
 - `Rhenus` Reno
@@ -126,12 +135,3 @@
 
 - `Atlanticus` Atlântico
 - `Pacificus` Pacífico
-
-## Relativos
-
-- `Hic` Aqui
-    - `Huc` Para cá
-- `Ante` Na frente/Em frente
-- `Post` Atrás
-- `Prope` Perto
-- `Sub` Embaixo (com o ablativo)
