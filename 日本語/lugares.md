@@ -625,6 +625,6 @@
 ### Linhas de trem e metrô de Tóquio
 
 - <font size="5"><code><ruby>山<rt>やま</rt>手<rt>のて</rt>線<rt>せん</rt></ruby></code></font> Linha Yamanote (Linha verde-amarelada)
-    - Conecta Tóquio, Shinagawa, Shibuya, Shinjuku e Ikebukuro.
+    - Linha circular que passa pelas principais estações do centro de Tóquio, como Tóquio, Shinagawa, Shibuya, Shinjuku, Ikebukuro, Ueno e Akihabara.
     - Pertence à empresa JR East, e não à Tokyo Metro Co.
 - <font size="5"><code><ruby>銀<rt>ぎん</rt>座<rt>ざ</rt>線<rt>せん</rt></ruby></code></font> Linha Ginza (Linha 3 - Laranja)
