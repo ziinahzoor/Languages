@@ -1,4 +1,4 @@
-# Partículas
+# <ruby>助<rt>zhù</rt>词<rt>cí</rt></ruby> - Partículas
 
 - <font size="6"><code><ruby>吗<rt>ma</rt></ruby></code></font> Indica uma pergunta de sim ou não ao ser usada no fim da frase.
 - <font size="6"><code><ruby>呢<rt>ne</rt></ruby></code></font> Indica que uma pergunta feita previamente deve ser aplicada à palavra anterior.
@@ -16,6 +16,6 @@
     - Quando vem no fim da frase, significa que as coisas não estavam de um jeito antes, e agora estão. Como um "se tornou que...".
     - Quando vem depois de um verbo, indica que está no pretérito.
 
-# Sufixos
+# <ruby>后<rt>hòu</rt>缀<rt>zhuì</rt></ruby> - Sufixos
 
 - <font size="6"><code><ruby>们<rt>men</rt></ruby></code></font> Marca o plural para pronomes e substantivos relacionados à indivíduos.

@@ -5,7 +5,7 @@
 - <font size="6"><code><ruby>是<rt>shi</rt></ruby></code></font> Ser/Estar
     - "Estar" apenas como condições e estados. No sentido de estar presente em algum lugar, usa-se a preposição `在`.
     - Pode ser usado no início de uma frase para demarcar ênfase nela. O fim da parte enfática é dado por <font size="6"><code><ruby>的<rt>de</rt></ruby></code></font>.
-- <font size="5"><code><ruby>在<rt>zài</rt></ruby></code></font> Estar
+- <font size="6"><code><ruby>在<rt>zài</rt></ruby></code></font> Estar
 - <font size="6"><code><ruby>有<rt>yǒu</rt></ruby></code></font> Ter/Haver
     - Também utilizado pro impessoal.
     - <font size="6"><code><ruby>没<rt>méi</rt>有<rt>yǒu</rt></ruby></code></font> Não ter
@@ -17,7 +17,7 @@
 - <font size="6"><code><ruby>学<rt>xué</rt>习<rt>xí</rt></ruby></code></font> Estudar/Aprender
 - <font size="6"><code><ruby>写<rt>xiě</rt></ruby></code></font> Escrever
 - <font size="6"><code><ruby>吃<rt>chī</rt></ruby></code></font> Comer (T)
-- <font size="5"><code><ruby>吃<rt>chī</rt>饭<rt>fàn</rt></ruby></code></font> Comer (I)/Fazer uma refeição
+- <font size="6"><code><ruby>吃<rt>chī</rt>饭<rt>fàn</rt></ruby></code></font> Comer (I)/Fazer uma refeição
 - <font size="6"><code><ruby>喝<rt>hē</rt></ruby></code></font> Beber
 - <font size="6"><code><ruby>买<rt>mǎi</rt></ruby></code></font> Comprar
 - <font size="6"><code><ruby>喜<rt>xǐ</rt>欢<rt>huan</rt></ruby></code></font> Gostar/Amar
@@ -51,7 +51,7 @@
 - <font size="6"><code><ruby>谢<rt>xiè</rt>谢<rt>xie</rt></ruby></code></font> Agradecer
 - <font size="6"><code><ruby>起<rt>qǐ</rt>床<rt>chuáng</rt></ruby></code></font> Levantar-se
 - <font size="6"><code><ruby>睡<rt>shuì</rt>觉<rt>jiào</rt></ruby></code></font> Dormir
-- <font size="5"><code><ruby>洗<rt>xǐ</rt>澡<rt>zǎo</rt></ruby></code></font> Banhar-se
+- <font size="6"><code><ruby>洗<rt>xǐ</rt>澡<rt>zǎo</rt></ruby></code></font> Banhar-se
 - <font size="6"><code><ruby>感<rt>gǎn</rt>冒<rt>mào</rt></ruby></code></font> Pegar um resfriado
 - <font size="6"><code><ruby>能<rt>néng</rt></ruby></code></font> Poder/Ser capaz
 - <font size="6"><code><ruby>住<rt>zhù</rt></ruby></code></font> Morar/Ficar

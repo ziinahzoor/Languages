@@ -1,4 +1,4 @@
-# Pronomes
+# <ruby>代<rt>dài</rt>词<rt>cí</rt></ruby> - Pronomes
 
 <table>
 	<thead>
@@ -72,7 +72,7 @@
 - <font size="6"><code><ruby>几<rt>jǐ</rt></ruby></code></font> Quantos (Abaixo de 10)
 - <font size="6"><code><ruby>多<rt>duō</rt>少<rt>shao</rt></ruby></code></font> Quanto/Quantos
     - Geralmente usado com valores monetários e valores acima de 10.
-- <font size="5"><code><ruby>多<rt>duō</rt>大<rt>dà</rt></ruby></code></font> Que idade
+- <font size="6"><code><ruby>多<rt>duō</rt>大<rt>dà</rt></ruby></code></font> Que idade
 
 ## Indefinidos
 

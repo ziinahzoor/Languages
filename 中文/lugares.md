@@ -1,4 +1,4 @@
-# Lugares
+# <ruby>地<rt>dì</rt>方<rt>fang</rt></ruby> - Lugares
 
 - <font size="6"><code><ruby>学<rt>xué</rt>校<rt>xiào</rt></ruby></code></font> Escola
 - <font size="6"><code><ruby>大<rt>dà</rt>学<rt>xué</rt></ruby></code></font> Universidade
@@ -15,7 +15,7 @@
 - <font size="6"><code><ruby>银<rt>yín</rt>行<rt>háng</rt></ruby></code></font> Banco
 - <font size="6"><code><ruby>书<rt>shū</rt>店<rt>diàn</rt></ruby></code></font> Livraria
 - <font size="6"><code><ruby>火<rt>huǒ</rt>车<rt>chē</rt>站<rt>zhàn</rt></ruby></code></font> Estação de trem
-- <font size="5"><code><ruby>站<rt>zhàn</rt>台<rt>tái</rt></ruby></code></font> Plataforma (de trem)
+- <font size="6"><code><ruby>站<rt>zhàn</rt>台<rt>tái</rt></ruby></code></font> Plataforma (de trem)
 
 ## <ruby>家<rt>jiā</rt></ruby> - Casa
 

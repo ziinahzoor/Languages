@@ -32,7 +32,7 @@
 - <font size="6"><code><ruby>东<rt>dōng</rt>西<rt>xi</rt></ruby></code></font> Coisa
 - <font size="6"><code><ruby>中<rt>zhōng</rt></ruby></code></font> Meio/Centro
 - <font size="6"><code><ruby>名<rt>míng</rt>字<rt>zi</rt></ruby></code></font> Nome
-- <font size="5"><code><ruby>姓<rt>xìng</rt></ruby></code></font> Sobrenome
+- <font size="6"><code><ruby>姓<rt>xìng</rt></ruby></code></font> Sobrenome
 - <font size="6"><code><ruby>顺<rt>shùn</rt>序<rt>xù</rt></ruby></code></font> Ordem/Sequência
 - <font size="6"><code><ruby>东<rt>dōng</rt>西<rt>xi</rt></ruby></code></font> Coisa
 
@@ -71,11 +71,11 @@
 ## Transporte
 
 - <font size="6"><code><ruby>行<rt>xíng</rt>李<rt>lǐ</rt></ruby></code></font> Bagagem
-- <font size="5"><code><ruby>车<rt>chē</rt>票<rt>piào</rt></ruby></code></font> Passagem (De trem ou ônibus)
+- <font size="6"><code><ruby>车<rt>chē</rt>票<rt>piào</rt></ruby></code></font> Passagem (De trem ou ônibus)
 
 ### Veículos
 
 - <font size="6"><code><ruby>飞<rt>fēi</rt>机<rt>jī</rt></ruby></code></font> Avião
 - <font size="6"><code><ruby>车<rt>chē</rt></ruby></code></font> Carro
 - <font size="6"><code><ruby>出<rt>chū</rt>租<rt>zū</rt>车<rt>chē</rt></ruby></code></font> Táxi
-- <font size="5"><code><ruby>火<rt>huǒ</rt>车<rt>chē</rt></ruby></code></font> Trem
+- <font size="6"><code><ruby>火<rt>huǒ</rt>车<rt>chē</rt></ruby></code></font> Trem

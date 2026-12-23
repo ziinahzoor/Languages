@@ -1,4 +1,4 @@
-# Advérbios
+# <ruby>副<rt>fù</rt>词<rt>cí</rt></ruby> - Advérbios
 
 - <font size="6"><code><ruby>都<rt>dōu</rt></ruby></code></font> Todos
     - Costuma ser utilizado após pronomes no plural para especificar todas as pessoas. Quanto há apenas dois elementos, significa "ambos", trivialmente. Sempre vem depois do sujeito.

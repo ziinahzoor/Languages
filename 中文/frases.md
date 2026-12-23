@@ -25,8 +25,8 @@
     - Pode ser utilizado antes de uma frase para indicar `obrigado por...`.
 - <font size="6"><code><ruby>不<rt>bú</rt>客<rt>kè</rt>气<rt>qi</rt></ruby></code></font> De nada
 - <font size="6"><code><ruby>对<rt>duì</rt>不<rt>bu</rt>起<rt>qǐ</rt></ruby></code></font> Desculpa
-- <font size="5"><code><ruby>没<rt>méi</rt>关<rt>guān</rt>系<rt>xi</rt></ruby></code></font> Sem problemas/De nada/Não se preocupe/Não é nada
-- <font size="5"><code><ruby>不<rt>bù</rt>好<rt>hǎo</rt>意<rt>yì</rt>思<rt>si</rt></ruby></code></font> Com licença
+- <font size="6"><code><ruby>没<rt>méi</rt>关<rt>guān</rt>系<rt>xi</rt></ruby></code></font> Sem problemas/De nada/Não se preocupe/Não é nada
+- <font size="6"><code><ruby>不<rt>bù</rt>好<rt>hǎo</rt>意<rt>yì</rt>思<rt>si</rt></ruby></code></font> Com licença
 - <font size="6"><code><ruby>请<rt>qǐng</rt></ruby></code></font> Por favor
     - <font size="6"><code><ruby>请<rt>qǐng</rt>不<rt>bù</rt>要<rt>yào</rt></ruby></code></font> Por favor não
 - <font size="6"><code><ruby>请<rt>qǐng</rt>问<rt>wèn</rt></ruby></code></font> Com licença

@@ -1,4 +1,4 @@
-# Adjetivos
+# <ruby>形<rt>xíng</rt>容<rt>róng</rt>词<rt>cí</rt></ruby> - Adjetivos
 
 **Se ligam atributivamente a um substantivo usando a partícula <font size="6"><code><ruby>的<rt>de</rt></ruby></code></font>. A partícula pode ser omitida para alguns adjetivos monossilábicos.**
 
@@ -9,7 +9,7 @@
     - <font size="6"><code><ruby>一<rt>yī</rt>点儿<rt>diǎnr</rt></ruby></code></font> Casual (Erhua)
 - <font size="6"><code><ruby>好<rt>hǎo</rt></ruby></code></font> Bom/Bem
 - <font size="6"><code><ruby>明<rt>míng</rt></ruby></code></font> Brilhante
-- <font size="5"><code><ruby>新<rt>xīn</rt></ruby></code></font> Novo
+- <font size="6"><code><ruby>新<rt>xīn</rt></ruby></code></font> Novo
 - <font size="6"><code><ruby>快<rt>kuài</rt></ruby></code></font> Rápido
 - <font size="6"><code><ruby>大<rt>dà</rt></ruby></code></font> Grande
 - <font size="6"><code><ruby>小<rt>xiǎo</rt></ruby></code></font> Pequeno

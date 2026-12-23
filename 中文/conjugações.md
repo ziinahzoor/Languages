@@ -1,4 +1,4 @@
-# Conjugações
+# <ruby>体<rt>tǐ</rt>貌<rt>mào</rt></ruby> - Conjugações (Aspectos verbais)
 
 **O mandarim não possui tempos verbais, portanto são utilizadas outras estratégias para indicar o tempo das ações, como os marcadores dos nove aspectos verbais da língua.**
 

@@ -38,7 +38,7 @@
 - <font size="6"><code><ruby>个<rt>gè</rt>月<rt>yuè</rt></ruby></code></font> Mêses
 - <font size="6"><code><ruby>年<rt>nián</rt></ruby></code></font> Anos
     - Anos específicos (ou seja, que não são durações) são escritos em numerais romanos.
-- <font size="5"><code><ruby>岁<rt>suì</rt></ruby></code></font> Idade
+- <font size="6"><code><ruby>岁<rt>suì</rt></ruby></code></font> Idade
     - Geralmente acompanhado por <font size="6"><code><ruby>了<rt>le</rt></ruby></code></font>, indicando que a idade foi completada.
 - <font size="6"><code><ruby>口<rt>kǒu</rt>人<rt>rén</rt></ruby></code></font> Membros da família
 - <font size="6"><code><ruby>本<rt>běn</rt></ruby></code></font> Livros
