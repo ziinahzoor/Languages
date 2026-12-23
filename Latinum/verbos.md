@@ -1,4 +1,4 @@
-# Verbos
+# Verba - Verbos
 
 > [!NOTE]
 > A forma de dicionário costuma ser dada pelo conjunto das conjugações da `primeira pessoa do singular do presente do indicativo`, `presente do infinitivo`, `perfeito ativo` e `supino`. Para simplificação, utilizaremos apenas o presente do infitivo.

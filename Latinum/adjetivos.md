@@ -1,4 +1,4 @@
-# Adjetivos
+# Adiectiva - Adjetivos
 
 **Concordam com o substantivo em gênero, número e caso.**
 

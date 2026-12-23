@@ -1,4 +1,4 @@
-# Lugares
+# Loca - Lugares
 
 - `Ecclesia` Igreja
 - `Parochia` Paróquia

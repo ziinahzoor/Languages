@@ -1,4 +1,4 @@
-# Conjugações
+# Coniugationes - Conjugações
 
 > [!IMPORTANT]
 > Os verbos são apresentados em dicionários em quatro formas ativas, chamadas **partes principais do verbo**:

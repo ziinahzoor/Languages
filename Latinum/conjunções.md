@@ -1,4 +1,4 @@
-# Conjunções
+# Coniunctiones - Conjunções
 
 - `Et` E
     - `Et... et` Ambos
@@ -24,7 +24,7 @@
 - `Atque` E também
     - `Ac` Antes de consoantes
 
-# Interjeições
+# Interiectiones - Interjeições
 
 - `Hahae` Haha
     - Risadas em latim terminam em `ae`.
