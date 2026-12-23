@@ -1,4 +1,4 @@
-# Comida
+# Het Eten - Comida ✴️
 
 - `Brood` Pão ✴️
 - `Appel` Maçã 🚹

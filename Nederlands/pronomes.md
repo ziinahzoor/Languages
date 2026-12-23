@@ -1,4 +1,4 @@
-# Pronomes
+# De Voornaamwoorden - Pronomes
 
 - `Ik` Eu
 - `Je` Tu
