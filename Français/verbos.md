@@ -95,6 +95,7 @@
 - `Nager` Nadar
 - `Passer` Passar
     - `Se passer` Acontecer
+        - `Bien se passer` Correr bem
     - `Passer un examen` Fazer uma prova
         - Para "ser aprovado", usa-se `réussir`.
     - `Passer un concours` Fazer um concurso/Fazer vestibular
@@ -185,6 +186,7 @@
     - `Tomber amoureux de` Apaixonar-se
         - `Tomber en amour de` Quebec
     - `Faire tomber` Derrubar
+    - `Tomber sur` Encontrar (por acaso)/Dar de cara com
 - `Dépenser` Gastar
 - `Souhaiter` Desejar
 - `Randonner` Fazer uma caminhada (Hike)
@@ -239,7 +241,6 @@
 - `Laisser` Deixar
     - `Laisser tomber` Deixar pra lá
     - `Laisser de côté` Deixar de lado
-- `Brancher` Conectar/Plugar
 - `S'habituer` Acostumar-se
 - `Enseigner` Ensinar
 - `Se renseigner` Informar-se/Investigar
@@ -264,7 +265,7 @@
 - `Continuer` Continuar
 - `Couper` Cortar
 - `Couler` Afundar
-- `Prier` Rezar
+- `Prier` Rezar/Implorar/Pedir (formal)
 - `Sauter` Saltar
 - `Patiner` Patinar
 - `Accompagner` Acompanhar
@@ -303,7 +304,8 @@
 - `Engager` Comprometer
 - `Exprimer` Expressar
 - `Organiser` Organizar
-- `Bronzer` Bronzear-se
+- `Bronzer` Bronzear(-se)
+    - `Se bronzer` Bronzear-se
 - `Traîner` Arrastar
     - Também usado como "passar tempo".
 - `S'entraîner` Treinar/Praticar
@@ -342,7 +344,6 @@
 - `Débrancher` Desconectar/Desligar/Tirar da tomada
 - `Se débarrasser` Se livrar
 - `Supprimer` Excluir/Apagar/Remover
-- `Installer` Instalar
 - `S'amuser` Divertir-se
 - `Sélectionner` Selecionar
 - `Proposer` Propor
@@ -358,7 +359,6 @@
 - `Trembler` Tremer
 - `Bâiller` Bocejar
 - `Lutter` Lutar
-- `Secouer` Sacudir
 - `Se pacser` Juntar-se em união civil
 - `Se fiancer` Noivar-se
 - `Se marrier` Casar-se
@@ -384,7 +384,6 @@
 - `Débrouiller` Desembaraçar
     - `Se débrouiller` Virar-se (dar um jeito)
 - `Installer` Instalar/Configurar
-- `Prier` Implorar
 - `Agréer` Concordar
 - `Budgéter` Orçamentar
 - `Budgétiser` Orçamentar
@@ -404,7 +403,6 @@
 - `Préchauffer` Preaquecer
 - `Éplucher` Descascar
 - `Mouler` Moldar
-- `Se bronzer` Bronzear-se
 - `Pisser` Urinar
 - `Bricoler` Fazer trabalhos manuais
 - `S'engueuler` Discutir (Informal)
@@ -490,19 +488,18 @@
 - `Gonfler` Inflar/Encher
 - `Effondrer` Desmoronar/Colapsar
 - `Deviner` Adivinhar
-- `Bâiller` Bocejar
 - `Hausser` Aumentar/Elevar
     - `Hausser les épaules` Dar de ombros
 - `Oser` Ousar
 - `Détartrer` Descalcificar/Desincrustar
 - `Rincer` Enxaguar
+- `Ramasser` Pegar/Coletar/Recolher
 
 ## -ir Verbes
 
 - `Avoir` Ter
     - `Avoir mal` Estar com dor/Machucar
     - `Avoir lieu` Acontecer/Ocorrer/Ser realizado
-    - `Avoir seché` Matar aula
     - `Avoir envie` Desejar
     - `Avoir raison` Ter razão
     - `Avoir tort` Não ter razão
@@ -525,7 +522,6 @@
     - `Avoir la pression` Estar sob pressão/Sentir-se pressionado
     - `Avoir la nausée` Estar nauseado
     - `Avoir la grippe` Estar gripado
-    - `Avoir la dalle` Estar com fome
     - `Avoir la flemme` Estar com preguiça
     - `Avoir la tête qui tourne` Estar tonto
     - `Avoir un fou rire` Ter um ataque de riso
@@ -580,7 +576,6 @@
 - `Découvrir` Descobrir
 - `Réfléchir` Refletir/Pensar
 - `Se réunir` Reunir-se
-- `Aterrir` Aterrissar
 - `Applaudir` Aplaudir
 - `Fournir` Fornecer
 - `Rafraîchir` Refrescar/Recarregar
@@ -618,9 +613,7 @@
     - `Être en baisse` Estar em baixa/Estar diminuindo
     - `Être en hausse` Estar em alta/Estar aumentando
     - `Être mal à l'aise` Estar desconfortável
-    - `Être tombé sur` Encontrar (por acaso)
     - `Être tombé sans glisser` Apaixonar-se (Camarões)
-    - `S'être bien passée` Ir bem
     - `S'être sur son trente et un` Estar bem-vestido
 - `Prendre` Pegar
     - `Prendre soin` Cuidar
@@ -639,14 +632,13 @@
 - `Écrire` Escrever
 - `Conduire` Dirigir
 - `Faire` Fazer
-    - `Faire nuit` Anoitecer/Escurecer
+    - `Faire nuit` Anoitecer/Escurecer/Estar de noite
     - `Faire grève` Fazer greve
     - `Faire part` Informar
     - `Faire peur` Assustar
     - `Faire passer` Repassar/Transmitir
     - `Faire fondre` Derreter
     - `Faire appel` Chamar/Recorrer/Solicitar
-    - `Faire nuit` Estar de noite/Estar escuro
     - `Faire pipi` Fazer xixi
     - `Faire conossaince` Conhecer/Familiarizar-se
     - `Faire preuve` Demonstrar/Exibir
@@ -678,7 +670,6 @@
     - `Faire la course` Disputar corrida
     - `Faire la grasse matinée` Dormir até tarde
     - `Faire la couverture` Sair na capa (revistas, jornais)
-    - `Faire la grasse matinée` Dormir até mais tarde
     - `Faire le ménage` Limpar a casa
     - `Faire le lit` Fazer a cama/Arrumar a cama
     - `Faire le tri` Organizar/Ordenar
@@ -754,7 +745,6 @@
     - `Accroitre` Pós-reforma de 90
 - `Détendre` Relaxar/Afrouxar/Despendurar
     - `Se détendre` Relaxar/Descontrair
-- `Ramasser` Pegar/Coletar/Recolher
 - `Admettre` Admitir
 - `Atteindre` Alcançar
 

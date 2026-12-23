@@ -33,7 +33,6 @@
 - `Lors de` Durante
 - `Selon` De acordo com
 - `D'après` De acordo com
-- `Tandis` Enquanto
 - `Grâce à` Graças a
 - `Malgré` Apesar de
 - `D'ici` Até/Dentro de

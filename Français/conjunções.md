@@ -3,8 +3,8 @@
 - `Et` E
 - `Mais` Mas
 - `Ou` Ou
+- `Soit... soit` Ou... ou/Seja... seja
 - `Comme` Como (Comparativo)
-- `Tel` Tal
 - `Quand` Quando
 - `Lorsque` Quando
     - Geralmente é sinônimo de `quand`, exceto ao fazer contrapontos (Ex.: Gritei quando devia correr).
@@ -49,7 +49,6 @@
 - `Boum` Bum
 - `Pan` Bam
 - `Bof` Meh/Humpf
-- `Hein`
 - `Ben` Bem
 - `Dommage` Pena
 - `Waouh` Uau

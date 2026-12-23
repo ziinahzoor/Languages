@@ -33,12 +33,10 @@
     - É menos ambíguo que `encore` para significar "ainda".
 - `Encore` Novamente/Ainda (até mesmo)
 - `Souvent` Frequentemente
-- `Chaque` Cada/Todo
 - `Quelquefos` Às vezes (menos frequente)
 - `Parfois` Às vezes (mais frequente)
 - `Alors` Então
 - `Mieux` Melhor
-- `Prochain` Próximo
 - `Assez` Suficiente/Bastante
 - `Environ` Cerca
 - `Puis` Então/Depois
@@ -49,11 +47,11 @@
 - `Si` Tão (Comparação)
 - `Longtemps` Por muito tempo
 - `Autour` Ao redor
+- `Ensemble` Juntos
 - `Déjà` Já
 - `Presque` Quase/Perto de
 - `Soudain` De repente/Subitamente
 - `Partout` Em todo lugar
-- `Comment` Como (Interrogativo)
 - `Pourtant` Porém/Entretanto/Mesmo assim
 - `Toutefois` Porém/Apesar disso
 - `Autant` Tanto
@@ -126,10 +124,10 @@
 - `En retard` Atrasado
 - `En solde` De promoção
 - `En promotion` De promoção
+    - `En promo` Abreviação
 - `En direct` Ao vivo
 - `En ce moment` Neste momento
 - `En plein air` Ao ar livre
-- `En promo` Em promoção
 - `En revanche` Por outro lado
 - `Sur Internet` Online
 - `Sur le pouce` Em movimento/Às pressas
@@ -168,8 +166,6 @@
 - `Correctement` Corretamente
 - `Heureusement` Felizmente
 - `Malheureusement` Infelizmente
-- `Hélas` Infelizmente
-    - É uma interjeição
 - `Finalement` Finalmente/Por fim/No fim das contas
 - `Gravement` Gravemente
 - `Exactement` Exatamente

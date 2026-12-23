@@ -192,6 +192,7 @@
 - `Métropole` Metrópole
 - `Campagne` Campo/Interior
 - `Musée` Museu
+- `Monument` Monumento
 - `Pharmacie` Farmácia
 - `Station` Estação
 - `Église` Igreja
@@ -202,7 +203,6 @@
 - `Rue` Rua
 - `Route` Estrada
 - `Autoroute` Rodovia
-- `Voie` Via/Trilho
 - `Avenue` Avenida
 - `Immeuble` Imóvel
 - `Pont` Ponte
@@ -216,7 +216,6 @@
 - `Arrêt` Parada
 - `Bibliothèque` Biblioteca
 - `Librairie` Livraria
-- `Fête` Festa
 - `Monde` Mundo
 - `Entreprise` Empresa
 - `Bureau de Poste` Correios
@@ -308,5 +307,4 @@
 - `Galerie` Galeria
 - `Raccourci` Atalho
 - `Banlieue` Subúrbio 🚺
-- `Aire de jeux` Parquinho 🚺
 - `Établissement` Estabelecimento

@@ -7,7 +7,6 @@
 - `Plante` Planta
 - `Arbre` Árvore 🚹
     - `Chêne` Carvalho
-- `Feuille` Folha
 - `Lumière` Luz
 - `Mer` Mar 🚺
 - `Lac` Lago
@@ -20,7 +19,6 @@
 - `Océan` Oceano
 - `Colline` Colina
 - `Vent` Vento
-- `Rose` Rosa
 - `Étoile` Estrela
 - `Sable` Areia 🚹
 - `Environnement` Meio-ambiente
@@ -44,6 +42,7 @@
 - `Herbe` Grama
 - `Feuille` Folha
 - `Fleur` Flor
+- `Rose` Rosa
 
 ### Materiais
 
@@ -142,6 +141,7 @@
 
 ### Quintal
 
+- `Pelouse` Gramado
 - `Boîte aux lettres` Caixa de correios
     - `Boîte postale` Alternativa
 
@@ -159,7 +159,6 @@
 - `Clé` Chave
 - `Clé à molette` Chave inglesa
 - `Tournevis` Chave de fenda 🚹
-- `Clavier` Teclado
 - `Porte` Porta
 - `Portail` Portão
 - `Fenêtre` Janela
@@ -185,8 +184,6 @@
 - `Dessin` Desenho
 - `Tableau` Quadro (Pintura)
 - `Peinture` Pintura
-- `Devoir` Tarefa
-- `Pelouse` Gramado
 - `Papier` Papel
 - `Cahier` Caderno
 - `Carnet` Caderneta/Livreto 🚹
@@ -208,7 +205,6 @@
 - `Timbre` Selo
 - `Plan` Mapa (Geográfico)
 - `Carte` Mapa (Guias e diagramas)
-- `Monument` Monumento
 - `Parapluie` Guarda-chuva
 - `Enveloppe` Envelope
 - `Document` Documento
@@ -269,7 +265,6 @@
 - `Décoration` Decoração
 - `Photocopieuse` Fotocopiadora
 - `Jumelles` Binóculos 🚺
-- `Boule` Bola
 - `Manette` Alavanca
 - `Étiquette` Etiqueta/Rótulo 🚺
 - `Chariot` Carrinho
@@ -297,8 +292,6 @@
 - `Vernis` Verniz
 - `Serre-joint` Sargento (ferramenta)
 - `Ruban` Fita 🚹
-- `Mouchoir` Lenço
-- `Trousse` Kit/Estojo 🚺
 - `Sac de couchage` Saco de dormir
 - `Tuyau` Tubo
 - `Marteau` Martelo
@@ -439,7 +432,6 @@
 - `Souvenir` Lembrança
 - `Fin` Fim 🚺
 - `Écriture` Escrita
-- `Part` Parte (Behalf)
 - `Partie` Parte
 - `Degré` Grau
 - `Rupture` Término
@@ -449,7 +441,7 @@
 - `Vocabulaire` Vocabulário
 - `Fois` Vez
 - `Journée` Jornada
-- `Repos` Repouso
+- `Repos` Repouso/Descanso
 - `Sourire` Sorriso
 - `Taille` Tamanho/Altura
 - `Poiture` Tamanho do calçado 🚺
@@ -492,7 +484,6 @@
 - `Invitation` Convite 🚺
 - `Conseil` Conselho
 - `Offre` Oferta
-- `Vue` Vista
 - `Annulation` Cancelamento 🚺
 - `Queue` Fila
 - `Côté` Lado
@@ -507,7 +498,8 @@
 - `Morceau` Pedaço/Bocado
     - Tem uma nuance de irregularidade
     - Também é utilizado para se referir a uma canção/música.
-- `Part` Fatia/Parte/Pedaço
+- `Part` Parte/Fatia/Pedaço
+    - `De la part de` Da parte de
 - `Bout` Ponta/Migalha/Pedaço
 - `Commentaire` Comentário
 - `Niveau` Nível
@@ -623,7 +615,7 @@
 - `Panne d'électricité` Falta de energia
 - `Fuite` Vazamento 🚺
 - `Chauffage` Aquecimento
-- `Quête` Busca/Procura
+- `Quête` Busca/Procura/Jornada
 - `Échantillon` Amostra 🚹
 - `Hasard` Acaso/Coincidência 🚹
 - `Cas` Caso
@@ -687,14 +679,12 @@
 - `Légende` Lenda
 - `Mythe` Mito
 - `Morale` Moral
-- `Quête` Jornada/Busca
 - `Dénouement` Resultado/Fim
 - `Politique de confidentialité` Política de privacidade
 - `Publicité ciblée` Publicidade direcionada
 - `Géolocalisation` Geolocalização
 - `Reconnaissance faciale` Reconhecimento facial 🚺
 - `Vidéosurveillance` Videovigilância
-- `Manifestation` Manifestação
 - `Réforme` Reforma
     - `Réforme des retraits` Reforma da previdência
 - `Revendication` Reivindicação
@@ -789,7 +779,6 @@
 - `Rhume` Resfriado
 - `Grippe` Gripe
 - `Maladie` Doença
-- `Urgence` Urgência/Emergência
 - `Paix` Paz
 - `Intérêt` Interesse
 - `Préoccupation` Preocupação
@@ -917,7 +906,6 @@
 - `Danse` Dança
 - `Cerf-Volant` Pipa 🚹
 - `Texte` Texto
-- `Repos` Descanso
 - `Publicité` Publicidade/Comercial
 - `Marque` Marca
 - `Règle` Regra
@@ -975,7 +963,6 @@
 - `Offre d'emploi` Anúncio de emprego
 - `Carrière` Carreira
 - `Poste` Posição 🚹/Vaga
-- `Congé` Licença/Folga 🚹
 - `Savoir-faire` Competência técnica/Hard skill 🚹
 - `Savoir-être` Competência interpessoal/Soft skill 🚹
 - `CV` Currículo
@@ -1004,6 +991,7 @@
 - `Avant-première` Premiere (de filme)
 - `Exposition` Exposição
 - `Festival`
+- `Fête` Festa
 - `Compétition` Competição
 - `Excursion` Excursão
 - `Rentrée des classes` Volta às aulas
@@ -1014,7 +1002,7 @@
 
 - `Salaire` Salário
 - `Budget` Orçamento
-- `Carte` Cartão
+- `Carte` Cartão/Cardápio 🚺
     - `Carte bancaire` Cartão bancário 🚺
         - Cartão de débito (Québécois)
         - `Carte bleue` Alternativa
@@ -1027,7 +1015,6 @@
 - `Argent` Dinheiro/Prata
 - `Monnaie` Moeda/Troco 🚺
 - `Cryptomonnaie` Criptomoeda
-- `Carte` Cardápio 🚺
 - `Menu` Cardápio (de preço fixo)
 - `Pourboire` Gorjeta 🚹
 - `Addition` Conta

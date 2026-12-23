@@ -38,7 +38,6 @@
 
 ## Internos
 
-- `Gorge` Garganta
 - `Cœur` Coração
 - `Cerveau` Cérebro
 - `Estomac` Estômago

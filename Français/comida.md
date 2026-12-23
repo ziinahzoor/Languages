@@ -43,7 +43,6 @@
 - `Crème` Creme
 - `Purée` Purê/Mingau 🚺
 - `Pain grillé` Torrada 🚹
-- `Bonbon` Doce
 - `Sushi`
 - `Frite salée` Batata frita
 - `Poivre` Pimenta (Tempero)
@@ -60,8 +59,6 @@
 - `Sauce` Molho 🚺
 - `Tarte` Torta
 - `Cacahuète` Amendoim 🚺
-- `Goûter` Lanche/Petisco
-    - `Gouter` Pós-reforma de 90
 - `Vanille` Baunilha
 - `Boulangerie` Panificado 🚺
 - `Viennoiserie` Panificado (doce)/Folhado/Confeito 🚺
@@ -156,7 +153,8 @@
 - `Déjeuner` Almoço
 - `Dîner` Jantar
     - `Diner` Pós-reforma de 90
-- `Goûter` Petisco/Lanche
+- `Goûter` Lanche/Petisco
+    - `Gouter` Pós-reforma de 90
 - `Casse-croûte` Lanche
 - `Apéritif` Aperitivo
     - `Apéro` Abreviação

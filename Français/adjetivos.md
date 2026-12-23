@@ -17,7 +17,10 @@
 ## Indéfinis - Indefinidos
 
 - `Autre` Outro(a)
-- `Tel que` Tal qual
+- `Chaque` Cada/Todo
+- `Quelque` Algum
+- `Tel` Tal
+    - `Tel que` Tal qual
 
 ## Nationalité - Nacionalidade
 
@@ -118,7 +121,6 @@
 - `Double` Duplo
 - `Seul` Só/Único
 - `Unique` Único
-- `Ensemble` Juntos
 - `Vide` Vazio
 - `Complet` Completo/Cheio
     - Para "cheio" indica que atingiu a capacidade.
@@ -413,6 +415,7 @@
 - `Choqué` Chocado
 - `Flou` Turvo/Embaçado
 - `Épuisé` Exausto
+- `En sueur` Suando
 - `Bouché` Entupido
 - `Onctueux` Oleoso/Cremoso
 - `Ferme` Firme
@@ -461,9 +464,7 @@
 - `Fascinant` Fascinante
 - `Captivant` Cativante
 - `Provocant` Provocante/Provocativo
-- `Réel` Real
 - `Décevant` Decepcionante
-- `En sueur` Suando
 - `Dans tous ses états` Agitado/Em pânico
 - `Grognon` Grunhido/Mau-humorado
 
@@ -474,6 +475,7 @@
 - `Vrai` Verdadeiro
 - `Véritable` Verdadeiro (enfático)
 - `Faux` Falso
+- `Réel` Real
 - `Terrible` Terrível
 - `Horrible` Horrível
 - `Nul` Ruim
@@ -487,7 +489,6 @@
 - `Génial` Genial/Grande/Incrível
 - `Incroyable` Incrível/Inacreditável
 - `Étonnant` Incrível/Impressionante
-- `Marrant` Incrível
 - `Excellent` Excelente
 - `Fantastique` Fantástico
 - `Magnifique` Magnífico/Maravilhoso

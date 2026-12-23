@@ -31,15 +31,15 @@
 - `Soutien-gorge` Sutiã
 - `Survêtement` Traje de treino
 - `Gilet jaune` Colete amarelo
+- `Pull` Suéter
+- `Costume` Terno
+- `Imperméable` Capa de chuva 🚹
 
 ## Les Bras - Braços
 
 - `Bague` Anel/Argola 🚺
 - `Bracelet` Bracelete
 - `Gant` Luva 🚹
-- `Pull` Suéter
-- `Costume` Terno
-- `Imperméable` Capa de chuva 🚹
 
 ## Les Jambes - Pernas
 

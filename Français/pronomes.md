@@ -174,6 +174,7 @@
 - `Lequel`/`Laquelle` Que/Qual
 - `Combien` Quanto
     - `Combien de` Quantos/Quantas
+- `Comment` Como
 
 ## Démonstratifs - Demonstrativos
 
@@ -233,10 +234,8 @@
 - `Soi`Si mesmo/O próprio
 - `Tout` Tudo/Todos/Todas
 - `Tout le monde` Todo mundo
-- `Chaque` Cada
 - `Chacun(e)` Cada um/Todo mundo
 - `Certain(e)s` Certos
-- `Quelque` Algum
 - `Quelque chose` Algo
 - `Quelque part` Em algum lugar
 - `Quelqu'un` Alguém
@@ -245,7 +244,6 @@
 - `Quelques-un(e)s` Alguns
 - `N'importe quel` Qualquer um
 - `Quiconque` Qualquer um/Quem quer que
-- `Tel` Alguém/Qualquer um
 - `Rien` Nada
 - `Alcun` Nenhum
 - `Tous les deux` Ambos

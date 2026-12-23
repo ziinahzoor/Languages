@@ -41,7 +41,7 @@
 - `Bravo` Bem feito
 - `C'est trop de la balle` Isso é muito da hora
 - `C'est de la bombe/C'est de la boulette` Isso é demais/Isso é o máximo
-- `C'est une tuerie` Isso é do caramba/Esse é o negócio
+- `C'est une tuerie` Isso é do caramba/Isso é bom demais
 - `Qui dit..., dit...` Onde há fumaça, há fogo
 - `Se prendre un râteau` Ser rejeitado
 - `Poser un lapin` Dar um bolo
@@ -59,7 +59,6 @@
 - `Coup de barre` Cansaço súbito
 - `Auberge espagnole` República (Grupo de pessoas de origens e culturas diferentes)
 - `Il n'en n'est rien` Não é assim/Não é o caso/Não é nada disso
-- `C'est une tuerie` Isso é bom demais
 - `Ça vous ennuie si` Você se importa se
 - `Je vous en prie` Eu te imploro
 - `Veuillez trouver ci-joint` Segue em anexo
@@ -123,7 +122,6 @@
 - `Prendre le contre-pied` Ir na contramão
 - `Nager à contre-courant` Ir contra a maré
 - `Vivre avec son temps` Acompanhar o seu tempo
-- `Soit... soit` Ou... ou/Seja... seja
 - `Sinon... aussi` Do contrário... também
 - `L'un ou l'autre` Um ou outro
 - `Tourner la page` Virar a página
@@ -152,14 +150,13 @@
 **`Verlan` são gírias formadas pela inversão das sílabas de uma palavra. É `L'inverse` ao contrário**
 
 - `Cimer` Obrigado
-- `Venere/Vener` Irritado
+- `Vénère/Vener` Irritado
 - `Teuf` Festa
     - `Résoi` Mais usado pelos jovens
 - `Meuf` Mulher
 - `Reuf` Irmão
 - `Reum` Mãe
 - `Relou` Irritante/Chato
-- `Vénère` Irritado
 - `Chelou` Suspeito/Esquisito
 - `Ouf` Doido/Irado
 - `Tromé` Metrô
@@ -170,7 +167,6 @@
 - `Reuch` Caro
 - `Pécho` Beijar/Namorar
 - `Teubé` Estúpid
-- `Barbe` Barba
 - `Tof` Foto
 - `Keuf` Polícia
 - `Nawak` Mentira

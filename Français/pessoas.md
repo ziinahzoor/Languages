@@ -118,7 +118,6 @@
 - `Homme au foyer` Dono de casa
 - `Homme de ménage` Faxineiro
 - `Homme d'affaires` Empresário
-- `Journalist` Jornalista
 - `Médecin` Médico
     - `Médecin traitant` Clínico geral
 - `Chauffeur` Motorista
