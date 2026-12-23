@@ -2,8 +2,7 @@
 
 - `Și` E
 - `Sau` Ou
-
-# Interjeições
-
-- `Da` Sim
-- `Nu` Não
+- `Dar` Mas
+- `Că` Que
+- `Pentru că` Porque
+- `Dacă` Se
