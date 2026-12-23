@@ -1,4 +1,4 @@
-# Conjugações
+# Οι Συζυγίες - Conjugações
 
 > [!IMPORTANT]
 > Não existe um infinitivo propriamente dito. A forma de dicionário é a primeira pessoa do presente do indicativo. Em construções onde outras línguas costumam usar o infinitivo, o grego costuma usar o subjuntivo.
@@ -7,15 +7,15 @@
 > Na forma de dicionário os verbos possuem dois tipos de conjugação. Na primeira estão os verbos terminados em `-ω`. Na segunda estão os terminados em `-ώ`. Uma grande parte dos verbos da segunda conjugação possuem uma contraparte mais coloquial e comum na conversação, terminada em `-άω`.
 
 > [!IMPORTANT]
-> Alguns verbos também possuem formas chamadas "dependentes", isto é, formas que são não podem ser utilizadas sozinhas, e devem ser utilizadas quando há uma partícula os precedendo. Ex.: `τρώω` → `φάω`.
-> As formas dependentes são relacionadas ao aspecto perfectivo, portanto suas conjugações nos aspectos perfectivos seguem sua raíz dependente. Por exemplo, a conjugação aorista deve seguir a raíz da forma dependente.
+> Alguns verbos também possuem formas chamadas "dependentes", isto é, formas que não podem ser utilizadas sozinhas, e devem ser utilizadas quando há uma partícula os precedendo. Ex.: `τρώω` → `φάω`.
+> As formas dependentes são relacionadas ao aspecto perfectivo, portanto suas conjugações nos aspectos perfectivos seguem sua raiz dependente. Por exemplo, a conjugação do aoristo deve seguir a raiz da forma dependente.
 
 ---
 
 # Οριστική - Indicativo
 
 > [!NOTE]
-> Todos as conjugações aqui estão considerando a voz ativa (`Ενεργητική φωνή`).
+> Todas as conjugações aqui estão considerando a voz ativa (`Ενεργητική φωνή`).
 
 ## Ενεστώτας - Presente
 
@@ -42,16 +42,16 @@
 | Εσείς            | είσαστε/είστε |
 | Αυτοί/Αυτές/Αυτά | είναι         |
 
-## Παρακείμενος - Presente perfeito
+## Παρακείμενος - Perfeito
 
-- Conjugação do verbo auxiliar `έχω` + conjugação do verbo na [forma dependente](#forma-dependenteraíz-aorista) na terceira pessoa do singular (`-ει`). Ex.: `γράφω` → `γράφ-` → `γράψ-` → `γράψει` → `έχω γράψει`.
+- Conjugação do verbo auxiliar `έχω` + conjugação do verbo na [forma dependente](#forma-dependenteraiz-do-aoristo) na terceira pessoa do singular (`-ει`). Ex.: `γράφω` → `γράφ-` → `γράψ-` → `γράψει` → `έχω γράψει`.
 
-### Forma dependente/Raíz aorista
+### Forma dependente/Raiz do aoristo
 
 - Remove-se o radical do presente (`-ω`/`-άω`/`-ώ`) do verbo.
-- Se o verbo é -ω, então altera-se a terminação da raíz do verbo:
+- Se o verbo é -ω, então altera-se a terminação da raiz do verbo:
 
-| Raíz                           | Alteração |
+| Raiz                           | Alteração |
 | ------------------------------ | --------- |
 | Vogal, -ν, verbo πέφτω         | -σ        |
 | -κ, -γ, -χ, -χν                | -ξ        |
@@ -60,9 +60,9 @@
 
 - Se o verbo é -άω ou -ώ, então adiciona-se `-ησ-` (em alguns verbos é `-ασ-`, `-εσ-`, `-υσ-`, `-αξ-`, `-ηξ-` ou `-εψ-`).
 
-## Αόριστος - Aorista/Pretérito simples
+## Αόριστος - Aoristo/Pretérito simples
 
-- Raíz do verbo na [forma dependente](#forma-dependenteraíz-aorista) + conjugação:
+- Raiz do verbo na [forma dependente](#forma-dependenteraiz-do-aoristo) + conjugação:
 
 | Pessoa           | Conjugação |
 | ---------------- | ---------- |
@@ -77,30 +77,34 @@
     - Se o verbo nesta forma possui somente duas sílabas, adiciona-se o aumento `έ-` (um prefixo) ao verbo (somente verbos -ω).
         - Na primeira e segunda pessoas do plural, como a terminação já possui duas sílabas, a palavra terá pelo menos três sílabas e, portanto, não adiciona-se o aumento. Pelo mesmo motivo, os verbos -άω e -ώ não precisam de aumento.
         - Em diversos verbos irregulares, o aumento é `ή-`
-        - Se o verbo já possui um prefixo preposicional, o aumento é colocado depois do prefixo e antes da raíz do verbo. Ex.: `ενδίδω` → `ενέδωσα`.
+        - Se o verbo já possui um prefixo preposicional, o aumento é colocado depois do prefixo e antes da raiz do verbo. Ex.: `ενδίδω` → `ενέδωσα`.
             - A última vogal da preposição some, exceto para `περί`. `εκ` também se torna `εξ`.
 - Ex.: `γράφω` → `γράφ-` → `γράψ-` → `-γραψα` → `έγραψα`.
 
-## Παρατατικός - Imperfeito
+## Παρατατικός - Pretérito contínuo (Imperfeito)
 
-- Funciona quase da mesma forma do aorista, porém:
-    - A raíz do verbo é a raíz comum, NÃO é a raíz dependente.
-    - Para verbos -ω, NÃO se altera a terminação da raíz do verbo.
+- Funciona quase da mesma forma do aoristo, porém:
+    - A raiz do verbo é a raiz comum, NÃO é a raiz dependente.
+    - Para verbos -ω, NÃO se altera a terminação da raiz do verbo.
     - Para verbos -άω e -ώ, adiciona-se `-ούσ-` ao invés de `-ησ-`.
+
+## Υπερσυντέλικος - Mais-que-perfeito
+
+- Formado pelo imperfeito de `έχω` (`είχα`) + verbo na forma dependente na terceira pessoa do singular, como no perfeito. Ex.: `είχα γράψει` "eu tinha escrito".
 
 ## Στιγμιαίος Μέλλοντας - Futuro simples
 
-- Formado pela partícula `θα` + raíz na forma dependente + conjugação do presente.
+- Formado pela partícula `θα` + raiz na forma dependente + conjugação do presente. Ex.: `θα γράψω` "vou escrever".
 
 ## Μέλλοντας Διαρκείας - Futuro contínuo
 
-- Formado pela partícula `θα` + conjugação do presente.
+- Formado pela partícula `θα` + conjugação do presente. Ex.: `θα γράφω` "estarei escrevendo/vou escrever (habitualmente)".
 
-## Futuro perfeito
+## Συντελεσμένος Μέλλοντας - Futuro perfeito
 
-- Formado pela partícula `θα` + conjugação do presente de `έχω` + conjugação do verbo na terceira pessoa do singular do presente.
+- Formado pela partícula `θα` + conjugação do presente de `έχω` + verbo na forma dependente na terceira pessoa do singular, como no perfeito. Ex.: `θα έχω γράψει` "terei escrito".
 
-# Condicional
+# Δυνητική - Condicional
 
 ## Presente
 
@@ -111,27 +115,27 @@
 
 - É formado pela partícula `να` + conjugação do verbo.
 - Para falar da ação em si, usa-se `το να` + conjugação da terceira pessoa.
-- Também é utilizado onde outras linguagens costumam utilizar o infinitivo, como em locuções verbais.
+- Também é utilizado onde outras línguas costumam utilizar o infinitivo, como em locuções verbais.
     - Locução verbal (`να`): `Θέλω να πάω` "Quero ir"
-    - Gerúndio (`το να`): `Το να πάω μόνος` "Ir sozinho"
+    - Substantivação (`το να`): `Το να πάω μόνος` "Ir sozinho"
 
 # Προστακτική - Imperativo
 
 > [!NOTE]
 > É mais comum utilizar o imperativo na forma dependente/perfectiva.
 
-## Presente
+## Ενεστώτας - Presente (Imperfectivo)
 
-- Raíz do verbo + conjugação.
+- Raiz do verbo + conjugação.
 
 | Pessoa | Verbos -ω | Verbos -άω | Verbos -ώ |
 | ------ | --------- | ---------- | --------- |
 | Εσύ    | -ε        | -α         | -ει/-α    |
 | Εσείς  | -ετε      | -άτε       | -είτε     |
 
-## Aorista/Pretérito
+## Αόριστος - Aoristo (Perfectivo)
 
-- Raíz do préterito do verbo + conjugação.
+- Raiz dependente do verbo (a mesma do aoristo) + conjugação.
 
 | Pessoa | Conjugação |
 | ------ | ---------- |
@@ -153,7 +157,7 @@
 ## Passivo
 
 - Flexionado em gênero.
-- Raíz passiva do aorista + `-μένος` (masculino)/`-μένη` (feminino)/`-μένο` (neutro).
+- Raiz passiva do aoristo + `-μένος` (masculino)/`-μένη` (feminino)/`-μένο` (neutro).
 
 # Παθητική φωνή - Voz passiva
 
@@ -166,6 +170,6 @@
 | Εσείς            | -εστε / -όσαστε | -ιέστε / -ιόσαστε | -είστε    | -άστε / -όσαστε    |
 | Αυτοί/Αυτές/Αυτά | -ονται          | -ιούνται          | -ούνται   | -ούνται / -όνται   |
 
-- ◆: Se refere à uma conjugação que é encontrada somente em verbos depoentes. Isto é, esta conjugação é sempre encontrada em verbos depoentes, mas nem todos os verbos depoentes seguem esta conjugação.
+- ◆: Se refere a uma conjugação que é encontrada somente em verbos depoentes. Isto é, esta conjugação é sempre encontrada em verbos depoentes, mas nem todos os verbos depoentes seguem esta conjugação.
 
-## Aorista
+## Αόριστος - Aoristo

@@ -39,7 +39,7 @@
     </tr>
     <tr>
         <th>Verbos</th>
-        <td>Conjugados em tempo, pessoa e voz; Terminam em <code>-ω</code> ou <code>-ώ</code></td>
+        <td>Conjugados em pessoa, número, tempo, aspecto, modo e voz; Terminam em <code>-ω</code> ou <code>-ώ</code> (voz ativa) e <code>-μαι</code> (voz médio-passiva)</td>
     </tr>
     <tr>
         <th>Cópula</th>
@@ -47,19 +47,19 @@
     </tr>
     <tr>
         <th>Formas verbais</th>
-        <td>4 finitas: Indicativo, subjuntivo, imperativo e optativo; 3 não-finitas: Infinitivo, gerúndio e particípio</td>
+        <td>3 finitas: Indicativo, subjuntivo e imperativo; 2 não-finitas: Gerúndio e particípio</td>
     </tr>
     <tr>
         <th>Tempos verbais</th>
-        <td>8: Presente simples, presente perfeito, aorista (pretérito simples), pretérito perfeito, pretérito contínuo, futuro simples, futuro contínuo, futuro perfeito</td>
+        <td>8: Presente, pretérito contínuo (imperfeito), aoristo (pretérito simples), perfeito, mais-que-perfeito, futuro contínuo, futuro simples e futuro perfeito</td>
     </tr>
     <tr>
         <th>Vozes verbais</th>
-        <td>3: Ativa, passiva e médio-passiva</td>
+        <td>2: Ativa e médio-passiva (que também expressa a voz passiva e a reflexiva)</td>
     </tr>
     <tr>
         <th>Infinitivo</th>
-        <td>Possui a mesma conjugação da primeira pessoa do singular do presente do indicativo</td>
+        <td>Não existe no grego moderno; os verbos são citados pela primeira pessoa do singular do presente do indicativo (ex.: <code>γράφω</code> "escrevo" = "escrever")</td>
     </tr>
     <tr>
         <th>Frases interrogativas</th>
@@ -68,14 +68,14 @@
 </table>
 
 - Em grego as expressões climáticas são ditas usando o verbo `Έχω` + o substantivo relacionado no acusativo. Ex.: "faz sol" ou "está ensolarado" é dito como `Έχει ήλιο` "tem sol".
-- Para enfatizar que alguém também faz uma ação, utiliza-se [verbo] + `κι` [pronome fraco]. Ou ainda `κι` + [pronome fraco] + [verbo].
+- Para enfatizar que alguém também faz uma ação, utiliza-se [verbo] + `κι` + [pronome forte]. Ou ainda `κι` + [pronome forte] + [verbo]. Ex.: `Θέλω κι εγώ` ou `Κι εγώ θέλω` "Eu também quero".
 
 ## Adjetivos
 
 - Costumam vir antes do substantivo. Ou após, para ênfase.
 - As formas masculinas costumam terminar em `-ος`, `-ύς` e `-ης`.
 - As formas femininas costumam terminar em `-η` e `-α`.
-- As formas neutras costumam terminar em `-ο`, `-ύ`, `-ί` e `-ικο`.
+- As formas neutras costumam terminar em `-ο`, `-ύ`, `-ί` e `-ές`.
 
 ## Οι Πτώσεις και ο Πληθυντικός - Casos 🚺 e Plural
 
@@ -157,7 +157,7 @@
 > [!IMPORTANT]
 > ◆: Também pode ser feminino
 
-- Existe também o vocativo, que será sempre igual ao acusativo, exceto nos substantivos terminados em `-ος`, que se tornam `-ε` ao invés de `-ο`.
+- Existe também o vocativo, que geralmente é igual ao acusativo, exceto nos substantivos terminados em `-ος`, que se tornam `-ε` ao invés de `-ο`.
 - Note que nos masculinos, exceto no plural acusativo, todas as formas perdem o `-ς` do nominativo.
 - Note que nas terminações exclusivamente femininas singulares, somente o genitivo é diferente (acrescenta `-ς`).
 - Note que nas terminações neutras, o nominativo e o acusativo são sempre iguais.
