@@ -1,7 +1,20 @@
 # Frases
 
 - `Hoi` Oi/Tchau (Informal)
-- `Ik heet...` Eu me chamo
+- `Hallo` Olá
+- `Dag` Oi/Tchau
+- `Goedemorgen` Bom dia
+- `Goedemiddag` Boa tarde
+- `Goedenavond` Boa noite (ao anoitecer)
+- `Welterusten` Boa noite (ao dormir)
+- `Tot ziens` Até logo
+- `Dank je` Obrigado
+    - `Dank u` Formal
+- `Alsjeblieft` Por favor/Aqui está
+    - `Alstublieft` Formal
+- `Graag gedaan` De nada
+- `Sorry` Desculpa
+- `Ik heet...` Eu me chamo...
 - `Hoe heet je?` Como você se chama?
 - `Aangenaam` Prazer
 - `Hoe gaat het?` Como vai?
