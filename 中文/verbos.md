@@ -30,7 +30,6 @@
     - Também é usado para indicar "precisar", "dever". Para desambiguação, pode-se usar `需要`
 - <font size="6"><code><ruby>想<rt>xiǎng</rt>要<rt>yào</rt></ruby></code></font> Querer
 - <font size="6"><code><ruby>需<rt>xū</rt>要<rt>yào</rt></ruby></code></font> Precisar
-- <font size="6"><code><ruby>从<rt>cóng</rt></ruby></code></font> Seguir
 - <font size="6"><code><ruby>休<rt>xiū</rt></ruby></code></font> Descansar
 - <font size="6"><code><ruby>会<rt>huì</rt></ruby></code></font> Poder/Ser capaz
     - Também é utilizado para indicar ações futuras

@@ -40,12 +40,12 @@
 ## Possessivos
 
 - Basta acrescentar a partícula <font size="6"><code><ruby>的<rt>de</rt></ruby></code></font>.
-    - Em relações humanas próximas, como "pai" e "mãe", o sufixo pode ser omitido.
-- Serve tanto para os adjetivos e os pronomes possessivos.
+    - Em relações humanas próximas, como "pai" e "mãe", a partícula pode ser omitida. Ex.: `我妈妈` "minha mãe".
+- Serve tanto para os adjetivos quanto para os pronomes possessivos.
 
 ## Reflexivos
 
-- Basta sufixar o pronome <font size="6"><code><ruby>自<rt>zì</rt>己<rt>jǐ</rt></ruby></code></font>
+- Basta acrescentar <font size="6"><code><ruby>自<rt>zì</rt>己<rt>jǐ</rt></ruby></code></font> depois do pronome. Ex.: `我自己` "eu mesmo".
 
 ## Demonstrativos
 
@@ -53,7 +53,7 @@
 > Quando os demonstrativos são usados de forma atributiva, requerem um classificador junto. Ex.: `这个苹果` "Esta maçã".
 
 - <font size="6"><code><ruby>这<rt>zhè</rt></ruby></code></font> Este/Esta/Isto/Estes/Estas
-- <font size="6"><code><ruby>那<rt>nà</rt></ruby></code></font> Esse/Essa/Isso/Esses/Essas
+- <font size="6"><code><ruby>那<rt>nà</rt></ruby></code></font> Esse/Essa/Isso/Aquele/Aquela/Aquilo/Esses/Essas
 
 ## Interrogativos
 
