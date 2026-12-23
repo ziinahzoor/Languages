@@ -1,8 +1,8 @@
 # Les Conjugacions - Conjugações
 
-## Indicativo
+## L'Indicatiu - Indicativo
 
-### Presente
+### El Present - Presente
 
 <table>
 	<thead>
@@ -17,8 +17,8 @@
 	</tr>
 	<tr>
 		<th>Tu</th>
-		<td colspan="2">-es</td>
-		<td>-s</td>
+		<td>-es</td>
+		<td colspan="2">-s</td>
 	</tr>
 	<tr>
 		<th>Ell/Ella/Vostè</th>
@@ -40,6 +40,8 @@
 		<td colspan="3">-en</td>
 	</tr>
 </table>
+
+- Muitos verbos `-ir` são incoativos: acrescentam `-eix-` no singular e na terceira pessoa do plural. Ex.: `servir` → `serveixo`, `serveixes`, `serveix`, `servim`, `serviu`, `serveixen`.
 
 #### Irregulares
 

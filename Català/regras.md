@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <th>Caracteres especiais</th>
-        <td>ç, è, ï, ll, ò, ü</td>
+        <td>à, ç, è, é, í, ï, l·l, ò, ó, ú, ü</td>
     </tr>
     <tr>
         <th>Pronomes</th>
@@ -60,8 +60,9 @@
 </table>
 
 - O Catalão é falado em algumas regiões da Espanha (Valência, Catalunha, Aragão, Carche e Ilhas Baleares), França (Pirineus Orientais), e Itália (Alghero), e também é a língua oficial de Andorra.
-- Também é chamado de `Valencià` "Valenciano".
-- Nomes próprios comumente são acompanhados de artigo definido.
+- Na Comunidade Valenciana, também é chamado de `valencià` "valenciano".
+- Nomes próprios comumente são acompanhados de artigo definido. Ex.: `la Maria`.
+    - Na Catalunha também se usa o artigo pessoal `en` (masculino) e `na` (feminino). Ex.: `en Joan`.
 
 ## Feminino
 
@@ -72,7 +73,7 @@
 - O plural geralmente é formado pelas terminações `-s`, `-os` (masculino) e `-es` (feminino).
 - `-a` → trocar por `-es`;
     - `-ca` → `-ques`;
-    - `-ga` → acrescentar `-gues`;
+    - `-ga` → `-gues`;
     - `-ça` → `-ces`;
     - `-ja` → `-ges`;
     - `-gua` → `-gües`.
@@ -86,12 +87,14 @@
 
 ## Perguntas
 
-- Perguntas de sim ou não devem iniciar com a partícula `que`.
+- Perguntas de sim ou não podem iniciar com a partícula `que`, principalmente na fala. Ex.: `Que tens fam?` "Você está com fome?"
 
 > [!IMPORTANT]
 > A partícula `que` é diferente do interrogativo `què`.
 
 ## Artigos
+
+### Indefinidos
 
 - `Un` Um
 - `Una` Uma
@@ -103,6 +106,6 @@
 - `El` O
     - `L'` Antes de vogal e `h`
 - `La` A
-    - `L'` Antes de vogal e `h`
+    - `L'` Antes de vogal e `h`, exceto antes de `i` e `u` átonos. Ex.: `la universitat`.
 - `Els` Os
 - `Les` As
