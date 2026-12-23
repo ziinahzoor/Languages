@@ -1,3 +1,3 @@
 # Adjetivos
 
--   `Mukava` Legal (Nice)
+- `Mukava` Legal (Nice)

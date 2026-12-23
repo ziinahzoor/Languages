@@ -1,3 +1,3 @@
 # Adjetivos
 
--   `ठीक` Bem/Bom/Ok
+- `ठीक` Bem/Bom/Ok

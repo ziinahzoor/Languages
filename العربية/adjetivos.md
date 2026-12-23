@@ -1,5 +1,5 @@
 # Adjetivos
 
--   `جَديد` Novo
--   `مُمتاز` Incrível
--   `كَبير` Grande
+- `جَديد` Novo
+- `مُمتاز` Incrível
+- `كَبير` Grande

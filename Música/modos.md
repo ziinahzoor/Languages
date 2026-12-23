@@ -2,12 +2,12 @@
 
 **Um _modo_ (Mode) é uma reorganização em ordem circular de uma escala.**
 
--   Cada modo consiste em iniciar a escala a partir da nota que sucede a tônica do modo atual, e colocando esta no fim da escala.
--   Cada modo se relaciona com uma escala composta das notas naturais, onde cada escala possui uma tônica diferente.
+- Cada modo consiste em iniciar a escala a partir da nota que sucede a tônica do modo atual, e colocando esta no fim da escala.
+- Cada modo se relaciona com uma escala composta das notas naturais, onde cada escala possui uma tônica diferente.
 
 ## Diatônicos
 
--   Reorganizações das escalas diatônicas.
+- Reorganizações das escalas diatônicas.
 
 <table>
 	<thead>
@@ -70,8 +70,8 @@
 	</tr>
 </table>
 
--   ◆: Corresponde à escala maior.
--   ❖: Corresponde à escala menor natural.
+- ◆: Corresponde à escala maior.
+- ❖: Corresponde à escala menor natural.
 
 ## Pentatônicos
 

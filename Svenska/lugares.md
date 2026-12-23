@@ -2,10 +2,10 @@
 
 ## Länderna - Países
 
--   `USA` Estados Unidos
--   `England` Inglaterra
-    -   `London` Londres
+- `USA` Estados Unidos
+- `England` Inglaterra
+    - `London` Londres
 
 ## Sverige - Suécia
 
--   `Stockholm` Estocolmo
+- `Stockholm` Estocolmo

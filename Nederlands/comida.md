@@ -1,10 +1,10 @@
 # Comida
 
--   `Brood` Pão ✴️
--   `Appel` Maçã 🚹
+- `Brood` Pão ✴️
+- `Appel` Maçã 🚹
 
 ## Bebidas
 
--   `Water` Água ✴️
--   `Sap` Suco
--   `Melk` Leite
+- `Water` Água ✴️
+- `Sap` Suco
+- `Melk` Leite

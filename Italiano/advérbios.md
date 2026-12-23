@@ -1,26 +1,26 @@
 # Gli Avverbi - Advérbios
 
--   `Sì` Sim
--   `No` Não (Para respostas)
--   `Non` Não
--   `Vero` Verdade
--   `Dove` Onde
--   `Ecco` Aqui está
--   `Quanto`
--   `Molto` Muito
--   `Troppo` Muito/Demais (Too much)
--   `Poco` Pouco
--   `Vicino` Próximo
--   `Dietro` Atrás
--   `Più` Mais
--   `Meno` Menos
--   `Perché` Por que/Por quê
--   `Come` Como
--   `Sotto` Embaixo
--   `Solo` Só
--   `In` Em
--   `In ritardo` Atrasado
--   `Di solito` Geralmente
--   `Subito` Imediatamente
--   `Sicuramente` Certamente
--   `Presto` Logo/Cedo/Rapidamente
+- `Sì` Sim
+- `No` Não (Para respostas)
+- `Non` Não
+- `Vero` Verdade
+- `Dove` Onde
+- `Ecco` Aqui está
+- `Quanto`
+- `Molto` Muito
+- `Troppo` Muito/Demais (Too much)
+- `Poco` Pouco
+- `Vicino` Próximo
+- `Dietro` Atrás
+- `Più` Mais
+- `Meno` Menos
+- `Perché` Por que/Por quê
+- `Come` Como
+- `Sotto` Embaixo
+- `Solo` Só
+- `In` Em
+- `In ritardo` Atrasado
+- `Di solito` Geralmente
+- `Subito` Imediatamente
+- `Sicuramente` Certamente
+- `Presto` Logo/Cedo/Rapidamente

@@ -1,4 +1,4 @@
 # Expressões
 
--   `Das geht` Dá certo
--   `Alles über` Tudo sobre
+- `Das geht` Dá certo
+- `Alles über` Tudo sobre

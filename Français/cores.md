@@ -10,31 +10,31 @@
 
 **Cores compostas de dois tons básicos também são invariáveis e usam hífen. Ex.: `bleu-vert` "azul-esverdeado".**
 
--   `Noir` Preto
--   `Rouge` Vermelho
--   `Blanc` Branco
--   `Vert` Verde
--   `Violet` Roxo
--   `Bleu` Azul
--   `Rose` Rosa
--   `Gris` Cinza
--   `Jaune` Amarelo
--   `Orange` Laranja
-    -   Invariável
--   `Brun` Marrom
-    -   `Marron` Castanho
-        -   Invariável
-        -   `Châtain` Alternativa
+- `Noir` Preto
+- `Rouge` Vermelho
+- `Blanc` Branco
+- `Vert` Verde
+- `Violet` Roxo
+- `Bleu` Azul
+- `Rose` Rosa
+- `Gris` Cinza
+- `Jaune` Amarelo
+- `Orange` Laranja
+    - Invariável
+- `Brun` Marrom
+    - `Marron` Castanho
+        - Invariável
+        - `Châtain` Alternativa
 
 ## Tons refinados
 
--   `Écarlate` Escarlate
-    -   Variável
--   `Fauve` Bronze
-    -   Variável
--   `Incarnat` Escarlate
-    -   Variável
--   `Mauve` Malva
-    -   Variável
--   `Pourpre` Púrpura
-    -   Variável
+- `Écarlate` Escarlate
+    - Variável
+- `Fauve` Bronze
+    - Variável
+- `Incarnat` Escarlate
+    - Variável
+- `Mauve` Malva
+    - Variável
+- `Pourpre` Púrpura
+    - Variável

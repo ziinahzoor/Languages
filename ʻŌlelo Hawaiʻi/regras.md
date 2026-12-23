@@ -59,8 +59,8 @@
 	</tr>
 </table>
 
--   `ʻ` é chamado `ʻokina` e indica uma oclusiva glotal.
--   `¯` é chamado `kahakō` e indica uma vogal longa.
+- `ʻ` é chamado `ʻokina` e indica uma oclusiva glotal.
+- `¯` é chamado `kahakō` e indica uma vogal longa.
 
 ## Artigos
 
@@ -70,14 +70,14 @@
 
 ### Definidos
 
--   `Ke` O/A (Para palavras iniciadas em `k`, `e`, `a` e `o`)
--   `Ka` O/A
--   `Nā` Os/As
+- `Ke` O/A (Para palavras iniciadas em `k`, `e`, `a` e `o`)
+- `Ka` O/A
+- `Nā` Os/As
 
 ### Indefinidos
 
--   `He` Um/Uma
+- `He` Um/Uma
 
 ## Vocativo
 
--   Consiste em usar a partícula `e` antes do substantivo. Ex.: `E Kawika` "Kawika!"
+- Consiste em usar a partícula `e` antes do substantivo. Ex.: `E Kawika` "Kawika!"

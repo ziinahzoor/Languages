@@ -97,19 +97,19 @@
 > ◆ Os adjetivos possessivos possuem a mesma forma dos pronomes genitivos fracos e vêm depois do que estão se referindo. Já os pronomes possessivos são formados pelas palavras definidas na tabela + o pronome genitivo fraco referente e vêm antes do que estão se referindo.
 > Veja também que os pronomes acusativos fracos da terceira pessoa são iguais aos artigos definidos acusativos.
 
--   Os pronomes fortes só servem para ênfase.
-    -   Pronomes nominativos geralmente são usados somente em casos enfáticos, já que a terminação do verbo já indica a pessoa.
--   Os pronomes pessoais precedem o verbo, exceto no gerúndio e no imperativo. O genitivo vem antes do acusativo.
--   No vocativo existe apenas a segunda pessoa: `εσύ` (singular) e `εσείς` (plural).
--   Os (adjetivos) possessivos costumam vir depois do substantivo, mas quando há um adjetivo, podem vir de três formas:
-    -   Artigo + adjetivo + substantivo + possessivo.
-    -   Artigo + adjetivo + possessivo + substantivo (mais comum).
-    -   Artigo + substantivo + possessivo + adjetivo.
--   Quando a forma fraca genitiva vem após alguma palavra proparoxítona, a última sílaba desta palavra também deve receber acento.
--   Quando um pronome pessoal é utilizado em uma posição que pode ser confundido com um adjetivo possessivo, é utilizado um acento no pronome para diferenciação. Ex.: `Ο δάσκαλόç μου είπε` "MEU professor disse"/ `Ο δάσκαλόç μού είπε` "O professor ME disse".
-    -   Quando ambos são utilizados, não é necessário o acento: `Ο δάσκαλόç μου μου είπε` "Meu professor me disse".
--   O reflexivo é formado por artigo + conjugação do adjetivo `εαυτός` em caso + genitivo fraco.
-    -   `εαυτός` é sempre masculino neste caso, portanto o artigo deve seguir o masculino também. Já o pronome genitivo segue o gênero real da pessoa.
+- Os pronomes fortes só servem para ênfase.
+    - Pronomes nominativos geralmente são usados somente em casos enfáticos, já que a terminação do verbo já indica a pessoa.
+- Os pronomes pessoais precedem o verbo, exceto no gerúndio e no imperativo. O genitivo vem antes do acusativo.
+- No vocativo existe apenas a segunda pessoa: `εσύ` (singular) e `εσείς` (plural).
+- Os (adjetivos) possessivos costumam vir depois do substantivo, mas quando há um adjetivo, podem vir de três formas:
+    - Artigo + adjetivo + substantivo + possessivo.
+    - Artigo + adjetivo + possessivo + substantivo (mais comum).
+    - Artigo + substantivo + possessivo + adjetivo.
+- Quando a forma fraca genitiva vem após alguma palavra proparoxítona, a última sílaba desta palavra também deve receber acento.
+- Quando um pronome pessoal é utilizado em uma posição que pode ser confundido com um adjetivo possessivo, é utilizado um acento no pronome para diferenciação. Ex.: `Ο δάσκαλόç μου είπε` "MEU professor disse"/ `Ο δάσκαλόç μού είπε` "O professor ME disse".
+    - Quando ambos são utilizados, não é necessário o acento: `Ο δάσκαλόç μου μου είπε` "Meu professor me disse".
+- O reflexivo é formado por artigo + conjugação do adjetivo `εαυτός` em caso + genitivo fraco.
+    - `εαυτός` é sempre masculino neste caso, portanto o artigo deve seguir o masculino também. Já o pronome genitivo segue o gênero real da pessoa.
 
 > [!TIP]
 > Na linguagem falada, os adjetivos possessivos costumam ser falados após o substantivo e os pronomes dativos após o verbo.
@@ -190,43 +190,43 @@
 
 ## Interrogativos
 
--   `Τι` O que/Que
--   `Πότε` Quando
--   `Πού` Onde
--   `Γιατί` Por que/Por quê/Porque
--   `Για τι` Para que
--   `Πώς` Como
--   `Πόσος` Quanto/Quantos/Quantas
-    -   Conjugável
--   `Ποιος` Quem/Qual
-    -   Conjugável
--   `Τίνος` De quem
+- `Τι` O que/Que
+- `Πότε` Quando
+- `Πού` Onde
+- `Γιατί` Por que/Por quê/Porque
+- `Για τι` Para que
+- `Πώς` Como
+- `Πόσος` Quanto/Quantos/Quantas
+    - Conjugável
+- `Ποιος` Quem/Qual
+    - Conjugável
+- `Τίνος` De quem
 
 ## Relativos
 
--   `Όσος` Tanto quanto
-    -   `Όσο κι` Por mais que
+- `Όσος` Tanto quanto
+    - `Όσο κι` Por mais que
 
 ## Indefinidos
 
--   `Όλα` Tudo
--   `Όλος` Todos
-    -   Conjugável
--   `Κάθε` Todo/Cada
--   `Κάτι` Algo
--   `Καθένας` Cada um/Todos
--   `Κάποιος` Alguém/Algum
-    -   Conjugável
--   `Μερικός ` Algum
--   `Τίποτα` Nada
--   `Κανένας` Ninguém/Nenhum
-    -   `Καμιά` Feminino
-    -   `Κανείς` Mais formal
-        -   `Καμία` Feminino
-    -   Não retira a necessidade de negar o verbo.
-    -   Em perguntas, costuma significar "alguém/algum".
--   `Κάποια μέρα` Um dia/Algum dia
--   `Κάτι άλλο` Algo mais/Outra coisa
--   `Τάδε` Tal e tal
--   `Άλλος` Outro
-    -   `Άλλος ένας` Mais um
+- `Όλα` Tudo
+- `Όλος` Todos
+    - Conjugável
+- `Κάθε` Todo/Cada
+- `Κάτι` Algo
+- `Καθένας` Cada um/Todos
+- `Κάποιος` Alguém/Algum
+    - Conjugável
+- `Μερικός ` Algum
+- `Τίποτα` Nada
+- `Κανένας` Ninguém/Nenhum
+    - `Καμιά` Feminino
+    - `Κανείς` Mais formal
+        - `Καμία` Feminino
+    - Não retira a necessidade de negar o verbo.
+    - Em perguntas, costuma significar "alguém/algum".
+- `Κάποια μέρα` Um dia/Algum dia
+- `Κάτι άλλο` Algo mais/Outra coisa
+- `Τάδε` Tal e tal
+- `Άλλος` Outro
+    - `Άλλος ένας` Mais um

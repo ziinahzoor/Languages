@@ -63,8 +63,8 @@
 
 ### Possessivo
 
--   `-의`.
+- `-의`.
 
 ### Posição
 
--   Em cima, sobre: `-위`.
+- Em cima, sobre: `-위`.

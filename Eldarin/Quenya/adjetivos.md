@@ -1,105 +1,105 @@
 # Adjetivos
 
--   `Vanya` Bonito
-    -   Naturalmente, de maneira que pode ser abstrata
--   `Vanima` Bonito
-    -   Físico, de maneira esteticamente agradável.
--   `Alta` Grande
--   `Calima` Brilhante
--   `Taura` Poderoso
--   `Saila` Sábio
--   `Úmëa` Mau
--   `Firin` Morto
--   `Tiuca` Grosso/Gordo
--   `Halla` Alto
--   `Titta` Pequeno
--   `Anda` Longo
--   `Exa` Outro/Diferente
--   `Enta` Outro/Mais um
--   `Parca` Seco/Com sede
--   `Quanta` Cheio
-    -   Usado com o genitivo
--   `Maira` Esplêndido/Excelente/Admirável/Precioso
--   `Cárima` Possível
--   `Ancárima` Fácil
--   `Senna` Pequeno
--   `Alanwa` Adulto
--   `Véra` Privado/Particular/Próprio
--   `Lorna` Adormecido
--   `Carinwa` Completo/Pronto/Terminado
--   `Mára` Bom/Apropriado
--   `Caraitë` Ocupado
--   `Yerna` Cansado/Desgastado
--   `Lumba` Cansado
--   `Milya` Gentil/Suave
--   `Maita` Esfomeado
--   `Arwa` Tendo
-    -   Usado com o genitivo
--   `Morna` Escuro
--   `Úcalima` Escuro/Obscuro
--   `Poldórëa` Forte (fisicamente)
--   `Tella` Último
--   `Awalda` Empolgado
--   `Vanwa` Perdido/Morto
--   `Exa` Outro
--   `Nairëa` Triste/Ressentido
--   `Rácina` Quebrado/Arruinado
--   `Rúcina` Despedaçado/Desordenado
--   `Ruxa` Bravo/Irritado
--   `Urda` Difícil
--   `Únótima` Incontável
--   `Senna` Curto
--   `Ringa` Frio
--   `Helca` Gelado
--   `Mirima` Amável/Precioso
--   `Melima` Amoroso
--   `Haura` Enorme
--   `Mussë` Suave/Macio
--   `Amba` Mais
--   `Arya` Melhor
--   `Penquanta` Completamente cheio
--   `Nulla` Escondido/Secreto
--   `Melda` Amado/Querido
--   `Yára` Velho/Antigo
--   `Hloirëa` Venenoso
--   `Qualin` Morto
--   `Pahta` Fechado
--   `Mitya` Interior
--   `Ulca` Mau
--   `Ninquë` Branco/Pálido
--   `Laiwa` Doente
--   `Níca` Pequeno
--   `Alanwa` Adulto/Crescido
--   `Lauca` Morno
--   `Úra` Quente
--   `Carinwa` Terminado/Feito
--   `Alwara` Inútil
--   `Tanca` Consertado/Firme
--   `Wenya` Fresco/Verde
--   `Urra` Mal
--   `Núra` Fundo/Profundo
--   `Enwina` Velho
--   `Imya` O mesmo
--   `Númenya` Ocidental
--   `Rómenya` Oriental
--   `Nótima` Alguns/Contável
--   `Náha` Estreito
--   `Palda` Largo
--   `Nísima` Cheiroso
--   `Nyárula` Falante
--   `Envinyanta` Curado
--   `Tirítë` Vigilante/Cuidadoso
--   `Herenya` Sortudo/Abençoado/Rico
--   `Alcarinqua` Glorioso/Esplêndido
--   `Lissë` Doce (gosto)
--   `Mimírima` Exótico/Precioso
--   `Cantëa` Bem-formado/Bem-modelado
--   `Erinqua` Único
--   `Erya` Único
--   `Istanwa` Sabido
--   `Írima` Desejável
--   `Vailima` Ventoso
--   `Ómalóra` Sem voz
--   `Sarda` Duro
--   `Ovéa` Parecido/Similar
--   `Sincahonda` Insensível
+- `Vanya` Bonito
+    - Naturalmente, de maneira que pode ser abstrata
+- `Vanima` Bonito
+    - Físico, de maneira esteticamente agradável.
+- `Alta` Grande
+- `Calima` Brilhante
+- `Taura` Poderoso
+- `Saila` Sábio
+- `Úmëa` Mau
+- `Firin` Morto
+- `Tiuca` Grosso/Gordo
+- `Halla` Alto
+- `Titta` Pequeno
+- `Anda` Longo
+- `Exa` Outro/Diferente
+- `Enta` Outro/Mais um
+- `Parca` Seco/Com sede
+- `Quanta` Cheio
+    - Usado com o genitivo
+- `Maira` Esplêndido/Excelente/Admirável/Precioso
+- `Cárima` Possível
+- `Ancárima` Fácil
+- `Senna` Pequeno
+- `Alanwa` Adulto
+- `Véra` Privado/Particular/Próprio
+- `Lorna` Adormecido
+- `Carinwa` Completo/Pronto/Terminado
+- `Mára` Bom/Apropriado
+- `Caraitë` Ocupado
+- `Yerna` Cansado/Desgastado
+- `Lumba` Cansado
+- `Milya` Gentil/Suave
+- `Maita` Esfomeado
+- `Arwa` Tendo
+    - Usado com o genitivo
+- `Morna` Escuro
+- `Úcalima` Escuro/Obscuro
+- `Poldórëa` Forte (fisicamente)
+- `Tella` Último
+- `Awalda` Empolgado
+- `Vanwa` Perdido/Morto
+- `Exa` Outro
+- `Nairëa` Triste/Ressentido
+- `Rácina` Quebrado/Arruinado
+- `Rúcina` Despedaçado/Desordenado
+- `Ruxa` Bravo/Irritado
+- `Urda` Difícil
+- `Únótima` Incontável
+- `Senna` Curto
+- `Ringa` Frio
+- `Helca` Gelado
+- `Mirima` Amável/Precioso
+- `Melima` Amoroso
+- `Haura` Enorme
+- `Mussë` Suave/Macio
+- `Amba` Mais
+- `Arya` Melhor
+- `Penquanta` Completamente cheio
+- `Nulla` Escondido/Secreto
+- `Melda` Amado/Querido
+- `Yára` Velho/Antigo
+- `Hloirëa` Venenoso
+- `Qualin` Morto
+- `Pahta` Fechado
+- `Mitya` Interior
+- `Ulca` Mau
+- `Ninquë` Branco/Pálido
+- `Laiwa` Doente
+- `Níca` Pequeno
+- `Alanwa` Adulto/Crescido
+- `Lauca` Morno
+- `Úra` Quente
+- `Carinwa` Terminado/Feito
+- `Alwara` Inútil
+- `Tanca` Consertado/Firme
+- `Wenya` Fresco/Verde
+- `Urra` Mal
+- `Núra` Fundo/Profundo
+- `Enwina` Velho
+- `Imya` O mesmo
+- `Númenya` Ocidental
+- `Rómenya` Oriental
+- `Nótima` Alguns/Contável
+- `Náha` Estreito
+- `Palda` Largo
+- `Nísima` Cheiroso
+- `Nyárula` Falante
+- `Envinyanta` Curado
+- `Tirítë` Vigilante/Cuidadoso
+- `Herenya` Sortudo/Abençoado/Rico
+- `Alcarinqua` Glorioso/Esplêndido
+- `Lissë` Doce (gosto)
+- `Mimírima` Exótico/Precioso
+- `Cantëa` Bem-formado/Bem-modelado
+- `Erinqua` Único
+- `Erya` Único
+- `Istanwa` Sabido
+- `Írima` Desejável
+- `Vailima` Ventoso
+- `Ómalóra` Sem voz
+- `Sarda` Duro
+- `Ovéa` Parecido/Similar
+- `Sincahonda` Insensível

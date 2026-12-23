@@ -1,3 +1,3 @@
 # De Zelfstandige Naamwoorden - Substantivos
 
--   `Menu` Cardápio ✴️
+- `Menu` Cardápio ✴️

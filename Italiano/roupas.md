@@ -2,22 +2,22 @@
 
 ## Cabeça
 
--   `Cappello` Chapéu
--   `Occhiali` Óculos
--   `Sciarpa` Cachecol 🚺
+- `Cappello` Chapéu
+- `Occhiali` Óculos
+- `Sciarpa` Cachecol 🚺
 
 ## Corpo
 
--   `Camicia` Camisa
--   `Maglietta` Camiseta
--   `Giacca` Casaco 🚺/Jaqueta
--   `Maglione` Suéter
--   `Zaino` Mochila 🚹
+- `Camicia` Camisa
+- `Maglietta` Camiseta
+- `Giacca` Casaco 🚺/Jaqueta
+- `Maglione` Suéter
+- `Zaino` Mochila 🚹
 
 ## Pernas
 
--   `Gonna` Saia
+- `Gonna` Saia
 
 ## Pés
 
--   `Scarpa` Sapato 🚺
+- `Scarpa` Sapato 🚺

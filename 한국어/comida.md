@@ -1,8 +1,8 @@
 # Comida
 
--   `오이` Pepino
--   `도넛` Donut
+- `오이` Pepino
+- `도넛` Donut
 
 ## Bebidas
 
--   `우유` Leite
+- `우유` Leite

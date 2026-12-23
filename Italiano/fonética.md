@@ -4,15 +4,15 @@
 
 ## Sons
 
--   `c` [tʃ] (antes de "e" e "i").
--   `g` [dʒ] (antes de "e" e "i")
--   `h` não costuma ser pronunciado.
--   `q` [kw]
--   `r` [r]
--   `z` [dz]
--   `ch` [k]
--   `gh` [g]
--   `gn` [nj]
--   `gli` [lj]
--   `sci` [ʃi]
--   `sce` [ʃe]
+- `c` [tʃ] (antes de "e" e "i").
+- `g` [dʒ] (antes de "e" e "i")
+- `h` não costuma ser pronunciado.
+- `q` [kw]
+- `r` [r]
+- `z` [dz]
+- `ch` [k]
+- `gh` [g]
+- `gn` [nj]
+- `gli` [lj]
+- `sci` [ʃi]
+- `sce` [ʃe]

@@ -4,13 +4,13 @@
 
 **Não existe capitalização, ou seja, não existem letras maiúsculas ou minúsculas.**
 
--   O "alfabeto" arábico é um abjad (alfabeto onde existem grafemas apenas para consoantes, vogais são escritas como diacríticos).
-    -   Porém é um abjad impuro (existem algumas vogais que possuem representações em forma de grafema).
--   Existem duas ordenações do alfabeto (da direita pra esquerda):
-    -   ʾAbjadi: `ا` `ب` `ج` `د` `ه` `و` `ز` `ح` `ط` `ي` `ك` `ل` `م` `ن` `س` `ع` `ف` `ص` `ق` `ر` `ش` `ت` `ث` `خ` `ذ` `ض` `ظ` `غ`.
-        -   Derivado das ordenações de outros alfabetos
-    -   Hijāʾī: `ا` `ب` `ت` `ث` `ج` `ح` `خ` `د` `ذ` `ر` `ز` `س` `ش` `ص` `ض` `ط` `ظ` `ع` `غ` `ف` `ق` `ك` `ل` `م` `ن` `ه` `و` `ي`.
-        -   Mais moderno, usado em listas telefônicas, dicionários, etc.
+- O "alfabeto" arábico é um abjad (alfabeto onde existem grafemas apenas para consoantes, vogais são escritas como diacríticos).
+    - Porém é um abjad impuro (existem algumas vogais que possuem representações em forma de grafema).
+- Existem duas ordenações do alfabeto (da direita pra esquerda):
+    - ʾAbjadi: `ا` `ب` `ج` `د` `ه` `و` `ز` `ح` `ط` `ي` `ك` `ل` `م` `ن` `س` `ع` `ف` `ص` `ق` `ر` `ش` `ت` `ث` `خ` `ذ` `ض` `ظ` `غ`.
+        - Derivado das ordenações de outros alfabetos
+    - Hijāʾī: `ا` `ب` `ت` `ث` `ج` `ح` `خ` `د` `ذ` `ر` `ز` `س` `ش` `ص` `ض` `ط` `ظ` `ع` `غ` `ف` `ق` `ك` `ل` `م` `ن` `ه` `و` `ي`.
+        - Mais moderno, usado em listas telefônicas, dicionários, etc.
 
 > [!NOTE]
 > Devido aos sons diferentes do árabe, não existe uma romanização oficial, existindo diversas possibilidades de transliteração. Por causa disso, optei por não usar nenhuma em específico, apenas a pronúncia IPA, para não gerar confusão ao associar os alfabetos.
@@ -286,19 +286,19 @@
 
 ## Letras e símbolos especiais
 
--   Quando `ا` vem depois de `ل`, os dois se fundem em `لا` (inicial/isolada) ou `ﻼ` (final/medial).
--   Consoantes geminadas (duplas) são indicadas com um "shaddah": `ـّ`.
-    -   Usa-se o shaddah em cima da consoante ao invés de escrever a consoante duas vezes.
+- Quando `ا` vem depois de `ل`, os dois se fundem em `لا` (inicial/isolada) ou `ﻼ` (final/medial).
+- Consoantes geminadas (duplas) são indicadas com um "shaddah": `ـّ`.
+    - Usa-se o shaddah em cima da consoante ao invés de escrever a consoante duas vezes.
 
 ## Sílabas
 
--   Existem 6 formas de sílabas (C é uma consoante, V uma vogal e L uma vogal longa):
-    -   CV
-    -   CL
-    -   CVC
-    -   CVCC
-    -   CLC
-    -   CLCC
+- Existem 6 formas de sílabas (C é uma consoante, V uma vogal e L uma vogal longa):
+    - CV
+    - CL
+    - CVC
+    - CVCC
+    - CLC
+    - CLCC
 
 ## Números
 

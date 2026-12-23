@@ -1,13 +1,13 @@
 # Pronomes
 
--   `Ik` Eu
--   `Je` Tu
--   `Hij` Ele
--   `Ze` Ela
+- `Ik` Eu
+- `Je` Tu
+- `Hij` Ele
+- `Ze` Ela
 
 ## Possessivos
 
--   `Zijn` Dele/Disto
+- `Zijn` Dele/Disto
 
 ## Determinantes
 

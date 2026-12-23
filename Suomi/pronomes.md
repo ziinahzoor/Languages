@@ -1,8 +1,8 @@
 # Pronomes
 
--   `Minä` Eu
--   `Sinä` Tu
+- `Minä` Eu
+- `Sinä` Tu
 
 ## interrogativos
 
--   `Kuka` Quem
+- `Kuka` Quem

@@ -1,3 +1,3 @@
 # La Animaloj - Animais
 
--   `Fiŝo` Peixe
+- `Fiŝo` Peixe

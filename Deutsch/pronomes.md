@@ -80,7 +80,7 @@
 	</tr>
 </table>
 
--   Os pronomes sofrem declinação conforme o caso, seguindo as seguintes terminações:
+- Os pronomes sofrem declinação conforme o caso, seguindo as seguintes terminações:
 
 <table>
 	<thead>
@@ -118,33 +118,33 @@
 
 ## Determinantes
 
--   `Jeder` Todo/Cada
+- `Jeder` Todo/Cada
 
 ## Demonstrativos
 
--   `Dieser` Este/Isto
-    -   Sofre declinação conforme as mesmas regras anteriores.
-    -   No neutro, com exceção do dativo, é `dieses`.
--   `Jener` Esse/Isso
-    -   `Der` Casual
-    -   Sofre declinação conforme as mesmas regras anteriores.
-    -   No neutro, com exceção do dativo, é `jenes`.
+- `Dieser` Este/Isto
+    - Sofre declinação conforme as mesmas regras anteriores.
+    - No neutro, com exceção do dativo, é `dieses`.
+- `Jener` Esse/Isso
+    - `Der` Casual
+    - Sofre declinação conforme as mesmas regras anteriores.
+    - No neutro, com exceção do dativo, é `jenes`.
 
 ## Interrogativos
 
--   `Wie viel` Quanto/Quantos
--   `Welcher` Qual
-    -   Sofre declinação.
--   `Wann` Quando
--   `Wo` Onde
--   `Wohin` Aonde
--   `Woher` De onde
--   `Wer` Quem
+- `Wie viel` Quanto/Quantos
+- `Welcher` Qual
+    - Sofre declinação.
+- `Wann` Quando
+- `Wo` Onde
+- `Wohin` Aonde
+- `Woher` De onde
+- `Wer` Quem
 
 ## Indefinidos
 
--   `Kein` Nenhum
-    -   Sofre declinação.
-    -   Muito usado para negar substantivos
--   `Was` O que
--   `Etwas` Algo
+- `Kein` Nenhum
+    - Sofre declinação.
+    - Muito usado para negar substantivos
+- `Was` O que
+- `Etwas` Algo

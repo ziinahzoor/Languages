@@ -103,9 +103,9 @@
 
 <h2 id="var_passato-prossimo">Il Passato Prossimo - Pretérito Recente</h2>
 
--   Pode ser formado por uma conjugação dos verbos `essere` ou `avere` + partícipio do pretérito. Ex.: `Ho finito`
-    -   Verbos de movimento e reflexivos utilizam `essere`.
-    -   Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
+- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` + partícipio do pretérito. Ex.: `Ho finito`
+    - Verbos de movimento e reflexivos utilizam `essere`.
+    - Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
 
 <h2 id="var_imperffeto">L'Imperffeto - Pretérito Imperfeito</h2>
 
@@ -158,15 +158,15 @@
 
 <h2 id="var_trapassato-prossimo">Il Trapassato Prossimo - Pretérito Perfeito</h2>
 
--   Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no pretérito imperfeito + partícipio do pretérito. Ex.: `Avevo finito`
-    -   Verbos de movimento e reflexivos utilizam `essere`.
-    -   Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
+- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no pretérito imperfeito + partícipio do pretérito. Ex.: `Avevo finito`
+    - Verbos de movimento e reflexivos utilizam `essere`.
+    - Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
 
 <h2 id="var_passato-remoto">Il Passato Remoto - Pretérito Remoto</h2>
 
--   Indica coisas que aconteceram há certa quantidade de tempo.
--   É bastante irregular.
--   É mais usado na literatura e no sul da Itália.
+- Indica coisas que aconteceram há certa quantidade de tempo.
+- É bastante irregular.
+- É mais usado na literatura e no sul da Itália.
 
 <table>
     <thead>
@@ -266,9 +266,9 @@
 
 <h2 id="var_futuro-anteriore">Il Futuro Anteriore - Futuro Perfeito</h2>
 
--   Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no futuro simples + partícipio do pretérito. Ex.: `Avrò finito`
-    -   Verbos de movimento e reflexivos utilizam `essere`.
-    -   Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
+- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no futuro simples + partícipio do pretérito. Ex.: `Avrò finito`
+    - Verbos de movimento e reflexivos utilizam `essere`.
+    - Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
 
 <h1 id="var_congiuntivo">Il Congiuntivo - Subjuntivo</h1>
 
@@ -402,18 +402,18 @@
 
 <h2 id="var_condizionale-passato">Il Passato - Pretérito (Futuro do Pretérito)</h2>
 
--   Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no presente do condicional + partícipio do pretérito. Ex.: `Avrei finito`
-    -   Verbos de movimento e reflexivos utilizam `essere`.
-    -   Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
--   Similar ao "would have" do inglês.
--   Costuma ser mais utilizado que o `condizionale presente` quando se trata da função de futuro do pretérito do português.
+- Pode ser formado por uma conjugação dos verbos `essere` ou `avere` no presente do condicional + partícipio do pretérito. Ex.: `Avrei finito`
+    - Verbos de movimento e reflexivos utilizam `essere`.
+    - Ao usar `essere` como verbo auxiliar, o partícipio deve ser flexionado.
+- Similar ao "would have" do inglês.
+- Costuma ser mais utilizado que o `condizionale presente` quando se trata da função de futuro do pretérito do português.
 
 <h1 id="var_imperativo">L'Imperativo - Imperativo</h1>
 
--   Só pode ser utilizado para `tu`, `noi` e `voi`.
--   Basta conjugar o verbo no presente sem incluir o pronome. Ex.: `Vous arrêtez` → `Arrêtez!`.
-    -   Exceto a conjugação `tu` dos verbos `-are`, que perde o "i".
--   Os pronomes são sufixados ao verbo.
+- Só pode ser utilizado para `tu`, `noi` e `voi`.
+- Basta conjugar o verbo no presente sem incluir o pronome. Ex.: `Vous arrêtez` → `Arrêtez!`.
+    - Exceto a conjugação `tu` dos verbos `-are`, que perde o "i".
+- Os pronomes são sufixados ao verbo.
 
 | Pronome | Essere | Andare  | Fare     | Dire    | Dare  | Stare  | Sapere   | Avere   |
 | ------- | ------ | ------- | -------- | ------- | ----- | ------ | -------- | ------- |

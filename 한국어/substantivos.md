@@ -2,15 +2,15 @@
 
 ## Casa e objetos
 
--   `신문` Jornal
--   `요요` Ioiô
--   `열쇠` Chave
+- `신문` Jornal
+- `요요` Ioiô
+- `열쇠` Chave
 
 ## Abstratos
 
--   `메시지` Mensagem
--   `맛` Sabor
+- `메시지` Mensagem
+- `맛` Sabor
 
 ## Música
 
--   `노래` Música/Canção
+- `노래` Música/Canção

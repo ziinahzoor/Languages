@@ -62,27 +62,27 @@
 
 ## Reflexivos
 
--   `Si` Se
+- `Si` Se
 
 ## Demonstrativos
 
--   `Ĉi tiu` Este/Esta
--   `Ĉi tio` Isto
--   `Tiu` Esse/Essa
--   `Tio` Isso
+- `Ĉi tiu` Este/Esta
+- `Ĉi tio` Isto
+- `Tiu` Esse/Essa
+- `Tio` Isso
 
 ## Interrogativos
 
--   `Kiu` Quem
--   `Kiel` Como
--   `Kion` Que
--   `Kie` Onde
--   `Kiom` Quanto/Quantos
+- `Kiu` Quem
+- `Kiel` Como
+- `Kion` Que
+- `Kie` Onde
+- `Kiom` Quanto/Quantos
 
 ## Indefinidos
 
--   `Oni` Alguém
-    -   Impessoal
--   `Ambaŭ` Ambos
--   `Iom` Alguns
--   `Tiom` Tanto/Tantos
+- `Oni` Alguém
+    - Impessoal
+- `Ambaŭ` Ambos
+- `Iom` Alguns
+- `Tiom` Tanto/Tantos

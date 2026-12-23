@@ -2,8 +2,8 @@
 
 ## La Naturo - Natureza
 
--   `Suno` Sol
+- `Suno` Sol
 
 ## Abstraktaj - Abstratos
 
--   `Nomo` Nome
+- `Nomo` Nome

@@ -2,4 +2,4 @@
 
 ## Casa e objetos
 
--   `किताब` Livro 🚺
+- `किताब` Livro 🚺

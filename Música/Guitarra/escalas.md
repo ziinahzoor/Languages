@@ -1,7 +1,7 @@
 # Escalas, Modos e Tonalidades
 
--   Cada modo consiste de uma forma ou configuração (Shape), conhecida também como "caixa" (Box). A casa ou nota onde se inicia essa forma define a tonalidade.
-    -   Ex.: A forma da escala maior de C (ou C em modo jônico), se inicia na corda 8ª casa da corda E, tendo sua tonalidade em C. Se ao invés disso usarmos a mesma forma iniciando na 10ª casa, ainda estaremos na escala maior e no modo jônico, porém na tonalidade de D.
+- Cada modo consiste de uma forma ou configuração (Shape), conhecida também como "caixa" (Box). A casa ou nota onde se inicia essa forma define a tonalidade.
+    - Ex.: A forma da escala maior de C (ou C em modo jônico), se inicia na corda 8ª casa da corda E, tendo sua tonalidade em C. Se ao invés disso usarmos a mesma forma iniciando na 10ª casa, ainda estaremos na escala maior e no modo jônico, porém na tonalidade de D.
 
 ## Formas dos modos
 

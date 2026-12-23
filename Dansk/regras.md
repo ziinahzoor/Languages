@@ -61,8 +61,8 @@
 
 ## Kønnene - Gênero ✴️
 
--   O dinamarquês possui o `fælleskøn` (comum) e o `intetkøn` (neutro).
--   Neste repositório, apenas os neutros serão explicitamente indicados.
+- O dinamarquês possui o `fælleskøn` (comum) e o `intetkøn` (neutro).
+- Neste repositório, apenas os neutros serão explicitamente indicados.
 
 ## Flertallet - Plural
 
@@ -72,8 +72,8 @@
 
 **São sufixados ao substantivo.**
 
--   `-en/-n` Singular comum
--   `-et/-t` Singular neutro
+- `-en/-n` Singular comum
+- `-et/-t` Singular neutro
 
 ### Ubestemt - Indefinidos
 
@@ -81,5 +81,5 @@
 
 **São usados apenas no singular.**
 
--   `En` Comum
--   `Et` Neutro
+- `En` Comum
+- `Et` Neutro

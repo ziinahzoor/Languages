@@ -1,5 +1,5 @@
 # Roupas
 
--   `Colla` Casaco/Capa
--   `Poco` Bolsa
--   `Hyapat` Sapato
+- `Colla` Casaco/Capa
+- `Poco` Bolsa
+- `Hyapat` Sapato

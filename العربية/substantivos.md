@@ -2,4 +2,4 @@
 
 ## Casa e objetos
 
--   `باب` Porta 🚹
+- `باب` Porta 🚹

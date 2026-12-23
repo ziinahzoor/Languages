@@ -2,15 +2,15 @@
 
 **_Ritmo_ (Rhythm) diz respeito à variedade de padrões e durações de eventos musicais (notas e pausas) e como eles são organizados no tempo ([métrica](#métrica)). O ritmo especifica quanto cada evento deve durar.**
 
--   O ritmo não tem a ver com a velocidade da música em si. O mesmo ritmo pode estar em velocidades diferentes.
+- O ritmo não tem a ver com a velocidade da música em si. O mesmo ritmo pode estar em velocidades diferentes.
 
 ## Tempo ou batida
 
 **_Tempo rítmico_, _batida_ ou _pulso_ (Beat) é um pulso periódico que ocorre na música. Pode ser _forte_ (Strong beat) ou _fraco_ (Weak beat).**
 
--   É a menor unidade de tempo na música.
--   Geralmente é representado por uma semínima.
--   A primeira batida de um [compasso](#compasso) também é chamada _tempo forte_ (Downbeat), enquanto a última também é chamada _tempo fraco_ (Upbeat). Nestes casos, estes conceitos serão referidos pelo seus nomes em inglês.
+- É a menor unidade de tempo na música.
+- Geralmente é representado por uma semínima.
+- A primeira batida de um [compasso](#compasso) também é chamada _tempo forte_ (Downbeat), enquanto a última também é chamada _tempo fraco_ (Upbeat). Nestes casos, estes conceitos serão referidos pelo seus nomes em inglês.
 
 > [!IMPORTANT]
 > É necessário entender que a batida e a nota são conceitos diferentes:
@@ -24,23 +24,23 @@
 
 **Uma _síncope_ ou _sincopa_ (Syncopation) é uma ênfase ou acentuação nos tempos fracos ou entre os tempos fortes (fora deles), causando certa surpresa na expectativa das batidas.**
 
--   Pode ser vista também como pausas ou elementos semelhantes nos tempos fortes da música.
--   Ao carregar um tempo fraco a um tempo forte é chamada _suspensão_ (Suspension).
--   Ao antecipar uma batida forte, deixando-a soar por um tempo, é chamada _antecipação_ (Antecipation).
+- Pode ser vista também como pausas ou elementos semelhantes nos tempos fortes da música.
+- Ao carregar um tempo fraco a um tempo forte é chamada _suspensão_ (Suspension).
+- Ao antecipar uma batida forte, deixando-a soar por um tempo, é chamada _antecipação_ (Antecipation).
 
 ## Métrica
 
 **_Métrica_, _metro_ ou _compasso_ (Meter) se refere à organização das batidas.**
 
--   A métrica pode ser classificada quanto à quantidade de tempos/batidas:
-    -   Compasso binário ou de dois tempos (Duple meter): Duas batidas. Ex.: forte-fraca.
-    -   Compasso ternário ou de três tempos (Triple meter): Três batidas. Ex.: forte-fraca-fraca.
-    -   Compasso quaternário ou de quatro tempos (Quadruple meter): Quatro batidas. Ex.: forte-fraca-meioforte-fraca.
-        -   É o mais comum na música ocidental.
--   A métrica também pode ser classificada quanto às divisão do tempo em notas:
-    -   Compasso simples (Simple meter): Cada tempo é dividido em duas notas. Geralmente representado por semínimas.
-    -   Compasso composto (Compound meter): Cada tempo é dividido em três notas. Geralmente representado por semínimas pontuadas.
-    -   Compasso ímpar (Odd meter): Possui tempos divididos em duas e três notas, ou seja, possui tempos simples e compostos.
+- A métrica pode ser classificada quanto à quantidade de tempos/batidas:
+    - Compasso binário ou de dois tempos (Duple meter): Duas batidas. Ex.: forte-fraca.
+    - Compasso ternário ou de três tempos (Triple meter): Três batidas. Ex.: forte-fraca-fraca.
+    - Compasso quaternário ou de quatro tempos (Quadruple meter): Quatro batidas. Ex.: forte-fraca-meioforte-fraca.
+        - É o mais comum na música ocidental.
+- A métrica também pode ser classificada quanto às divisão do tempo em notas:
+    - Compasso simples (Simple meter): Cada tempo é dividido em duas notas. Geralmente representado por semínimas.
+    - Compasso composto (Compound meter): Cada tempo é dividido em três notas. Geralmente representado por semínimas pontuadas.
+    - Compasso ímpar (Odd meter): Possui tempos divididos em duas e três notas, ou seja, possui tempos simples e compostos.
 
 ### Compasso
 
@@ -49,8 +49,8 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/4d/Music-bar.svg" alt="Indicação de compasso" style="width:10rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;
 "/>
 
--   As delimitações de cada compasso são marcadas por barras na partitura.
--   O compasso é abreviado por `m.`, ou no plural, `mm.`
+- As delimitações de cada compasso são marcadas por barras na partitura.
+- O compasso é abreviado por `m.`, ou no plural, `mm.`
 
 > [!IMPORTANT]
 > Na leitura da pauta, quando um acidente é utilizado, toda nota subsequente na mesma posição vertical deve ser executada como acidental (mesmo sem o acidente indicando), até o fim do compasso.
@@ -67,16 +67,16 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Music-timesig.svg" alt="Indicação de compasso" style="width:5rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;
 "/>
 
--   O número de cima define a quantidade de divisões da batida em cada compasso.
--   O número de baixo define a duração de cada divisão da batida. Ex.: 4 indica que cada divisão da batida tem a duração de uma semínima (uma quarta nota), 8 uma colcheia (uma oitava nota), etc.
--   A duração de cada batida, quando não especificada, é de uma semínima.
+- O número de cima define a quantidade de divisões da batida em cada compasso.
+- O número de baixo define a duração de cada divisão da batida. Ex.: 4 indica que cada divisão da batida tem a duração de uma semínima (uma quarta nota), 8 uma colcheia (uma oitava nota), etc.
+- A duração de cada batida, quando não especificada, é de uma semínima.
 
 <img src="../assets/images/batida.svg" alt="" style="width:25rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;
 "/>
 
--   Enquanto a divisão da batida se relaciona à indicação de compasso, a batida em si se relaciona à classificação do compasso: Se o número de cima é 2, 3 ou 4, o compasso é _simples_. Se for 6, 9 ou 12 é _composto_. Em ambos os casos, _binário_, _ternário_ e _quaternário_, respectivamente.
-    -   Na verdade, qualquer múltiplo de 3 maior que 3 é composto.
--   Geralmente, se o número de cima é 5, 7, 8, 10 ou 11, o compasso é _ímpar_.
+- Enquanto a divisão da batida se relaciona à indicação de compasso, a batida em si se relaciona à classificação do compasso: Se o número de cima é 2, 3 ou 4, o compasso é _simples_. Se for 6, 9 ou 12 é _composto_. Em ambos os casos, _binário_, _ternário_ e _quaternário_, respectivamente.
+    - Na verdade, qualquer múltiplo de 3 maior que 3 é composto.
+- Geralmente, se o número de cima é 5, 7, 8, 10 ou 11, o compasso é _ímpar_.
 
 <span>
 <img src="../assets/images/tempo-comum.svg" alt="Compasso comum" style="width:20rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;
@@ -85,7 +85,7 @@
 "/>
 </span>
 
--   A indicação 4/4 é chamada de _compasso comum_, e pode ser denotada por um "c". A indicação 2/2 é chamada _compasso cortado_ ou _alla brève_, e pode ser denotada por um "c" com uma barra vertical trespassada.
+- A indicação 4/4 é chamada de _compasso comum_, e pode ser denotada por um "c". A indicação 2/2 é chamada _compasso cortado_ ou _alla brève_, e pode ser denotada por um "c" com uma barra vertical trespassada.
 
 > [!TIP]
 > Em compassos simples o valor da batida corresponde à nota referente ao número de baixo. Ex.: Em 6/8, cada batida vale uma oitava nota.
@@ -100,7 +100,7 @@
 
 **As _quiálteras_ (Tuplets) são divisões da batida em mais ou menos partes (geralmente uma) que o permitido pela indicação de compasso. Geralmente são indicadas por um número acima da figura de duração.**
 
--   São nomeadas com a terminação `-ina`: duína, tercina, quartina, quintina, etc. Também podem ser nomeadas por `n-quiáltera`.
+- São nomeadas com a terminação `-ina`: duína, tercina, quartina, quintina, etc. Também podem ser nomeadas por `n-quiáltera`.
 
 ### Tercina
 

@@ -1,3 +1,3 @@
 # Roupas
 
--   `جاكيت` Jaqueta
+- `جاكيت` Jaqueta

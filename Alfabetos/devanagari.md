@@ -281,8 +281,8 @@
 	</tr>
 </table>
 
--   As vogais marcadas são consideradas vogais apenas no Hindi tradicional.
--   Vogais nasalizadas (pronunciadas como se houvese um "nh" antes) são marcadas pelo diacrítico `ँ`.
+- As vogais marcadas são consideradas vogais apenas no Hindi tradicional.
+- Vogais nasalizadas (pronunciadas como se houvese um "nh" antes) são marcadas pelo diacrítico `ँ`.
 
 ## Números
 
@@ -292,4 +292,4 @@
 
 ## Pontuação
 
--   O ponto final é dado por `।`.
+- O ponto final é dado por `।`.

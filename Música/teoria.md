@@ -15,10 +15,10 @@
 
 <img src="../assets/images/melody-harmony.png" alt="Diferença entre melodia e harmonia" style="width:25rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   A música também pode ser dividida em:
-    -   _Timbre_ (Timbre): características "concretas" do som. Depende do material do instrumento e a forma pela qual se interage com ele.
-    -   _Dinâmica_ (Dynamics): diz respeito à intensidade ou força com que um conjunto de notas deve ser executado.
-    -   _Forma_ (Form): é o padrão no qual os agrupamentos musicais são organizados e como eles se repetem.
+- A música também pode ser dividida em:
+    - _Timbre_ (Timbre): características "concretas" do som. Depende do material do instrumento e a forma pela qual se interage com ele.
+    - _Dinâmica_ (Dynamics): diz respeito à intensidade ou força com que um conjunto de notas deve ser executado.
+    - _Forma_ (Form): é o padrão no qual os agrupamentos musicais são organizados e como eles se repetem.
 
 ## Frequência
 
@@ -28,24 +28,24 @@
 
 **Sons vibram em frequências que soam diferentes ao ouvido. Algumas frequências específicas são utilizadas na música como unidades básicas de construção. Cada uma dessas frequências é chamada _altura_ (Pitch).**
 
--   Quanto maior a frequência, mais agudo o som é percebido.
--   Para qualquer altura, se dobrarmos ou dividirmos pela metade a sua frequência, o som será percebido como sendo o mesmo, porém mais agudo ou mais grave, respectivamente. A cada vez que dobramos a frequência, subimos uma _oitava_ (Octave) na altura, e a cada vez que diminuímos, descemos uma oitava.
-    -   Também podemos analisar a oitava como o intervalo de alturas até que uma se "repita".
+- Quanto maior a frequência, mais agudo o som é percebido.
+- Para qualquer altura, se dobrarmos ou dividirmos pela metade a sua frequência, o som será percebido como sendo o mesmo, porém mais agudo ou mais grave, respectivamente. A cada vez que dobramos a frequência, subimos uma _oitava_ (Octave) na altura, e a cada vez que diminuímos, descemos uma oitava.
+    - Também podemos analisar a oitava como o intervalo de alturas até que uma se "repita".
 
 > [!TIP]
 > A frequência padrão de afinação é de 440Hz. É chamada `Altura de Stuttgart` (Stuttgart pitch).
 
 ### Classe de Altura
 
--   Como as frequências são infinitas, uma determinada altura possui infinitas oitavas. Então, para nos referirmos a todos os sons que são múltiplos de uma altura, dizemos que estes compõem uma _classe de altura_ (Pitch class).
+- Como as frequências são infinitas, uma determinada altura possui infinitas oitavas. Então, para nos referirmos a todos os sons que são múltiplos de uma altura, dizemos que estes compõem uma _classe de altura_ (Pitch class).
 
 ## O Alfabeto Musical
 
--   Na música, utilizamos como base 12 classes de altura, que são comumente (apesar de não serem necessariamente a mesma coisa) chamadas de _notas_ (Notes). Para diferenciarmos essas classes, relacionamos cada uma a uma letra do alfabeto romano.
--   Das 12 classes utilizadas, 7 são frequências básicas com maior distinção sonora ao ouvido. Essas são nomeadas conforme as 7 primeiras letras: A, B, C, D, E, F e G.
-    -   Por ser mais familiar e edificante, a ordem mais reconhecida das classes é C, D, E, F, G, A e B. Essa ordem é denominada escala de C maior.
-    -   Naturalmente, após a última altura de uma classe em uma oitava, repetimos a primeira em uma oitava acima. É justamente pelo intervalo de 8 alturas (naturais) que as oitavas são chamadas assim.
--   Existe uma forma mnemônica de se referir às classes ou notas, utilizando sílabas para seu reconhecimento e memorização. Esta técnica é denominada _solfejo_ (Solfège).
+- Na música, utilizamos como base 12 classes de altura, que são comumente (apesar de não serem necessariamente a mesma coisa) chamadas de _notas_ (Notes). Para diferenciarmos essas classes, relacionamos cada uma a uma letra do alfabeto romano.
+- Das 12 classes utilizadas, 7 são frequências básicas com maior distinção sonora ao ouvido. Essas são nomeadas conforme as 7 primeiras letras: A, B, C, D, E, F e G.
+    - Por ser mais familiar e edificante, a ordem mais reconhecida das classes é C, D, E, F, G, A e B. Essa ordem é denominada escala de C maior.
+    - Naturalmente, após a última altura de uma classe em uma oitava, repetimos a primeira em uma oitava acima. É justamente pelo intervalo de 8 alturas (naturais) que as oitavas são chamadas assim.
+- Existe uma forma mnemônica de se referir às classes ou notas, utilizando sílabas para seu reconhecimento e memorização. Esta técnica é denominada _solfejo_ (Solfège).
 
 <table>
 	<tr>
@@ -109,7 +109,7 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/f/f4/Music-natural.svg" alt="Natural" style="width:5rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   O símbolo das notas naturais é o _bequadro_: `♮`.
+- O símbolo das notas naturais é o _bequadro_: `♮`.
 
 **As outras 5 notas estão entre cada par de notas naturais adjacentes, com exceção de B/C e E/F. Estas são chamadas _acidentais_ (Accidental).**
 
@@ -120,14 +120,14 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Music-doublesharp.svg" alt="Sustenido duplo" style="width:5rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 </span>
 
--   As notas acidentais também também são associadas às mesmas 7 letras do alfabeto, porém utilizam símbolos para a diferenciação das naturais.
--   As notas acidentais são divididas em:
-    -   Sustenida (Sharp): Consiste em subir uma altura (um semitom), ou seja, avançar para a próxima nota. O símbolo das notas sustenidas é: `♯`.
-        -   Dobrada sustenida/Sustenida dupla (Double sharp): Consiste em subir duas alturas (um tom), ou seja, avançar duas notas. O símbolo das notas sustenidas duplas é `𝄪` ou `♯♯`.
-    -   Bemol (Flat): Consiste em descer uma altura (um semitom), ou seja, retroceder para a nota anterior. O símbolo das notas bemóis é: `♭`.
-        -   Dobrada bemol/Bemol dupla (Double flat): Consiste em descer duas alturas (um tom), ou seja, retroceder duas notas. O símbolo das notas sustenidas duplas é `♭♭`.
--   A nota entre X e Y pode ser chamada tanto de X♯, quanto Y♭. Isso é chamado de _equivalência enarmônica_ (Enharmonic equivalence/enharmonic spelling).
--   Os símbolos em si, incluindo o bequadro, são chamados _acidentes_ (Accidentals).
+- As notas acidentais também também são associadas às mesmas 7 letras do alfabeto, porém utilizam símbolos para a diferenciação das naturais.
+- As notas acidentais são divididas em:
+    - Sustenida (Sharp): Consiste em subir uma altura (um semitom), ou seja, avançar para a próxima nota. O símbolo das notas sustenidas é: `♯`.
+        - Dobrada sustenida/Sustenida dupla (Double sharp): Consiste em subir duas alturas (um tom), ou seja, avançar duas notas. O símbolo das notas sustenidas duplas é `𝄪` ou `♯♯`.
+    - Bemol (Flat): Consiste em descer uma altura (um semitom), ou seja, retroceder para a nota anterior. O símbolo das notas bemóis é: `♭`.
+        - Dobrada bemol/Bemol dupla (Double flat): Consiste em descer duas alturas (um tom), ou seja, retroceder duas notas. O símbolo das notas sustenidas duplas é `♭♭`.
+- A nota entre X e Y pode ser chamada tanto de X♯, quanto Y♭. Isso é chamado de _equivalência enarmônica_ (Enharmonic equivalence/enharmonic spelling).
+- Os símbolos em si, incluindo o bequadro, são chamados _acidentes_ (Accidentals).
 
 > [!IMPORTANT]
 > Veja que não há notas acidentais entre B/C e entre E/F, portanto esses dois intervalos são de apenas uma altura, diferente do que acontece com todos os outros intervalos entre as notas naturais, que são de duas alturas.
@@ -138,20 +138,20 @@
 
 ### Notas específicas
 
--   A a frequência padrão de afinação de 440Hz é uma nota `A` denominada `A440`.
--   A nota `C` encontrada nas teclas no meio do piano é dita `C Central` (Middle C).
-    -   O C Central é o C anterior ao A440, ou seja, está 9 notas antes dele (ou 5 teclas brancas no piano).
-    -   Tem frequência aproximada de 261.626Hz.
--   Na guitarra, o C central pode ser encontrado nas 5 cordas mais grossas, considerando a afinação padrão:
+- A a frequência padrão de afinação de 440Hz é uma nota `A` denominada `A440`.
+- A nota `C` encontrada nas teclas no meio do piano é dita `C Central` (Middle C).
+    - O C Central é o C anterior ao A440, ou seja, está 9 notas antes dele (ou 5 teclas brancas no piano).
+    - Tem frequência aproximada de 261.626Hz.
+- Na guitarra, o C central pode ser encontrado nas 5 cordas mais grossas, considerando a afinação padrão:
 
 <img src="../assets/images/middle-c-guitar.png" alt="C Central na guitarra" style="width:25rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
 ### Notação científica
 
--   A notação científica de alturas é uma forma de identificar tanto a classe quanto a oitava de uma altura específica.
--   Consiste em utilizar uma letra para a classe (conforme o padrão já utilizado), e um número para referenciar a oitava.
--   A escala científica parte da frequência 16.3516Hz (nomeada C0), se estendendo indefinidamente.
--   Em notação científica, a A440 é chamada `A4`, e o C Central é chamado `C4`.
+- A notação científica de alturas é uma forma de identificar tanto a classe quanto a oitava de uma altura específica.
+- Consiste em utilizar uma letra para a classe (conforme o padrão já utilizado), e um número para referenciar a oitava.
+- A escala científica parte da frequência 16.3516Hz (nomeada C0), se estendendo indefinidamente.
+- Em notação científica, a A440 é chamada `A4`, e o C Central é chamado `C4`.
 
 > [!TIP]
 > [Veja [Clave](#clave) antes] Geralmente as oitavas de 0 a 3 são representadas na clave de Fá e as alturas acima de 3 na clave de Sol.
@@ -162,19 +162,19 @@
 
 **A _pauta_ ou _pentagrama_ (Staff/Stave) é uma série de cinco linhas com quatro espaços entre elas, onde a posição da [_cabeça da nota_](#valor-ou-duração) em determinada linha ou espaço indica a altura de uma nota.**
 
--   Alturas mais graves ficam nas posições inferiores enquanto alturas mais agudas ficam nas posições superiores.
+- Alturas mais graves ficam nas posições inferiores enquanto alturas mais agudas ficam nas posições superiores.
 
 <img src="https://upload.wikimedia.org/score/2/n/2nzjqq9pg5mdd7dhzdlug1dizngicg7/2nzjqq9p.png" alt="Notas Musicais" style="width:35rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   As posições da pauta consideram somente as notas naturais. Notas acidentais ficam na mesma posição das naturais, porém são denotadas com o acidente antes da figura da nota.
+- As posições da pauta consideram somente as notas naturais. Notas acidentais ficam na mesma posição das naturais, porém são denotadas com o acidente antes da figura da nota.
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/da/Music-sharp.svg" alt="Sustenido" style="width:5rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   Notas podem estar em faixas acima ou abaixo da pauta, e portanto podem ser colocadas em _linhas suplementares_ (Ledger lines).
+- Notas podem estar em faixas acima ou abaixo da pauta, e portanto podem ser colocadas em _linhas suplementares_ (Ledger lines).
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/ac/Music-ledger.svg" alt="Linhas suplementares" style="width:10rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   O fim de uma música é indicado com uma _barra final_ (End bar line), duas barras paralelas onde a direita é mais grossa:
+- O fim de uma música é indicado com uma _barra final_ (End bar line), duas barras paralelas onde a direita é mais grossa:
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Music-endbar.svg" alt="Barra final" style="width:10rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
@@ -184,12 +184,12 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Music_clefs.svg" alt="Claves" style="width:50rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   Clave de Sol (Treble Clef) é chamada assim porque seu desenho gira em torno da linha onde G se encontra na pauta.
-    -   O C Central se encontra na primeira linha suplementar inferior.
--   Clave de Fá (Bass Clef) é chamada assim porque F se encontra na linha entre seus dois pontos na pauta.
-    -   O C Central se encontra na primeira linha suplementar superior.
--   Clave de Dó (Alto/Tenor/Mezzo-soprano/Soprano Clef) é chamada assim porque C se encontra na linha entre seus dois pontos na pauta.
--   Grande pauta/Clave dupla (Grand staff/Great stave) é a união das claves de sol (acima) e fá (abaixo). Geralmente usada nas representações de piano. Note que C fica na linha suplementar entre as claves.
+- Clave de Sol (Treble Clef) é chamada assim porque seu desenho gira em torno da linha onde G se encontra na pauta.
+    - O C Central se encontra na primeira linha suplementar inferior.
+- Clave de Fá (Bass Clef) é chamada assim porque F se encontra na linha entre seus dois pontos na pauta.
+    - O C Central se encontra na primeira linha suplementar superior.
+- Clave de Dó (Alto/Tenor/Mezzo-soprano/Soprano Clef) é chamada assim porque C se encontra na linha entre seus dois pontos na pauta.
+- Grande pauta/Clave dupla (Grand staff/Great stave) é a união das claves de sol (acima) e fá (abaixo). Geralmente usada nas representações de piano. Note que C fica na linha suplementar entre as claves.
 
 > [!NOTE]
 > Um "8" acima ou abaixo da clave indica que a pauta deve ser executada uma oitava acima ou abaixo, respectivamente. Um "15" nas mesmas posições indica duas oitavas.
@@ -203,12 +203,12 @@
 	<img src="https://upload.wikimedia.org/wikipedia/commons/f/f2/Music-keysigsharp.svg" alt="Claves" style="width:10rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 </span>
 
--   Ex.: Ao tocar a escala de G, que possui F#, podemos indicar pela armadura que toda nota F deve ser tocada como F♯, ao invés de marcar cada F como F♯.
--   Na armadura, os bemóis devem vir horizontalmente na ordem `B-E-A-D-G-C-F`, enquanto os sustenidos devem vir na ordem inversa `F-C-G-D-A-E-B`. [Veja mais em [Círculo de Quintas](escalas.md/#círculo-de-quintas)]
--   A armadura define a leitura de toda as instâncias de determinada classe de altura, independente da oitava. Por exemplo, considerando a clave de Sol, se marcarmos na armadura um acidente no F na primeira linha superior, o F no primeiro espaço inferior da pauta também deve ser lido como uma nota acidental.
--   Ao mudar a armadura durante a música, deve-se usar acidentes para "cancelar" acidentes anteriores.
--   Uma armadura nunca vai ter bemois e sustenidos simultaneamente.
--   Pela armadura de clave, é possível [calcular quantos acidentais outras escalas possuem a partir de uma escala base](https://www.musictheory.net/lessons/25).
+- Ex.: Ao tocar a escala de G, que possui F#, podemos indicar pela armadura que toda nota F deve ser tocada como F♯, ao invés de marcar cada F como F♯.
+- Na armadura, os bemóis devem vir horizontalmente na ordem `B-E-A-D-G-C-F`, enquanto os sustenidos devem vir na ordem inversa `F-C-G-D-A-E-B`. [Veja mais em [Círculo de Quintas](escalas.md/#círculo-de-quintas)]
+- A armadura define a leitura de toda as instâncias de determinada classe de altura, independente da oitava. Por exemplo, considerando a clave de Sol, se marcarmos na armadura um acidente no F na primeira linha superior, o F no primeiro espaço inferior da pauta também deve ser lido como uma nota acidental.
+- Ao mudar a armadura durante a música, deve-se usar acidentes para "cancelar" acidentes anteriores.
+- Uma armadura nunca vai ter bemois e sustenidos simultaneamente.
+- Pela armadura de clave, é possível [calcular quantos acidentais outras escalas possuem a partir de uma escala base](https://www.musictheory.net/lessons/25).
 
 > [!TIP]
 > A armadura de clave quase sempre indica a tonalidade da música.
@@ -220,19 +220,19 @@
 > [!TIP]
 > Pode-se pensar na altura como a localização imaginária da nota (seu conceito abstrato) e na nota como a execução da altura (seu conceito "concreto").
 
--   A nota é a execução do som de uma altura por determinada duração.
+- A nota é a execução do som de uma altura por determinada duração.
 
 ### Valor ou Duração
 
--   Uma nota (sua duração mais específicamente) é representada por uma figura de duração:
+- Uma nota (sua duração mais específicamente) é representada por uma figura de duração:
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Parts_of_a_musical_note.svg" alt="Figura de duração" style="width:10rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   1: Colchete (Flag). 2: Haste (Stem). 3: Cabeça de nota (Notehead).
-    -   As cabeças podem ser abertas (sem preenchimento) ou fechadas (preenchidas).
--   Na pauta, partindo da linha intermediária para cima, a haste das figuras de duração em relação à cabeça aponta para baixo.
--   As figuras de duração possuem relação direta com o [rítmo](ritmo.md), portanto é interessante conhecer os conceitos básicos, como a batida/tempo e o compasso antes.
--   Notas podem durar uma batida inteira, várias batidas ou até mesmo serem menores que uma batida.
+- 1: Colchete (Flag). 2: Haste (Stem). 3: Cabeça de nota (Notehead).
+    - As cabeças podem ser abertas (sem preenchimento) ou fechadas (preenchidas).
+- Na pauta, partindo da linha intermediária para cima, a haste das figuras de duração em relação à cabeça aponta para baixo.
+- As figuras de duração possuem relação direta com o [rítmo](ritmo.md), portanto é interessante conhecer os conceitos básicos, como a batida/tempo e o compasso antes.
+- Notas podem durar uma batida inteira, várias batidas ou até mesmo serem menores que uma batida.
 
 **As figuras de duração e suas durações, onde a unidade de tempo referencial é um compasso:**
 
@@ -261,35 +261,35 @@
 	</tr>
 </table>
 
--   Cada uma tem exatamente metade da duração da anterior. A semibreve dura todo o compasso.
--   Também existe a Breve (Double whole/Breve):
+- Cada uma tem exatamente metade da duração da anterior. A semibreve dura todo o compasso.
+- Também existe a Breve (Double whole/Breve):
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Double_whole_note.svg" alt="Breve" style="width:2rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
 #### Travessões
 
--   A partir da colcheia, notas podem ser unidas através de um _travessão_ (Beam) para clarificar a métrica. Ainda assim, são tocadas da mesma forma:
+- A partir da colcheia, notas podem ser unidas através de um _travessão_ (Beam) para clarificar a métrica. Ainda assim, são tocadas da mesma forma:
 
 <img src="../assets/images/notas-unidas.svg" alt="Nota unida" style="width:25rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   Em notas com travessão, a orientação vertical da figura segue a orientação da nota mais distante da linha intermediária.
+- Em notas com travessão, a orientação vertical da figura segue a orientação da nota mais distante da linha intermediária.
 
 #### Notas pontuadas
 
--   As _notas pontuadas_ (Dotted notes) são denotadas por um ponto (Augmentation dot) e aumentam sua duração em metade da duração atual.
+- As _notas pontuadas_ (Dotted notes) são denotadas por um ponto (Augmentation dot) e aumentam sua duração em metade da duração atual.
 
 <img src="../assets/images/nota-pontuada.svg" alt="Nota pontuada" style="width:25rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   Cada ponto equivale a aumentar a duração em metade da nota anterior. Ou seja, dois pontos em uma mínima seria `mínima + semínima + colcheia`.
+- Cada ponto equivale a aumentar a duração em metade da nota anterior. Ou seja, dois pontos em uma mínima seria `mínima + semínima + colcheia`.
 
 #### Notas ligadas
 
--   As _notas ligadas_ (Tied notes) são duas notas ligadas por uma ligadura/arco (Tenuto tie), onde a primeira é a nota tocada e a segunda é a duração em que a primeira é aumentada.
+- As _notas ligadas_ (Tied notes) são duas notas ligadas por uma ligadura/arco (Tenuto tie), onde a primeira é a nota tocada e a segunda é a duração em que a primeira é aumentada.
 
 <img src="../assets/images/notas-ligadas.svg" alt="Pauta Musical" style="width:25rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   Geralmente são utilizadas pra manter uma nota soando entre um compasso e outro.
--   A ligadura (tie) não deve ser confundida com a ligadura de expressão (slur). A primeira é sempre executada na mesma altura.
+- Geralmente são utilizadas pra manter uma nota soando entre um compasso e outro.
+- A ligadura (tie) não deve ser confundida com a ligadura de expressão (slur). A primeira é sempre executada na mesma altura.
 
 > [!TIP]
 > Veja que as notas relacionadas por ligaduras quase sempre terão durações diferentes, pois se tivessem a mesma duração a ligadura poderia ser escrita como uma única nota de maior duração. A exceção mais comum é a extensão da nota para outro compasso.
@@ -300,21 +300,21 @@
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Music_rests.svg" alt="Pausas" style="width:50rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
--   Pausas também podem ser pontuadas.
--   Não podem ser ligadas.
+- Pausas também podem ser pontuadas.
+- Não podem ser ligadas.
 
 ## Intervalos
 
 **Um _intervalo_ (Interval) é a distância percebida entre duas alturas/notas.**
 
--   Intervalos funcionam de maneira circular: Com as 12 notas, existem 13 intervalos básicos entre notas adjacentes.
--   Os intervalos são medidos em:
-    -   Semitom (Semitone/Half step): intervalo entre duas notas adjacentes. Ex.: `A` e `A♯`, `A♯` e `B`, `B` e `C`, etc.
-        -   É classificado como uma segunda menor.
-        -   É o menor intervalo possível.
-    -   Tom (Tone/Whole step): intervalo que consiste de dois semitons. Ex.: `A` e `B`, `B` e `C♯`, `C♯` e `D♯`.
-        -   É classificado como uma segunda maior.
-    -   Oitava (Octave): intervalo que consiste de doze semitons ou oito notas naturais.
+- Intervalos funcionam de maneira circular: Com as 12 notas, existem 13 intervalos básicos entre notas adjacentes.
+- Os intervalos são medidos em:
+    - Semitom (Semitone/Half step): intervalo entre duas notas adjacentes. Ex.: `A` e `A♯`, `A♯` e `B`, `B` e `C`, etc.
+        - É classificado como uma segunda menor.
+        - É o menor intervalo possível.
+    - Tom (Tone/Whole step): intervalo que consiste de dois semitons. Ex.: `A` e `B`, `B` e `C♯`, `C♯` e `D♯`.
+        - É classificado como uma segunda maior.
+    - Oitava (Octave): intervalo que consiste de doze semitons ou oito notas naturais.
 
 > [!NOTE]
 > Em inglês, `step` também pode significar o intervalo entre uma linha e um espaço adjacentes na pauta. Neste conceito, o `step` não é necessariamente a mesma coisa de um semitom.
@@ -323,10 +323,10 @@
 
 #### Tamanho
 
--   Corresponde à quantidade de notas entre duas notas. Ex.: A e C = 3 (ou terça). A → B → C.
--   Acidentes não são considerados: Tamanho(A-C) = Tamanho(A-C♯).
-    -   Portanto também note que, apesar da equivalência enarmônica, Tamanho(A-C♯) != Tamanho(A-D♭). O primeiro é uma terça e o segundo uma quarta.
--   O tamanho entre uma nota e ela mesma é determinado _uníssono_ (Unison), mas não consiste de um intervalo de fato.
+- Corresponde à quantidade de notas entre duas notas. Ex.: A e C = 3 (ou terça). A → B → C.
+- Acidentes não são considerados: Tamanho(A-C) = Tamanho(A-C♯).
+    - Portanto também note que, apesar da equivalência enarmônica, Tamanho(A-C♯) != Tamanho(A-D♭). O primeiro é uma terça e o segundo uma quarta.
+- O tamanho entre uma nota e ela mesma é determinado _uníssono_ (Unison), mas não consiste de um intervalo de fato.
 
 <table>
 	<tr>
@@ -361,18 +361,18 @@
 	</tr>
 </table>
 
--   Intervalos maiores seguem a ordem.
+- Intervalos maiores seguem a ordem.
 
 #### Qualidade
 
--   Determina se um intervalo de determinada quantidade é dividido pelo número de semitons entre as notas.
--   Acidentes devem ser considerados.
--   _Perfeito_ (Perfect): É estável e único, não se divide. Ex.: Uníssono, quartas, quintas e oitavas. Representado por `P`
--   _Imperfeito_ (Imperfect): Se divide em duas qualidades com características distintas. Ex.: Segundas, terças, sextas e sétimas.
-    -   _Maior_ (Major): Um semitom maior que o correspondente menor. Representado por `M`
-    -   _Menor_ (Minor): Um semitom menor que o correspondente maior. Representado por `m`.
--   _Aumentado_ (Augmented): Um semitom maior que um intervalo perfeito ou maior. Representado por `A`.
--   _Diminuto_ (Diminished): Um semitom menor que um intervalo perfeito ou menor. Representado por `d`.
+- Determina se um intervalo de determinada quantidade é dividido pelo número de semitons entre as notas.
+- Acidentes devem ser considerados.
+- _Perfeito_ (Perfect): É estável e único, não se divide. Ex.: Uníssono, quartas, quintas e oitavas. Representado por `P`
+- _Imperfeito_ (Imperfect): Se divide em duas qualidades com características distintas. Ex.: Segundas, terças, sextas e sétimas.
+    - _Maior_ (Major): Um semitom maior que o correspondente menor. Representado por `M`
+    - _Menor_ (Minor): Um semitom menor que o correspondente maior. Representado por `m`.
+- _Aumentado_ (Augmented): Um semitom maior que um intervalo perfeito ou maior. Representado por `A`.
+- _Diminuto_ (Diminished): Um semitom menor que um intervalo perfeito ou menor. Representado por `d`.
 
 <table>
 	<tr>
@@ -421,28 +421,28 @@
 
 ### Extensão
 
--   _Simples_ (Simple): menor que uma oitava.
--   _Composto_ (Compound): maior que uma oitava. Ex.: Uma décima também pode ser chamada terça composta.
+- _Simples_ (Simple): menor que uma oitava.
+- _Composto_ (Compound): maior que uma oitava. Ex.: Uma décima também pode ser chamada terça composta.
 
 ### Sonoridade
 
--   _Harmônico_ (Harmonic) ou _vertical_: duas notas são tocadas simultaneamente.
--   _Melódico_ (Melodic) ou _horizontal_: duas notas são tocadas separadamente.
+- _Harmônico_ (Harmonic) ou _vertical_: duas notas são tocadas simultaneamente.
+- _Melódico_ (Melodic) ou _horizontal_: duas notas são tocadas separadamente.
 
 ### Tensão
 
--   _Consoante_ (Consonant): intervalo em que os sons são estáveis e harmonioso, ou seja, combinam, parecem ser o mesmo. Ex.: oitavas.
-    -   Os intervalos perfeitos costumam soar mais consoantes.
-    -   Na harmonia costumam ser considerados consoantes os uníssonos, terças, quintas, sextas e oitavas.
--   _Dissonante_ (Dissonant): intervalo em que os sons são distintos e não parecem combinar. Ex.: semitons.
-    -   Os intervalos imperfeitos costumam soar mais dissonantes.
-    -   Na harmonia costumam ser consideradas dissonantes as segundas, quartas, sétimas e o trítono.
+- _Consoante_ (Consonant): intervalo em que os sons são estáveis e harmonioso, ou seja, combinam, parecem ser o mesmo. Ex.: oitavas.
+    - Os intervalos perfeitos costumam soar mais consoantes.
+    - Na harmonia costumam ser considerados consoantes os uníssonos, terças, quintas, sextas e oitavas.
+- _Dissonante_ (Dissonant): intervalo em que os sons são distintos e não parecem combinar. Ex.: semitons.
+    - Os intervalos imperfeitos costumam soar mais dissonantes.
+    - Na harmonia costumam ser consideradas dissonantes as segundas, quartas, sétimas e o trítono.
 
 ### Inversões
 
 **Uma _inversão de intervalo_ (Interval inversion) consiste em aumentar a menor das duas notas em uma oitava.**
 
--   As tabelas a seguir demonstram os resultados das inversões. Note que a inversão pode ser de qualquer um dos lados.
+- As tabelas a seguir demonstram os resultados das inversões. Note que a inversão pode ser de qualquer um dos lados.
 
 <table>
 	<thead>

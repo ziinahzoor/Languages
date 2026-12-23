@@ -2,16 +2,16 @@
 
 ## بَيت - Casa
 
--   `كَراج` Garagem
+- `كَراج` Garagem
 
 ## Países
 
 **Países e cidades são sempre femininos.**
 
--   `كوبا` Cuba
--   `بيرو` Peru
--   `` Azerbaijão
-    -   `باكو` Bacu
--   `` Senegal
-    -   `داكار` Dacar
--   `كوريا` Coreia do Sul
+- `كوبا` Cuba
+- `بيرو` Peru
+- `` Azerbaijão
+    - `باكو` Bacu
+- `` Senegal
+    - `داكار` Dacar
+- `كوريا` Coreia do Sul

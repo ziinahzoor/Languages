@@ -2,8 +2,8 @@
 
 ## Casa e objetos
 
--   `Lei` Grinalda
+- `Lei` Grinalda
 
 ## Abstratos
 
--   `ʻŌlelo` Palavra/Linguagem
+- `ʻŌlelo` Palavra/Linguagem

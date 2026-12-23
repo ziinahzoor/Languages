@@ -1,4 +1,4 @@
 # Pronominerne - Pronomes ✴️
 
--   `Jeg` Eu
--   `Du` Tu
+- `Jeg` Eu
+- `Du` Tu

@@ -1,39 +1,39 @@
 # I Posti - Lugares
 
--   `Teatro`
--   `Banca` Banco 🚺
--   `Pizzeria` Pizzaria
--   `Ristorante` Restaurante
--   `Negozio` Loja 🚹
--   `Piazza` Praça
--   `Chiesa` Igreja
--   `Bar` Bar/Café
--   `Farmacia` Farmácia
--   `Supermercato` Supermercado
--   `Stazione` Estação
--   `Spazio` Espaço
--   `Parco` Parque
--   `Hotel`
--   `Aeroporto`
--   `Camerino` Camarim/Vestiário
--   `Ospedale` Hospital
+- `Teatro`
+- `Banca` Banco 🚺
+- `Pizzeria` Pizzaria
+- `Ristorante` Restaurante
+- `Negozio` Loja 🚹
+- `Piazza` Praça
+- `Chiesa` Igreja
+- `Bar` Bar/Café
+- `Farmacia` Farmácia
+- `Supermercato` Supermercado
+- `Stazione` Estação
+- `Spazio` Espaço
+- `Parco` Parque
+- `Hotel`
+- `Aeroporto`
+- `Camerino` Camarim/Vestiário
+- `Ospedale` Hospital
 
 ## Casa
 
--   `Bagno` Banheiro
--   `Stanza` Quarto/Cômodo 🚺
+- `Bagno` Banheiro
+- `Stanza` Quarto/Cômodo 🚺
 
 ## Lugares Relativos
 
--   `Qui` Aqui
--   `Ci` Aqui/Lá
--   `Lì` Alí
--   `Là` Lá
+- `Qui` Aqui
+- `Ci` Aqui/Lá
+- `Lì` Alí
+- `Là` Lá
 
 ## L'Italia - Itália
 
--   `Milano` Milão
--   `Roma`
+- `Milano` Milão
+- `Roma`
 
 ## I Paesi - Países
 
@@ -43,37 +43,37 @@
 
 ### Americal del Nord - América do Norte
 
--   `Canada` Canadá
--   `Messico` México
--   `Stati Uniti` Estados Unidos
+- `Canada` Canadá
+- `Messico` México
+- `Stati Uniti` Estados Unidos
 
 ### America del Sud - América do Sul
 
--   `Argentina`
--   `Brasile` Brasil
+- `Argentina`
+- `Brasile` Brasil
 
 ### Europa
 
--   `Città del Vaticano/Vaticano` Vaticano
--   `Regno Unito` Reino Unido
-    -   `Inghilterra` Inglaterra
-        -   `Londra` Londres 🚺
-    -   `Scozia` Escócia
--   `Belgio` Bélgica 🚹
--   `Francia` França
--   `Germania` Alemanha
--   `Portogallo` Portugal
--   `Spagna` Espanha
--   `Svezia` Suécia
--   `Ucraina` Ucrânia
+- `Città del Vaticano/Vaticano` Vaticano
+- `Regno Unito` Reino Unido
+    - `Inghilterra` Inglaterra
+        - `Londra` Londres 🚺
+    - `Scozia` Escócia
+- `Belgio` Bélgica 🚹
+- `Francia` França
+- `Germania` Alemanha
+- `Portogallo` Portugal
+- `Spagna` Espanha
+- `Svezia` Suécia
+- `Ucraina` Ucrânia
 
 ### Ásia
 
--   `Russia` Rússia
--   `Cina` China
--   `Corea del Sud` Coreia do Sul
--   `Giappone` Japão
+- `Russia` Rússia
+- `Cina` China
+- `Corea del Sud` Coreia do Sul
+- `Giappone` Japão
 
 ### África
 
--   `Sudafrica` África do Sul
+- `Sudafrica` África do Sul

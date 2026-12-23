@@ -1,5 +1,5 @@
 # Djuren - Animais ✴️
 
--   `Hund` Cachorro
--   `Katt` Gato
--   `Fisk` Peixe
+- `Hund` Cachorro
+- `Katt` Gato
+- `Fisk` Peixe

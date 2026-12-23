@@ -1,16 +1,16 @@
 # Pronomenen - Pronomes ✴️
 
--   `Jag` Eu
--   `Du` Tu
--   `Han` Ele
--   `Hon` Ela
+- `Jag` Eu
+- `Du` Tu
+- `Han` Ele
+- `Hon` Ela
 
 ## Personliga - Pessoais
 
 ## Possessiva - Possessivos
 
--   `Min` Meu
--   `Din` Seu
+- `Min` Meu
+- `Din` Seu
 
 ## Demonstrativa - Demonstrativos
 

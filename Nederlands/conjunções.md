@@ -1,4 +1,4 @@
 # De Voegwoorden - Conjunções
 
--   `En` E
--   `Of` Ou
+- `En` E
+- `Of` Ou

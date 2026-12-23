@@ -1,4 +1,4 @@
 # Frases
 
--   `Aloha` Oi/Olá
--   `Mahalo` Obrigado
+- `Aloha` Oi/Olá
+- `Mahalo` Obrigado

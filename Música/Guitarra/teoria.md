@@ -11,11 +11,11 @@
 
 ## Arpejo
 
--   Consiste em tocar as notas de um acorde separadamente ao invés de todas de uma vez.
+- Consiste em tocar as notas de um acorde separadamente ao invés de todas de uma vez.
 
 ## Afinação
 
--   A _afinação padrão_ (Standard tuning) segue, da corda mais baixa (grossa) para a mais alta (fina): E-A-D-G-B-E.
+- A _afinação padrão_ (Standard tuning) segue, da corda mais baixa (grossa) para a mais alta (fina): E-A-D-G-B-E.
 
 > [!TIP]
 > Na guitarra, diferente de outros instrumentos de corda como os instrumentos orientais, segue uma afinação baseada em intervalos de quarta perfeita entre uma corda aberta e outra (exceto de G para B, que é uma terça maior), ao invés de uma afinação baseada em quintas perfeitas. Isso reduz a movimentação das mãos, permitindo maior fluidez entre as casas e as cordas.

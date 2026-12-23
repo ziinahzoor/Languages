@@ -1,5 +1,5 @@
 # Konjunktionerne - Conjunções
 
--   `Og` E
+- `Og` E
 
 # Interjektionerne - Interjeições

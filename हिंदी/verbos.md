@@ -1,3 +1,3 @@
 # Verbos
 
--   `होना` Ser/Estar
+- `होना` Ser/Estar

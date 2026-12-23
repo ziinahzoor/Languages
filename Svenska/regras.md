@@ -61,22 +61,22 @@
 
 ## Genusen - Gênero ✴️
 
--   O sueco possui o `utrum` (comum) e o `neutrum` (neutro).
--   Neste repositório, apenas os neutros serão explicitamente indicados.
+- O sueco possui o `utrum` (comum) e o `neutrum` (neutro).
+- Neste repositório, apenas os neutros serão explicitamente indicados.
 
 ## Pluralen - Plural
 
--   Primeira declensão: Comuns terminados em `-a` → `-or`
-    -   Também existem alguns terminados em consoante.
--   Segunda declensão: Outros comuns → `-ar`
--   Terceira declensão: Comuns e neutros → `-er`
-    -   `-r` se terminado em vogal.
--   Quarta declensão: Neutros terminados em vogal → `-n`
--   Quinta declensão: Plural é igual ao singular.
+- Primeira declensão: Comuns terminados em `-a` → `-or`
+    - Também existem alguns terminados em consoante.
+- Segunda declensão: Outros comuns → `-ar`
+- Terceira declensão: Comuns e neutros → `-er`
+    - `-r` se terminado em vogal.
+- Quarta declensão: Neutros terminados em vogal → `-n`
+- Quinta declensão: Plural é igual ao singular.
 
 ## Genitiven - Genitivo
 
--   O genitivo pode ser formado ao adicionar `-s` à palavra.
+- O genitivo pode ser formado ao adicionar `-s` à palavra.
 
 ## Artiklarna - Artigos
 
@@ -84,19 +84,19 @@
 
 **São sufixados ao substantivo.**
 
--   `-en/-n` Singular comum
--   `-et/-t` Singular neutro
--   `-na` Plural das três primeiras declensões
--   `-a` Plural da quarta declensão
--   `-en` Plural da quinta declensão
+- `-en/-n` Singular comum
+- `-et/-t` Singular neutro
+- `-na` Plural das três primeiras declensões
+- `-a` Plural da quarta declensão
+- `-en` Plural da quinta declensão
 
 #### Dubbel bestämdhet - Dupla determinação
 
 **Artigos definidos usados quando o substantivo é qualificado por um adjetivo ou numeral. São usados antes do determinante.**
 
--   `Den` Singular comum
--   `Det` Singular neutro
--   `De` Plural
+- `Den` Singular comum
+- `Det` Singular neutro
+- `De` Plural
 
 ### Obestämda - Indefinidos
 
@@ -104,5 +104,5 @@
 
 **São usados apenas no singular.**
 
--   `En` Comum
--   `Ett` Neutro
+- `En` Comum
+- `Ett` Neutro

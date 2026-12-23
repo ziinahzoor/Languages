@@ -51,10 +51,10 @@
 <!-- prettier-ignore-start -->
 > [!NOTE]
 > **Em partes da Bélgica e da Suiça são utilizadas algumas outras alternativas:**
-> -   `Septante` Setenta
-> -   `Huitante` Oitenta
+> - `Septante` Setenta
+> - `Huitante` Oitenta
 >       - `Octante` Oitenta (Acádia - Canadá)
-> -   `Nonante` Noventa
+> - `Nonante` Noventa
 <!-- prettier-ignore-end -->
 
 ## Ordinaux - Ordinais

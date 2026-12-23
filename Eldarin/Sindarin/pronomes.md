@@ -75,4 +75,4 @@
 > [!IMPORTANT]
 > ◆ Denota formas especulativas.
 
--   O pronome possessivo vem depois do que é possuído e sofre mutação suave.
+- O pronome possessivo vem depois do que é possuído e sofre mutação suave.

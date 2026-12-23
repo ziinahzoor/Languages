@@ -1,4 +1,4 @@
 # Tempo
 
--   `За́втра` Amanhã
--   `Ве́чер` Anoitecer
+- `За́втра` Amanhã
+- `Ве́чер` Anoitecer

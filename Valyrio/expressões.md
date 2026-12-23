@@ -1,3 +1,3 @@
 # Expressões
 
--   `Kessa` Será/Assim será
+- `Kessa` Será/Assim será

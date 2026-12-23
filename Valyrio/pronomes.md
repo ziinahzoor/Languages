@@ -99,16 +99,16 @@
 > [!TIP]
 > Os pronomes possessivos são apenas as contrapartes terrestres dos retos.
 
--   Note que os reflexivos também podem ser conjugados.
+- Note que os reflexivos também podem ser conjugados.
 
 ## Interrogativos Singulares
 
--   `Skoro syt` Por que
-    -   `Skorio syt` Forma alternativa
-    -   `Skorȳso` Instrumental/Comitativo de `Skorion`
--   `Skorlūs` Que tipo
--   `Skorverdon` Quanto/Quantos
-    -   Geralmente se usa com o substantivo no genitivo.
+- `Skoro syt` Por que
+    - `Skorio syt` Forma alternativa
+    - `Skorȳso` Instrumental/Comitativo de `Skorion`
+- `Skorlūs` Que tipo
+- `Skorverdon` Quanto/Quantos
+    - Geralmente se usa com o substantivo no genitivo.
 
 ## Demonstrativos e Interrogativos
 
@@ -195,10 +195,10 @@
 > [!NOTE]
 > Seguem a estrutura:
 >
-> -   `Tolv-` Todos (Universal)
-> -   `Mir-` Algum (Existencial)
-> -   `Dōr-` Nenhum (Negativo)
-> -   `Tol-` Outro/Mais um (Alternativo)
+> - `Tolv-` Todos (Universal)
+> - `Mir-` Algum (Existencial)
+> - `Dōr-` Nenhum (Negativo)
+> - `Tol-` Outro/Mais um (Alternativo)
 
 <table>
 	<thead>
@@ -253,9 +253,9 @@
 	</tr>
 </table>
 
--   `Olvie` Muitos
--   `Dorolvie` Poucos
--   `Dōrī` Nunca
--   `Tolkydoso` De outra maneira
+- `Olvie` Muitos
+- `Dorolvie` Poucos
+- `Dōrī` Nunca
+- `Tolkydoso` De outra maneira
 
 ## Relativos

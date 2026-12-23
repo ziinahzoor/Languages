@@ -27,7 +27,7 @@
 | Ψ        | ψ         | ps             | Psi                | Ψι              |
 | Ω        | ω         | o              | Ômega              | Ωμέγα           |
 
--   As vogais são `α`, `ε`, `η`, `ι`, `ο`, `υ` e `ω`.
+- As vogais são `α`, `ε`, `η`, `ι`, `ο`, `υ` e `ω`.
 
 > [!IMPORTANT]
 > O sigma minúsculo tem duas variações minúsculas. `ς` é usada no fim da palavra e `σ` em qualquer outra posição.

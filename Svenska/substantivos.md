@@ -2,13 +2,13 @@
 
 ## Casa e objetos
 
--   `Bord` Mesa ✴️
--   `Glas` Copo ✴️
+- `Bord` Mesa ✴️
+- `Glas` Copo ✴️
 
 ## Compras
 
--   `Meny` Cardápio
+- `Meny` Cardápio
 
 ## Atividades
 
--   `Jobb` Trabalho ✴️
+- `Jobb` Trabalho ✴️

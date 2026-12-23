@@ -132,16 +132,16 @@
 
 ## Determinantes e Demonstrativos
 
--   `Э́тот` Este
--   `Э́ти` Esta
--   `Э́то` Este/Esta ✴️
+- `Э́тот` Este
+- `Э́ти` Esta
+- `Э́то` Este/Esta ✴️
 
 ## Interrogativos
 
--   `Что` O que
--   `Где` Onde
--   `Кто` Quem
+- `Что` O que
+- `Где` Onde
+- `Кто` Quem
 
 ## Indefinidos
 
--   `Всё` Tudo
+- `Всё` Tudo

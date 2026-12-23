@@ -2,4 +2,4 @@
 
 ## Demonstrativos e Determinantes
 
--   `이` Este
+- `이` Este

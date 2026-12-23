@@ -1,4 +1,4 @@
 # Pessoas
 
--   `mang` Soldado
--   `tej` Cientista
+- `mang` Soldado
+- `tej` Cientista

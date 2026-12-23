@@ -1,5 +1,5 @@
 # La Personoj - Pessoas
 
--   `Viro` Homem
--   `Virino` Mulher
--   `Komencanto` Iniciante
+- `Viro` Homem
+- `Virino` Mulher
+- `Komencanto` Iniciante

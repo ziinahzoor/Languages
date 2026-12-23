@@ -2,39 +2,39 @@
 
 ## Cabeça
 
--   `Καπέλο` Chapéu ✴️
+- `Καπέλο` Chapéu ✴️
 
 ## Corpo
 
--   `Πουκάμισο` Camisa ✴️
--   `Κοντομάνικος` Camiseta 🚹
--   `Μπλούζα` Blusa
--   `Παλτό` Casaco ✴️
--   `Φόρεμα` Vestido ✴️
--   `Κουστούμι/Κοστούμι` Terno/Traje ✴️
--   `Γραβάτα` Gravata
--   `Κασκόλ` Cachecol ✴️
--   `Εσώρουχο` Roupa de baixo ✴️
--   `Στολή` Uniforme 🚺
+- `Πουκάμισο` Camisa ✴️
+- `Κοντομάνικος` Camiseta 🚹
+- `Μπλούζα` Blusa
+- `Παλτό` Casaco ✴️
+- `Φόρεμα` Vestido ✴️
+- `Κουστούμι/Κοστούμι` Terno/Traje ✴️
+- `Γραβάτα` Gravata
+- `Κασκόλ` Cachecol ✴️
+- `Εσώρουχο` Roupa de baixo ✴️
+- `Στολή` Uniforme 🚺
 
 ## Braços
 
--   `Γάντι` Luva ✴️
+- `Γάντι` Luva ✴️
 
 ## Pernas
 
--   `Φούστα` Saia
--   `Παντελόνι` Calça ✴️
--   `Ζώνη` Cinto 🚺
+- `Φούστα` Saia
+- `Παντελόνι` Calça ✴️
+- `Ζώνη` Cinto 🚺
 
 ## Pés
 
--   `Παπούτσι` Sapato ✴️
-    -   `Μπότα` Bota
--   `Κάλτσα` Meia
+- `Παπούτσι` Sapato ✴️
+    - `Μπότα` Bota
+- `Κάλτσα` Meia
 
 ## Acessórios
 
--   `Πορτοφόλι` Carteira ✴️
--   `Τσέπη` Bolso 🚺
--   `Τσάντα` Bolsa
+- `Πορτοφόλι` Carteira ✴️
+- `Τσέπη` Bolso 🚺
+- `Τσάντα` Bolsa

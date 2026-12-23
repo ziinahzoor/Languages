@@ -59,4 +59,4 @@
 	</tr>
 </table>
 
--   Não há infinitivo, a forma de dicionário dos verbos é a da terceira pessoa do singular do presente do indicativo.
+- Não há infinitivo, a forma de dicionário dos verbos é a da terceira pessoa do singular do presente do indicativo.

@@ -162,43 +162,43 @@
 
 **Aceitam sufixos de caso.**
 
--   `Sina` Este
--   `Tana` Esse
--   `Enta` Aquele
--   `Si` Isto
--   `Ta` Isso
--   `En` Aquilo
--   `Tanomë` Ali/Nesse lugar
+- `Sina` Este
+- `Tana` Esse
+- `Enta` Aquele
+- `Si` Isto
+- `Ta` Isso
+- `En` Aquilo
+- `Tanomë` Ali/Nesse lugar
 
 ## Relativos
 
 **Aceitam sufixos de caso.**
 
--   `Ya` Que/O qual/A qual (Coisas)
--   `Yë` Que/O qual/A qual (Pessoas)
--   `I` Que/Os quais/As quais (Plural para coisas e pessoas)
-    -   Às vezes é utilizado como o singular de ambos
--   `Yen` Para quem
--   `Imma` O mesmo
--   `Yallë` Como/Da mesma forma que
+- `Ya` Que/O qual/A qual (Coisas)
+- `Yë` Que/O qual/A qual (Pessoas)
+- `I` Que/Os quais/As quais (Plural para coisas e pessoas)
+    - Às vezes é utilizado como o singular de ambos
+- `Yen` Para quem
+- `Imma` O mesmo
+- `Yallë` Como/Da mesma forma que
 
 ## Indefinidos
 
--   `Ilya` Todo/Cada
--   `Illi` Todos/Todo mundo
--   `Quen/Quén` Alguém
--   `Mo` Alguém/Qualquer um
--   `Ma` Algo/Qualquer coisa
--   `Aiqua` Qualquer coisa
--   `Aiquen` Qualquer um
--   `Yúyo` Ambos
+- `Ilya` Todo/Cada
+- `Illi` Todos/Todo mundo
+- `Quen/Quén` Alguém
+- `Mo` Alguém/Qualquer um
+- `Ma` Algo/Qualquer coisa
+- `Aiqua` Qualquer coisa
+- `Aiquen` Qualquer um
+- `Yúyo` Ambos
 
 ## Interrogativos
 
--   `Man` Quem
--   `Mana` Que/O que
--   `Massë` Onde
--   `Manna` Aonde/Para onde
--   `Mallo` De onde
--   `Manen` Como
--   `Manima` Que tipo
+- `Man` Quem
+- `Mana` Que/O que
+- `Massë` Onde
+- `Manna` Aonde/Para onde
+- `Mallo` De onde
+- `Manen` Como
+- `Manima` Que tipo

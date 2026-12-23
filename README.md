@@ -18,50 +18,50 @@
 
 ## Linguagens em progresso atualmente
 
--   [Espanhol](Español/regras.md)
--   [Francês](Français/regras.md)
--   [Japonês](日本語/regras.md)
--   [Grego](Ελληνικά/regras.md)
+- [Espanhol](Español/regras.md)
+- [Francês](Français/regras.md)
+- [Japonês](日本語/regras.md)
+- [Grego](Ελληνικά/regras.md)
 
 ## Próximas linguagens
 
--   [Alemão](Deutsch/regras.md)
--   [Italiano](Italiano/regras.md)
--   [Chinês (Mandarim)](中文/regras.md)
--   [Latim](Latinum/regras.md)
--   [Sueco](Svenska/regras.md)
--   [Dinamarquês](Dansk/regras.md)
--   Norueguês
--   [Coreano](한국어/regras.md)
--   [Russo](Русский/regras.md)
--   [Árabe](العربية/regras.md)
--   [Esperanto](Esperanto/regras.md)
--   [Finlandês](Suomi/regras.md)
--   [Holandês](Nederlands/regras.md)
--   Tupi
--   Libras
--   [Havaiano](ʻŌlelo%20Hawaiʻi/regras.md)
--   [Romeno](Română/regras.md)
--   [Catalão](Català/regras.md)
--   [Hindi](हिंदी/regras.md)
+- [Alemão](Deutsch/regras.md)
+- [Italiano](Italiano/regras.md)
+- [Chinês (Mandarim)](中文/regras.md)
+- [Latim](Latinum/regras.md)
+- [Sueco](Svenska/regras.md)
+- [Dinamarquês](Dansk/regras.md)
+- Norueguês
+- [Coreano](한국어/regras.md)
+- [Russo](Русский/regras.md)
+- [Árabe](العربية/regras.md)
+- [Esperanto](Esperanto/regras.md)
+- [Finlandês](Suomi/regras.md)
+- [Holandês](Nederlands/regras.md)
+- Tupi
+- Libras
+- [Havaiano](ʻŌlelo%20Hawaiʻi/regras.md)
+- [Romeno](Română/regras.md)
+- [Catalão](Català/regras.md)
+- [Hindi](हिंदी/regras.md)
 
 ## Linguagens fictícias
 
--   [Alto Valiriano](Valyrio/regras.md)
--   [Klingon](tlhIngan%20Hol/regras.md)
--   [Quenya](Eldarin/Quenya/regras.md)
--   [Sindarin](Eldarin/Sindarin/regras.md)
--   Dothraki
--   Huttês
--   Simlish
--   Dracônico
+- [Alto Valiriano](Valyrio/regras.md)
+- [Klingon](tlhIngan%20Hol/regras.md)
+- [Quenya](Eldarin/Quenya/regras.md)
+- [Sindarin](Eldarin/Sindarin/regras.md)
+- Dothraki
+- Huttês
+- Simlish
+- Dracônico
 
 ## Alfabetos e sistemas de escrita
 
--   [Aurabesh `Star Wars`](Alfabetos/aurabesh.md)
--   [Braile](Alfabetos/braille.md)
--   [Daedrico `Skyrim`](Alfabetos/daedric.md)
--   [Dracônico `Skyrim`](Alfabetos/dovahzul.md)
--   [Morse](Alfabetos/morse.md)
--   [Tengwar `Senhor dos Anéis`](Alfabetos/tengwar.md)
--   [pIqaD `Star Trek`](Alfabetos/pIqaD.md)
+- [Aurabesh `Star Wars`](Alfabetos/aurabesh.md)
+- [Braile](Alfabetos/braille.md)
+- [Daedrico `Skyrim`](Alfabetos/daedric.md)
+- [Dracônico `Skyrim`](Alfabetos/dovahzul.md)
+- [Morse](Alfabetos/morse.md)
+- [Tengwar `Senhor dos Anéis`](Alfabetos/tengwar.md)
+- [pIqaD `Star Trek`](Alfabetos/pIqaD.md)

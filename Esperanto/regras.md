@@ -63,22 +63,22 @@
 	</tr>
 </table>
 
--   Advérbios terminam em `-e`.
+- Advérbios terminam em `-e`.
 
 ## La Plurnombro - Plural
 
--   Consiste em adicionar `-j` ao substantivo ou adjetivo.
+- Consiste em adicionar `-j` ao substantivo ou adjetivo.
 
 ## La Kazoj - Casos
 
 ### Akuzativo - Acusativo
 
--   Consiste em adicionar `-n` ao substantivo ou adjetivo. Vem depois do plural.
+- Consiste em adicionar `-n` ao substantivo ou adjetivo. Vem depois do plural.
 
 ## La Artikoloj - Artigos
 
--   Existe apenas o artigo definido `la`, usado para o singular e o plural.
+- Existe apenas o artigo definido `la`, usado para o singular e o plural.
 
 ## Perguntas
 
--   Perguntas de "sim ou não" são feitas com `ĉu` no início da frase.
+- Perguntas de "sim ou não" são feitas com `ĉu` no início da frase.

@@ -2,4 +2,4 @@
 
 ## Criaturas
 
--   `Balrog` Demônio de poder
+- `Balrog` Demônio de poder

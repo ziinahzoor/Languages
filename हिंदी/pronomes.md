@@ -2,9 +2,9 @@
 
 ## Pessoais
 
--   `मैं` Eu
+- `मैं` Eu
 
 ## Demonstrativos e determinantes
 
--   `यह` Proximal
--   `वह` Distal
+- `यह` Proximal
+- `वह` Distal
