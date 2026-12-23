@@ -1,4 +1,4 @@
-# Pessoas
+# Oamenii - Pessoas 🚹
 
 - `Bărbat` Homem
 - `Femeie` Mulher

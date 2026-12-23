@@ -1,4 +1,4 @@
-# Adjetivos
+# Adjectivele - Adjetivos
 
 ## Nacionalidades
 

@@ -1,4 +1,4 @@
-# Comida
+# Mâncarea - Comida
 
 - `Pâine` Pão 🚺
 - `Măr` Maçã ✴️

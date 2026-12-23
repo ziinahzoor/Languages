@@ -1,4 +1,4 @@
-# Animais
+# Animalele - Animais ✴️
 
 ## Mitológicos
 

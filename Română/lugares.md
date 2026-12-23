@@ -1,4 +1,4 @@
-# Lugares
+# Locurile - Lugares ✴️
 
 ## România și Moldova - Romênia e Moldávia
 

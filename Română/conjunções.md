@@ -1,4 +1,4 @@
-# Conjunções
+# Conjuncțiile - Conjunções
 
 - `Și` E
 - `Sau` Ou

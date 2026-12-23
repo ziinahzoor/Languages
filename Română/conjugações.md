@@ -1,4 +1,4 @@
-# Conjugações
+# Conjugările - Conjugações
 
 - Verbos são categorizados em grupos:
     - I: terminados em `-a`;
@@ -11,9 +11,9 @@
 
 ---
 
-# Indicativo
+<h1 id="var_indicativ">Indicativul - Indicativo</h1>
 
-## Presente
+<h2 id="var_prezent">Prezentul - Presente</h2>
 
 - Remove-se a terminação, então conjuga-se:
 
@@ -111,6 +111,6 @@
 
 ---
 
-# Infinitivo
+<h1 id="var_infinitiv">Infinitivul - Infinitivo</h1>
 
 - Todos os verbos são marcados pela preposição `a` antes do verbo em si, similar ao infinitivo inglês "to".
