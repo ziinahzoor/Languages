@@ -6,12 +6,17 @@
 
 ## Países
 
-**Países e cidades são sempre femininos.**
+**As cidades são sempre femininas, e a maioria dos países também. Exceções: `العراق` Iraque, `لبنان` Líbano, `المغرب` Marrocos.**
 
 - `كوبا` Cuba
 - `بيرو` Peru
-- `` Azerbaijão
+- `أذربيجان` Azerbaijão
     - `باكو` Bacu
-- `` Senegal
+- `السنغال` Senegal
     - `داكار` Dacar
-- `كوريا` Coreia do Sul
+- `كوريا` Coreia
+    - `كوريا الجنوبية` Coreia do Sul
+- `مصر` Egito
+    - `القاهرة` Cairo
+- `السعودية` Arábia Saudita
+- `البرازيل` Brasil

@@ -1,15 +1,22 @@
 # Frases
 
 - `مرحبا` Olá
+- `أهلاً` Oi
+- `السلام عليكم` Olá (lit. "a paz esteja convosco")
+    - `وعليكم السلام` Resposta: "e convosco a paz"
+- `صباح الخير` Bom dia
+- `مساء الخير` Boa tarde/Boa noite
 - `أنا...` Eu sou...
-- ` اسمي...` Meu nome é...
-- `مع السلامة` Até logo
+- `اسمي...` Meu nome é...
+- `مع السلامة` Tchau/Até logo (lit. "com segurança")
 - `ما اسمكَ؟` Qual seu nome? (Masculino)
 - `ما اسمكِ؟` Qual seu nome? (Feminino)
-- `و أنتِ؟` E o seu? (Masculino)
-- `و أنتَ؟` E o seu (Feminino)
-- `كيف حالكَ؟` Como você está (Masculino)
-- `كيف حالكِ؟` Como você está (Feminino)
+- `وأنتَ؟` E você? (Masculino)
+- `وأنتِ؟` E você? (Feminino)
+- `كيف حالكَ؟` Como você está? (Masculino)
+- `كيف حالكِ؟` Como você está? (Feminino)
 - `بخير` Bem
 - `لا بأس` Nada mal
 - `شكراً` Obrigado
+- `عفواً` De nada/Com licença
+- `من فضلك` Por favor
