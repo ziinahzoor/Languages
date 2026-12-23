@@ -128,19 +128,23 @@
 </table>
 
 > [!IMPORTANT]
-> Os pronomes da terceira pessoa do singular devem ser prefixados com `Н-` depois de preposições.
+> Os pronomes da terceira pessoa devem ser prefixados com `Н-` depois de preposições. Ex.: `у него́`, `с ни́ми`.
 
 ## Determinantes e Demonstrativos
 
 - `Э́тот` Este
-- `Э́ти` Esta
-- `Э́то` Este/Esta ✴️
+- `Э́та` Esta
+- `Э́то` Este ✴️/Isto
+- `Э́ти` Estes/Estas
 
 ## Interrogativos
 
 - `Что` O que
 - `Где` Onde
 - `Кто` Quem
+- `Когда́` Quando
+- `Почему́` Por que
+- `Ско́лько` Quanto
 
 ## Indefinidos
 

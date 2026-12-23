@@ -1,6 +1,6 @@
 # Прилага́тельные - Adjetivos
 
-- `За́нятый` Ocupada
-    - `за́нят` Forma curta
+- `За́нятый` Ocupado
+    - `За́нят` Forma curta
 - `Большо́й` Grande/Ótimo
-    - `вели́к` Forma curta
+    - `Вели́к` Forma curta

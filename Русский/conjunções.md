@@ -1,8 +1,9 @@
 # Сою́зы - Conjunções
 
 - `И` E
-    - `А` Constrastivo
+    - `А` E/Mas (contrastivo)
 - `И́ли` Ou
+- `Но` Mas
 
 ## Interjeições
 

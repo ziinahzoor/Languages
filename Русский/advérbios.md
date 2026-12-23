@@ -3,8 +3,9 @@
 - `Да` Sim
 - `Не` Não
     - É uma partícula.
-    - `не-а` Não (Nope)
-- `Нет` Não (Interjeição)
+    - `Не-а` Não (informal)
+- `Нет` Não (resposta)
+    - Com o genitivo, significa "não há". Ex.: `Нет вре́мени` "Não há tempo".
 - `Здесь` Aqui
 - `Там` Lá
 - `Коне́чно` Claro/Certamente
