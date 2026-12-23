@@ -38,13 +38,13 @@
     <tr>
         <th><a href="#subjonctif">Subjuntivo</a></th>
         <td colspan="2"><a href="#subjonctif-present">Simples</a></td>
-        <td colspan="4"><a href="#subjonctif-passe">Simples</a></td>
+        <td colspan="4"><a href="#subjonctif-passe">Composto</a></td>
         <td colspan="2"></td>
     </tr>
     <tr>
         <th><a href="#conditionnel">Condicional</a></th>
         <td colspan="2"><a href="#conditionnel-present">Simples</a></td>
-        <td colspan="4"><a href="#conditionnel-passe">Simples</a></td>
+        <td colspan="4"><a href="#conditionnel-passe">Composto</a></td>
         <td colspan="2"></td>
     </tr>
     <tr>
@@ -63,9 +63,9 @@
 
 ---
 
-<h1 id="var_indicatif">Le Indicatif</h1>
+<h1 id="var_indicatif">L'Indicatif - Indicativo</h1>
 
-<h2 id="var_present-indicatif">Le Present - Presente</h2>
+<h2 id="var_present-indicatif">Le Présent - Presente</h2>
 
 <table>
     <thead>
@@ -114,7 +114,7 @@
 
 ### Verbos irregulares
 
-| Pronome    | Être   | Avoir | Allons | Faire   |
+| Pronome    | Être   | Avoir | Aller  | Faire   |
 | ---------- | ------ | ----- | ------ | ------- |
 | Je         | suis   | ai    | vais   | fais    |
 | Tu         | es     | as    | vas    | fais    |
@@ -123,9 +123,9 @@
 | Vous       | êtes   | avez  | allez  | faites  |
 | Ils/Elles  | sont   | ont   | vont   | font    |
 
-<h2 id="var_present-continu">Le Present Continu - Presente Contínuo</h2>
+<h2 id="var_present-continu">Le Présent Continu - Presente Contínuo</h2>
 
-- Formado pelo verbo `être` + `en train de` + [verbo].
+- Formado pelo verbo `être` + `en train de` + [verbo no infinitivo]. Ex.: `Je suis en train de manger` "Estou comendo".
 
 <h2 id="var_indicatif-imparfait">L'Imparfait - Pretérito Imperfeito</h2>
 
@@ -178,15 +178,15 @@
 
 <h2 id="var_passe-compose">Le Passé Composé - Pretérito Perfeito</h2>
 
-- Pode ser formado por uma conjugação dos verbos `être` ou `avoir` + partícipio do pretérito. Ex.: `J'ai fini`
+- Pode ser formado por uma conjugação dos verbos `être` ou `avoir` + particípio do pretérito. Ex.: `J'ai fini`
     - Verbos de movimento e pronominais utilizam `être`.
     - Fora os pronominais, só existem 17: `devenir`, `retourner`, `mourir`, `rentrer`, `sortir`, `venir`, `arriver`, `naître`, `descendre`, `entrer`, `revenir`, `tomber`, `rester`, `aller`, `monter`, `partir` e `passer`. Pode-se memorizar pelo acrônimo "DR & MRS VANDERTRAMPP".
-    - Ao usar `être` como verbo auxiliar, o partícipio deve ser flexionado, concordando com o sujeito.
-    - Ao usar `avoir` como verbo auxiliar, o partícipio só é flexionado quando há um objeto direto antes do verbo, concordando com o objeto.
+    - Ao usar `être` como verbo auxiliar, o particípio deve ser flexionado, concordando com o sujeito.
+    - Ao usar `avoir` como verbo auxiliar, o particípio só é flexionado quando há um objeto direto antes do verbo, concordando com o objeto.
 
-<h2 id="var_plus-que-parfait">Plus‑que‑parfait - Mais-que-perfeito</h2>
+<h2 id="var_plus-que-parfait">Le Plus-que-parfait - Mais-que-perfeito</h2>
 
-- Exatamente como o pretérito perfeito, porem com os verbos `être` e `avoir` na sua forma imperfeita.
+- Exatamente como o pretérito perfeito, porém com os verbos `être` e `avoir` na sua forma imperfeita.
 
 <h2 id="var_passe-recent">Le Passé Récent - Pretérito Recente</h2>
 
@@ -322,24 +322,22 @@
     </tr>
 </table>
 
-<table></table>
-
 <h2 id="var_futur-proche">Le Futur Proche - Futuro Imediato</h2>
 
-- Pode ser formado por uma conjugação do verbo `aller` + verbo no infintivo. Ex.: `Je vais faire`
+- Pode ser formado por uma conjugação do verbo `aller` + verbo no infinitivo. Ex.: `Je vais faire`
 
 <h2 id="var_futur-anterieur">Le Futur Antérieur - Futuro Composto</h2>
 
 - Indica uma ação que já terá sido realizada no futuro.
-- Pode ser formado por uma conjugação do verbo `être` ou `aller` + verbo no particípio do pretérito. Ex.: `J'aurais fait`
+- Formado pelo futuro simples de `avoir` ou `être` + particípio do pretérito. Ex.: `J'aurai fait` "Eu terei feito".
 
 ---
 
 <h1 id="var_subjonctif">Le Subjonctif - Subjuntivo</h1>
 
-<h2 id="var_subjonctif-present">Le Present - Presente</h2>
+<h2 id="var_subjonctif-present">Le Présent - Presente</h2>
 
-**As terminações são adicionadas à raíz da conjugação de `ils/elles`.**
+**As terminações são adicionadas à raiz da conjugação de `ils/elles` no presente do indicativo. Para `nous` e `vous`, a forma costuma ser igual à do imperfeito.**
 
 **Geralmente é usado com frases contendo `que`.**
 
@@ -389,19 +387,19 @@
 
 <h2 id="var_subjonctif-passe">Le Passé - Pretérito</h2>
 
-- Formado pela conjungação no presente do subjuntivo + particípio do passado.
+- Formado pelo presente do subjuntivo de `avoir` ou `être` + particípio do pretérito. Ex.: `Que j'aie fini`.
 
 ---
 
 <h1 id="var_conditionnel">Le Conditionnel - Condicional</h1>
 
-<h2 id="var_conditionnel-present">Le Present - Presente</h2>
+<h2 id="var_conditionnel-present">Le Présent - Presente</h2>
 
-- É formado pela raíz do futuro simples do indicativo + terminações do pretérito imperfeito.
+- É formado pela raiz do futuro simples do indicativo + terminações do pretérito imperfeito.
 
 <h2 id="var_conditionnel-passe">Le Passé - Pretérito</h2>
 
-- É formado pela forma condicional presente de `être` ou `avoir` + partícipio do passado.
+- É formado pela forma condicional presente de `être` ou `avoir` + particípio do pretérito.
     - Os verbos `pouvoir` e `devoir` usam a condicional de `avoir`.
     - O verbo `venir` usa a condicional de `être`.
 
@@ -410,34 +408,34 @@
 - Só pode ser utilizado para `tu`, `nous` e `vous`.
 - Basta conjugar o verbo no presente sem incluir o pronome. Ex.: `Vous arrêtez` → `Arrêtez!`.
     - Exceto a conjugação `tu` dos verbos `-er`, que perde o "s".
-- Para se referir a uma pessoa, usar hífen e o pronome tônico. Ex.: `Lève-toi`.
-- Com os outros pronomes, também se usa o hífen. Ex.: `​Donne‑le‑lui`.
+- Com verbos pronominais, usa-se hífen e o pronome tônico. Ex.: `Lève-toi`.
+- Com os outros pronomes, também se usa o hífen. Ex.: `Donne-le-lui`.
     - `Le`, `la` e `les` vêm antes dos outros pronomes.
     - No imperativo negativo não se usa o hífen. Ex.: `Ne le lui donne pas`.
         - `Le`, `la` e `les` vêm antes de `lui` e `leur` e depois dos outros pronomes.
-- Se o pronome `y` vem após uma vogal, acrescenta-se um "s" à conjugação. Ex.: <code>Va<u>s</u>-y</code>
+- Se o pronome `y` ou `en` vem após a forma de `tu` terminada em vogal, acrescenta-se um "s" à conjugação. Ex.: <code>Va<u>s</u>-y</code>, <code>Mange<u>s</u>-en</code>
 - A conjugação `tu` do verbo `s'en aller` é `va-t-en`.
 
 ## Verbos irregulares
 
-| Pronome | Être   | Avoir | Vouloir  | Savoir  |
-| ------- | ------ | ----- | -------- | ------- |
-| Tu      | sois   | aie   | veuille  | sache   |
-| Nous    | soyons | ayons | voulions | sachons |
-| Vous    | soyez  | ayez  | vouliez  | sachez  |
+| Pronome | Être   | Avoir | Vouloir   | Savoir  |
+| ------- | ------ | ----- | --------- | ------- |
+| Tu      | sois   | aie   | veuille   | sache   |
+| Nous    | soyons | ayons | veuillons | sachons |
+| Vous    | soyez  | ayez  | veuillez  | sachez  |
 
 ---
 
 <h1 id="var_gerondif">Le Gérondif - Gerúndio</h1>
 
 - É formado por `en` + particípio do presente.
-- Atua tanto substantivamente quanto adverbialmente. Ex.: `En faisant` "fazendo" ou "ao fazer".
+- Atua adverbialmente, indicando simultaneidade, modo ou condição. Ex.: `En faisant` "fazendo" ou "ao fazer".
 
 ---
 
 <h1 id="var_participe">Le Participe - Particípio</h1>
 
-<h2 id="var_participe-present">Le Present - Presente</h2>
+<h2 id="var_participe-present">Le Présent - Presente</h2>
 
 **O gerúndio é formado por `en` + particípio.**
 
@@ -451,7 +449,7 @@
 <h2 id="var_participe-passe">Le Passé - Pretérito</h2>
 
 - Deve concordar em número e gênero com o objeto direto, caso este venha antes do verbo. Não concorda se o objeto é indireto ou caso seja direto e venha depois do verbo.
-    - Para facilitar: o sujeito concorda com o objeto quando utilizamos o auxiliar `être`, e não concorda com o auxiliar `avoir`.
+    - Com o auxiliar `être`, o particípio concorda com o sujeito. Com `avoir`, só concorda com o objeto direto que vem antes do verbo.
 
 <table>
     <thead>
@@ -465,7 +463,7 @@
     <tr>
         <th>Conjugação</th>
         <td>-é</td>
-        <td>-</td>
+        <td>-i</td>
         <td>-u</td>
     </tr>
 </table>
@@ -479,7 +477,7 @@
 - Corresponde ao gerúndio composto do português. Ex.: "tendo ganhado".
 - Formado pelo verbo auxiliar no particípio do presente com o verbo principal no particípio do pretérito.
 - Os verbos auxiliares são `avoir` e `être`: `ayant` e `étant` já conjugados.
-    - `Avoir` indica situações impessoais, enquanto `être` indica situações pessoais e deve ter concordância nominal de gênero e número com o sujeito.
+    - A escolha do auxiliar segue a mesma regra do `passé composé`. Com `étant`, o particípio concorda em gênero e número com o sujeito. Ex.: `Étant arrivée en retard, elle...` "Tendo chegado atrasada, ela...".
 
 <h1 id="var_voix-passive">La Voix Passive/Le Passif - Voz Passiva</h1>
 

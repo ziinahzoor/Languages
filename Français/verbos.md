@@ -23,9 +23,9 @@
 
 - `Aller` Ir
     - `S'en aller` Ir embora
-    - `S'aller` Cair/Combinar (roupas)
+    - `Aller à` Ficar bem/Cair bem (roupas). Ex.: `Cette robe te va bien` "Esse vestido fica bem em você"
 - `Manger` Comer
-- `S'appeller` Chamar-se
+- `S'appeler` Chamar-se
 - `Parler` Falar
     - `Se parler` Falar-se
 - `Habiter` Morar
@@ -34,7 +34,8 @@
     - `Bosser` Informal
     - `Taffer` Informal/Abreviação
 - `Aimer` Amar (pessoas)/Gostar (coisas)
-    - Significa "amar" quando se refere a pessoas e "gostar" quando se refere a outras coisas (inclusive animais). Para falar que ama outra coisa, usar `adorer`
+    - Significa "amar" quando se refere a pessoas e "gostar" quando se refere a outras coisas (inclusive animais). Para falar que ama outra coisa, usar `adorer`.
+    - `Aimer bien` Gostar (de alguém, sem sentido romântico)
 - `Adorer` Amar/Adorar
     - `S'adorer` Amar-se/Adorar-se
 - `Détester` Odiar
@@ -44,7 +45,7 @@
     - `Arriver à` Conseguir/Ser capaz de
     - Também possui uma forma impessoal que significa "acontecer"
 - `Acheter` Comprar
-- `Rencontrer` Conhecer
+- `Rencontrer` Conhecer/Encontrar
     - Tem o sentido de conhecer pela primeira vez.
 - `Payer` Pagar
     - A primeira pessoa do singular no presente do indicativo pode ser `paye` ou `paie`.
@@ -54,7 +55,7 @@
 - `S'inquiéter` Preocupar-se
 - `Retrouver` Reencontrar
 - `Chercher` Procurar/Buscar
-    - Também tem o sentido "trazer" de "buscar"
+    - `Aller chercher` Ir buscar
 - `Voyager` Viajar
 - `Coûter` Custar
     - `Couter` Pós-reforma de 90
@@ -63,7 +64,7 @@
 - `Promener` Passear/Caminhar (com)
     - `Se promener` Passear/Caminhar
 - `Jouer` Brincar/Jogar/Atuar
-    - `Jouer a` Jogar (esporte)
+    - `Jouer à` Jogar (esportes e jogos)
     - `Jouer de` Tocar (instrumento)
 - `Garder` Manter/Observar/Guardar
     - `Garder espoir` Ter esperança/Esperar
@@ -86,9 +87,9 @@
 - `Rentrer` Voltar (para casa)
 - `Rester` Ficar
 - `Tourner` Virar
-- `Virer` Demitir
+- `Virer` Demitir/Transferir (dinheiro)
 - `Retourner` Retornar
-- `Ignorer` Ignorar
+- `Ignorer` Ignorar/Desconhecer (não saber)
 - `Laver` Lavar
 - `Chanter` Cantar
 - `Dessiner` Desenhar
@@ -103,14 +104,14 @@
     - `Passer chez` Passar na casa
     - `Passer la serpillière` Passar o esfregão
     - `Passer la bague au doigt` Colocar a aliança no dedo
-- `Repasser` Refazer
+- `Repasser` Passar (roupa)/Passar de novo
 - `Balayer` Varrer
-    - `Passer le balai`
+    - `Passer le balai` Passar a vassoura
 - `Plonger` Mergulhar
     - `Faire de la plongée` Fazer mergulho
 - `Nettoyer` Limpar
 - `Réserver` Reservar
-- `Renvenser` Derrubar/Derramar
+- `Renverser` Derrubar/Derramar/Atropelar
 - `Se réveiller` Acordar
 - `Se lever` Levantar-se
 - `S'allonger` Deitar-se/Reclinar-se/Recostar-se
@@ -139,7 +140,7 @@
 - `Montrer` Mostrar
 - `Penser` Pensar
 - `Mélanger` Misturar
-- `Attraper` Capturar
+- `Attraper` Pegar/Apanhar/Capturar
 - `Pêcher` Pescar
 - `Voler` Voar/Roubar
 - `Sembler` Parecer/Ter o semblante
@@ -172,7 +173,7 @@
 - `Brûler` Queimar/Tostar/Flambar/Arder
     - `Bruler` Pós-reforma de 90
     - `Se brûler` Queimar-se
-- `S'occuper` Cuidar
+- `S'occuper` Cuidar/Ocupar-se (`s'occuper de`)
 - `Terminer` Terminar
 - `Commander` Mandar/Pedir/Encomendar
 - `Effacer` Apagar
@@ -180,9 +181,9 @@
 - `Présenter` Apresentar/Introduzir
 - `Taper` Digitar
     - `Taper l'incruste` Entrar de penetra
-- `Essayer` Experimentar/Provar (Roupas)
+- `Essayer` Tentar/Experimentar/Provar (roupas)
 - `Tomber` Cair
-    - `Tomber em panne` Estragar/Quebrar
+    - `Tomber en panne` Quebrar/Enguiçar
     - `Tomber amoureux de` Apaixonar-se
         - `Tomber en amour de` Quebec
     - `Faire tomber` Derrubar
@@ -197,14 +198,14 @@
 - `Déménager` Mudar-se
 - `Espérer` Esperar/Ter esperança
 - `Dîner` Jantar
-- `Télécharger` Baixar/Fazer upload
+- `Télécharger` Baixar (fazer download)
 - `Grignoter` Mordiscar/Beliscar (comida)
 - `Conseiller` Aconselhar
 - `Recommander` Recomendar
 - `Soigner` Curar/Medicar/Tratar
     - `Se soigner` Cuidar-se
 - `Signer` Assinar
-- `Tirer` Puxar
+- `Tirer` Puxar/Atirar
 - `Retirer` Retirar
 - `Annuler` Cancelar
 - `Économiser` Economizar
@@ -215,7 +216,7 @@
 - `Se garer` Estacionar
 - `Allumer` Acender/Ligar
 - `Rallumer` Religar
-- `Ranger` Arrumar
+- `Ranger` Arrumar/Guardar
 - `S'intéresser` Interessar-se
 - `Créer` Criar
 - `Rêver` Sonhar
@@ -232,8 +233,8 @@
 - `Blesser` Machucar/Ferir
     - `Se blesser` Machucar-se
 - `Manquer` Faltar/Perder/Estar faltando
-    - `Se manquer` Sentir saudade/falta
-        - Funciona ao contrário do português: `je vous manque` é "você sente minha falta"
+    - `Manquer à` Fazer falta (sentir saudade)
+        - Funciona ao contrário do português: `tu me manques` é "sinto sua falta" e `je vous manque` é "você sente minha falta"
 - `Surfer` Surfar
 - `Naviguer` Navegar
 - `Jeter` Lançar/Jogar fora
@@ -264,7 +265,7 @@
 - `Partager` Compartilhar
 - `Continuer` Continuar
 - `Couper` Cortar
-- `Couler` Afundar
+- `Couler` Afundar/Escorrer (líquidos)
 - `Prier` Rezar/Implorar/Pedir (formal)
 - `Sauter` Saltar
 - `Patiner` Patinar
@@ -275,8 +276,8 @@
     - `Copier sur` Copiar de
 - `Coller` Colar
 - `Poster` Publicar
-- `Rappeler` Ligar de volta
-- `Se rappeler` Se lembrar
+- `Rappeler` Ligar de volta/Lembrar (alguém de algo)
+- `Se rappeler` Lembrar-se
 - `Compléter` Completar
 - `Améliorer` Melhorar
     - `S'améliorer` Reflexivo
@@ -294,14 +295,14 @@
 - `Décoller` Decolar/Descolar
 - `Attacher` Prender (cintos de segurança, etc)
 - `Retarder` Atrasar
-- `Contrôler` Revisar/Inspecionar
+- `Contrôler` Controlar/Fiscalizar/Inspecionar
 - `Durer` Durar
 - `Tricoter` Tricotar
 - `Adopter` Adotar
 - `Prononcer` Pronunciar
 - `Pardonner` Perdoar
 - `Embrasser` Beijar
-- `Engager` Comprometer
+- `Engager` Contratar/Comprometer
 - `Exprimer` Expressar
 - `Organiser` Organizar
 - `Bronzer` Bronzear(-se)
@@ -311,8 +312,9 @@
 - `S'entraîner` Treinar/Praticar
 - `Assister` Assistir
     - Tem uma conotação presencial.
-- `Discuter` Debater/Dialogar
-- `Disputer` Discutir
+- `Discuter` Conversar/Debater/Dialogar
+- `Disputer` Disputar
+    - `Se disputer` Discutir/Brigar
 - `Sonner` Soar/Tocar/Bater
     - Usado para telefones, portas, campainhas, sinos, etc.
 - `Triper` Viajar (de se divertir)
@@ -327,8 +329,8 @@
 - `Supporter` Suportar
 - `Flâner` Vagar
 - `Congeler` Congelar
-- `Fêter` Festar/Comemorar/Celebrar
-- `Quitter` Sair/Desistir
+- `Fêter` Festejar/Comemorar/Celebrar
+- `Quitter` Deixar/Sair de/Largar (alguém)
 - `Comparer` Comparar
 - `Sécher` Secar
     - `Sécher les cours` Matar aula
@@ -360,8 +362,8 @@
 - `Bâiller` Bocejar
 - `Lutter` Lutar
 - `Se pacser` Juntar-se em união civil
-- `Se fiancer` Noivar-se
-- `Se marrier` Casar-se
+- `Se fiancer` Noivar
+- `Se marier` Casar-se
 - `Éclairer` Iluminar/Esclarecer
 - `Trébucher` Tropeçar
 - `Accrocher` Enganchar/Engatar
@@ -371,7 +373,7 @@
     - Também usado para se referir a tirar o telefone do gancho.
     - Também usado como "conseguir" para se referir a alguma coisa que se estava tentando.
 - `Relever` Aceitar (um desafio)
-- `Traiter` Lidar
+- `Traiter` Tratar/Lidar
 - `Consulter` Verificar/Consultar
 - `Analyser` Analisar
 - `Envisager` Considerar
@@ -414,14 +416,15 @@
 - `Draguer` Dragar
     - Também é uma gíria para "flertar"
 - `Louper` Perder/Falhar
-- `Déborder` Sobrecarregar
+- `Déborder` Transbordar/Sobrecarregar
 - `Soulever` Levantar
 - `Tousser` Tossir
 - `Crever la dalle` Estar com fome
 - `Fouetter` Bater (cremes)
-- `Griller` Queimar
+- `Griller` Grelhar/Torrar/Queimar
 - `Éclabousser` Respingar/Espirrar
-- `Planter un examen` Bombar em uma prova
+- `Planter` Plantar
+    - `Se planter` Se dar mal/Bombar (em uma prova)
 - `Foirer` Estragar/Arruinar/Vacilar
 - `Démissionner` Demitir-se
 - `Postuler` Candidatar-se
@@ -430,17 +433,17 @@
 - `Concentrer` Concentrar
 - `Réviser` Revisar
 - `Liker` Dar uma curtida
-    - Anglicanismo
+    - Anglicismo
 - `Publier` Publicar
 - `S'intégrer` Integrar-se/Encaixar-se
 - `Se lancer` Envolver-se/Jogar-se
-- `Apprivoiser` Dominar (figurativamente)
+- `Apprivoiser` Domesticar/Cativar
 - `Souligner` Sublinhar/Destacar
 - `Cataloguer` Rotular
 - `Constater` Constatar
 - `Dénoncer` Denunciar
 - `Attaquer en justice` Levar à justiça
-- `Balancer` Contar/Desembuchar
+- `Balancer` Balançar/Jogar fora/Dedurar (gíria)
 - `Secouer` Balançar/Chacoalhar/Sacudir
 - `Soupçonner` Suspeitar
 - `S'expatrier` Expatriar-se
@@ -449,21 +452,22 @@
 - `Se métamorphoser` Transformar-se
 - `Sous-estimer` Subestimar
 - `Subsister` Subsistir/Perdurar
-- `Ramener` Retirar
+- `Ramener` Trazer de volta/Levar de volta
 - `Admirer` Admirar
 - `Pocher` Escalfar
 - `Flamber` Flambar
 - `Sublimer` Sublimar
-- `Hurler` Uivar
+- `Hurler` Uivar/Berrar
 - `Témoigner` Testemunhar
 - `Râler` Resmungar
 - `Froncer` Franzir
+    - `Froncer les sourcils` Franzir as sobrancelhas
 - `S'éloigner` Afastar-se
 - `Noter` Anotar
 - `Compter` Contar
-- `Vexer` Irritar/Ofender
+- `Vexer` Ofender/Magoar
 - `Appuyer` Pressionar/Apoiar
-- `Pimenter` Temperar
+- `Pimenter` Apimentar
 - `Soupirer` Suspirar
 - `Périmer` Expirar/Ficar obsoleto/Perder/Vencer (validade)
 - `Mâcher` Mastigar
@@ -471,22 +475,23 @@
 - `Insister` Insistir/Enfatizar
 - `Encourager` Encorajar
 - `Agripper` Segurar/Agarrar
-- `Régler` Resolver
-- `Balader` Caminhar/Vagar
-- `Épuiser` Secar/Espremer
+- `Régler` Resolver/Ajustar/Pagar
+- `Se balader` Passear/Dar uma volta
+- `Épuiser` Esgotar/Exaurir
 - `Féliciter` Parabenizar
 - `Pencher` Inclinar
-    - `Se pencher` Inclinar-se/Investigar
+    - `Se pencher` Inclinar-se/Debruçar-se
+        - `Se pencher sur` Debruçar-se sobre (analisar)
 - `Angoisser` Preocupar/Estressar
 - `Décaler` Tirar do lugar/Mover do local original
-- `Lâcher` Soltar/Largar/Alargar
+- `Lâcher` Soltar/Largar
 - `Percer` Perfurar
 - `Visser` Parafusar/Enroscar
 - `Déchirer` Rasgar
 - `Écarquiller` Escancarar
 - `Avouer` Admitir/Confessar
 - `Gonfler` Inflar/Encher
-- `Effondrer` Desmoronar/Colapsar
+- `S'effondrer` Desmoronar/Colapsar
 - `Deviner` Adivinhar
 - `Hausser` Aumentar/Elevar
     - `Hausser les épaules` Dar de ombros
@@ -500,14 +505,14 @@
 - `Avoir` Ter
     - `Avoir mal` Estar com dor/Machucar
     - `Avoir lieu` Acontecer/Ocorrer/Ser realizado
-    - `Avoir envie` Desejar
+    - `Avoir envie` Ter vontade/Desejar
     - `Avoir raison` Ter razão
-    - `Avoir tort` Não ter razão
+    - `Avoir tort` Estar errado/Não ter razão
     - `Avoir rendez-vous` Ter um encontro
     - `Avoir besoin de` Precisar
     - `Avoir honte de` Envergonhar-se
     - `Avoir hâte de` Estar ansioso para
-    - `Avoir du retard` Atrasar-se (por culpa alheia)
+    - `Avoir du retard` Estar atrasado (geralmente com a duração: `avoir dix minutes de retard`)
     - `Avoir du mal à` Ter dificuldade em
     - `Avoir de la chance` Ter sorte
     - `Avoir de la place` Ter espaço
@@ -549,17 +554,18 @@
 - `Courir` Correr
 - `Choisir` Escolher
 - `Sentir` Cheirar/Sentir
-- `Se sentir`
+- `Se sentir` Sentir-se
 - `Pleuvoir` Chover
 - `Asseoir` Sentar
     - `S'asseoir` Sentar-se
-- `Souvenir` Lembrar
-- `Soutenir` Manter/Apoiar
+- `Se souvenir` Lembrar-se (de)
+- `Soutenir` Apoiar/Sustentar
 - `Mourir` Morrer
 - `Mentir`
 - `Devenir` Tornar-se
 - `Vieillir` Envelhecer
 - `Grandir` Crescer
+- `Agrandir` Ampliar/Aumentar
 - `Remplir` Encher
 - `Grossir` Engordar/Avolumar
 - `Maigrir` Emagrecer
@@ -571,7 +577,7 @@
 - `Falloir` Dever/Precisar/Ter necessidade
     - Impessoal (só é utilizado na terceira pessoa)
 - `Prévoir` Prever/Planejar
-- `Réussir` Suceder (de ter sucesso)/Aprovar (em testes e provas)/Conseguir
+- `Réussir` Ter sucesso/Ser aprovado (em testes e provas)/Conseguir
     - `Réussir à` Conseguir (fazer algo)
 - `Découvrir` Descobrir
 - `Réfléchir` Refletir/Pensar
@@ -582,8 +588,8 @@
 - `Promouvoir` Promover/Fomentar
 - `Rougir` Corar/Ficar vermelho
 - `Refroidir` Resfriar
-- `Atterrir` Aterrisar
-- `Tenir` Ter/Manter
+- `Atterrir` Aterrissar
+- `Tenir` Segurar/Manter
     - `Se tenir` Manter-se/Permanecer/Comportar-se
     - `Tenir au courant` Manter informado
         - `Tenir au jus` Alternativa
@@ -614,16 +620,16 @@
     - `Être en hausse` Estar em alta/Estar aumentando
     - `Être mal à l'aise` Estar desconfortável
     - `Être tombé sans glisser` Apaixonar-se (Camarões)
-    - `S'être sur son trente et un` Estar bem-vestido
-- `Prendre` Pegar
+    - `Être sur son trente et un` Estar muito bem-vestido
+- `Prendre` Pegar/Tomar
     - `Prendre soin` Cuidar
     - `Prendre rendez-vous` Marcar consulta
-    - `Prendre des nouvelles` Receber notícias/Informar-se/Checar (alguém)
-    - `Prendre en main` Engarregar-se/Assumir o controle
+    - `Prendre des nouvelles` Pedir notícias/Saber como (alguém) está
+    - `Prendre en main` Encarregar-se/Assumir o controle
     - `Se prendre un râteau` Ser rejeitado
     - `Se prendre un vent` Ficar no vácuo/Ser rejeitado
 - `Apprendre` Aprender
-    - `S'apprendre` Ensinar
+    - Também significa "ensinar": `apprendre quelque chose à quelqu'un`.
 - `Comprendre` Entender
 - `Rendre` Deixar/Fazer (causar)/Devolver
     - `Se rendre compte` Se dar conta
@@ -640,30 +646,30 @@
     - `Faire fondre` Derreter
     - `Faire appel` Chamar/Recorrer/Solicitar
     - `Faire pipi` Fazer xixi
-    - `Faire conossaince` Conhecer/Familiarizar-se
+    - `Faire connaissance` Conhecer (alguém)/Familiarizar-se
     - `Faire preuve` Demonstrar/Exibir
     - `Faire semblant` Fingir
     - `Faire exprès` Fazer de propósito
     - `Faire confiance à` Confiar
     - `Faire plaisir à` Agradar
     - `Faire comme ça` Fazer assim
-    - `Faire bon vivre` Viver bem
+    - `Il fait bon vivre` É bom viver (em algum lugar)
     - `Faire non de la tête` Dizer não com a cabeça
     - `Faire une gaffe` Cometer uma gafe
     - `Faire une demande` Fazer uma solicitação
     - `Faire un tour` Dar um passeio
-    - `Faire un footing` Fazer caminhada
+    - `Faire un footing` Fazer uma corrida leve/Fazer cooper
     - `Faire un câlin` Abraçar
     - `Faire de l'escalade` Escalar
     - `Faire de la paperasse` Cuidar da papelada
-    - `Faire du sport` Exercitar
+    - `Faire du sport` Praticar esporte/Exercitar-se
     - `Faire du vélo` Andar de bicicleta
     - `Faire du camping` Acampar
     - `Faire l'autruche` Ignorar os fatos
         - Literalmente "dar uma de avestruz".
     - `Faire la une` Ser manchete
     - `Faire la queue` Fazer fila/Esperar na fila
-    - `Faire la vaiselle` Lavar a louça
+    - `Faire la vaisselle` Lavar a louça
     - `Faire la poussière` Tirar a poeira
     - `Faire la fête` Festar
         - `Teufer` Verlan
@@ -682,7 +688,7 @@
     - `Se faire mal` Machucar-se
     - `Se faire la bise` Beijar-se (na bochecha)
     - `Se faire une place` Conquistar um lugar
-    - `Ne faire ni chaud ne froid` Nem feder nem cheirar
+    - `Ne faire ni chaud ni froid` Tanto faz/Nem feder nem cheirar
 - `Défaire` Desfazer
 - `Attendre` Esperar
     - `S'attendre` Esperar (expectativa)/Contar com
@@ -693,7 +699,7 @@
     - `Mettre en valeur` Destacar
     - `Mettre à jour` Atualizar
     - `Mettre sur pause` Pausar
-    - `Mettre la table` Arrumar a mesa
+    - `Mettre la table` Pôr a mesa
     - `Se mettre en grève` Entrar em greve
     - `Se mettre sur son trente et un` Vestir-se bem
 - `Transmettre` Transmitir
@@ -723,18 +729,20 @@
 - `Naître` Nascer
 - `Décrire` Descrever
 - `Plaire` Agradar/Gostar
+    - Funciona ao contrário do português: `ça me plaît` é "eu gosto disso".
 - `Réduire` Reduzir
 - `Battre` Bater
     - `Se battre` Brigar
 - `Suivre` Seguir
-- `Poursuivre` Perseguir
+- `Poursuivre` Perseguir/Prosseguir
 - `Se taire` Calar-se
 - `Disparaître` Desaparecer
     - `Disparaitre` Pós-reforma de 90
-    - Também pode significar "ser publicado" quando se refere a mídias como jornais e revistas.
-- `Joindre` Juntar
+- `Paraître` Parecer/Ser publicado (jornais, revistas, livros)
+    - `Paraitre` Pós-reforma de 90
+- `Joindre` Juntar/Contatar (alguém)
     - `Joindre les deux bouts` Sobreviver com o que se ganha/Pagar as contas
-- `Rejoindre` Juntar-se/Entrar
+- `Rejoindre` Juntar-se a/Encontrar (alguém)
 - `Interrompre` Interromper
 - `Dépendre` Depender
 - `Séduire` Seduzir
@@ -743,7 +751,7 @@
 - `Soumettre` Submeter
 - `Accroître` Aumentar/Crescer
     - `Accroitre` Pós-reforma de 90
-- `Détendre` Relaxar/Afrouxar/Despendurar
+- `Détendre` Relaxar/Afrouxar
     - `Se détendre` Relaxar/Descontrair
 - `Admettre` Admitir
 - `Atteindre` Alcançar
@@ -752,7 +760,7 @@
 
 - `Voici` Aqui está
 - `Voilà` Aqui está/Lá está
-    - `Te voilá` Aí está você
+    - `Te voilà` Aí está você
 
 ## Impessoais
 
