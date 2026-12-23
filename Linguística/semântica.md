@@ -5,7 +5,7 @@
 
 ## Semântica léxica
 
-- `Léxico`: vocabulário de uma pessoa ou linguagem.
+- `Léxico`: vocabulário de uma pessoa ou língua.
 - `Lexema`: unidade básica de significado de um conjunto de palavras. Ex.: "Corro", "corria", "corrida", "correu" pertencem ao mesmo lexema, que podemos representar por "correr".
 - `Sinonímia ou sinônimo`: estabelece que duas palavras ou mais apresentam significados iguais ou semelhantes. Ex.: Longe e distante.
 - `Antonímia ou antônimo`: estabelece que duas palavras ou mais apresentam significados diferentes e opostos. Ex.: Bem e mal.

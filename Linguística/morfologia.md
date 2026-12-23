@@ -1,6 +1,6 @@
 # Morfologia
 
-- `Morfema ou elemento morfológico`: menor unidade significativa de uma linguagem, léxica ou gramatical.
+- `Morfema ou elemento morfológico`: menor unidade significativa de uma língua, léxica ou gramatical.
 - `Eufonia`: alteração na palavra para facilitar ou melhorar a pronúncia ao juntar morfemas.
 
 ## Morfemas
@@ -17,7 +17,7 @@
     - `Sufixo`: é acrescentado depois do radical. Ex.: "-dade" em "lealdade".
 - `Clítico`: elemento similar a um afixo, mas sintaticamente independente e fonologicamente dependente, isto é, depende de outro morfema. Podem pertencer a qualquer classe gramatical, mas as mais comuns são pronomes, determinantes e adposições. Ex.: "Quem TE deu este presente?", "Ele deu-ME um presente".
 - `Vogal ou consoante de ligação`: elemento colocado entre morfemas para fins puramente eufônicos. Ex.: "-z-" em "florzinha", entre o radical "flor" e o sufixo "-inha".
-- `Desinência`: indica a flexão da palavra. Na maioria das linguagens, é um sufixo.
+- `Desinência`: indica a flexão da palavra. Na maioria das línguas, é um sufixo.
     - `Nominal`: indica gênero e número em substantivos. Ex.: "-o" para gênero e "-s" para número em "meninos".
     - `Verbal`: indica pessoa, o número, o modo e o tempo em verbos.
         - `Modo-temporal`: indica tempo e modo. Ex.: "-ría-" em "abraçaríamos", indicando o futuro do pretérito do indicativo.

@@ -3,11 +3,11 @@
 **A gramática é definida como as regras pelas quais uma linguagem natural é estruturada.**
 
 - [`Fonética`](fonética.md): estuda o som em si, de forma física, como são produzidos, transmitidos e ouvidos.
-- [`Fonologia`](fonética.md): estuda o som como elementos abstratos dentro da linguagem e o que faz o ser humano distinguir o significado entre um som e outro.
+- [`Fonologia`](fonética.md): estuda o som como elementos abstratos dentro da língua e o que faz o ser humano distinguir o significado entre um som e outro.
 - [`Morfologia`](morfologia.md): estuda a estrutura e formação das palavras.
 - [`Semiótica`](semiótica.md): estuda a interpretação de signos (qualquer coisa que comunica algo). Divide-se em sintaxe, semântica e pragmática.
 - [`Sintaxe`](sintaxe.md): estuda como palavras e morfemas se combinam para formar locuções e orações. Não se preocupa com o significado das palavras, portanto "eu bebo pão" é uma oração sintaticamente correta.
-    - `Ordem das palavras`: indica como a linguagem é estruturada em relação à posição do sujeito, verbo e objetos.
+    - `Ordem das palavras`: indica como a língua é estruturada em relação à posição do sujeito, verbo e objetos.
     - `Constituintes`: unidades de palavras que formam um todo coeso e hierárquico.
     - `Relações gramaticais`: indica a função dos constituintes nas orações.
     - `Concordância` (Agreement): garante que os morfemas e palavras sejam consistentes uns com os outros em relação aos aspectos semânticos.
@@ -36,7 +36,7 @@
 ## Pontuação
 
 - `Vírgula (,)`: possui a função de separar elementos.
-    - `Vírgula de série ou vírgula de Oxford`: Em listas, certas linguagens separam o último item do penúltimo com uma conjunção e em outras também utilizam uma vírgula. Esta vírgula é chamada vírgula de série.
+    - `Vírgula de série ou vírgula de Oxford`: Em listas, certas línguas separam o último item do penúltimo com uma conjunção e em outras também utilizam uma vírgula. Esta vírgula é chamada vírgula de série.
 
 ## Discurso gramatical
 
@@ -80,7 +80,7 @@
     - `Demonstrativo`: Indica as entidades de que se fala e as distingue de outras entidades. Ex.: "este"; "aquelas".
         - `Proximal`: Indica uma entidade próxima ao locutor (primeira pessoa). Ex.: "este".
         - `Medial`: Indica uma entidade próxima ao ouvinte (segunda pessoa). Ex.: "esse".
-        - `Distal`: Indica uma entidade que não está próxima nem do locutor e nem do ouvinte (terceira pessoa). Em linguagens que não possuem o demonstrativo medial, costuma ocupar seu lugar. Ex.: "aquele".
+        - `Distal`: Indica uma entidade que não está próxima nem do locutor e nem do ouvinte (terceira pessoa). Em línguas que não possuem o demonstrativo medial, costuma ocupar seu lugar. Ex.: "aquele".
     - `Recíproco`: Indica que duas ou mais entidades estão realizando a ação mutuamente. Ex.: "se". Ex. (Inglês): "each other"; "one another".
     - `Relativo`: Introduz uma oração subordinada. Ex.: "que"; "quem"; "onde".
     - `Interrogativo`: É utilizado para fazer perguntas. Ex.: "quem"; "o que"; "qual".
@@ -104,7 +104,7 @@
     - `Verbo pronominal`: Verbo que aparece acompanhado de um pronome. Ex.: "deitar-se".
     - `Verbo auxiliar` (Auxiliary verb): Usado junto ao verbo principal para adicionar sentido funcional ou gramatical à oração, expressando tempo, aspecto, modalidade, voz, ênfase, etc.
         - `Verbo modal` (Modal verb): É um tipo de verbo auxiliar que modifica o verbo principal para adicionar modalidade à oração, ou seja, usado para indicar probabilidade, possibilidade, permissão, solicitação, capacidade, sugestão, ordem, necessidade, obrigação, conselho, etc. Modalidade é a atitude do falante em relação à realidade.
-- `Cópula`: Palavra (geralmente um verbo) que caracteriza o sujeito, descreve algo sobre ele. Na maior parte das linguagens é um equivalente do verbo "ser" ou "estar".
+- `Cópula`: Palavra (geralmente um verbo) que caracteriza o sujeito, descreve algo sobre ele. Na maior parte das línguas é um equivalente do verbo "ser" ou "estar".
 - `Adposição`: Expressa relações espaciais, temporais e lógicas entre dois elementos da oração ou marca papéis semânticos (como o caso gramatical). Ou seja, ligam substantivos a substantivos, verbos a substantivos, etc.
     - `Preposição`: Vem antes de seu complemento. Ex.: "até"; "desde"; "para".
     - `Posposição`: Vem depois de seu complemento.
@@ -121,8 +121,8 @@
 - `Valência`: Indica quantos são os complementos da ação. Ex.: Impessoal (avalente), intransitivo (monovalente/monádico), transitivo (divalente/diádico), etc.
 - `Modo (Mood)`: Indica a modalidade da ação. Ou seja, a atitude do falante em relação ao que ele fala. Ex.: Indicativo, subjuntivo, etc.
 - `Tempo` (Tense): Indica quando a ação ocorre. Ex.: Passado; presente; futuro.
-    - Em várias linguagens, o futuro do pretérito é chamado de "condicional".
-- `Aspecto` (Aspect): Indica como a ação ocorre. Em várias linguagens não é um recurso independente, sendo usado junto ao tempo. Ex.: Progressivo; contínuo; perfeito; imperfeito.
+    - Em várias línguas, o futuro do pretérito é chamado de "condicional".
+- `Aspecto` (Aspect): Indica como a ação ocorre. Em várias línguas não é um recurso independente, sendo usado junto ao tempo. Ex.: Progressivo; contínuo; perfeito; imperfeito.
 - `Número`: Indica a quantidade de entidades. Ex.: Singular; plural; dual; coletivo.
 - `Pessoa`: Indica quem participa da ação. Ex.: Primeira pessoa (quem fala); Segunda pessoa (com quem se fala); Terceira pessoa (de quem se fala).
 - `Voz`: Indica a relação entre a ação do verbo e seus participantes. Ex.: Ativa, passiva, etc.
@@ -138,14 +138,14 @@
 
 **Determina a postura da pessoa que fala em relação ao que ela fala.**
 
-- `Realis`: Indica afirmações ou fatos. Na maior parte das linguagens, constitui-se apenas do indicativo.
+- `Realis`: Indica afirmações ou fatos. Na maior parte das línguas, constitui-se apenas do indicativo.
     - `Indicativo`: Indica uma afirmação ou fato.
 - `Irrealis`: Indica situações que não se sabe se ocorreram no momento em que o locutor está falando.
     - `Subjuntivo`: Indica uma hipótese ou desejo.
         - Geralmente se utiliza com as conjunções "que", "se" e "quando".
     - `Imperativo`: Indica ordens, sugestões ou pedidos.
     - `Condicional`: Indica uma proposição que depende de uma condição. No português, corresponde ao tempo futuro do pretérito.
-    - `Optativo`: Indica desejos, preces e maldizeres. Essa função geralmente se encontra no subjuntivo de muitas linguagens.
+    - `Optativo`: Indica desejos, preces e maldizeres. Essa função geralmente se encontra no subjuntivo de muitas línguas.
     - `Presuntivo`: Indica uma proposição que depende de uma presunção.
 
 #### Forma não-finita
