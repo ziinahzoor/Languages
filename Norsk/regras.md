@@ -11,11 +11,11 @@
     </tr>
     <tr>
         <th>Pronomes</th>
-        <td>1</td>
+        <td>10: Pessoais (nominativos, objetivos e genitivos), possessivos, reflexivos, recíprocos, relativos, demonstrativos, indefinidos e interrogativos</td>
     </tr>
     <tr>
         <th>Omissão de pronomes</th>
-        <td>ão</td>
+        <td>Não</td>
     </tr>
     <tr>
         <th>Gêneros</th>
@@ -27,7 +27,7 @@
     </tr>
     <tr>
         <th>Casos</th>
-        <td>3: Nominativo, genitivo e dativo</td>
+        <td>2: Nominativo e genitivo (os pronomes também têm forma objetiva)</td>
     </tr>
     <tr>
         <th>Artigos</th>
@@ -39,7 +39,7 @@
     </tr>
     <tr>
         <th>Verbos</th>
-        <td>São conjugados em tempo e modo; Terminam em <code></code></td>
+        <td>Conjugados em tempo, modo e voz, mas não em pessoa; Terminam geralmente em <code>-e</code> (Bokmål) ou <code>-e</code>/<code>-a</code> (Nynorsk)</td>
     </tr>
     <tr>
         <th>Cópula</th>
@@ -47,11 +47,11 @@
     </tr>
 	<tr>
 		<th>Formas verbais</th>
-		<td>3 finitas: Indicativo, subjuntivo, imperativo; 2 não-finitas: Infinitivo e particípio</td>
+		<td>3 finitas: Indicativo, subjuntivo (arcaico) e imperativo; 2 não-finitas: Infinitivo e particípio</td>
 	</tr>
 	<tr>
 		<th>Tempos verbais</th>
-		<td>3: Presente, pretérito e futuro</td>
+		<td>3: Presente, pretérito e futuro (com os auxiliares <code>skal</code>, <code>vil</code> ou <code>kommer til å</code>)</td>
 	</tr>
 	<tr>
 		<th>Vozes verbais</th>
@@ -60,12 +60,13 @@
 </table>
 
 - As letras "c", "q", "w", "x" e "z" só são usadas em empréstimos linguísticos.
-- Não há um consenso sobre a linguagem escrita oficial da Noruega. As duas mais utilizadas e consideradas "oficais" são: `Bokmål` ✴️ "linguagem literária" e `Nynorsk` 🚹 "novo norueguês".
+- Não há um consenso sobre a linguagem escrita oficial da Noruega. As duas mais utilizadas e consideradas "oficiais" são: `Bokmål` ✴️ "linguagem literária" e `Nynorsk` 🚹 "novo norueguês".
     - `Bokmål` é mais utilizado pela maioria da população e será adotado como padrão aqui.
 - Substantivos terminados em `-nad` são masculinos e a maior parte dos terminados em `-ing` são femininos.
-- Perguntas são feitas usando a inversão do verbo com o pronome, igual ao inglês.
+- Perguntas são feitas invertendo o verbo e o sujeito: `Du er` → `Er du?`.
 - Advérbios costumam vir após o verbo e antes do objeto. Para advérbios de tempo e frequência costumam vir depois do objeto.
-- Negação vem depois do verbo.
+- A negação `ikke` vem depois do verbo na oração principal, mas antes dele na oração subordinada.
+- Quando o substantivo definido leva adjetivo, usa-se também o artigo `den` 🚹🚺/`det` ✴️/`de` (plural) antes: `den store bilen` "o carro grande". É a chamada dupla definitude.
 
 ## Artigos
 

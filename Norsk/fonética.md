@@ -6,7 +6,9 @@
 - `e` [e] ou [ɛ]
     - [æ] em `her` e `der`
     - [i] em `de`
-- `i` [ɪ] antes de duas consoantes
+    - [ə] em sílabas átonas
+- `i` [i]
+    - [ɪ] antes de duas consoantes
 - `o` [u]
     - [ʊ] antes de duas consoantes
 - `u` [ʉ]
@@ -16,25 +18,38 @@
 - `ø` [ø] ou [œ]
 - `c` [s] ou [k]
 - `g` [g]
+    - [j] antes de `i`, `y`, `ei` e `øy`
 - `j` [j]
 - `q` [k]
 - `r` [r] ou [ʁ]
 - `w` [v]
 - `x` [ks]
 - `z` [s]
-- `ig` [ij]
+- `ei` [æi]
+- `øy` [øy]
+- `au` [æʉ]
+- `eg` [æi] em `jeg`, `meg`, `deg` e `seg`
+- `ig` [i] no fim da palavra, como em `vanskelig`
+    - [ij] às vezes
 - `gj` [j]
-- `ig` [i]
+- `hj` [j]
+- `ng` [ŋ]
 - `ag` [j] às vezes
-- `og` [j] às vezes
-- `et` [e] às vezes
+- `og` [ɔ] na conjunção `og`, com o `g` mudo
+- `et` [e] ou [ə] no fim da palavra, com o `t` mudo, como em `det` e `huset`
 - `hv` [v]
 - `kj` [ç] ou [ʃ]
 - `ki` [ç] ou [ʃ]
 - `ky` [ç] ou [ʃ]
 - `qu` [kv]
+- `rd` [ɖ] ou [r]
+- `rl` [ɭ]
+- `rn` [ɳ]
+- `rt` [ʈ]
 - `rs` [ʃ]
+- `sj` [ʃ]
 - `skj` [ʃ]
 - `ski` [ʃ]
 - `sky` [ʃ]
-- `sl` [ʃ]
+- `sl` [ʃl]
+- `ld`, `nd` [l], [n]: o `d` costuma ser mudo, como em `kald` e `land`
