@@ -6,7 +6,7 @@
 > Em Quebec, o `tutoiement` é comum com estranhos.
 
 > [!TIP]
-> Todos possuem formas verbais: `vouvoyer` e `tutoyer`.
+> Ambos possuem formas verbais: `vouvoyer` e `tutoyer`.
 
 ## Personnels - Pessoais
 
@@ -90,8 +90,11 @@
         <th>Informel</th>
         <td>on</td>
         <td>se</td>
-        <td>on</td>
-        <td colspan="4"></td>
+        <td>nous</td>
+        <td>nous</td>
+        <td>nous</td>
+        <td>notre/nos</td>
+        <td>nôtre</td>
     </tr>
     <tr>
         <th>Formel</th>
@@ -145,7 +148,7 @@
 > O possessivo também pode ser formado pela conjugação de `être` + `à` + `tônico`.
 
 > [!TIP]
-> Em alguns verbos na terceira pessoa como `aimer` e `parler`, os reflexivos geralmente indicam reciprocidade ou mutualidade. Para indicar puramente a reflexão, é necessário usar `eux-mêmes` (eles mesmos/a si mesmos) ou `l'un l'autre` (um ao outro).
+> No plural, verbos como `aimer` e `parler` na forma reflexiva geralmente indicam reciprocidade (`ils s'aiment` "eles se amam"). Para deixar claro que é reflexivo, usa-se `eux-mêmes` (a si mesmos); para reforçar a reciprocidade, usa-se `l'un l'autre` (um ao outro).
 
 > [!TIP]
 > Ordem dos pronomes: `me/te/nous/vous/se` > `le/la/les` > `lui/leur` > `y` > `en`.
@@ -164,31 +167,33 @@
 - `Où` Onde
 - `Quoi` O que
     - É usado depois de preposições ou no fim da frase.
-- `Que` Que
+- `Que` O que/Que
     - É usado para se perguntar sobre o objeto ou quando o verbo é `être`.
 - `Qui` Quem/Que
     - É usado para se perguntar sobre o sujeito.
-- `À qui` De quem
+- `À qui` A quem/De quem (posse)
 - `Quel`/`Quelle` Que/Qual (Determinante)
     - Usado como "que" para exclamações. Ex.: `Quelle belle journée!` "Que dia bonito!"
-- `Lequel`/`Laquelle` Que/Qual
+- `Lequel`/`Laquelle` Qual (deles)
 - `Combien` Quanto
     - `Combien de` Quantos/Quantas
 - `Comment` Como
+- `Quand` Quando
 
 ## Démonstratifs - Demonstrativos
 
-**`Ce` quando usado como pronome tem um sentido mais neutro e quase sempre é usado antes de algum substantivo e o verbo être. É invariável: como pronome, esta também é sua forma plural.**
+**`Ce` como pronome é neutro e quase sempre é usado com o verbo `être` (`c'est`, `ce sont`) ou antes de um pronome relativo (`ce que`, `ce qui`). É invariável.**
 
-**Exceto para comparação, casualmente o `ci` e o `là` são usados.**
+**Na fala, `-là` costuma ser usado mesmo para coisas próximas; `-ci` aparece mais para contrastar duas coisas.**
 
 - `Ceci` Isto
     - Geralmente só é usado pra fazer distinção entre "isto" e "isso".
 - `Cela` Isso/Aquilo
     - É mais utilizado na escrita.
     - `Ça` Contração (Informal e geralmente mais utilizado na conversação)
-        - É sempre masculino.
+        - Concorda sempre no masculino.
 - `Celui` Este/Esse/Aquele
+    - Não é usado sozinho: vem seguido de `-ci`/`-là`, de `de` ou de um pronome relativo. Ex.: `celui de Marie` "o da Marie".
 - `Celle` Esta/Essa/Aquela
 - `Ceux` Estes/Esses/Aqueles
 - `Celles` Estas/Essas/Aquelas
@@ -221,31 +226,35 @@
     - É o sujeito ou objeto de preposição. Vem sempre antes de um verbo (seja reflexivo ou não).
     - `Ce qui` O que (quem)
 - `Dont` De que/O qual/A qual/De qual/De quem
-    - Subtitui a preposição `de` + pronome relativo.
-- `Lequel` Do qual
+    - Substitui a preposição `de` + pronome relativo.
+- `Lequel` O qual/A qual
     - `Auquel` Contração de `à` + `lequel`.
     - `Auxquels` Contração de `à` + `lesquels`.
+    - `Duquel` Contração de `de` + `lequel`.
 
 ## Indéfinis - Indefinidos
 
 - `Un(e) autre` Um(a) outro(a)
-- `D’autres` Outros
+- `D'autres` Outros
 - `Plusieurs` Vários
-- `Soi`Si mesmo/O próprio
+- `Soi` Si mesmo/O próprio
 - `Tout` Tudo/Todos/Todas
 - `Tout le monde` Todo mundo
 - `Chacun(e)` Cada um/Todo mundo
-- `Certain(e)s` Certos
+- `Certain(e)s` Certos/Alguns
 - `Quelque chose` Algo
 - `Quelque part` Em algum lugar
 - `Quelqu'un` Alguém
     - `On`
         - Impessoal
 - `Quelques-un(e)s` Alguns
-- `N'importe quel` Qualquer um
+- `N'importe qui` Qualquer um (pessoa)
+    - `N'importe quoi` Qualquer coisa
+    - `N'importe lequel` Qualquer um (deles)
+    - `N'importe quel` Qualquer (determinante)
 - `Quiconque` Qualquer um/Quem quer que
 - `Rien` Nada
-- `Alcun` Nenhum
+- `Aucun(e)` Nenhum(a)
 - `Tous les deux` Ambos
 
 |           | Singular | Plural |
@@ -255,25 +264,27 @@
 
 ## Négatifs - Negativos
 
-**Infinitivos devem vir depois da negação.**
+**Com infinitivos, as duas partes da negação vêm antes do verbo. Ex.: `Ne pas fumer` "Não fumar".**
 
 - `Ne... pas` Não
 - `Ne... plus` Não mais
 - `Ne... jamais` Nunca
 - `Ne... personne` Ninguém
-    - `Persone ne` Pronome
+    - `Personne ne` Pronome
 - `Ne... rien` Nada
     - `Rien ne` Pronome
 - `Ne... que` Só/Somente
 - `Ne... pas que` Não só/Não somente
-- `Ni` Nem
+- `Ne... ni... ni` Nem... nem
+- `Ne... aucun(e)` Nenhum(a)
+- `Ne... nulle part` Em lugar nenhum
 
 ## Adverbiaux - Adverbiais
 
-**Devem vir sempre antes do verbo, exceto no imperativo.**
+**Devem vir sempre antes do verbo, exceto no imperativo afirmativo.**
 
 - `En` Os/As/Lhes/Deles/Delas
-    - Substitui uma parte da frase introduzida pela proposição `de` ou derivados, artigos partitivos ou indefinidos.
+    - Substitui uma parte da frase introduzida pela preposição `de` ou derivados, artigos partitivos ou indefinidos.
         - `J'achète des pommes` → `J'en achète`;
         - `Je me souviens de cette histoire` → `Je m'en souviens`.
     - Também possui uma função partitiva, ou seja, que se refere a uma parte de um todo.
@@ -281,7 +292,7 @@
         - Note que a quantidade deve ser repetida. Em frases negativas, não é necessário.
     - Não pode substituir uma pessoa. Deve-se usar um pronome pessoal.
 - `Y` Lá/Aqui
-    - Substitui uma parte da frase introduzida pelas proposições `à` ou `en` ou derivados.
+    - Substitui uma parte da frase introduzida pelas preposições `à` ou `en` ou derivados.
         - `Je vais à l'école` → `J'y vais`;
         - `Il habite en ville` → `Il y habite`.
     - Também serve para as preposições `chez`, `dans`, `devant`, `derrière`, `sous` e `sur`.

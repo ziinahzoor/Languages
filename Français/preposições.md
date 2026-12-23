@@ -13,22 +13,22 @@
 - `Devant` Em frente
 - `Près de` Próximo de
 - `Loin de` Longe de
-- `Chez` Lugar de/Casa de
-- `Entre`
+- `Chez` Na casa de/No lugar de
+- `Entre` Entre
     - Duas coisas ou um grupo uniforme (ex.: mulheres)
 - `Parmi` Entre
     - Mais de duas coisas.
 - `Vers` Em direção a/Por volta de/Cerca de
 - `Jusqu'à` Até
 - `Pendant` Por/Durante
-- `Durante` Por/Durante
+- `Durant` Por/Durante
     - Mais literário
 - `Le long de` Ao longo de
 - `Il y a` Há (temporal)
     - `Y a` Informal
 - `Sauf` Exceto
 - `Depuis` Desde/A partir de/Por/Faz (temporal)
-- `Dès` Assim que/Logo que/Desde (temporal)
+- `Dès` Desde/A partir de (temporal). Ex.: `dès demain` "a partir de amanhã"
 - `Contre` Contra
 - `Lors de` Durante
 - `Selon` De acordo com
@@ -44,14 +44,14 @@
 
 - `À cause de` Por causa de
 - `À travers` Através de
-- `À l'attention de` Da parte de
+- `À l'attention de` À atenção de/Aos cuidados de
 
 ## Au
 
-- `Au lieu de` Ao invés de
+- `Au lieu de` Em vez de
 - `Au bord de` Na beira de
 - `Au bout de` No fim de (espacial)/Depois de (temporal)
-- `Au sein de` Dentro de
+- `Au sein de` Dentro de/No seio de
 - `Au nom de` Em nome de
 - `Au sujet de` A respeito de
 - `Au point que` A ponto de/Tanto que

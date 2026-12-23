@@ -4,7 +4,7 @@
 - `Mais` Mas
 - `Ou` Ou
 - `Soit... soit` Ou... ou/Seja... seja
-- `Comme` Como (Comparativo)
+- `Comme` Como (comparativo)/Como/Já que (causal, no início da frase)
 - `Quand` Quando
 - `Lorsque` Quando
     - Geralmente é sinônimo de `quand`, exceto ao fazer contrapontos (Ex.: Gritei quando devia correr).
@@ -13,23 +13,24 @@
 - `Donc` Então/Portanto
     - Indica causalidade, consequência.
     - Pode ser substituído por `alors` na maior parte dos casos (o contrário não necessariamente).
-- `Dès que` Desde que/A partir de/Assim que
-- `Pour autant que` Dado que
+- `Dès que` Assim que/Logo que
+- `Pour autant que` Na medida em que/Contanto que
 - `Selon que` De acordo com o que
 - `Alors que` Enquanto que (simultaneidade ou contraste)
 - `Tandis que` Enquanto que (contraste)
-- `Afin de` A fim de
+- `Afin de` A fim de (+ infinitivo)
+    - `Afin que` A fim de que/Para que (+ subjuntivo)
 - `Même si` Mesmo se/Mesmo que/Embora
 - `Il n'empêche que` O fato é que/Apesar de tudo/Ainda assim
-- `Or` Ainda/Entretanto/Por acaso/Acontece que
+- `Or` Ora/Acontece que/Entretanto
 - `Sous prétexte que` Alegando que/Sob o pretexto de
 - `De crainte que` Por medo de que
 - `Vu que` Já que/Dado que/Visto que
 - `C'est pour ça que` É por isso que
 
-# Interjections - Interjeições
+# Les Interjections - Interjeições
 
-- `Hein`
+- `Hein` Hein?/Né?
 - `Euh` Hum
 - `Tout à fait` Com certeza
 - `Attention` Atenção
@@ -55,13 +56,14 @@
 - `Ça alors` Uau
 - `Tiens` Sabe.../Tipo...
     - Também pode ser usado ao dar algo para alguém.
-- `Claire` Claro
+- `C'est clair` Claro!
 - `Oh là là` Uau
     - A quantidade de `là` indica a intensidade.
 - `Eh ben` Nossa
 - `Ça y est` Isso aí/Isso mesmo/Aqui vamos nós
 - `Hélas` Infelizmente
-- `Eh bien/Et bien` Então/Bem
+- `Eh bien` Então/Bem
+    - A grafia `et bien` é um erro comum.
 - `Hop` Tcharan
 - `Tant mieux` Ainda bem/Que bom
 - `Quel dommage` Que pena

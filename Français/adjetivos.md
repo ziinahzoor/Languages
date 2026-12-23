@@ -4,13 +4,13 @@
 > Os adjetivos geralmente vêm depois do substantivo, mas em alguns casos são prenominais. Esses são facilmente lembrados pelo acrônimo BANGS: Beauty (Beleza), Age (Idade), Number (Número), Goodness (Qualidade) e Size (Tamanho).
 > Note que boa parte desses adjetivos possuem uma ou duas sílabas.
 > Em número quase sempre são os `adjectifs de classement`, como números ordinais. Ex.: `premier` "primeiro", etc.
-> No plural de adjetivos pronominais, o artigo `des` se torna apenas `de` (`d'` antes de som de vogal).
+> No plural de adjetivos prenominais, o artigo `des` se torna apenas `de` (`d'` antes de som de vogal).
 
 > [!TIP]
 > Alguns adjetivos BANGS possuem duplo sentido: `grand`, `pauvre`, `cher`. Quando utilizados antes do substantivo geralmente possuem sentido subjetivo ou figurado e depois do substantivo possuem sentido objetivo ou literal, similar ao português. Ex.: `le pauvre homme` "o pobre homem" vs `l'homme pauvre` "o homem pobre".
 
 > [!NOTE]
-> Apesar de atualmente utilizarmos os adjetivos concordando no masculino quando há pelo menos um substantivo masculino sendo referido, a forma mais correta é dada pela `Règle de Proximité` ou `Accord de Voisinage`, que define que os adjetivos devem concordar em gênero e número com o substantivo mais próximo. Ex.: `Les acteurs et les actrices sont très heureux` (uso comum); `Les acteurs et les actrices sont très heureuses` (Règle de Proximité).
+> Quando o adjetivo se refere a substantivos de gêneros diferentes, a norma atual é concordar no masculino plural. A `Règle de Proximité` (ou `Accord de Voisinage`), em que o adjetivo concorda com o substantivo mais próximo, era comum no francês antigo e hoje é usada por alguns como alternativa inclusiva. Ex.: `Les acteurs et les actrices sont très heureux` (norma); `Les acteurs et les actrices sont très heureuses` (Règle de Proximité).
 
 **Se um adjetivo termina em `eux`, a forma feminina termina em `euse`.**
 
@@ -40,9 +40,9 @@
 - `Russe` Russo
 - `Tunisien` Tunisiano
 - `Indien` Indiano
-- `Suisse` Suiço
+- `Suisse` Suíço
 - `Sénégalais` Senegalês
-- `Marrocain` Marroquino
+- `Marocain` Marroquino
 - `Jamaïcain` Jamaicano
 - `Malien` Maliano
 - `Algérien` Argelino
@@ -67,7 +67,7 @@
 - `Brillant` Brilhante
 - `Pâle` Pálido
 - `Musclé` Musculoso
-- `Costaud` Bombado
+- `Costaud` Forte/Robusto
 - `Chic` Chique/Estiloso
 - `À la mode` Na moda
 - `Moderne` Moderno
@@ -79,14 +79,14 @@
 
 - `Neuf` Novo (Condição/Objetivo)
     - `Tout neuf` Novo em folha
-    - Não é um adjetivo BAGS.
+    - Não é um adjetivo BANGS.
 - `Nouveau` Novo (Subjetivo)
     - `Nouvel` Se começa com som de vogal
 - `Nouvelle` Nova (Subjetivo)
 - `Jeune` Jovem
 - `Vieux` Velho
     - `Vieil` Se começa com som de vogal
-- `Vielle` Velha
+- `Vieille` Velha
 - `Ancien` Antigo
 - `Âgé` Idoso
 - `Aîné` Primogênito/Mais velho (relativo)
@@ -96,7 +96,7 @@
 
 - `Énorme` Enorme
 - `Grand` Grande/Alto
-- `Haut` Alto/Eleveado
+- `Haut` Alto/Elevado
 - `Moyen` Médio
 - `Petit` Pequeno
 - `Ample` Amplo/Largo
@@ -117,7 +117,7 @@
 ## Quantidade
 
 - `Individuel` Individual
-- `Simple` Singular/Simples/Único
+- `Simple` Simples
 - `Double` Duplo
 - `Seul` Só/Único
 - `Unique` Único
@@ -175,8 +175,8 @@
 - `Dégueulasse` Nojento/Vomitivo
     - `Dégueu` Abreviação
 - `Inacceptable` Inaceitável
-- `Turistique` Turístico
-- `Doux` Macio
+- `Touristique` Turístico
+- `Doux` Macio/Suave/Doce
 - `Professionnel` Profissional
 - `Sauvage` Selvagem
 - `Domestiqué` Domesticado
@@ -273,15 +273,15 @@
 - `Migratoire` Migratório
 - `Civil`
 - `Laïc` Laico
-- `Tricolor`
+- `Tricolore` Tricolor
 - `Militaire` Militar
-- `Estival`
+- `Estival` Estival/De verão
 
 ### Personalidade
 
 - `Honnête` Honesto
 - `Méchant` Mau
-- `Gentil` Gentil/Bom
+- `Gentil` Gentil/Bondoso
 - `Aimable` Amável
 - `Adorable` Adorável
 - `Intelligent` Inteligente
@@ -305,11 +305,11 @@
 - `Dramatique` Dramático
 - `Déjanté` Excêntrico/Maluco
 - `Serein` Sereno/Tranquilo
-- `Malin` Maligno
-    - Também é uma gíria para "astuto", "esperto" ou "sagaz".
+- `Malin` Esperto/Astuto/Sagaz
+    - Também pode significar "maligno" (feminino `maligne`).
 - `Poli` Educado
 - `Sensé` Sensato
-- `Sage` Comportado/Modesto/Casto
+- `Sage` Sábio/Sensato/Comportado (criança)
 
 ## Gosto
 
@@ -349,7 +349,7 @@
 - `Sûr` Certo (de estar certo)/Seguro
     - `Sur` Pós-reforma de 90
 - `Spécial` Especial
-- `Crevé` Achatado/Furado
+- `Crevé` Furado (pneu)
     - Também gíria para "cansado", "exausto".
 - `En panne` Quebrado (Temporariamente)/Enguiçado/Com defeito
 - `Cassé` Quebrado
@@ -383,7 +383,7 @@
 - `Éveillé` Acordado
 - `Touché` Tocado
 - `Applaudi` Aplaudido
-- `Ancré` Fixado
+- `Ancré` Ancorado/Arraigado
 - `Établi` Estabelecido
 - `Détendu` Frouxo/Relaxado
 - `Périmé` Vencido/Expirado
@@ -403,7 +403,7 @@
 - `Fatigué` Cansado
 - `Fatigant` Cansativo
 - `Malade` Doente
-- `Mal`
+- `Mal` Mal (`se sentir mal` "sentir-se mal")
 - `Chaud` Quente/Calor
 - `Froid` Frio
     - Também é substantivo
@@ -417,7 +417,7 @@
 - `Épuisé` Exausto
 - `En sueur` Suando
 - `Bouché` Entupido
-- `Onctueux` Oleoso/Cremoso
+- `Onctueux` Cremoso/Untuoso
 - `Ferme` Firme
 - `Surgelé` Congelado
 - `Pourri` Podre/Apodrecido
@@ -466,7 +466,7 @@
 - `Provocant` Provocante/Provocativo
 - `Décevant` Decepcionante
 - `Dans tous ses états` Agitado/Em pânico
-- `Grognon` Grunhido/Mau-humorado
+- `Grognon` Rabugento/Mal-humorado
 
 ## Qualidade
 
@@ -483,7 +483,7 @@
 - `Bonne` Boa/Correta/Certa
 - `Bien` Bom/Benéfico
     - Mais utilizado como "bom" quando ligado a verbos copulativos e em comparações.
-- `Joli` Amável
+- `Joli` Bonito/Lindo
 - `Mauvais` Ruim/Incorreto/Errado
 - `Super` Ótimo
 - `Génial` Genial/Grande/Incrível
@@ -518,7 +518,7 @@
 ## Subjetivos
 
 - `Chéri` Querido
-- `Préferé` Preferido
+- `Préféré` Preferido
 
 ## Categoria
 
@@ -529,7 +529,7 @@
 - `Compris` Incluso
 - `Même` Mesmo
 - `Éditorial` Editorial
-- `Précurseur` Precursos
+- `Précurseur` Precursor
 - `Adepte` Adepto
 - `Détracteur` Detrator
 - `Avant-gardiste` Vanguardista

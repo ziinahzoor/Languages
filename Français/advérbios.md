@@ -29,16 +29,16 @@
 - `Moins` Menos
 - `Même` Mesmo
 - `Toujours` Sempre/Ainda (de continuar sendo/acontecendo)
-    - `Toujours pas` Ainda assim
+    - `Toujours pas` Ainda não
     - É menos ambíguo que `encore` para significar "ainda".
 - `Encore` Novamente/Ainda (até mesmo)
 - `Souvent` Frequentemente
-- `Quelquefos` Às vezes (menos frequente)
+- `Quelquefois` Às vezes (menos frequente)
 - `Parfois` Às vezes (mais frequente)
 - `Alors` Então
 - `Mieux` Melhor
 - `Assez` Suficiente/Bastante
-- `Environ` Cerca
+- `Environ` Cerca de/Aproximadamente
 - `Puis` Então/Depois
 - `Ensuite` A seguir
 - `Jamais` Nunca
@@ -62,6 +62,7 @@
 - `Par hasard` Por acaso
 - `Exprès` De propósito/Propositalmente/Intencionalmente
 - `D'autre` Outro/Mais (Else)
+    - Ex.: `Quoi d'autre?` "O que mais?", `Quelqu'un d'autre` "Outra pessoa".
 - `Plutôt` Ao invés/Ou melhor
     - Também pode ser usado para indicar intensidade como "bastante".
 - `Ainsi` Dessa forma/Por isso
@@ -71,7 +72,7 @@
 - `Tout/Toute` Muito/Bastante
     - Quando usada com adjetivos.
 - `Pas mal` Nada mal/Um tanto/Bastante
-- `Cependant` Ainda assim
+- `Cependant` Porém/No entanto
 - `D'ici` Daqui
 - `Néanmoins` No entanto/Contudo
 - `Désormais` De agora em diante
@@ -80,12 +81,12 @@
 
 ## Locutions adverbiales - Locuções adverbiais
 
-- `Qu'en est-il a` E quanto a
+- `Qu'en est-il de` E quanto a
 - `Quand même` Mesmo assim
     - Também é utilizado coloquialmente como intensificador. "Realmente", "sério".
 - `Même pas` Nem mesmo
-- `Plein de` Cheio/Repleto
-    - "Muitos/Bastante/O bastante", quando se refere a coisas quantificáveis.
+- `Plein de` Muitos/Um monte de
+    - Sozinho, `plein` é adjetivo: "cheio".
 - `Par conséquent` Consequentemente
 - `Par contre` Porém/Entretanto/Por outro lado
 - `Par exemple` Por exemplo
@@ -101,13 +102,13 @@
 - `De temps en temps` De vez em quando
 - `De plus en plus` Cada vez mais
     - Utiliza `de` para se ligar como determinante a substantivos. Ex.: `De plus en plus de gens.` "Cada vez mais pessoas."
-- `Tout à l'heure` Daqui a pouco
+- `Tout à l'heure` Daqui a pouco/Há pouco
 - `Sans le vouloir` Sem querer
 - `À peine` Quase não/Mal
 - `À l'étage` Lá em cima
 - `À l'envers` Ao contrário
-- `À la fois` Por vez/De cada vez
-- `À ce moment-là` Logo então
+- `À la fois` Ao mesmo tempo
+- `À ce moment-là` Naquele momento/Então
 - `À mon avis` Na minha opinião
 - `À voix basse` Em voz baixa
 - `À bon escient` Com sabedoria/De forma sensata/De forma adequada
@@ -122,8 +123,8 @@
 - `En avance` Antecipadamente/Adiantado
 - `En même temps` Ao mesmo tempo
 - `En retard` Atrasado
-- `En solde` De promoção
-- `En promotion` De promoção
+- `En solde` Em liquidação
+- `En promotion` Em promoção
     - `En promo` Abreviação
 - `En direct` Ao vivo
 - `En ce moment` Neste momento
@@ -145,7 +146,7 @@
 - `À la bonne franquette` Sem cerimônias/Informalmente
 - `À contrecœur` Relutantemente/De má vontade
 - `De nouveau` De novo
-- `Tout à fait` Totalmente/Inteiramente/Por completo
+- `Tout à fait` Totalmente/Exatamente/Por completo
 
 ## De manière - De modo
 
@@ -204,7 +205,7 @@
     - Não pode vir no início da frase
     - Mais usado para justificar ou explicar
     - Formal, mais utilizado na escrita.
-- `Puisque` Porque/Desde que
+- `Puisque` Já que/Visto que
     - Pode vir no início da frase
     - Pode substituir `parce que` e `car`
     - Indica obviedade ou fato já dito antes
