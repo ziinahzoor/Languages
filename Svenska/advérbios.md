@@ -7,10 +7,16 @@
     - É na verdade uma interjeição
 - `Nej` Não
     - É na verdade uma interjeição
-- `Om` Sobre
-- `Hur` Como
+- `Inte` Não
+    - Vem depois do verbo
 - `Kanske` Talvez
-- `Var` Onde
 - `Så` Tão
 - `Mer` Mais
 - `Tillsammans` Junto/Juntos
+- `Också` Também
+- `Här` Aqui
+- `Där` Lá
+- `Nu` Agora
+- `Alltid` Sempre
+- `Aldrig` Nunca
+- `Ofta` Frequentemente

@@ -1,10 +1,22 @@
 # Verben - Verbos ✴️
 
 - `Vara` Ser
-- `Må` Estar
+- `Må` Estar/Sentir-se (saúde)
 - `Arbeta` Trabalhar
-- `Tycka` Pensar
+- `Tycka` Achar (opinião)
     - `Tycka om` Gostar
 - `Ursäkta` Desculpar
 - `Bo` Morar
 - `Ha` Ter
+- `Göra` Fazer
+- `Äta` Comer
+- `Dricka` Beber
+- `Prata` Falar
+    - `Tala` Formal
+- `Läsa` Ler
+- `Gå` Ir/Andar
+- `Komma` Vir
+- `Se` Ver
+- `Säga` Dizer
+- `Förstå` Entender
+- `Heta` Chamar-se

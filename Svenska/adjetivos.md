@@ -1,5 +1,7 @@
 # Adjektiven - Adjetivos ✴️
 
+**O neutro singular recebe `-t`; o plural e a forma definida recebem `-a`: `stor`, `stort`, `stora`.**
+
 - `Smart` Inteligente
 - `Bra` Bom
 - `Hungrig` Com fome/Esfomeado
@@ -8,6 +10,13 @@
 - `Ung` Jovem
 - `Lång` Alto
 - `Rolig` Engraçado
-- `Snäll` Bom/Legal
+- `Snäll` Gentil/Legal
 - `Varm` Quente
-- `Lätt` Fácil
+- `Lätt` Fácil/Leve
+- `Svår` Difícil
+- `Stor` Grande
+- `Liten` Pequeno
+    - Irregular: `litet` ✴️, `små` (plural).
+- `Ny` Novo
+- `Gammal` Velho
+- `God` Bom/Gostoso
