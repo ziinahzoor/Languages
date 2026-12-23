@@ -10,7 +10,7 @@
 ## Abstratos
 
 - `Mesaj` Mensagem ✴️
-- `Limbă` Língua/Linguagem 🚺
+- `Limbă` Língua/Linguagem
 
 ## Compras
 

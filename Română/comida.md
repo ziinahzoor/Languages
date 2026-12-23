@@ -3,7 +3,8 @@
 - `Pâine` Pão 🚺
 - `Măr` Maçã ✴️
 - `Sandvici` Sanduíche ✴️
-- `Orez` Arroz
+    - `Sandviș` Alternativa
+- `Orez` Arroz ✴️
 
 ## Bebidas
 
@@ -11,4 +12,4 @@
 - `Lapte` Leite ✴️
 - `Suc` Suco ✴️
 - `Cafea` Café 🚺
-- `Ceai` Chá
+- `Ceai` Chá ✴️

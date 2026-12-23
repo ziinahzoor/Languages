@@ -4,6 +4,8 @@
 
 ### România - Romênia
 
+- `București` Bucareste
+    - Capital.
 - `Transilvania` Transilvânia
     - `Ardeal` Alternativa ✴️
 - `Moldova Occidentală` Moldávia Ocidental (região romena)
@@ -15,9 +17,15 @@
 
 ### Republica Moldova - República da Moldávia
 
+- `Chișinău` Chisinau
+    - Capital.
+
 ## Países
 
-**As linguagens seguem a forma definida após verbos.**
+**As linguagens seguem a forma definida após verbos: `vorbesc engleza` "falo inglês".**
 
 - `Anglia` Inglaterra
     - `Engleză` Inglês (língua)
+- `Brazilia` Brasil
+    - `Portugheză` Português (língua)
+- `Portugalia` Portugal

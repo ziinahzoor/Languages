@@ -8,14 +8,14 @@
 - `Cu plăcere` De nada
 - `Scuze` Desculpa
 - `Pardon` Perdão
-- `La revedere` Adeus
+- `La revedere` Até a vista/Tchau (formal)
 - `Pa` Tchau
     - `Pa-pa` Tchau tchau
 - `Bun venit` Bem-vindo
 - `Pe curând` Até logo
 - `O zi bună` Tenha um bom dia
 - `Bună dimineața` Bom dia
-- `Bună ziua` Boa tarde
-- `Bună seara` Boa noite (evening)
-- `Noapte bună` Boa noite (night)
+- `Bună ziua` Bom dia/Boa tarde (durante o dia)
+- `Bună seara` Boa noite (ao anoitecer)
+- `Noapte bună` Boa noite (ao dormir)
 - `Poftă bună` Bom apetite
