@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <th>Caracteres especiais</th>
-        <td>ñ</td>
+        <td>ñ, á, é, í, ó, ú, ü, ¿, ¡</td>
     </tr>
     <tr>
         <th>Pronomes</th>
@@ -70,28 +70,33 @@
 - Para pedir algo geralmente se usa `quisiera`
 - `De` + `el` = `Del`
 - `A` + `el` = `Al`
-- Palavras que iniciam com som de "a" usam o artigo `el`.
-- Sempre que um verbo se ligar a uma pessoa, deve-se usar o conectivo `a`.
-- Adjetivos masculinos perdem o "o" quando vêm antes do substantivo. Ex.: `Un buen estudiante`.
-- Futuro pode ser formado por `verbo ir` + `a` + `verbo no infinitivo`
+- Substantivos femininos que começam com "a" ou "ha" tônicos usam `el` e `un` no singular, mas continuam femininos. Ex.: `El agua fría`, `Las aguas`.
+- Quando o objeto direto é uma pessoa (ou um animal de estimação) específica, usa-se a preposição `a` ("a" pessoal). Ex.: `Veo a María` "Vejo a Maria".
+- Alguns adjetivos e pronomes masculinos perdem o "-o" final antes de um substantivo masculino singular (apócope): `bueno` → `buen`, `malo` → `mal`, `primero` → `primer`, `tercero` → `tercer`, `alguno` → `algún`, `ninguno` → `ningún`, `uno` → `un`. Ex.: `Un buen estudiante`.
+    - `Grande` se torna `gran` antes de qualquer substantivo singular.
+- O futuro pode ser formado por `ir` + `a` + verbo no infinitivo.
 - Quando há um verbo composto na frase, o pronome pode vir antes do primeiro verbo ou se tornar um sufixo do último (que está no infinitivo).
 - Em solicitações e propostas, é comum não usar verbos de apoio, como "poder".
-- Geralmente quando algum pronome ou adjetivo termina em "o", ao colocá-lo antes do substantivo, perde-se o "o".
-- Adiciona-se o sufixo `ísimo` para aumentar o grau de um adjetivo.
+- Adiciona-se o sufixo `-ísimo` para aumentar o grau de um adjetivo.
 - O diminutivo é feito com os sufixos `-ito` e `-ita`.
 
-## Los Articulos - Artigos
+## Los Artículos - Artigos
 
 ### Definidos
 
 - `El` O
-    - `Lo` Usado antes de adjetivos nominalizados, particípios, advérbios e o pronome "que".
 - `La` A
+- `Los` Os
+- `Las` As
+- `Lo` Neutro
+    - Usado antes de adjetivos nominalizados, particípios, advérbios e o pronome "que". Ex.: `Lo bueno` "O que é bom", `Lo que quiero` "O que eu quero".
 
 ### Indefinidos
 
 - `Un` Um
 - `Una` Uma
+- `Unos` Uns
+- `Unas` Umas
 
 ## Falsos amigos - Falsos cognatos
 
@@ -106,8 +111,9 @@
 - `Embarazada` Grávida
 - `Guitarra` Violão
 - `Oso` Urso
+    - "Osso" é `hueso`.
 - `Oficina` Escritório
-- `Escritório` Mesa/Escrivaninha
+- `Escritorio` Escrivaninha
 - `Padre` Pai
 - `Pasta` Massa
 - `Pastel` Bolo
@@ -116,3 +122,11 @@
 - `Taza` Xícara
 - `Vaso` Copo
 - `Cena` Jantar
+- `Largo` Longo
+- `Rato` Momento
+- `Borracha` Bêbada
+- `Apellido` Sobrenome
+- `Polvo` Pó
+- `Novela` Romance
+- `Salsa` Molho
+- `Aborrecer` Detestar
