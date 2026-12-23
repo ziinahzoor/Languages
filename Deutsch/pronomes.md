@@ -80,7 +80,7 @@
 	</tr>
 </table>
 
-- Os pronomes sofrem declinação conforme o caso, seguindo as seguintes terminações:
+- Os pronomes possessivos sofrem declinação conforme o gênero, o número e o caso do substantivo, seguindo as mesmas terminações do artigo indefinido (e de `kein`):
 
 <table>
 	<thead>
@@ -113,9 +113,6 @@
 	</tr>
 </table>
 
-> [!NOTE]
-> Os possessivos sofrem declinação.
-
 ## Determinantes
 
 - `Jeder` Todo/Cada
@@ -123,16 +120,17 @@
 ## Demonstrativos
 
 - `Dieser` Este/Isto
-    - Sofre declinação conforme as mesmas regras anteriores.
-    - No neutro, com exceção do dativo, é `dieses`.
-- `Jener` Esse/Isso
+    - Sofre declinação como o artigo definido: `dieser`, `diese`, `dieses`, `diesen`, `diesem`.
+- `Jener` Aquele/Aquilo
     - `Der` Casual
-    - Sofre declinação conforme as mesmas regras anteriores.
-    - No neutro, com exceção do dativo, é `jenes`.
+    - Sofre declinação como o artigo definido: `jener`, `jene`, `jenes`, `jenen`, `jenem`.
+    - É pouco usado na fala, onde se prefere `der` ou `der da`.
 
 ## Interrogativos
 
-- `Wie viel` Quanto/Quantos
+- `Was` O que
+- `Wie viel` Quanto
+    - `Wie viele` Quantos (contáveis)
 - `Welcher` Qual
     - Sofre declinação.
 - `Wann` Quando
@@ -140,11 +138,13 @@
 - `Wohin` Aonde
 - `Woher` De onde
 - `Wer` Quem
+- `Warum` Por que/Por quê
+- `Wonach` Pelo quê/Sobre o quê
+    - Ex.: `Wonach suchst du?` "O que você está procurando?"
 
 ## Indefinidos
 
 - `Kein` Nenhum
     - Sofre declinação.
     - Muito usado para negar substantivos
-- `Was` O que
 - `Etwas` Algo

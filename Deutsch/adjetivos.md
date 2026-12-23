@@ -2,7 +2,7 @@
 
 - `Groß` Grande/Alto
 - `Klein` Pequeno
-- `Nett` Legal (Nice)
+- `Nett` Simpático/Gentil/Legal
 - `Klug` Inteligente
 - `Jung` Jovem
 - `Hässlich` Feio
@@ -12,11 +12,9 @@
 - `Lecker` Delicioso
 - `Kalt` Frio
 - `Heiß` Quente
-- `Warm` Morno
-- `Schatz` Querido
+- `Warm` Quente (agradável)/Morno
 - `Wunderbar` Maravilhoso
 - `Aufregend` Emocionante/Empolgante
-- `Laut` Barulhento
 - `Elegant` Elegante
 - `Reich` Rico
 - `Teuer` Caro
@@ -31,14 +29,13 @@
 - `Perfekt` Perfeito
 - `Stressig` Estressante
 - `Interessant` Interessante
-- `Einfach` Fácil
-- `Schwer` Difícil
+- `Einfach` Fácil/Simples
+- `Schwer` Difícil/Pesado
 - `Sonnig` Ensolarado
 - `Bewölkt` Nublado
 - `Windig` Ventoso
 - `Neblig` Enevoado/Nebuloso
 - `Stark` Forte
-- `Süß` Fofo
 - `Richtig` Certo/Correto
 - `Lustig` Engraçado
 - `Laut` Barulhento/Alto
@@ -56,16 +53,16 @@
 - `Halb` Meio/Metade
 - `Frei` Livre
 - `Nah` Próximo (área)
-    - `Nächste` O mais próximo
-- `Süß` Doce
-    - `Süss` Suiça
+    - `Nächste` O mais próximo/Próximo (seguinte)
+- `Süß` Doce/Fofo
+    - `Süss` Grafia usada na Suíça, onde não se usa `ß`
 - `Getrennt` Separado
 - `Verärgert` Irritado
 - `Kaputt` Quebrado/Destruído
-- `Hungrig` Esfomeado
+- `Hungrig` Faminto/Com fome
 - `Gesund` Saudável
 - `Schmutzig` Sujo
-- `Fertig` Pronto
+- `Fertig` Pronto/Terminado
 
 ## Nacionalidades
 

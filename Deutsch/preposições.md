@@ -8,11 +8,13 @@
 - `Bis` Até
 - `Bis zu` Até (limite)
 - `Zu` Para (To)
-    - `Zum` Zu + dem/Zu + einem
-    - `Zur` Zu + der
+    - `Zum` Contração de `zu dem`
+    - `Zur` Contração de `zu der`
 - `Für` Para (For)
-- `Nach` Para (Em direção a)
-- `Vor` Em frente
+- `Nach` Para (Em direção a)/Depois de
+    - Usado com cidades, países sem artigo e com `Hause`. Ex.: `nach Berlin`, `nach Hause`.
+- `Vor` Em frente a/Antes de/Há (tempo)
+    - Ex.: `vor dem Haus` "em frente à casa", `vor zwei Jahren` "há dois anos".
 - `Auf` No/Na/Em
     - Costuma indicar estar "em cima" de algo.
     - Também usado com línguas.
@@ -20,7 +22,7 @@
     - Costuma indicar estar "dentro" de algo ou um espaço limitado, ou um ponto específico no espaço.
     - `Im` No/Na/Em
         - Contração de `in dem`
-    - `Ins` Para o/Para a
+    - `Ins` Para o/Para dentro do
         - Contração de `in das`
 - `An` Em
     - Costuma indicar estar fixado ou contra alguma superfície, geralmente vertical.
@@ -31,7 +33,13 @@
     - Costuma indicar um ponto específico no tempo, como uma hora específica.
 - `Mit` Com
 - `Ohne` Sem
-- `Neben` Perto/Perto de
+- `Neben` Ao lado de
+
+> [!IMPORTANT]
+> Cada preposição rege um caso:
+> Sempre com acusativo: `bis`, `durch`, `für`, `gegen`, `ohne`, `um`;
+> Sempre com dativo: `aus`, `bei`, `mit`, `nach`, `seit`, `von`, `zu`;
+> Com acusativo quando indicam movimento (para onde) e com dativo quando indicam posição (onde): `an`, `auf`, `hinter`, `in`, `neben`, `über`, `unter`, `vor`, `zwischen`.
 
 > [!TIP]
 > `Um` vs `Am` vs `Im`:

@@ -8,37 +8,35 @@
 - `So` Tão
 - `Hier` Aqui
 - `Jetzt` Agora
-- `Da drüben` Ali
+- `Da drüben` Ali/Lá (do outro lado)
 - `Auch` Também
 - `Wie` Como
 - `Manchmal` Às vezes
 - `Nie` Nunca
 - `Oft` Frequentemente
 - `Immer` Sempre
-- `Wirklich` Sério/Realmente
 - `Weit weg` Distante/Muito longe
 - `Natürlich` Claro/Naturalmente
 - `Mehr` Mais
-- `Wirklich` Muito/Sério/De verdade
+- `Wirklich` Realmente/Sério/De verdade/Muito
 - `Nur` Só/Apenas
 - `Ein bisschen` Um pouco
 - `Viel` Muito
-- `Warum` Por que/Por quê
 - `Gern` De bom grado/Com prazer
     - É bastante utilizado para se referir a "gostar" ao invés de usar um verbo.
-- `Lieber` Em vez de/De preferência
-    - É bastante utilizado para se referir a "preferir" ao invés de usar um verbo.
-- `Wonach` De qual/Segundo o qual/Ao que
+- `Lieber` De preferência/Preferivelmente
+    - É o comparativo de `gern`, e é bastante utilizado para se referir a "preferir" ao invés de usar um verbo.
 - `Genau` Exatamente
 - `Später` Mais tarde
 - `Getrennt` Separadamente
 - `Zusammen` Junto/Juntos
-- `Dann` Então
+- `Dann` Então/Depois
 - `Zu Fuß` A pé
-- `Lange` Quanto tempo/Muito tempo
+- `Lange` Por muito tempo
+    - `Wie lange` Quanto tempo
 - `Auf jeden Fall` Definitivamente/Absolutamente
-    - É uma frase preposicional na verdade.
-    - `Auf jeden` Abreviação
+    - É uma locução preposicional na verdade.
+    - `Auf jeden` Abreviação (coloquial)
 - `Zuerst` Primeiramente/Primeiro
 - `Schon` Já
 - `Leider` Infelizmente
