@@ -27,14 +27,14 @@
 > 3. Verbos terminados em `-ere`;
 > 4. Verbos terminados em `-ire`.
 
-<h1>Indicativo</h1>
+<h1 id="var_indicativus">Indicativus - Indicativo</h1>
 
 ### Esse - Ser
 
 | Pronome | Presente | Pretérito      | Pretérito Imperfeito | Mais-que-perfeito | Futuro    | Futuro Perfeito |
 | ------- | -------- | -------------- | -------------------- | ----------------- | --------- | --------------- |
 | Ego     | sum      | fui            | eram                 | fueram            | ero       | fuero           |
-| Tu      | es       | fuisti         | eras                 | fueras            | eris, ere | fueris          |
+| Tu      | es       | fuisti         | eras                 | fueras            | eris      | fueris          |
 | Is/Ea   | est      | fuit           | erat                 | fuerat            | erit      | fuerit          |
 | Nos     | sumus    | fuimus         | eramus               | fueramus          | erimus    | fuerimus        |
 | Vos     | estis    | fuistis        | eratis               | fueratis          | eritis    | fueritis        |
@@ -51,7 +51,7 @@
 | Vos     | itis     | istis, iistis, ivistis       | ibatis               | ieratis, iveratis | ibitis | ieritis, iveritis |
 | Ii/Eae  | eunt     | ierunt, iere, iverunt, ivere | ibant                | ierant, iverant   | ibunt  | ierint, iverint   |
 
-<h2>Presente</h2>
+<h2 id="var_praesens">Praesens - Presente</h2>
 
 <table>
 	<thead>
@@ -103,7 +103,7 @@
 	</tr>
 </table>
 
-<h2>Pretérito ou Perfeito</h2>
+<h2 id="var_perfectum">Perfectum - Pretérito Perfeito</h2>
 
 <table>
 	<thead>
@@ -138,7 +138,7 @@
 	</tr>
 </table>
 
-<h2>Pretérito Imperfeito</h2>
+<h2 id="var_imperfectum">Imperfectum - Pretérito Imperfeito</h2>
 
 - Usa-se o radical do infinitivo, removendo o `-re`.
 
@@ -179,11 +179,12 @@
 	</tr>
 	<tr>
 		<th>Ii/Eae</th>
-		<td colspan="4">-bant</td>
+		<td colspan="3">-bant</td>
+		<td>-ebant</td>
 	</tr>
 </table>
 
-<h2>Pretérito Mais-que-perfeito</h2>
+<h2 id="var_plusquamperfectum">Plusquamperfectum - Pretérito Mais-que-perfeito</h2>
 
 - Usa-se o radical do perfeito, removendo o `-i`.
 
@@ -220,7 +221,7 @@
 	</tr>
 </table>
 
-<h2>Futuro</h2>
+<h2 id="var_futurum">Futurum - Futuro</h2>
 
 - Usa-se o radical do infinitivo, removendo o `-re`. Nos verbos `-ere` remove-se a terminação inteira.
 
@@ -266,7 +267,7 @@
 	</tr>
 </table>
 
-<h2>Futuro Perfeito</h2>
+<h2 id="var_futurum-perfectum">Futurum Perfectum - Futuro Perfeito</h2>
 
 - Usa-se o radical do perfeito, removendo o `-i`.
 
@@ -303,7 +304,7 @@
 	</tr>
 </table>
 
-<h1>Subjuntivo</h1>
+<h1 id="var_coniunctivus">Coniunctivus - Subjuntivo</h1>
 
 **Geralmente é apresentado por `ut` ou `ne`.**
 
@@ -340,30 +341,39 @@
 	</tr>
 </table>
 
-<h2>Presente</h2>
+<h2 id="var_coniunctivus-praesens">Praesens - Presente</h2>
 
 - Usa o radical do infinitivo. Troca-se a terminação do infinitivo e depois acrescenta-se as conjugações acima.
 - Verbos `-are`: troca-se o `-are` por `-e-`
-- Verbos `-ere` de segunda conjugação e verbos `-ire`: troca-se o `-re` por `-a-`
+- Verbos `-ēre` de segunda conjugação e verbos `-ire`: troca-se o `-re` por `-a-`
 - Verbos `-ere` de terceira conjugação: troca-se o `-ere` por `-a-`
 
-<h2>Pretérito Imperfeito</h2>
+<h2 id="var_coniunctivus-imperfectum">Imperfectum - Pretérito Imperfeito</h2>
 
 - Consiste apenas de acrescentar a conjugação ao infinitivo inteiro.
 
-<h3>Pretérito Perfeito</h3>
+<h2 id="var_coniunctivus-perfectum">Perfectum - Pretérito Perfeito</h2>
 
 - Usa o radical do perfeito. Troca-se a terminação `-i` por `-ere-` e acrescenta-se a conjugação.
 
-<h3>Mais-que-perfeito</h3>
+<h2 id="var_coniunctivus-plusquamperfectum">Plusquamperfectum - Pretérito Mais-que-perfeito</h2>
 
 - Consiste apenas de acrescentar `-sse` ao perfeito inteiro (formando o infinitivo perfeito) e então a conjugação.
 
-<h1>Partícipio</h1>
+<h1 id="var_imperativus">Imperativus - Imperativo</h1>
+
+- Singular: radical do infinitivo, removendo o `-re`. Ex.: `ama!` "ame!", `mone!` "avise!", `rege!` "governe!", `audi!` "ouça!".
+- Plural: acrescenta-se `-te` ao radical. Ex.: `amate!`, `monete!`, `audite!`.
+    - Nos verbos `-ere` de terceira conjugação, o `-e` do radical muda para `-i-`. Ex.: `regite!`.
+- Alguns verbos possuem o singular irregular: `dic` (de `dicere`), `duc` (de `ducere`), `fac` (de `facere`) e `fer` (de `ferre`).
+- O imperativo de `esse` é `es` no singular e `este` no plural.
+- O imperativo negativo é formado com `noli` (singular) ou `nolite` (plural) + infinitivo. Ex.: `Noli me tangere` "Não me toque".
+
+<h1 id="var_participium">Participium - Particípio</h1>
 
 - Deve concordar com a palavra que modifica em gênero, número e caso.
 
-<h2>Presente</h2>
+<h2 id="var_participium-praesens">Praesens - Presente</h2>
 
 - Usa o radical do infinitivo, removendo o `-re`. Para verbos `-ire`, acrescenta-se ainda `-e-`.
 
@@ -410,9 +420,9 @@
 - Similar à conjugação de adjetivos de terceira declinação.
 - Alguns verbos `-ere` de terceira conjugação ainda trocam a terminação `-e` do radical por `-ie-` na conjugação.
 
-<h2>Pretérito Perfeito</h2>
+<h2 id="var_participium-perfectum">Perfectum - Pretérito</h2>
 
-- Usa o radical do supino, removendo o `-um`. Para verbos `-ire`, acrescenta-se ainda `-e-`.
+- Usa o radical do supino, removendo o `-um`.
 
 <table>
 	<thead>
@@ -437,7 +447,7 @@
 		<td>-a</td>
 		<td rowspan="2">-a</td>
 		<td>-i</td>
-		<td>-e</td>
+		<td>-ae</td>
 	</tr>
 	<tr>
 		<th>Acusativo</th>
@@ -449,7 +459,7 @@
 	<tr>
 		<th>Genitivo</th>
 		<td colspan="2">-i</td>
-		<td rowspan="2">-e</td>
+		<td rowspan="2">-ae</td>
 		<td colspan="2">-orum</td>
 		<td>-arum</td>
 	</tr>
@@ -467,14 +477,14 @@
 - Similares à conjugação de adjetivos de primeira e segunda declinações.
 - Trocar a terminação `-m` do supino por `-s`.
 
-<h2>Futuro</h2>
+<h2 id="var_participium-futurum">Futurum - Futuro</h2>
 
 - Usa o radical do supino, removendo o `-m` e acrescentando `-r-`.
 - Possui as mesmas conjugações do particípio do pretérito.
 
-<h1>Gerúndio</h1>
+<h1 id="var_gerundium">Gerundium - Gerúndio</h1>
 
-- Formado por trocar o `-s` doo partícipio do presente por `-d-` e acrescentar a declinação de um substantivo singular neutro de segunda declinação.
+- Formado por trocar o `-s` do particípio do presente por `-d-` e acrescentar a declinação de um substantivo singular neutro de segunda declinação.
     - É mais comum ser encontrado no acusativo com final `-um`.
 - Geralmente acompanha preposições: `ad` no acusativo, `causa` no genitivo, e `ab`, `de`, `ex`, `in` e `pro` no ablativo.
 - Existem ainda os gerundivos: adjetivos verbais com o sentido de "algo a ser..." ou "que deve ser...".
@@ -483,7 +493,7 @@
 > [!NOTE]
 > Muitos nomes e termos que utilizamos derivam dos gerundivos. Ex.: `Amanda` "aquela a ser amada", `agenda` "algo que se deve fazer".
 
-<h1>Voz passiva</h1>
+<h1 id="var_vox-passiva">Vox Passiva - Voz Passiva</h1>
 
 - Para todas as conjugações, o radical utilizado é o do infinitivo.
 
@@ -652,7 +662,7 @@
     - Pretérito perfeito do subjuntivo: `esse` no presente. Ex.: `vocatus sim` "eu posso ter sido chamado".
     - Mais-que-perfeito do subjuntivo: `esse` no pretérito imperfeito ou mais-que-perfeito do subjuntivo. Ex.: `vocatus essem/fuissem` "eu poderia ter sido chamado".
 
-<h1>Infinitivo</h1>
+<h1 id="var_infinitivus">Infinitivus - Infinitivo</h1>
 
 - Ativo:
     - Infinitivo presente: forma encontrada no dicionário.
@@ -662,4 +672,4 @@
 - Passivo:
     - Infinitivo presente: trocar a terminação `-re` (`-ere` para terceira conjugação) por `-i`.
     - Infinitivo perfeito: particípio do pretérito + `esse`.
-    - Infinitivo futuro: particípio do pretérito + `fore`.
+    - Infinitivo futuro: supino + `iri`. Ex.: `amatum iri`.

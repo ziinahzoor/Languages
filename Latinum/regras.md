@@ -31,19 +31,19 @@
     </tr>
     <tr>
         <th>Adjetivos</th>
-        <td>São flexionados em gênero e número; Posição arbitrária, mas geralmente precedem o substantivo</td>
+        <td>São flexionados em gênero, número e caso; Posição arbitrária, mas geralmente precedem o substantivo</td>
     </tr>
     <tr>
         <th>Verbos</th>
-        <td>Conjugados em tempo, pessoa e voz; Terminam em <code>-are</code>, <code>-ere</code> ou <code>-ire</code></td>
+        <td>Conjugados em pessoa, número, tempo, modo e voz; Terminam em <code>-are</code>, <code>-ere</code> ou <code>-ire</code></td>
     </tr>
     <tr>
         <th>Cópula</th>
-        <td>Verbos <code>esse</code>, <code>stare</code> e <code>sedere</code></td>
+        <td>Verbo <code>esse</code></td>
     </tr>
     <tr>
         <th>Formas verbais</th>
-        <td>3 finitas: Indicativo, subjuntivo e imperativo; 3 não-finitas: Infinitivo, gerúndio e particípio</td>
+        <td>3 finitas: Indicativo, subjuntivo e imperativo; 5 não-finitas: Infinitivo, gerúndio, gerundivo, particípio e supino</td>
     </tr>
     <tr>
         <th>Tempos verbais</th>
@@ -59,14 +59,14 @@
 > O Latim utilizado aqui, em sua grande parte, é o Neo-Latim.
 
 - Textos costumam ser escritos apenas em letras maiúsculas.
-- O alfabeto do Latim Clássico é o mesmo das línguas modernas, porém com a exceção de não existem as letras "J", "U" e "W".
-    - A letra "V" era usada tanto como vogal com som de "U" quando consoante com som de "W".
+- O alfabeto do Latim Clássico é o mesmo das línguas modernas, porém com a exceção de que não existiam as letras "J", "U" e "W".
+    - A letra "V" era usada tanto como vogal com som de "U" quanto como consoante com som de "W".
         - Transcrições modernas costumam diferenciar a vogal "V" como "U".
     - Da mesma forma, a letra "I" atuava como vogal com som de "I" e como consoante com som [j] (ou "Y" inglês).
     - O Latim Eclesiástico utiliza as letras restantes. "W" apenas para palavras estrangeiras.
 - Textos em Latim Clássico geralmente não possuem pontuação e espaçamento entre as palavras. Às vezes usava-se um interponto para separar as palavras.
 - Vogais longas costumam ser indicadas com macrons ou acentos agudos (chamados ápices) para facilitar a leitura em textos atuais. Porém, os romanos não os utilizavam e portanto também não serão utilizados aqui.
-- Substantivos são divididos em grupos chamadados "declinações".
+- Substantivos são divididos em grupos chamados "declinações".
 - Os objetos costumam vir logo após o sujeito.
 - Alguns poucos substantivos possuem ainda o caso locativo:
     - Nomes de cidades, algumas ilhas, etc. E também `rus`, `domus`, `humus` e alguns outros.
@@ -135,8 +135,8 @@
 </table>
 
 - Em maioria femininos e terminados em `-a`.
-- `Anima` e `filia` utilizam o final `-bus` nas formas dativa e ablativa.
-- `Agricola`, `papa` e `parsona` são da primeira declinação e são masculinos.
+- `Anima` e `filia` utilizam o final `-abus` nas formas dativa e ablativa do plural, para diferenciá-las de `animus` e `filius`.
+- `Agricola`, `nauta`, `poeta`, `papa` e `parsona` são da primeira declinação, mas são masculinos.
 
 ### Segunda declinação
 
@@ -197,15 +197,15 @@
 
 - Em maioria masculinos e terminados em `-us`, `-er` e `-ir`. Os neutros costumam ser terminados em `-um`
 - ◆: Para terminados em `-ius` o vocativo é `-i` e para os terminados em `-us` o vocativo é `-e`.
-- Existem cinco substantivos terminados em `er`: `armiger`, liber, `faber`, `magister` e `puer`.
-    - Seguem a mesma conjugação dos outros, exceto trivialmente pelo nominativo singular e pelo vocativo singular, que segue o nominativo.
-        - `faber`, `liber` e `magister` trocam o `-er` da raíz por `-r` antes de receber a terminação em todas as conjugações exceto essas.
-- Existem apenas um terminado em `ir`: `vir`.
-    - Segue a mesma conjugação dos outros, exceto trivialmente pelo nominativo singular e pelo vocativo singular, que segue o nominativo.
+- Alguns substantivos são terminados em `-er`. Ex.: `ager`, `armiger`, `faber`, `liber`, `magister` e `puer`.
+    - Seguem a mesma declinação dos outros, exceto trivialmente pelo nominativo singular e pelo vocativo singular, que segue o nominativo.
+        - `ager`, `faber`, `liber` e `magister` trocam o `-er` da raiz por `-r` antes de receber a terminação em todas as formas exceto essas.
+- Existe apenas um terminado em `-ir`: `vir` (e seus compostos, como `triumvir`).
+    - Segue a mesma declinação dos outros, exceto trivialmente pelo nominativo singular e pelo vocativo singular, que segue o nominativo.
 
 ### Terceira declinação
 
-**Tema predominante `i` e genitivo terminado em `is`.**
+**Tema consonantal ou em `i` e genitivo terminado em `is`.**
 
 <table>
     <thead>
@@ -248,9 +248,9 @@
 </table>
 
 - Maior grupo.
-- Possui palavras de todos os gêneros. A terminação mais comum masculina é `-or`, feminina é `-ix` e neutra `-us`.
-    - Para o neutro, o nominativo e acusativo é igual.
-- A raíz terminadas em `-er` costumam mudar para apenas `-r` antes de receber a terminação.
+- Possui palavras de todos os gêneros. Terminações comuns são `-or` para o masculino, `-tas`, `-tio` e `-ix` para o feminino e `-us`, `-men` e `-e` para o neutro.
+    - Para o neutro, o nominativo e o acusativo são iguais, e no plural terminam em `-a` (ou `-ia` nos temas em `i`).
+- As raízes terminadas em `-er` costumam mudar para apenas `-r` antes de receber a terminação. Ex.: `pater`, `patris`.
 
 ### Quarta declinação
 
@@ -278,7 +278,7 @@
         <td>-us</td>
     </tr>
     <tr>
-        <th rowspan="3">Neutros (-um)</th>
+        <th rowspan="3">Neutros (-u)</th>
         <th>Nominativo</th>
         <td rowspan="3">-u</td>
         <td rowspan="3">-ua</td>
@@ -303,9 +303,9 @@
     <tr>
         <th colspan="1">Ablativo</th>
         <td rowspan="3">-u</td>
-    </td>
+    </tr>
     <tr>
-        <th rowspan="2">Neutros (-um)</th>
+        <th rowspan="2">Neutros (-u)</th>
         <th colspan="1">Dativo</th>
         <td rowspan="3">-ibus</td>
     </tr>
@@ -320,7 +320,7 @@
 </table>
 
 - Em maioria masculinos.
-- ◆: `-ubus` para palavras dissílabicas.
+- ◆: `-ubus` em algumas palavras, como `arcus`, `lacus`, `tribus` e `artus`.
 
 ### Quinta declinação
 
