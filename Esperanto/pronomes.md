@@ -1,4 +1,4 @@
-# Pronomes
+# La Pronomoj - Pronomes
 
 <table>
 	<thead>

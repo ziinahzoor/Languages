@@ -1,4 +1,4 @@
-# Frazoj - Frases
+# Frases
 
 - `Saluton` Olá
 - `Gratulon` Parabéns
