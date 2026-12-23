@@ -6,13 +6,13 @@
 ## <ruby>形<rt>けい</rt>容<rt>よう</rt>詞<rt>し</rt></ruby> - Adjetivos い
 
 > [!IMPORTANT]
-> Alguns adjetivos terminados em `いい` têm sua forma honorífica como <font size="5"><code><ruby>良<rt>よ</rt></ruby>い</code></font>.
-> A forma `いい` só pode ser utilizada no presente afirmativo, portanto a forma honorífica deve ser utilizada em todas as outras conjugações, como no passado e na forma negativa.
-> Apesar de `いい` poder ser escrito com o mesmo kanji da forma honorífica, a utilização deste geralmente indica a leitura da forma honorífica.
+> Os adjetivos terminados em `いい` derivam de <font size="5"><code><ruby>良<rt>よ</rt></ruby>い</code></font>, sua forma original e mais formal.
+> A forma `いい` só pode ser utilizada no presente afirmativo, portanto a forma `よい` deve ser utilizada em todas as outras conjugações, como no passado e na forma negativa. Ex.: `よかった`, `よくない`.
+> Apesar de `いい` poder ser escrito com o mesmo kanji, a utilização deste geralmente indica a leitura `よい`.
 
 - `いい` Bom
     - Adjetivo `いい`
-    - <font size="5"><code><ruby>良<rt>よ</rt></ruby>い</code></font> Honorífico
+    - <font size="5"><code><ruby>良<rt>よ</rt></ruby>い</code></font> Forma original/Formal
         - Forma aparente: `よさそう`
     - `よろしい` Honorífico (Sonkeigo)
 - <font size="5"><code><ruby>格<rt>かっ</rt>好<rt>こ</rt></ruby>いい</code></font> Legal/Maneiro/Estiloso
@@ -22,8 +22,8 @@
     - Adjetivo `いい`
     - <font size="5"><code><ruby>仲<rt>なか</rt></ruby>いい</code></font> Abreviação
 - <font size="5"><code><ruby>具<rt>ぐ</rt>合<rt>あい</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>い</code></font> Doente/Adoentado/Se sentindo mal
-- `ダサい` Brega/Sem estilo
-- <font size="5"><code><ruby>親<rt>した</rt></ruby>しい</code></font> Próximo/Familiar/Íntimo
+- `ダサい` Brega/Sem estilo/Sem graça
+- <font size="5"><code><ruby>親<rt>した</rt></ruby>しい</code></font> Próximo/Familiar/Íntimo/Amigável
 - <font size="5"><code><ruby>気<rt>き</rt>持<rt>も</rt></ruby>ちいい</code></font> Agradável/De sentimento agradável/Confortável
 - <font size="5"><code><ruby>優<rt>やさ</rt></ruby>しい</code></font> Gentil/Agradável
 - <font size="5"><code><ruby>心<rt>こころ</rt></ruby>の<ruby>優<rt>やさ</rt></ruby>しい</code></font> Bondoso/De bom coração
@@ -33,19 +33,18 @@
     - Se refere à dificuldade (intelectual ou técnica) intrínseca de algo, à complexidade.
 - <font size="5"><code><ruby>悪<rt>わる</rt></ruby>い</code></font> Ruim
 - <font size="5"><code><ruby>都<rt>つ</rt>合<rt>ごう</rt></ruby>が<ruby>悪<rt>わる</rt></ruby>い</code></font> Inconveniente
-- `うすい` Magro
 - `おいしい` Gostoso
     - `うまい` Casual `い`
 - `まずい` Desgostoso/De gosto ruim
     - Em linguagem casual pode significar "ruim"/"ah, não!", semelhante ao "porcaria".
 - <font size="5"><code><ruby>大<rt>おお</rt></ruby>きい</code></font> Grande
-    - Possui uma forma adjectival pré-substantivo.
+    - Possui uma forma adjetival pré-substantivo.
     - É mais utilizado com coisas concretas.
 - <font size="5"><code><ruby>小<rt>ちい</rt></ruby>さい</code></font> Pequeno
-    - Possui uma forma adjectival pré-substantivo.
+    - Possui uma forma adjetival pré-substantivo.
     - É mais utilizado com coisas concretas.
 - <font size="5"><code><ruby>明<rt>あか</rt></ruby>るい</code></font> Brilhante/Iluminado
-- <font size="5"><code><ruby>暗<rt>く</rt></ruby>らい</code></font> Escuro
+- <font size="5"><code><ruby>暗<rt>くら</rt></ruby>い</code></font> Escuro
 - <font size="5"><code><ruby>可愛<rt>かわい</rt></ruby>い</code></font> Fofo
     - Geralmente escrito somente com kana.
 - <font size="5"><code><ruby>面<rt>おも</rt>白<rt>しろ</rt></ruby>い</code></font> Interessante/Engraçado
@@ -82,7 +81,7 @@
 - <font size="5"><code><ruby>長<rt>なが</rt></ruby>い</code></font> Longo
 - <font size="5"><code><ruby>短<rt>みじか</rt></ruby>い</code></font> Curto
 - <font size="5"><code><ruby>危<rt>あぶ</rt></ruby>ない</code></font> Perigoso
-- <font size="5"><code><ruby>涼<rt>すず</rt></ruby>しい</code></font> Refrescante/Gelado
+- <font size="5"><code><ruby>涼<rt>すず</rt></ruby>しい</code></font> Fresco/Agradável (temperatura)
 - <font size="5"><code><ruby>寒<rt>さむ</rt></ruby>い</code></font> Frio (clima, sensação)
     - `さぶい` Kansai-ben
     - <font size="5"><code><ruby>冷<rt>つめ</rt></ruby>たい</code></font> Coisas
@@ -96,7 +95,7 @@
 - <font size="5"><code><ruby>太<rt>ふと</rt></ruby>い</code></font> Grosso (diâmetro, voz)/Profundo (voz)
 - <font size="5"><code><ruby>細<rt>ほそ</rt></ruby>い</code></font> Fino (diâmetro)
 - <font size="5"><code><ruby>厚<rt>あつ</rt></ruby>い</code></font> Grosso (camada)
-- <font size="5"><code><ruby>薄<rt>うす</rt></ruby>い</code></font> Fino (camada)/Sem graça (sabor)/Diluído
+- <font size="5"><code><ruby>薄<rt>うす</rt></ruby>い</code></font> Fino (camada)/Claro (cor)/Sem graça (sabor)/Diluído
 - <font size="5"><code><ruby>濃<rt>こ</rt></ruby>い</code></font> Forte (sabor)
 - <font size="5"><code><ruby>甘<rt>あま</rt></ruby>い</code></font> Doce
 - <font size="5"><code><ruby>苦<rt>にが</rt></ruby>い</code></font> Amargo
@@ -105,10 +104,10 @@
     - <font size="5"><code><ruby>塩<rt>しょ</rt></ruby>っぱい</code></font> Casual
 - <font size="5"><code><ruby>酸<rt>す</rt></ruby>っぱい</code></font> Azedo
 - `あぶらっこい` Gorduroso/Oleoso
-- `かたじけない` Agradecido
+- `かたじけない` Agradecido (Arcaico)
 - <font size="5"><code><ruby>怖<rt>こわ</rt></ruby>い</code></font> Assustador
 - <font size="5"><code><ruby>少<rt>すく</rt></ruby>ない</code></font> Pouco(s)/Insuficiente
-    - Não pode ser usado atributivamente. Usa-se <font size="5"><code><ruby>少<rt>すこ</rt></ruby>し</code></font> no lugar.
+    - Não pode ser usado atributivamente. Usa-se <font size="5"><code><ruby>少<rt>すこ</rt></ruby>しの</code></font> no lugar.
 - <font size="5"><code><ruby>多<rt>おお</rt></ruby>い</code></font> Muito(s)/Demais/Numeroso
     - Não pode ser usado atributivamente. Usa-se <font size="5"><code><ruby>多<rt>おお</rt></ruby>くの</code></font> no lugar.
     - Em frases comparativas costuma significar "mais".
@@ -125,10 +124,9 @@
 - <font size="5"><code><ruby>恥<rt>は</rt></ruby>ずかしい</code></font> Envergonhado
 - `やばい` Perigoso/Arriscado
     - Em linguagem casual, tem um sentido como a palavra "f\*da", podendo ter conotações ruins ou boas.
-- `うすい` Fino
 - <font size="5"><code><ruby>厳<rt>きび</rt></ruby>しい</code></font> Rígido/Severo
 - <font size="5"><code><ruby>固<rt>かた</rt></ruby>い</code></font> Duro
-- <font size="5"><code><ruby>柔<rt>やわ</rt></ruby>らかい</code></font> Macio
+- <font size="5"><code><ruby>柔<rt>やわ</rt></ruby>らかい</code></font> Macio/Suave/Flexível
 - <font size="5"><code><ruby>近<rt>ちか</rt></ruby>い</code></font> Próximo (Distância)/Perto
 - <font size="5"><code><ruby>遠<rt>とお</rt></ruby>い</code></font> Longe
 - <font size="5"><code><ruby>汚<rt>きたな</rt></ruby>い</code></font> Sujo
@@ -136,12 +134,11 @@
 - `ひどい` Cruel/Péssimo/Horrível/Terrível
 - <font size="5"><code><ruby>弱<rt>よわ</rt></ruby>い</code></font> Fraco
 - <font size="5"><code><ruby>強<rt>つよ</rt></ruby>い</code></font> Forte
-- `きつい` Complicado/Apertado
 - `ゆるい` Solto/Frouxo
 - <font size="5"><code><ruby>丸<rt>まる</rt></ruby>い</code></font> Redondo
 - <font size="5"><code><ruby>青<rt>あお</rt></ruby>い</code></font> Azul/Pálido
 - <font size="5"><code><ruby>臭<rt>くさ</rt></ruby>い</code></font> Fedido/Fétido
-- <font size="5"><code><ruby>上<rt>う</rt>手<rt>ま</rt></ruby>い</code></font> Hábil/Habilidoso/Bom em
+- <font size="5"><code><ruby>上手<rt>うま</rt></ruby>い</code></font> Hábil/Habilidoso/Bom em
     - É um pouco mais casual que <font size="5"><code><ruby>上手<rt>じょうず</rt></ruby></code></font>
 - <font size="5"><code><ruby>信<rt>しん</rt></ruby>じられない</code></font> Inacreditável
 - <font size="5"><code><ruby>珍<rt>めずら</rt></ruby>しい</code></font> Incomum/Raro
@@ -150,23 +147,20 @@
 - <font size="5"><code><ruby>素<rt>す</rt>晴<rt>ば</rt></ruby>らしい</code></font> Maravilhoso/Fantástico/Magnífico
 - <font size="5"><code><ruby>浅<rt>あさ</rt></ruby>い</code></font> Raso/Superficial
 - <font size="5"><code><ruby>深<rt>ふか</rt></ruby>い</code></font> Fundo/Profundo
-- <font size="5"><code><ruby>細<rt>こま</rt></ruby>かい</code></font> Delicado/Minucioso/Fino
+- <font size="5"><code><ruby>細<rt>こま</rt></ruby>かい</code></font> Delicado/Minucioso/Fino/Detalhado/Em pequenos detalhes
 - <font size="5"><code><ruby>惜<rt>お</rt></ruby>しい</code></font> Lamentável/Decepcionante
     - Também usado como interjeição.
 - <font size="5"><code><ruby>等<rt>ひと</rt></ruby>しい</code></font> Igual
-- `きつい` Apertado/Duro/Resistente/Desagradável/Áspero
+- `きつい` Apertado/Difícil/Cansativo/Duro/Desagradável/Áspero
     - Indica algo contraído, comprimido ou apertado, de forma desconfortável.
 - <font size="5"><code><ruby>正<rt>ただ</rt></ruby>しい</code></font> Certo/Correto/Verdadeiro/Justo
-- <font size="5"><code><ruby>細<rt>こま</rt></ruby>かい</code></font> Detalhado/Minucioso/Em pequenos detalhes
 - <font size="5"><code><ruby>懐<rt>なつ</rt></ruby>かしい</code></font> Nostálgico
-- <font size="5"><code><ruby>柔<rt>やわ</rt></ruby>らかい</code></font> Suave/Flexível
-- <font size="5"><code><ruby>羨<rt>うらや</rt></ruby>ましい</code></font> Invejoso
+- <font size="5"><code><ruby>羨<rt>うらや</rt></ruby>ましい</code></font> Invejável/Com inveja
 - `おとなしい` Obediente/Manso/Quieto/Sóbrio
 - <font size="5"><code><ruby>情<rt>なさ</rt></ruby>けない</code></font> Patético
-- <font size="5"><code><ruby>待<rt>ま</rt></ruby>ち<ruby>遠<rt>どお</rt></ruby>しい</code></font> Anseado/Tão desejado
+- <font size="5"><code><ruby>待<rt>ま</rt></ruby>ち<ruby>遠<rt>どお</rt></ruby>しい</code></font> Ansiosamente aguardado/Tão desejado
 - `めんどくさい` Incômodo/Enfadonho/Cansativo
 - `キモイ` Nojento
-- `ダサい` Chato/Sem graça
 - `ずるい` Astuto/Maroto/Sorrateiro
 - `しんどい` Cansado/Cansativo
 - <font size="5"><code><ruby>詳<rt>くわ</rt></ruby>しい</code></font> Detalhado/Conhecedor/Bem informado
@@ -174,7 +168,6 @@
     - Também pode significar "cansativo" ou "difícil", dependendo do contexto.
 - `いけない` Ruim/Mau/Danado/Errado
     - É uma expressão na verdade. O adjetivo vem da negação.
-- <font size="5"><code><ruby>親<rt>した</rt></ruby>しい</code></font> Próximo/Íntimo/Amigável
 - <font size="5"><code><ruby>図<rt>ずう</rt>々<rt>ずう</rt></ruby>しい</code></font> Insolente/Descarado/Sem-vergonha
 - <font size="5"><code><ruby>頼<rt>たの</rt></ruby>もしい</code></font> Confiável
 - <font size="5"><code><ruby>頼<rt>たよ</rt></ruby>りない</code></font> Não-confiável
@@ -197,7 +190,7 @@
     - `だいすき` Amável
 - <font size="5"><code><ruby>色<rt>いろ</rt></ruby>々</code></font> Diversos/Vários/Todo tipo
     - <font size="5"><code><ruby>様<rt>さま</rt>々<rt>ざま</rt></ruby></code></font> Formal
-- <font size="5"><code><ruby>大<rt>たい</rt>変<rt>へん</rt></ruby></code></font> Trabalhoso/Problemático/Complicado/Difícil/Muito (Extremamante)
+- <font size="5"><code><ruby>大<rt>たい</rt>変<rt>へん</rt></ruby></code></font> Trabalhoso/Problemático/Complicado/Difícil/Muito (Extremamente)
     - Mais relacionado ao esforço físico ou emocional.
 - <font size="5"><code><ruby>複<rt>ふく</rt>雑<rt>ざつ</rt></ruby></code></font> Complicado/Complexo
 - <font size="5"><code><ruby>簡<rt>かん</rt>単<rt>たん</rt></ruby></code></font> Simples/Fácil/Descomplicado
@@ -215,9 +208,9 @@
     - `マジ` Casual
     - Alguém que trabalha duro.
 - `インスタント` Instantâneo
-    - Geralmente é usado como prenomial, portanto não usa o `な`.
+    - Geralmente é usado como prenominal, portanto não usa o `な`.
 - <font size="5"><code><ruby>同<rt>おな</rt></ruby>じ</code></font> O mesmo/Idêntico
-    - Geralmente é usado como prenomial, portanto não usa o `な`.
+    - Geralmente é usado como prenominal, portanto não usa o `な`.
 - `そっくり` Exatamente igual/Idêntico
 - <font size="5"><code><ruby>立<rt>りっ</rt>派<rt>ぱ</rt></ruby></code></font> Esplêndido
 - <font size="5"><code><ruby>新<rt>しん</rt>鮮<rt>せん</rt></ruby></code></font> Fresco
@@ -238,7 +231,7 @@
 - <font size="5"><code><ruby>丈<rt>じょう</rt>夫<rt>ぶ</rt></ruby></code></font> Resistente/Durável/Robusto/Saudável
 - <font size="5"><code><ruby>大<rt>だい</rt>丈<rt>じょう</rt>夫<rt>ぶ</rt></ruby></code></font> Ok
     - Também é muito usado para recusar coisas.
-- <font size="5"><code><ruby>大<rt>たい</rt>切<rt>せつ</rt></ruby></code></font> Importante (Mais subjetivo, sentimetal)/Precioso
+- <font size="5"><code><ruby>大<rt>たい</rt>切<rt>せつ</rt></ruby></code></font> Importante (Mais subjetivo, sentimental)/Precioso
 - <font size="5"><code><ruby>大<rt>だい</rt>事<rt>じ</rt></ruby></code></font> Importante (Mais objetivo, prático)/Urgente/Relevante
 - <font size="5"><code><ruby>重<rt>じゅう</rt>要<rt>よう</rt></ruby></code></font> Importante (Totalmente objetivo, formal e lógico)/Essencial
 - <font size="5"><code><ruby>貴<rt>き</rt>重<rt>ちょう</rt></ruby></code></font> Precioso/Valioso
@@ -249,9 +242,9 @@
 - <font size="5"><code><ruby>上手<rt>じょうず</rt></ruby></code></font> Hábil/Habilidoso/Bom em
     - `うまい` Casual `い`
     - É mais objetivo.
-    - Não pode ser usado para falar de si mesmo.
+    - Soa arrogante ao falar de si mesmo.
 - <font size="5"><code><ruby>得<rt>とく</rt>意<rt>い</rt></ruby></code></font> Hábil/Habilidoso/Bom em
-    - Kenjougo
+    - Tem a nuance de ser um ponto forte, algo em que se tem confiança.
     - É mais subjetivo.
     - Pode ser usado para falar de si e dos outros, mas não é preferível ao falar sobre a habilidade da pessoa com quem se fala, sendo mais usado pra terceiros.
 - <font size="5"><code><ruby>下手<rt>へた</rt></ruby></code></font> Inábil/Ruim em
@@ -291,7 +284,7 @@
 - <font size="5"><code><ruby>明<rt>あき</rt></ruby>らか</code></font> Claro/Evidente/Óbvio
 - <font size="5"><code><ruby>必<rt>ひっ</rt>死<rt>し</rt></ruby></code></font> Frenético/Desesperado
 - <font size="5"><code><ruby>意<rt>い</rt>外<rt>がい</rt></ruby></code></font> Inesperado/Surpreendente
-- <font size="5"><code><ruby>前<rt>まえ</rt>向<rt>む</rt></ruby>き</code></font> Positivo/Voltado para a frente
+- <font size="5"><code><ruby>前<rt>まえ</rt>向<rt>む</rt></ruby>き</code></font> Positivo/Otimista/Voltado para a frente
 - <font size="5"><code><ruby>正<rt>せい</rt>確<rt>かく</rt></ruby></code></font> Correto/Preciso/Exato
 - <font size="5"><code><ruby>別<rt>べつ</rt></ruby></code></font> Diferente/Distinto
 - <font size="5"><code><ruby>別<rt>べつ</rt>々<rt>べつ</rt></ruby></code></font> Separado
@@ -305,9 +298,8 @@
 - <font size="5"><code><ruby>丁<rt>てい</rt>寧<rt>ねい</rt></ruby></code></font> Cortês/Educado/Atencioso/Cuidadoso
 - <font size="5"><code><ruby>確<rt>たし</rt></ruby>か</code></font> Claro/Certo/Definido
 - <font size="5"><code><ruby>突<rt>とつ</rt>然<rt>ぜん</rt></ruby></code></font> Abrupto/Súbito/Repentino/Inesperado
-- <font size="5"><code><ruby>明<rt>あき</rt></ruby>らか</code></font> Claro/Óbvio
 - <font size="5"><code><ruby>不<rt>ふ</rt>思<rt>し</rt>議<rt>ぎ</rt></ruby></code></font> Milagroso/Maravilhoso/Incrível
-    - Algo difícil de entender or explicar.
+    - Algo difícil de entender ou explicar.
 - <font size="5"><code><ruby>適<rt>てき</rt>当<rt>とう</rt></ruby></code></font> Apropriado/Adequado/Descuidado/Desleixado
     - Indica algo que só atinge o ponto necessário para uma situação. Ou seja, em contextos positivos, indica que algo "atinge" o necessário e em contextos negativos indica que algo "só atinge" o necessário, sem ir além.
 - <font size="5"><code><ruby>盛<rt>さか</rt></ruby>ん</code></font> Próspero/Popular/Ativo/Em alta demanda
@@ -325,7 +317,6 @@
     - `ブス` `Gíria`
 - `ビミョー` Ruim/Duvidoso
 - <font size="5"><code><ruby>正<rt>しょう</rt>直<rt>じき</rt></ruby></code></font> Honesto/Franco
-- <font size="5"><code><ruby>必<rt>ひっ</rt>死<rt>し</rt></ruby></code></font> Frenético/Desesperado
 - <font size="5"><code><ruby>不<rt>ふ</rt>正<rt>せい</rt></ruby></code></font> Injusto
 - <font size="5"><code><ruby>優<rt>ゆう</rt>秀<rt>しゅう</rt></ruby></code></font> Excelente/Superior/Fora do comum/Brilhante
 - <font size="5"><code><ruby>幼<rt>よう</rt>稚<rt>ち</rt></ruby></code></font> Infantil
@@ -334,14 +325,12 @@
 - <font size="5"><code><ruby>深<rt>しん</rt>刻<rt>こく</rt></ruby></code></font> Severo/Grave
 - <font size="5"><code><ruby>新<rt>あら</rt></ruby>た</code></font> Fresco/Renovado/Novo
     - Versão um pouco mais literária de `新しい`.
-- <font size="5"><code><ruby>素<rt>す</rt>直<rt>なお</rt></ruby></code></font> Obediente/Manso
+- <font size="5"><code><ruby>素<rt>す</rt>直<rt>なお</rt></ruby></code></font> Sincero/Honesto/Obediente/Manso
     - Também usado para indicar "liso" para se referir a cabelo.
-- <font size="5"><code><ruby>可<rt>か</rt>能<rt>のう</rt></ruby></code></font> Possível
 - <font size="5"><code><ruby>異<rt>い</rt>常<rt>じょう</rt></ruby></code></font> Incomum/Anormal
 - <font size="5"><code><ruby>大<rt>おお</rt></ruby>げさ</code></font> Exagerado
 - <font size="5"><code><ruby>共<rt>きょう</rt>通<rt>つう</rt></ruby></code></font> (Em) comum/Mútuo/Compartilhado
-- <font size="5"><code><ruby>前<rt>まえ</rt>向<rt>む</rt></ruby>き</code></font> Frontal/Dianteiro
-- <font size="5"><code><ruby>後<rt>うし</rt></ruby>ろ<ruby>向<rt>む</rt></ruby>き</code></font> Traseiro
+- <font size="5"><code><ruby>後<rt>うし</rt></ruby>ろ<ruby>向<rt>む</rt></ruby>き</code></font> Negativo/Pessimista/Voltado para trás
 - <font size="5"><code><ruby>多<rt>た</rt>分<rt>ぶん</rt></ruby></code></font> Muitos/Uma grande quantia
 - <font size="5"><code><ruby>親<rt>しん</rt>切<rt>せつ</rt></ruby></code></font> Gentil/Generoso
 - <font size="5"><code><ruby>不<rt>ふ</rt>親<rt>しん</rt>切<rt>せつ</rt></ruby></code></font> Indelicado/Desagradável/Descortês/Rude
@@ -350,7 +339,7 @@
 - <font size="5"><code>キレイ<ruby>目<rt>め</rt></ruby></code></font> Arrumado/Chique
 - <font size="5"><code><ruby>上<rt>じょう</rt>品<rt>ひん</rt></ruby></code></font> Elegante/Refinado
 - <font size="5"><code><ruby>不<rt>ふ</rt>注<rt>ちゅう</rt>意<rt>い</rt></ruby></code></font> Desatento/Descuidado
-- <font size="5"><code><ruby>順<rt>じゅん</rt>調<rt>ちょう</rt></ruby></code></font> Favorável/Suave
+- <font size="5"><code><ruby>順<rt>じゅん</rt>調<rt>ちょう</rt></ruby></code></font> Favorável/Sem problemas/Correndo bem
 - <font size="5"><code><ruby>直<rt>ちょく</rt>接<rt>せつ</rt></ruby></code></font> Direto/Imediato/Pessoal
 - <font size="5"><code><ruby>主<rt>しゅ</rt>要<rt>よう</rt></ruby></code></font> Principal/Primário
 - <font size="5"><code><ruby>正<rt>せい</rt>式<rt>しき</rt></ruby></code></font> Oficial
@@ -384,11 +373,11 @@
     - Usado com o radical `い` de verbos.
 - `〜づらい` Difícil de (subjetivamente)
     - Usado com o radical `い` de verbos.
-    - Se refere a uma ação em que se sente inconfortável ao realizar.
+    - Se refere a uma ação em que se sente desconfortável ao realizar.
 - `〜みたい` Parecido/Similar
     - É um adjetivo `な`. Antes de verbos, usa-se `に` no lugar.
     - Geralmente usado como sufixo de substantivos e adjetivos.
-    - Quando ligado a um verbo na forma te, dá a ideia de "gostaria de tentar" alguma coisa.
+    - Não confundir com a forma `てみたい` "gostaria de tentar", que vem do verbo `見る`.
     - Não é relacionado ao verbo `見る`.
 - `〜そう` Aparenta/Tem a impressão de
     - É um adjetivo `な`.
@@ -415,10 +404,9 @@
     - Não confundir com o verbo.
 - `いろんな` Diversos/Vários
 - <font size="5"><code><ruby>我<rt>わ</rt></ruby>が</code></font> Meu/Nosso
-- <font size="5"><code><ruby>大<rt>たい</rt></ruby>した</code></font> Grande coisa/Considerável/Significativo
+- <font size="5"><code><ruby>大<rt>たい</rt></ruby>した</code></font> Grande coisa/Sério/Importante/Considerável/Significativo
 - <font size="5"><code><ruby>単<rt>たん</rt></ruby>なる</code></font> Mero
     - Costuma ser usado em contextos negativos.
-- <font size="5"><code><ruby>大<rt>たい</rt></ruby>した</code></font> Sério/Importante/Considerável
 - `ちゃんとした` Apropriado/Decente
 - `きちんとした` Meticuloso/Detalhado
 
@@ -436,4 +424,4 @@
     - <font size="5"><code><ruby>大<rt>だい</rt>嫌<rt>きら</rt></ruby>い</code></font> Detestável `な`
     - É mais utilizado com objetos e pessoas.
     - Tem uma conotação mais forte que `嫌`.
-- <font size="5"><code><ruby>痛<rt>い</rt></ruby>たい</code></font> Doloroso/Vergonhoso (Doer)
+- <font size="5"><code><ruby>痛<rt>いた</rt></ruby>い</code></font> Doloroso/Vergonhoso (Doer)

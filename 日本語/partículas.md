@@ -2,7 +2,7 @@
 
 **Partículas não-lógicas não dizem nada sobre a estrutura da frase.**
 
-**Partículas lógicas só podem se ligar à substantivos.**
+**Partículas lógicas só podem se ligar a substantivos.**
 
 ## <ruby>格<rt>かく</rt>助<rt>じょ</rt>詞<rt>し</rt></ruby> - Marcadoras de caso
 
@@ -14,9 +14,9 @@
 - `Função de marcação de sujeito`: define o <font size="5"><code><ruby>主<rt>しゅ</rt>語<rt>ご</rt></ruby></code></font> (sujeito), quem realiza a ação da frase.
 - `Função conjuntiva contrastiva`: entretanto
     - Quando usada com substantivos e adjetivos-な, usa o prefixo `だ`, tornando-se `だが`.
-    - É a partícula conjuntiva constrastiva mais formal, e portanto mais literária.
+    - É a partícula conjuntiva contrastiva mais formal, e portanto mais literária.
     - É mais utilizada quando não se busca explicar algo, e sim dar a sucessão dos fatos. Ex.: `彼はドアを押したが、開かなかった` "Ele empurrou a porta, mas ela não abriu".
-    - `だが` e `ですが` também podem ser usados conjuntivamente no ínicio de frases.
+    - `だが` e `ですが` também podem ser usados conjuntivamente no início de frases.
 - `Função de expectativa`: quando no fim da frase, cria um tom de indireção, esperando a interpretação ou interação de quem ouve.
     - Bastante usado quando não se sabe como agir, suavizando um pedido, como por exemplo "Eu gostaria de comprar um ingresso..." (espera-se que o vendedor explique).
 
@@ -24,13 +24,13 @@
 
 - Também pode ser marcadora paralela e finalizadora.
 - `Função genitiva`: indica a posse ou a caracterização de alguma coisa.
-    - Funciona como o apóstrofe em inglês.
+    - Funciona como o "de" do português ou o "'s" do inglês.
 - `Função nominalizadora`: transforma verbos e adjetivos em substantivos.
     - É a base das expressões explicativas `のだ` e `のです`.
 - `Função interrogativa casual`: pode substituir a partícula `か` em perguntas, dando um tom mais casual e suave.
     - Na verdade, possui a mesma nuance das expressões explicativas, e portanto pode soar inquisitiva se usada em excesso. Para realmente fazer perguntas casualmente, basta usar a forma plana com uma entonação crescente.
 - `Função de ênfase casual`: semelhante à partícula `よ`, porém tem uma nuance mais feminina ou infantil.
-- Para todas as funções, exceto a genitivo, os adjetivos-な e substantivos que precedem a partícula devem utilizar o sufixo `な`.
+- Para todas as funções, exceto a genitiva, os adjetivos-な e substantivos que precedem a partícula devem utilizar o sufixo `な`.
 
 ### を
 
@@ -50,7 +50,7 @@
 
 - `Função de enfatização da partícula に`: enfatiza que se está falando especificamente sobre o destino da ação. Limita o escopo. "Em relação a". Ex.: `パン屋にはパンがある` "NA PADARIA há pão/Em relação à padaria, há pão".
     - Geralmente indica propósito.
-- `Função perspectiva e de associação`: pode indicar a perspectiva do tópico, a associação ou posse para conceitos abstratos, como relacionamentos. Limita o escopo. Ex.: `私には妹がある` EU TENHO uma irmã ("Na minha perspectiva, tenho uma irmã/Em relação a mim, tenho uma irmã", ou mais literalmente, "Para mim, existe uma irmã").
+- `Função perspectiva e de associação`: pode indicar a perspectiva do tópico, a associação ou posse para conceitos abstratos, como relacionamentos. Limita o escopo. Ex.: `私には妹がいる` EU TENHO uma irmã ("Na minha perspectiva, tenho uma irmã/Em relação a mim, tenho uma irmã", ou mais literalmente, "Para mim, existe uma irmã").
     - Nestes casos se usarmos somente uma das partículas a frase não soa natural.
     - É utilizada principalmente com verbos intransitivos, indicando o efeito que a ação tem sobre o tópico.
 - `Função de propósito`: indica para que algo está sendo feito. `旅行するには、お金が必要です` "Para viajar, é necessário dinheiro/A fim de viajar, é preciso dinheiro".
@@ -58,7 +58,7 @@
     - Diferente da construção `ように`, não aceita afirmações volicionais. Indica estritamente o que é necessário ou o que deve ser feito.
 
 > [!TIP]
-> É muito utilizado com `ある` e `いる` para indicar que que algo existe em algum lugar ou alguém tem algo abstrato, já que o verbo `持つ` indica uma posse física. Portanto os verbos de existência indicam o que existe de forma instransitiva, enquanto a partícula `に` indica o "destino" da posse/existência e a partícula `は` demonstra que o foco da frase é esse destino, e não o que é "possuído".
+> É muito utilizado com `ある` e `いる` para indicar que algo existe em algum lugar ou alguém tem algo abstrato, já que o verbo `持つ` indica uma posse física. Portanto os verbos de existência indicam o que existe de forma intransitiva, enquanto a partícula `に` indica o "destino" da posse/existência e a partícula `は` demonstra que o foco da frase é esse destino, e não o que é "possuído".
 
 ### へ
 
@@ -80,7 +80,7 @@
 - `Função conectiva`: associa substantivos ou pronomes, como uma listagem.
     - Não pode ser utilizado para conectar frases.
     - É colocado após cada substantivo e pronome que se deseja conectar (exceto o último), como uma vírgula ou um "e".
-    - Quando se adiciona a partícula no último item, torna-se um "ou", como a partícula `か`. Geralmente usado para comparações.
+    - Quando se adiciona a partícula também no último item, enfatiza-se que a lista é completa. Geralmente usado em comparações. Ex.: `犬と猫と、どちらが好き？` "Entre cachorro e gato, de qual você gosta mais?"
 - `Função condicional não-hipotética, inevitável`: usada após um verbo, indica que esta ação é uma condição para outra coisa. "se", "quando". Ou seja, é mais uma implicação lógica do que uma condição.
     - Se usado entre duas frases, indica uma condição lógica. A segunda frase é um resultado absoluto da primeira. Ou seja, indica um fato, algo imutável e inevitável.
     - Consequentemente, não pode ser utilizado com pedidos ou situações imaginárias.
@@ -160,7 +160,7 @@
 
 ### など
 
-- `Função exemplificativa/continuativa`: "etc" ,"tal qual", "como"
+- `Função exemplificativa/continuativa`: "etc", "tal qual", "como"
     - Indica que existem mais itens que não vão ser citados ou que o que foi citado é um exemplo.
 
 ### なんて
@@ -184,7 +184,7 @@
 
 ### かな
 
-- `Função de ponderar`: "talvez", "e se?", "queria que", "será se".
+- `Função de ponderar`: "talvez", "e se?", "queria que", "será que".
     - É a junção da partícula de questionamento `か` com a partícula de opinião `な`.
     - Geralmente usado como um pedido ou pergunta sutil quando usado com pessoas próximas ou mais jovens.
     - Quando usado com `です`, costuma mudar para `かね`, indicando "eu acho".
@@ -197,6 +197,7 @@
 
 - `Função de relembrar`: é utilizada para fazer uma pergunta já realizada anteriormente ou cuja resposta já tenha sido dada, mas não é possível lembrar a resposta.
     - É como "..., outra vez?", "..., era isso?", "..., poderia me lembrar?".
+    - Também adiciona um tom de dúvida à frase, como se quisesse confirmar os fatos.
 
 ### とか
 
@@ -221,12 +222,12 @@
 
 - `Função de expectativa ou comando leve`: Espera-se que uma ação seja realizada. "Deveria".
     - Indica que algo deveria ou é esperado de acontecer.
-    - É menos sugestivo que a construção `～た方がいい`. Mais impessoal, formal e ligeiramente autoritativo. Também não é tão moral quanto `べき`.
+    - É menos sugestivo que a construção `～た方がいい`. Mais impessoal, formal e ligeiramente autoritário. Também não é tão moral quanto `べき`.
 
 ### もの
 
 - `Função de explicação ou desculpa`: Indica a razão de alguma coisa ou uma desculpa para que ela não aconteça
-    - Costuma ser utilizada com outas partículas finalizadoras e também com as construções `のだ・んだ・のです・んです`.
+    - Costuma ser utilizada com outras partículas finalizadoras e também com as construções `のだ・んだ・のです・んです`.
     - Costuma ser abreviada para `もん` na fala.
 
 ## <ruby>間<rt>かん</rt>投<rt>とう</rt>助<rt>じょ</rt>詞<rt>し</rt></ruby> - Interjetivas
@@ -245,7 +246,7 @@
 ### な
 
 - Também pode ser uma partícula finalizadora.
-- `Função exclamativa ou de afirmação de opinião`: é como a partícula ね, mas para expressãr uma opinião pessoal. É comumente usada de forma incentivadora, expressando esperança ou admiração. Também pode expressar incerteza.
+- `Função exclamativa ou de afirmação de opinião`: é como a partícula ね, mas para expressar uma opinião pessoal. É comumente usada de forma incentivadora, expressando esperança ou admiração. Também pode expressar incerteza.
     - Pode-se pensar como uma exclamação.
     - Também é utilizada quando se está falando sozinho.
 - `Função proibitiva`: usada com a forma plana para proibir alguma ação (imperativa negativa).
@@ -254,7 +255,7 @@
 
 - Também pode ser uma partícula finalizadora.
 - `Função de ênfase`: é utilizada para dar uma informação nova ou enfatizar o que se fala.
-    - Pode ser usado com um comando para soar mais agressivo em contraposto ao ね
+    - Pode ser usado com um comando para soar mais agressivo, em contraposição a `ね`
 
 ### よね
 
@@ -278,10 +279,6 @@
     - Considerada masculina.
     - Mais leve que `ぞ`.
     - É mais utilizada em animes.
-
-### け・っけ
-
-- `Função de dúvida`: é utilizada para adicionar um tom de dúvida à frase, como se quisesse confirmar os fatos.
 
 ## <ruby>副<rt>ふく</rt>助<rt>じょ</rt>詞<rt>し</rt></ruby> - Adverbiais ou de foco
 
@@ -320,7 +317,7 @@
 
 - `Função de limite temporal`: indica o ponto limite de uma ação, um prazo.
     - Indica que certa ação deve ser completada até certo ponto, tendo flexibilidade para ser completada antes.
-    - É mais utilizado para ações curtas, diferente de `まで`.
+    - É utilizado para ações pontuais que devem ocorrer antes do prazo, enquanto `まで` indica uma ação ou estado contínuo até aquele ponto.
 
 ### だけ
 
@@ -344,9 +341,9 @@
     - Costuma ser muito utilizado como uma variação de `ている`: `てばかりいる` "fazer nada além de". No discurso casual, muitas vezes o `いる` é omitido.
     - Também é muito utilizado conjuntivamente antes de `で` (com verbos e substantivos) ou `いて` (somente com verbos).
     - Quando usado antes da partícula `に`, também indica uma limitação do motivo: "simplesmente porque", "só porque".
-        - É utilizado com palavras na forma atributiva. Comumente usando com verbos no pretérito.
-- `Função de iminência`: Estar prestes a
-    - Quando usado com o verbo na forma de dicionário.
+        - É utilizado com palavras na forma atributiva. Comumente usado com verbos no pretérito.
+- `Função de iminência`: Só faltar/Estar pronto para
+    - Quando usado com o verbo na forma de dicionário. Ex.: `あとは出発するばかりだ` "Agora só falta partir".
 - `Função de ação recente`: Acabar de
     - Quando usado com o verbo na forma `た`.
     - Indica algo que acabou de acontecer.
@@ -367,7 +364,7 @@
 > - `は`: o complemento é esperado; nada inusitado.
 > - `も`: o complemento é incluído no que se é esperado; pode ser inusitado.
 > - `でも`: o complemento pode ou não ser incluído no que se é esperado; pode ser inusitado.
-> - `さえ`: o completo está totalmente fora do que se é esperado; é, por natureza, inusitado.
+> - `さえ`: o complemento está totalmente fora do que se é esperado; é, por natureza, inusitado.
 
 ### は
 
@@ -376,8 +373,8 @@
     - Partícula não-lógica.
     - Pode ser traduzido semanticamente como "quanto a".
     - Quase nunca é usada com palavras de questionamento.
-    - Pode ser coloquialmente subtituída por `って`, simplificação de `...という` (falando de...).
-    - Quando usada depois de outras particulas, geralmente indica comparação ou contraste.
+    - Pode ser coloquialmente substituída por `って`, simplificação de `...という` (falando de...).
+    - Quando usada depois de outras partículas, geralmente indica comparação ou contraste.
         - Também quando é usada depois de contadores ou `ぐらい`, indicando "pelo menos" ou "ou mais".
 
 ### も
@@ -433,7 +430,7 @@
 ### ので
 
 - `Função explicativa ou justificativa`: por causa de..., porque..., já que...
-    - Vem no final da frase.
+    - Vem no final da oração que indica a causa.
     - Tem ênfase no efeito causado.
     - Indica causalidade: porque "uma coisa", então "outra coisa".
     - Adjetivos-な e substantivos devem utilizar o sufixo `な`.
@@ -466,7 +463,7 @@
     - O último `し` da frase pode ser substituído por `から` ou `ので`. Também pode ser substituído por `も` para indicar "não só por A, mas por B também".
     - Ao ser usada com substantivos e adjetivos-な, precisa de `だ`.
     - Pode-se pensar como UMA forma `て` para motivos.
-    - Pode ser usada para listar apenas um motivo, mas isso gera a nuance de haverem outros.
+    - Pode ser usada para listar apenas um motivo, mas isso gera a nuance de haver outros.
     - Costuma ser casual.
 - `Função enfática casual`: utilizada no fim de frases para enfatizar o sentimento, também usada como gíria com frases imperativas.
 
@@ -476,17 +473,17 @@
     - Não é necessariamente contraditória, pode apenas ser um contraste positivo.
     - Quando usada com a forma explicativa (`のだ・んだ`), substantivos e adjetivos-な, torna-se `だけど`
     - Na forma explicativa, os `だ` são fundidos.
-    - `だけど` além da função constrastiva, também possui função introdutória: Introduz um pensamento.
+    - `だけど` além da função contrastiva, também possui função introdutória: Introduz um pensamento.
         - Para associar com a função contrastiva, pode-se pensar como um "mas hein..." sem função semântica, após a frase introdutória.
-- `Função suavizadora`: pode suavizar uma pergunta ou uma situação negativa, utilizando de um leve contraste para tal. Ex.: `パン買ったけど、食べる？` "Eu trouxe pão, (mas) você quer?"
-- `けれども` Honorífico (Teineigo)
+- `Função suavizadora`: pode suavizar uma pergunta ou uma situação negativa, utilizando de um leve contraste para tal. Ex.: `パン買ったけど、食べる？` "Eu comprei pão, (mas) você quer?"
+- `けれども` Mais formal
     - O `も` é opcional em contextos mais casuais. Também é possível encontrar `けども`.
 
 ### たら・だら
 
 - Partícula condicional/temporal
     - É a junção da conjugação do passado com `ら`, mas NÃO se refere NECESSARIAMENTE a ações no passado.
-    - Basta adicionar `ら` à forma `た` do verbo (ou passado do adjetivo `い`) ou `ったら` à substantivos e adjetivos `な`
+    - Basta adicionar `ら` à forma `た` do verbo (ou passado do adjetivo `い`) ou `だったら` a substantivos e adjetivos `な`
     - Gera uma condição que descreve que quando a primeira frase ocorre, a segunda também ocorrerá.
     - Geralmente é mais associada com "quando". Ex.: "Quando... então..."
     - Também tem função "Se... então..."
@@ -543,7 +540,7 @@
 ### に vs で
 
 - `に` aponta para onde a ação é direcionada.
-- `で` indica os meios pela qual a ação ocorre (onde, como, etc).
+- `で` indica os meios pelos quais a ação ocorre (onde, como, etc).
 - Em termos de direção, pode-se pensar que `に` indica onde algo ESTÁ, e `で` indica onde algo ACONTECE.
 - Alguns verbos só podem ser completados no seu destino, e nestes casos devem usar `に`. Ex.: `住む` "morar".
 
@@ -567,7 +564,7 @@
 
 - Apenas `と` e `たら・だら` são partículas.
 - `と` indica um resultado inevitável ou uma verdade universal, uma implicação lógica "se... então...".
-    - Também é comumente para demonstrar o que ocorre em situações hipotéticas. Ex.: `開けると、見てください` "Quando você abrir, olhe" (ao demonstrar algo abrindo).
+    - Também é comumente para demonstrar o que ocorre em situações hipotéticas. Ex.: `ボタンを押すと、ドアが開きます` "Quando você aperta o botão, a porta abre" (ao demonstrar algo).
     - Também utilizado em instruções ou para dar direções. Ex.: `右に曲がると、駅があります` "Se você virar à direita, há uma estação".
 - `ば` é uma condicional geral.
     - Lógico e portanto indica hipótese.
@@ -580,12 +577,12 @@
     - É o mais abrangente e mais utilizado, podendo ser utilizado em quase todos os outros casos.
 - `なら` é situacional. Ou seja, indica mais uma reação a uma possibilidade do que uma condição ou hipótese. "Já que... então", "Se... é o caso, então", "Se você está falando de..., então", "se ocorrer de..., então".
     - Geralmente é usado em reação a alguma fala anterior ou contexto prévio. Nesse sentido, diferente de uma boa parte do uso das outras partículas, é bastante relacionada a intenções, vontades, desejos, sugestões, contrastes ou suposições.
-    - Não indica implicações lógicas, ou seja, com resultados inevitáveis. Portanto, não sobrepõe-se com `と`.
+    - Não indica implicações lógicas, ou seja, com resultados inevitáveis. Portanto, não se sobrepõe com `と`.
     - Na verdade, para seu uso hipotético, só é utilizada quando o resultado da hipótese é incerto.
     - Também costuma ser bastante utilizada em situações contrafactuais (ou seja, uma hipótese que não poderia ser real). Ex.: `私がペンギンなら、飛ぼうとするだろう` "Se eu fosse um pinguim, tentaria voar".
 
 > [!TIP]
-> A partícula `なら` pode ser pensada como a "partícula `は` das condicionais", marcando a situação hipotética como um tópico a ser debatido. `は` → "Quanto à isso"; `なら` → "Se é quanto a isso".
+> A partícula `なら` pode ser pensada como a "partícula `は` das condicionais", marcando a situação hipotética como um tópico a ser debatido. `は` → "Quanto a isso"; `なら` → "Se é quanto a isso".
 
 > [!IMPORTANT]
 > Note que `と` e `ば` não podem ser usados para indicar as vontades ou intenções do falante.
@@ -598,14 +595,14 @@
 ### ながら vs <ruby>間<rt>あいだ</rt></ruby>に vs うちに
 
 - `ながら` indica simultaneidade, com duas ações sendo ativamente feitas ao mesmo tempo, geralmente pelo mesmo sujeito. "Enquanto"
-- `間に` indica constraste: enquanto uma coisa acontece, outra coisa também acontece. "Enquanto que"
+- `間に` indica contraste: enquanto uma coisa acontece, outra coisa também acontece. "Enquanto que"
     - Frequentemente sufixado a `ている`.
 - `うちに` indica um prazo, implicando que algo acontece antes da situação mudar. "Enquanto ainda"
 
 ### だけ vs しか vs ばかり vs ただ
 
-- `だけ` é neutro e quantativo, indica uma opção entre mais de uma.
-- `しか` indica insuficiência, escassez ou arrependimento, apenas uma opção existente ("nada além de"). Requer uma frase negativa e só pode ser usado com substantivos.
+- `だけ` é neutro e quantitativo, indica uma opção entre mais de uma.
+- `しか` indica insuficiência, escassez ou arrependimento, apenas uma opção existente ("nada além de"). Requer uma frase negativa. Com verbos, aparece em `〜しかない` "não ter outra opção senão".
     - Ainda existe `だけしか`, que enfatiza a insuficiência e tem uma conotação de pena, frustração ou reclamação.
 - `ばかり` indica tendência, frequência ou excesso. Costuma ter uma conotação de crítica quando usada fora de construções gramaticais.
 - `ただ` indica que algo é "meramente", "simplesmente", "nada além de", "nada de especial".

@@ -16,13 +16,13 @@
     - `うち` é bastante comum entre mulheres, principalmente em Kansai.
     - <font size="5"><code><ruby>私<rt>あたし</rt></ruby></code></font> também é comum entre mulheres.
         - <font size="5"><code><ruby>私<rt>あたくし</rt></ruby></code></font> é mais honorífico.
-    - <font size="5"><code><ruby>私<rt>あたい</rt></ruby></code></font> é usado por mulheres em Kansai
+    - <font size="5"><code><ruby>私<rt>あたい</rt></ruby></code></font> é usado por mulheres em Kansai.
 - <font size="5"><code><ruby>貴<rt>あな</rt>方<rt>た</rt></ruby></code></font> Tu/Você
     - Hoje é considerado um pouco distante ou até mesmo rude, sendo mais comum utilizar o nome da pessoa com um honorífico.
-    - Costuma ser usado por casais um pouco mais velhos como termo carinhoso para se referir um ao outro, similar a "querido(a)" ou "carinho(a)".
+    - Costuma ser usado por casais um pouco mais velhos como termo carinhoso para se referir um ao outro, similar a "querido(a)" ou "amor".
     - <font size="5"><code><ruby>貴<rt>あん</rt>方<rt>た</rt></ruby></code></font> Forma familiar, considerada rude.
     - <font size="5"><code>お<ruby>前<rt>まえ</rt></ruby></code></font> Amistoso e casual com amigos, rude com estranhos.
-    - <font size="5"><code><ruby>君<rt>きみ</rt></ruby></code></font> Amistoso e familiar, usado com pessoas de mesmo ou status mais baixo.
+    - <font size="5"><code><ruby>君<rt>きみ</rt></ruby></code></font> Amistoso e familiar, usado com pessoas de mesmo status ou status mais baixo.
     - <font size="5"><code><ruby>手前<rt>てめえ</rt></ruby></code></font> Masculino e rude, usado com pessoas consideradas de grau inferior.
     - `あんさん` usado em Kansai
 - <font size="5"><code><ruby>彼<rt>かれ</rt></ruby></code></font> Ele
@@ -38,7 +38,7 @@
 
 **Incluem os <font size="5"><code><ruby>指<rt>し</rt>示<rt>じ</rt>代<rt>だい</rt>名<rt>めい</rt>詞<rt>し</rt></ruby></code></font> - demonstrativos, e alguns <font size="5"><code><ruby>疑<rt>ぎ</rt>問<rt>もん</rt>代<rt>だい</rt>名<rt>めい</rt>詞<rt>し</rt></ruby></code></font> - interrogativos.**
 
-**Determinante quer dizer que descreve alguma coisa. Ex.: "Este livro" ao invés "Este".**
+**Determinante quer dizer que descreve alguma coisa. Ex.: "Este livro" ao invés de "Este".**
 
 - Usar `どれ・どの` para três ou mais itens e `どちら` para dois.
     - O último é o único sentido que `どっち` pode ter
@@ -167,9 +167,9 @@
 
 **As de tipo específico podem atuar como intensificadores antes de adjetivos, como um "tão", devido ao seu sentido de "tal qual".**
 
-**`そんな` é bastante usado como uma expressão de surpresa e frustação. É algo como "ah não!", "de jeito nenhum!", "não diga isso!".**
+**`そんな` é bastante usado como uma expressão de surpresa e frustração. É algo como "ah não!", "de jeito nenhum!", "não diga isso!".**
 
-**As palavras de tipo são determinantes. Para as não-determinantes acrescenta-se a partícula `に`.**
+**As palavras de tipo são determinantes. Para usá-las como advérbios, acrescenta-se a partícula `に`.**
 
 **As palavras de tipo geral podem acrescentar <font size="5"><code><ruby>感<rt>かん</rt></ruby>じ</code></font>, `ふうに` ou `よう` para soar menos direto. O primeiro sendo o mais casual e o último mais formal.**
 
@@ -178,13 +178,13 @@
 
 ## <ruby>疑<rt>ぎ</rt>問<rt>もん</rt>代<rt>だい</rt>名<rt>めい</rt>詞<rt>し</rt></ruby> - Interrogativos
 
-**Geralmente acompanham a partícula `が`.**
+**Quando são o sujeito da frase, usam a partícula `が`, e nunca `は`.**
 
 - `どう` Como/Que tal
     - Usado quando a resposta é um adjetivo ou explica um processo.
     - `いかが` Honorífico
     - `どない` Kansai-ben
-- `なにで` Como/De que maneira
+- <font size="5"><code><ruby>何<rt>なに</rt></ruby>で</code></font> Como/De que maneira
     - Usado quando a resposta indica um instrumento ou ferramenta utilizada.
 - `どんな` Que (tipo)
     - `どない（な）` Kansai-ben
@@ -198,7 +198,8 @@
     - <font size="5"><code>どちら<ruby>様<rt>さま</rt></ruby></code></font> Honorífico (Sonkeigo)
     - <font size="5"><code><ruby>何<rt>なに</rt>者<rt>もの</rt></ruby></code></font> Desconhecimento/Receio (que tipo de pessoa)
 - `いつ` Quando
-- `いくつ` Quanto/Quantos
+- `いくつ` Quantos/Quantos anos
+- `いくら` Quanto (preço ou quantidade contínua)
 
 ## <ruby>不<rt>ふ</rt>定<rt>てい</rt>代<rt>だい</rt>名<rt>めい</rt>詞<rt>し</rt></ruby> - Indefinidos
 
@@ -260,15 +261,15 @@
 </table>
 
 > [!NOTE]
-> O existencial também é usado como "pronome relativo" em algumas situações, como perguntas imbutidas e suas respostas. Ex.: `あれは誰か知っていますか` "Você sabe quem é aquele?";`あれが誰か分かりません` "Eu não sei quem é aquele".
+> O existencial também é usado como "pronome relativo" em algumas situações, como perguntas embutidas e suas respostas. Ex.: `あれは誰か知っていますか` "Você sabe quem é aquele?";`あれが誰か分かりません` "Eu não sei quem é aquele".
 
 > [!NOTE]
 > Pode-se usar <font size="5"><code><ruby>何<rt>なん</rt></ruby></code></font> + contador + `か` para indicar "alguns" do objeto usado com o contador.
 
 > [!TIP]
-> Os universais/negativos aceitam partículas antes. Ex: `だれにも` "Para alguém/ninguém", `だれとも` "Com alguém/ninguém".
+> Os universais/negativos aceitam partículas antes. Ex: `だれにも` "Para todos/ninguém", `だれとも` "Com todos/ninguém".
 > Para determinantes, o que se determina vem no meio da construção. Ex.: `どの色でも` "Qualquer cor".
-> Ao usar os dois ao mesmo tempo, `か` vem antes de `も`.
+> Já no existencial, a partícula vem depois de `か`. Ex.: `だれかに` "Para alguém".
 
 - <font size="5"><code><ruby>全<rt>ぜん</rt>部<rt>ぶ</rt></ruby></code></font> Todo/Toda/Todos/Todas
     - `すべて` Menos casual
@@ -281,16 +282,16 @@
     - <font size="5"><code><ruby>各<rt>おの</rt>々<rt>おの</rt></ruby></code></font> Cada um
         - Usado primariamente com pessoas.
 
-## Possessivos
+## <ruby>所<rt>しょ</rt>有<rt>ゆう</rt></ruby> - Possessivos
 
 - Para formar o possessivo, basta adicionar `の` ao pronome pessoal.
 
-## Reflexivos
+## <ruby>再<rt>さい</rt>帰<rt>き</rt>代<rt>だい</rt>名<rt>めい</rt>詞<rt>し</rt></ruby> - Reflexivos
 
-- Se usa somente o pronome <font size="5"><code><ruby>自<rt>じ</rt>分<rt>ぶん</rt></ruby></code></font> com qualquer pessoa, sendo esta definida pelo contexto da conversa.
+- Usa-se somente o pronome <font size="5"><code><ruby>自<rt>じ</rt>分<rt>ぶん</rt></ruby></code></font> com qualquer pessoa, sendo esta definida pelo contexto da conversa.
 - Ainda há o sufixo <font size="5"><code><ruby>自<rt>じ</rt>身<rt>しん</rt></ruby></code></font>, indicando "o próprio X" ou "X em si", agindo como um intensificador. Inclusive pode ser sufixado a `自分` para intensificá-lo.
 
-## Relativos
+## <ruby>関<rt>かん</rt>係<rt>けい</rt>代<rt>だい</rt>名<rt>めい</rt>詞<rt>し</rt></ruby> - Relativos
 
 - Não existem pronomes relativos, as cláusulas relativas são feitas através de verbos, adjetivos ou de pronomes indefinidos.
     - "Que", "qual", "quem", "de que", "de qual" e "de quem" costumam ser representados por simplesmente conectar o substantivo ou expressão ao verbo. Ex.: `喋る猫` "o gato que fala", `喋った猫` "o gato que falou".

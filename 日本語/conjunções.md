@@ -5,7 +5,7 @@
 **Usadas no começo de frases.**
 
 - `それから` E/E então/Depois disso (Sucessão de fatos)
-    - Similar a `そして`, mas não indica causa e efeito.
+    - Similar a `そして`, mas com ênfase na sequência temporal.
 - `それとも` Ou ao invés/Alternativamente
     - Usado apenas em perguntas.
     - Conecta duas alternativas em forma de uma pergunta.
@@ -13,8 +13,8 @@
     - É mais casual.
     - Geralmente usado para responder uma pergunta com outra alternativa.
 - `それに` Além do mais/Além de/Além disso
-    - Costuma indicar ênfase, acionando uma carga emocional ao que foi dito antes.
-    - O `に` utiliza uma função antiga da partícula, que é a mesma de `と`.
+    - Costuma indicar ênfase, adicionando uma carga emocional ao que foi dito antes.
+    - O `に` aqui tem a função aditiva da partícula, como em `AにB` "A e (além disso) B".
 - `それで` Com isso/Por isso/Portanto/Consequentemente
     - Indica causa e efeito.
     - Também costuma ser abreviado para `で`.
@@ -32,7 +32,7 @@
 
 - `そして` E/E então/E também (Sucessão de fatos)
     - É mais comum usar os verbos na forma て para expressar a mesma coisa.
-    - Costuma indicar causa e efeito.
+    - Indica sequência ou adição.
     - `で` Mais comum
     - `と` Formal/Literário
 - `そうすると` Tendo feito isso/Em seguida/Logo após
@@ -41,7 +41,7 @@
     - `そしたら` Abreviação
 - <font size="5"><code><ruby>後<rt>あと</rt></ruby></code></font> Também/Além disso
     - Costuma indicar que se lembrou de algo. "Ah,...".
-- `また` E/Além disso
+- `また` E/Também/Além disso
     - Costuma complementar a informação anterior, sem necessariamente adicionar carga emocional.
     - `また～も` Adicionalmente/Além disso
         - `また～でも・また～ても` Mais ênfase
@@ -52,26 +52,25 @@
     - Inclusivo ou conjuntural, pode ser uma opção, ambas ou nenhuma (daí o sentido de "talvez").
 - `そこで` Sendo assim/Então/Por isso
 - `でも` Mas/Entretanto/Porém (Começo de frase)
-    - Tem uma nuance mais "e também...".
-    - `しかし` Honorífico
+    - Mais casual.
+    - `しかし` Formal/Escrito
 - `けど` Mas/Apesar de (Fim de frase)
     - `だけど` Usado depois de substantivos e adjetivos-な. Também no início de frases.
-    - `けれども` Teineigo
+    - `けれども` Mais formal
     - `けども` Alternativa
-- `ただし` Entretanto/Dado que (objetivo)
-- `ただ` Entretanto/Dado que (subjetivo)
+- `ただし` Porém/Contudo (ressalva ou exceção a uma regra; formal)
+- `ただ` Só que/Mas (ressalva; mais casual)
 - `ところが` Mesmo assim/No entanto
     - Indica um resultado inesperado.
 - `ところで` A propósito
 - `さて` Pois bem/Bem/Então/Agora
     - Às vezes usado como conjunção, geralmente indicando "logo quando".
-- `また` Também
 - `から` Então (para explicar causa, depois de adjetivos-い e verbos)
     - `だから` Usado depois de substantivos e adjetivos-な para diferenciar da função de "origem" da partícula `から`. Também usado no começo de frases
-    - `ので` Honorífico
+    - `ので` Mais formal/suave
 - `なので` Por causa disso
 - `だって` Porque/Afinal/Mas/Mesmo que
-    - A tradução correta seria "é dito que...", o que justifica todos os usos contrastantes.
+    - Etimologicamente vem de `だ` + `って` (citação), o que justifica os usos variados.
     - É usado como "porque" somente no início de uma frase.
     - No fim de uma frase, após `ん・なん`, indica "ouvi dizer que". Essa construção sempre aparece após substantivos ou nominalizações.
     - Quando usado diretamente após um substantivo, indica "até mesmo" ou "qualquer".
@@ -99,10 +98,10 @@
 - `よし` Certo!/Ok!/Muito bem!/Parece bom!
 - `よっしゃ` Entendi!/Saquei!/Beleza!
 - `いいぞ` Muito bem!/É isso aí!
-- `わあ・わこらっ` Uau!
+- `わあ・うわあ` Uau!
 - `やった` Eba!/Oba!/Uhu!/Hurra!
     - Geralmente usado quando alguém consegue realizar algo, como "consegui!", "você conseguiu!".
-- `へえ` O quê?!
+- `へえ` Nossa!/É mesmo?!
 - `おい` Ei!
 - `これ` Ei
 - `こら` Ei! (Repreensivo)
@@ -124,7 +123,7 @@
 - `おっと` Opa/Ops
 - `こう` Erm/Ahn
     - Usado como pausa, similar ao que fazemos com "tipo".
-- `せえの・せーの`　Vamos!/Um, dois, três!
+- `せえの・せーの` Vamos!/Um, dois, três!
     - Usado para sincronizar ações, inicío de alguma atividade, ao tirar fotos, etc.
 - `おや` Oh!/Opa! (Surpresa)
 - `いや・いやあ` Oh!/Oh, céus! (Surpresa, ligeiramente apologética)
@@ -158,7 +157,7 @@
 - `はあ` Quê?/Hein?/Não entendi (Com entonação baixa)
     - Se usado com entonação alta se torna rude
     - `は` Rude
-- `え` Hein/Huh/Anem
+- `え` Hein?/Hã?
 - `えー・えーと・えっと・うーん・うーんと` Hmmm... (Pensando no que dizer)
 - `あの・あのー・あのう` Bem..., Então..., Hmmm... (Pensando no que dizer)
 - `なんか` Tipo... (Pensando no que dizer)
@@ -166,6 +165,6 @@
 - `あれ` O quê? (Algo está errado, surpresa, suspeita)
 - `あっちゃー・あちゃー・しまった` Ah não (Cometeu-se um erro)
 - `おお` Oh! (Impressionado)
-- `やれやれ` Ok, ok/Ah coitado (Ao confortar ou ajudar alguém)
+- `やれやれ` Ai, ai/Puxa vida (Exasperação ou alívio)
 - `もう` Chega!
 - `いいなあ` Que inveja!
