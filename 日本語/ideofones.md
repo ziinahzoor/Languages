@@ -5,7 +5,7 @@
 
 ## <ruby>擬<rt>ぎ</rt>声<rt>せい</rt>語<rt>ご</rt></ruby> Sons de animais ou pessoas
 
-- `ヒソヒソ` De forma sussurante (Advérbio)
+- `ヒソヒソ` De forma sussurrante (Advérbio)
 - `ガミガミ` De forma resmungante (Advérbio)
 - `きんきん` De forma estridente (Advérbio e verbo-する)
 - `ワイワイ` De forma barulhenta (Advérbio)
@@ -26,7 +26,7 @@
     - Indica algo se aproximando lentamente, mas que vai chegar logo.
     - `ぼちぼち` Kansai-ben
 - `ベタベタ` Grudento
-- `とろとろ` Fervilhante
+- `とろとろ` Mole/Derretido/Cozinhando em fogo baixo
 - `ふらふら` De forma tonta/cambaleante (Advérbio e verbo-する)
 - `そわそわ` Inquietamente/Nervosamente (Advérbio e verbo-する)
 - `キョロキョロ` Olhando de maneira inquieta/Paranoico (Advérbio e verbo-する)
@@ -36,7 +36,6 @@
 - `ドキドキ` Nervoso/Ansioso
     - Corresponde ao som da batida do coração
 - <font size="5"><code><ruby>苛<rt>いら</rt></ruby>々</code></font> Irritado
-- `ニコニコ` Sorrindo/Sorridente
 - `ペラペラ` Fluentemente
 - `バッチリ` Perfeitamente
 - `ペコペコ` Com fome
@@ -47,7 +46,7 @@
 
 ### <ruby>擬<rt>ぎ</rt>容<rt>よう</rt>語<rt>ご</rt></ruby> Movimentos e gestos
 
-- `ニコニコ` Sorrindo
+- `ニコニコ` Sorrindo/Sorridente
 - `ニヤニヤ` Sorrindo (de forma cínica)
 - `バタバタ` Balançando/Batendo/Tremulando/Esvoaçando
 

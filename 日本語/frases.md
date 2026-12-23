@@ -5,7 +5,7 @@
 ## Ao chegar
 
 - `こんにちは` Olá
-    - Deriva de `今日はおげんきですか` "Como vai você hoje?"
+    - Deriva de `今日は` "Quanto a hoje...", início de cumprimentos como `今日はご機嫌いかがですか` "Como vai você hoje?".
 - `どうも` Oi (casual)
 - `おっす` Oi/E aí (masculino e muito casual)
 - `もしもし` Alô
@@ -29,10 +29,10 @@
 - `おやすみなさい` Boa noite (Ao se despedir)
 - <font size="5"><code><ruby>行<rt>い</rt></ruby>ってきます</code></font> Estou indo
     - `いって` Indo + `きます` Vir = Estou indo, e vou voltar
-- <font size="5"><code><ruby>行<rt>い</rt></ruby>ってらっしゃい</code></font> Tenha cuidado/Estarei esperando
+- <font size="5"><code><ruby>行<rt>い</rt></ruby>ってらっしゃい</code></font> Vá e volte bem (resposta a `行ってきます`)
 - <font size="5"><code>お<ruby>先<rt>さき</rt></ruby>に<ruby>失<rt>しつ</rt>礼<rt>れい</rt></ruby>します</code></font> Desculpe por sair (mais cedo que você)
 - <font size="5"><code>お<ruby>疲<rt>つか</rt></ruby>れ<ruby>様<rt>さま</rt></ruby>でした</code></font> Obrigado pelo trabalho duro
-    - É utilizado tanto por quem está saindo do trabalho (agradecendo aos que ficam por continuar seu trabalho), tanto como resposta a esta pessoa (agradecendo pelo seu dia de trabalho).
+    - É utilizado tanto por quem está saindo do trabalho (agradecendo aos que ficam por continuar seu trabalho), quanto como resposta a esta pessoa (agradecendo pelo seu dia de trabalho).
     - Significa literalmente "você deve estar cansado".
 - <font size="5"><code>お<ruby>元<rt>げん</rt>気<rt>き</rt></ruby>で</code></font> Cuide-se
 
@@ -42,7 +42,7 @@
 - `どうぞよろしく` Prazer em conhecer (Depois de se apresentar)
     - `よろしく` Casual
     - `よろしくおねがいします` Honorífico (Teineigo)
-- `しゅっしんはどこですか` De onde você é?
+- <font size="5"><code><ruby>出<rt>しゅっ</rt>身<rt>しん</rt></ruby>はどこですか</code></font> De onde você é?
 - <font size="5"><code>お<ruby>名<rt>な</rt>前<rt>まえ</rt></ruby>は<ruby>何<rt>なん</rt></ruby>ですか</code></font> Qual é o seu nome?
     - <font size="5"><code>お<ruby>名<rt>な</rt>前<rt>まえ</rt></ruby>は</code></font>
 - `おいくつですか` Quantos anos você tem?
@@ -50,7 +50,7 @@
     - <font size="5"><code><ruby>私<rt>わたし</rt></ruby>は…です</code></font>
 - <font size="5"><code>…と<ruby>言<rt>い</rt></ruby>います</code></font> Me chamo...
     - <font size="5"><code>…と<ruby>申<rt>もう</rt></ruby>します</code></font> Forma humilde
-- `…にすんでいます` Em moro em/no/na...
+- <font size="5"><code>…に<ruby>住<rt>す</rt></ruby>んでいます</code></font> Eu moro em/no/na...
 
 ## Solicitações
 
@@ -109,7 +109,7 @@
 - <font size="5"><code><ruby>結<rt>けっ</rt>構<rt>こう</rt></ruby></code></font> Não, obrigado/Não precisa/Estou cheio
 - `こちらこそ` Eu que deveria dizer isto
     - Também muito utilizado após desculpas.
-- <font size="5"><code>お<ruby>構<rt>かま</rt></ruby>いなく</code></font> Não precisava
+- <font size="5"><code>お<ruby>構<rt>かま</rt></ruby>いなく</code></font> Não se incomode/Não precisa se preocupar comigo
     - Resposta humilde quando alguém oferece ou faz alguma coisa ou algum serviço.
 - <font size="5"><code>お<ruby>世<rt>せ</rt>話<rt>わ</rt></ruby>になりました</code></font> Obrigado por tudo/Estou em dívida com você
     - <font size="5"><code>お<ruby>世<rt>せ</rt>話<rt>わ</rt></ruby>になっております</code></font> Obrigado pelo apoio contínuo
@@ -124,9 +124,9 @@
 
 ## Dúvidas
 
-- <font size="5"><code><ruby>何<rt>なに</rt></ruby>が<ruby>困<rt>こま</rt></ruby>りましたか</code></font> Qual o problema?
+- <font size="5"><code><ruby>何<rt>なに</rt></ruby>かお<ruby>困<rt>こま</rt></ruby>りですか</code></font> Precisa de ajuda?
 - `わからない` Eu não sei
-    - `わかない` Abreviação
+    - `わかんない` Abreviação
 - <font size="5"><code><ruby>用<rt>よう</rt>意<rt>い</rt></ruby>はいいか</code></font> Vocês estão prontos?
 - `どうしたのですか・どうしましたか` Qual o problema?/O que há de errado?
     - `どうしたんですか・どうしたの` Abreviação

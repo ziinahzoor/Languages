@@ -45,18 +45,18 @@
 
 ### <ruby>鳥<rt>とり</rt></ruby> - Pássaros/Aves
 
-- <font size="5"><code><ruby>小<rt>こ</rt>鳥<rt>とり</rt></ruby></code></font> Passarinho/Pintinho
+- <font size="5"><code><ruby>小<rt>こ</rt>鳥<rt>とり</rt></ruby></code></font> Passarinho
 - `ひな` Pintinho
 - `カモ` Pato
 - `ハト` Pombo
 - `ワシ` Águia
 - `タカ` Falcão
-- <font size="5"><code><ruby>鶴<rt>つる</rt></ruby></code></font> Garça
+- <font size="5"><code><ruby>鶴<rt>つる</rt></ruby></code></font> Grou
 
-### <ruby>爬<rt>は</rt>虫<rt>ちゅう</rt></ruby> - Répteis
+### <ruby>爬<rt>は</rt>虫<rt>ちゅう</rt>類<rt>るい</rt></ruby>・<ruby>両<rt>りょう</rt>生<rt>せい</rt>類<rt>るい</rt></ruby> - Répteis e Anfíbios
 
 - `カエル` Sapo
-- <font size="5"><code><ruby>鰐<rt>わに</rt></ruby></code></font> Jacaré
+- <font size="5"><code><ruby>鰐<rt>わに</rt></ruby></code></font> Jacaré/Crocodilo
 
 ## <ruby>海<rt>かい</rt>生<rt>せい</rt>動<rt>どう</rt>物<rt>ぶつ</rt></ruby> - Animais marinhos
 
@@ -67,12 +67,12 @@
 - <font size="5"><code><ruby>海胆<rt>うに</rt></ruby></code></font> Ouriço-do-mar
 - `えび` Camarão
 - `ロブスター` Lagosta
-- `グラゲ` Água-viva
+- `クラゲ` Água-viva
 - `カキ` Ostra
 - `いるか` Golfinho
 - <font size="5"><code><ruby>鰻<rt>うなぎ</rt></ruby></code></font> Enguia
 - <font size="5"><code><ruby>鯨<rt>くじら</rt></ruby></code></font> Baleia
-- <font size="5"><code><ruby>貝<rt>かい</rt></ruby></code></font> Marisco/Crustáceo
+- <font size="5"><code><ruby>貝<rt>かい</rt></ruby></code></font> Concha/Marisco
 
 ### <ruby>魚<rt>さかな</rt></ruby> - Peixes
 
@@ -112,8 +112,8 @@
 - <font size="5"><code><ruby>辰<rt>たつ</rt></ruby></code></font> Dragão
 - <font size="5"><code><ruby>巳<rt>み</rt></ruby></code></font> Cobra
 - <font size="5"><code><ruby>午<rt>うま</rt></ruby></code></font> Cavalo
-- <font size="5"><code><ruby>羊<rt>ひつじ</rt></ruby></code></font> Ovelha
-- <font size="5"><code><ruby>猿<rt>さる</rt></ruby></code></font> Macaco
+- <font size="5"><code><ruby>未<rt>ひつじ</rt></ruby></code></font> Ovelha/Cabra
+- <font size="5"><code><ruby>申<rt>さる</rt></ruby></code></font> Macaco
 - <font size="5"><code><ruby>酉<rt>とり</rt></ruby></code></font> Galo
 - <font size="5"><code><ruby>戌<rt>いぬ</rt></ruby></code></font> Cachorro
 - <font size="5"><code><ruby>亥<rt>い</rt></ruby></code></font> Javali

@@ -19,10 +19,10 @@
 - <font size="5"><code><ruby>会<rt>かい</rt>員<rt>いん</rt></ruby></code></font> Membro
 - <font size="5"><code><ruby>大<rt>おお</rt>勢<rt>ぜい</rt></ruby></code></font> Multidão
 - <font size="5"><code><ruby>人<rt>じん</rt>口<rt>こう</rt></ruby></code></font> População
-- <font size="5"><code><ruby>国<rt>こく</rt>民<rt>みん</rt></ruby></code></font> O Povo/A Nação
+- <font size="5"><code><ruby>国<rt>こく</rt>民<rt>みん</rt></ruby></code></font> O Povo/A Nação/Cidadão (nacional)
 - <font size="5"><code><ruby>社<rt>しゃ</rt>会<rt>かい</rt></ruby></code></font> Sociedade
 - <font size="5"><code><ruby>世<rt>よ</rt></ruby>の<ruby>中<rt>なか</rt></ruby></code></font> O Mundo
-- <font size="5"><code><ruby>集<rt>あつ</rt></ruby>まり</code></font> Público
+- <font size="5"><code><ruby>集<rt>あつ</rt></ruby>まり</code></font> Reunião/Encontro
 - <font size="5"><code><ruby>生<rt>い</rt></ruby>き<ruby>物<rt>もの</rt></ruby></code></font> Ser-vivo/Criatura
 - <font size="5"><code><ruby>生<rt>せい</rt>物<rt>ぶつ</rt></ruby></code></font> Ser-vivo/Organismo
     - Mais científico.
@@ -45,7 +45,7 @@
     - Demográfico, geralmente se refere a homens.
 - <font size="5"><code><ruby>大人<rt>おとな</rt></ruby></code></font> Adulto
 - <font size="5"><code><ruby>成<rt>せい</rt>人<rt>じん</rt></ruby></code></font> Adulto (legalmente)
-- <font size="5"><code><ruby>社<rt>しゃ</rt>会<rt>かい</rt>人<rt>じん</rt></ruby></code></font> Adulto funcional
+- <font size="5"><code><ruby>社<rt>しゃ</rt>会<rt>かい</rt>人<rt>じん</rt></ruby></code></font> Adulto trabalhador/Membro da sociedade
 - <font size="5"><code><ruby>男<rt>だん</rt>女<rt>じょ</rt></ruby></code></font> Homem e mulher
 - <font size="5"><code><ruby>女<rt>おんな</rt></ruby></code></font> Mulher
     - <font size="5"><code><ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></code></font> Honorífico
@@ -61,7 +61,7 @@
 - <font size="5"><code><ruby>男<rt>だん</rt>性<rt>せい</rt></ruby></code></font> Masculino/Homem
     - É mais usado para se referir ao sexo biológico, mas também é utilizado para se referir a uma pessoa.
     - É ainda mais respeitoso que <font size="5"><code><ruby>男<rt>おとこ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></code></font>.
-- `イケめん` (Homem) Bonitão
+- `イケメン` (Homem) Bonitão
 - <font size="5"><code><ruby>子<rt>こ</rt>供<rt>ども</rt></ruby></code></font> Criança
     - `ちび` Criancinha
     - `がき` Pirralho
@@ -74,15 +74,14 @@
 - <font size="5"><code><ruby>赤<rt>あか</rt></ruby>ちゃん</code></font> Bebê
     - Também pode ser utilizado para filhotes de animais.
     - <font size="5"><code><ruby>赤<rt>あか</rt></ruby>ん<ruby>坊<rt>ぼう</rt></ruby></code></font> Alternativa (mais incomum, usada com recém-nascidos)
-- <font size="5"><code><ruby>年<rt>とし</rt>上<rt>うえ</rt></ruby></code></font> Mais velho
 - <font size="5"><code><ruby>年<rt>とし</rt>寄<rt>よ</rt></ruby>り</code></font> Idoso
     - <font size="5"><code>お<ruby>年<rt>とし</rt>寄<rt>よ</rt></ruby>り</code></font> Honorífico
     - <font size="5"><code><ruby>老<rt>ろう</rt>人<rt>じん</rt></ruby></code></font> Mais utilizado em contextos formais escritos
         - Pode soar um pouco rude se usado diretamente com alguém.
 - <font size="5"><code>お<ruby>爺<rt>じい</rt></ruby>さん</code></font> Senhor/Idoso
 - <font size="5"><code>お<ruby>婆<rt>ばあ</rt></ruby>さん</code></font> Senhora/Idosa
-    - <font size="5"><code><ruby>小<rt>お</rt>母<rt>ば</rt></ruby>さん</code></font> Vocativo
-- <font size="5"><code><ruby>奥<rt>おく</rt>様<rt>さま</rt></ruby></code></font> Madame/Senhora/Senhorita
+- <font size="5"><code><ruby>小<rt>お</rt>母<rt>ば</rt></ruby>さん</code></font> Senhora/Tia (Vocativo, mulher de meia-idade)
+- <font size="5"><code><ruby>奥<rt>おく</rt>様<rt>さま</rt></ruby></code></font> Esposa (de outra pessoa)/Senhora/Madame
 - <font size="5"><code><ruby>小<rt>お</rt>父<rt>じ</rt></ruby>さん</code></font> Senhor/Tio (Vocativo)
 - `ベジタリアン` Vegetariano
 - `アイヌ` Ainu
@@ -97,8 +96,7 @@
 - <font size="5"><code><ruby>主<rt>しゅ</rt>人<rt>じん</rt>公<rt>こう</rt></ruby></code></font> Protagonista
 - <font size="5"><code><ruby>悪<rt>あく</rt>役<rt>やく</rt></ruby></code></font> Vilão
 - `ばか` Estúpido/Idiota/Tolo
-- <font size="5"><code><ruby>市<rt>し</rt>民<rt>みん</rt></ruby></code></font> Cidadão (munipal)
-- <font size="5"><code><ruby>国<rt>こく</rt>民<rt>みん</rt></ruby></code></font> Cidadão (nacional)/Cidadãos/Nação
+- <font size="5"><code><ruby>市<rt>し</rt>民<rt>みん</rt></ruby></code></font> Cidadão (municipal)
 - <font size="5"><code><ruby>恥<rt>は</rt></ruby>ずかしがり<ruby>屋<rt>や</rt></ruby></code></font> Tímido
 - <font size="5"><code><ruby>寝<rt>ね</rt>坊<rt>ぼう</rt></ruby></code></font> Dorminhoco
 - <font size="5"><code><ruby>朝<rt>あさ</rt>寝<rt>ね</rt>坊<rt>ぼう</rt></ruby></code></font> Dorminhoco (de manhã)
@@ -141,7 +139,7 @@
 
 ## Relacionais
 
-- <font size="5"><codre><ruby>知<rt>し</rt></ruby>り<ruby>合<rt>あ</rt></ruby>い</codre></font> Conhecido
+- <font size="5"><code><ruby>知<rt>し</rt></ruby>り<ruby>合<rt>あ</rt></ruby>い</code></font> Conhecido
 - <font size="5"><code><ruby>友<rt>とも</rt>達<rt>だち</rt></ruby></code></font> Amigo
     - <font size="5"><code><ruby>友<rt>ゆう</rt>人<rt>じん</rt></ruby></code></font> Formal
 - <font size="5"><code><ruby>仲<rt>なか</rt>良<rt>よ</rt></ruby>し</code></font> Amigo próximo
@@ -149,7 +147,7 @@
 - `パートナー` Parceiro/Companheiro
     - Tanto no sentido amistoso quanto romântico.
 - <font size="5"><code><ruby>同<rt>どう</rt>士<rt>し</rt></ruby></code></font> Companheiro/Camarada
-    - Tanto no sentido amistoso quanto romântico.
+    - Pessoas do mesmo tipo ou grupo. Também usado como sufixo, como em `恋人同士` "namorados".
 - <font size="5"><code><ruby>味<rt>み</rt>方<rt>かた</rt></ruby></code></font> Aliado
 - `クラスメイト` Colega de classe
 - `ルームメイト・ルームメート` Colega de quarto
@@ -160,7 +158,7 @@
     - <font size="5"><code>お<ruby>客<rt>きゃく</rt></ruby>さん</code></font> Sonkeigo
     - `ゲスト` Convidado (Evento)
 - <font size="5"><code><ruby>来<rt>らい</rt>客<rt>きゃく</rt></ruby></code></font> Visitante
-- <font size="5"><code>きんじょの<ruby>人<rt>ひと</rt></ruby></code></font> Vizinho
+- <font size="5"><code><ruby>近<rt>きん</rt>所<rt>じょ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></code></font> Vizinho
 - <font size="5"><code><ruby>愛<rt>あい</rt>人<rt>じん</rt></ruby></code></font> Amante (extraconjugal)
 - <font size="5"><code><ruby>相<rt>あい</rt>手<rt>て</rt></ruby></code></font> Outra parte/Destinatário/Companheiro/Oponente
     - Se refere à outra parte de uma interação.
@@ -196,8 +194,8 @@
 - <font size="5"><code><ruby>学<rt>がく</rt>生<rt>せい</rt></ruby></code></font> Estudante
     - <font size="5"><code><ruby>園<rt>えん</rt>児<rt>じ</rt></ruby></code></font> Estudante do jardim de infância
     - <font size="5"><code><ruby>留<rt>りゅう</rt>学<rt>がく</rt>生<rt>せい</rt></ruby></code></font> Estudante de intercâmbio
-    - <font size="5"><code><ruby>小<rt>しょう</rt>学<rt>がく</rt>生<rt>せい</rt></ruby></code></font> Estudante do primário
-    - <font size="5"><code><ruby>中<rt>ちゅう</rt>学<rt>がく</rt>生<rt>せい</rt></ruby></code></font> Estudante do secundário
+    - <font size="5"><code><ruby>小<rt>しょう</rt>学<rt>がく</rt>生<rt>せい</rt></ruby></code></font> Estudante do fundamental 1
+    - <font size="5"><code><ruby>中<rt>ちゅう</rt>学<rt>がく</rt>生<rt>せい</rt></ruby></code></font> Estudante do fundamental 2
     - <font size="5"><code><ruby>高<rt>こう</rt>校<rt>こう</rt>生<rt>せい</rt></ruby></code></font> Estudante do ensino médio
     - <font size="5"><code><ruby>大<rt>だい</rt>学<rt>がく</rt>生<rt>せい</rt></ruby></code></font> Universitário
     - <font size="5"><code><ruby>大<rt>だい</rt>学<rt>がく</rt>院<rt>いん</rt>生<rt>せい</rt></ruby></code></font> Pós-graduando
@@ -207,7 +205,7 @@
 - <font size="5"><code><ruby>生<rt>せい</rt>徒<rt>と</rt></ruby></code></font> Pupilo/Aprendiz/Estudante (do fundamental ou médio)
 - `エンジニア` Engenheiro
 - `デザイナー` Designer
-- <font size="5"><code><ruby>駅<rt>えき</rt>員<rt>いん</rt></ruby></code></font> Atendente de trem
+- <font size="5"><code><ruby>駅<rt>えき</rt>員<rt>いん</rt></ruby></code></font> Funcionário da estação
 - <font size="5"><code><ruby>警<rt>けい</rt>察<rt>さつ</rt>官<rt>かん</rt></ruby></code></font> Policial
     - <font size="5"><code><ruby>警<rt>けい</rt>官<rt>かん</rt></ruby></code></font> Abreviação mais comum
     - <font size="5"><code><ruby>警<rt>けい</rt>察<rt>さつ</rt></ruby></code></font> Abreviação
@@ -220,16 +218,15 @@
 - <font size="5"><code><ruby>女<rt>じょ</rt>優<rt>ゆう</rt></ruby></code></font> Atriz
 - <font size="5"><code><ruby>声<rt>せい</rt>優<rt>ゆう</rt></ruby></code></font> Dublador/Locutor
 - `ボランティア` Voluntário
-- <font size="5"><code><ruby>店<rt>てん</rt>員<rt>いん</rt></ruby></code></font> Funcionário/Garçom
+- <font size="5"><code><ruby>店<rt>てん</rt>員<rt>いん</rt></ruby></code></font> Atendente/Funcionário de loja
 - `ウェイター` Garçom
 - <font size="5"><code>お<ruby>店<rt>みせ</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></code></font> Funcionário/Assistente de loja
-- <font size="5"><code><ruby>会<rt>かい</rt>計<rt>けい</rt></ruby></code></font> Caixa
 - `アーティスト` Artista
-- `ボス` Chefe (de jogos)
+- `ボス` Chefe (de jogos ou de um grupo)
 - `シェフ` Chef/Cozinheiro
 - <font size="5"><code><ruby>料<rt>りょう</rt>理<rt>り</rt>人<rt>にん</rt></ruby></code></font> Cozinheiro
 - `オタク` Otaku/Nerd
-- `メイド` Empregado doméstico
+- `メイド` Empregada doméstica/Maid
 - <font size="5"><code><ruby>主<rt>しゅ</rt>夫<rt>ふ</rt></ruby></code></font> Dono de casa
 - <font size="5"><code><ruby>主<rt>しゅ</rt>婦<rt>ふ</rt></ruby></code></font> Dona de casa
 - `ジャーナリスト` Jornalista
@@ -247,7 +244,7 @@
 - <font size="5"><code><ruby>詩<rt>し</rt>人<rt>じん</rt></ruby></code></font> Poeta
 - <font size="5"><code><ruby>博士<rt>はかせ</rt></ruby></code></font> Doutor/PhD/Especialista/Professor
 - <font size="5"><code><ruby>軍<rt>ぐん</rt>人<rt>じん</rt></ruby></code></font> Militar
-- <font size="5"><code><ruby>審<rt>しん</rt>判<rt>ぱん</rt></ruby></code></font> Árbitro/Juíz
+- <font size="5"><code><ruby>審<rt>しん</rt>判<rt>ぱん</rt></ruby></code></font> Árbitro/Juiz
 
 ### Profissões 士
 
@@ -287,6 +284,7 @@
     - Artistas tradicionais profissionais mulheres, treinadas em dança, música e canto.
     - <font size="5"><code><ruby>舞<rt>まい</rt>妓<rt>こ</rt></ruby></code></font> Maiko/Aprendiz de gueixa
 - <font size="5"><code><ruby>記<rt>き</rt>者<rt>しゃ</rt></ruby></code></font> Repórter
+
 ### Profissões 家
 
 **Indica a ocupação. Geralmente trabalho criativo ou intelectual, ligado à identidade da pessoa.**
@@ -324,7 +322,7 @@
 - <font size="5"><code><ruby>部<rt>ぶ</rt>下<rt>か</rt></ruby></code></font> Subordinado
 - <font size="5"><code><ruby>隊<rt>たい</rt>長<rt>ちょう</rt></ruby></code></font> Capitão/Oficial comandante
 - <font size="5"><code><ruby>大<rt>たい</rt>将<rt>しょう</rt></ruby></code></font> General/Almirante
-    - Também usado para se referir a chefes ou líderes, inclusive em um contextos de exaltação ou brincadeira.
+    - Também usado para se referir a chefes ou líderes, inclusive em contextos de exaltação ou brincadeira.
 - <font size="5"><code><ruby>主<rt>しゅ</rt>将<rt>しょう</rt></ruby></code></font> Capitão (de time)
 - <font size="5"><code><ruby>船<rt>せん</rt>長<rt>ちょう</rt></ruby></code></font> Capitão (de navio)
 - <font size="5"><code><ruby>機<rt>き</rt>長<rt>ちょう</rt></ruby></code></font> Capitão (de aeronave)
@@ -336,10 +334,10 @@
 
 ## <ruby>家<rt>か</rt>族<rt>ぞく</rt></ruby> - Família
 
-**Usar honoríficos para se referir à alguém de outra família ou para falar com alguém da própria família.**
+**Usar honoríficos para se referir a alguém de outra família ou para falar com alguém da própria família.**
 
 > [!NOTE]
-> É comum membros da casa se chamarem pela sua função dentro da família. Por exemplo, é comum a mãe chamar seu marido de `お父とうさん` ou seu filho mais velho de `お兄にいさん`.
+> É comum membros da casa se chamarem pela sua função dentro da família. Por exemplo, é comum a mãe chamar seu marido de `お父さん` ou seu filho mais velho de `お兄さん`.
 
 - <font size="5"><code><ruby>家<rt>か</rt>族<rt>ぞく</rt>連<rt>づ</rt></ruby>れ</code></font> Família (como grupo)
     - Como em um restaurante, parque, ou qualquer lugar em que se possa sair em família.
@@ -363,7 +361,7 @@
     - <font size="5"><code><ruby>父<rt>ちち</rt>親<rt>おや</rt></ruby></code></font> (Um) Pai (De um terceiro ou em geral)
         - Também é uma forma mais formal de se referir ao próprio pai.
     - `おやじ・おやっさん` Casual (como chamar de "meu velho")
-    - `パパ` Papai (anglicanismo)
+    - `パパ` Papai (anglicismo)
     - <font size="5"><code>お<ruby>父<rt>と</rt></ruby>ん</code></font> Kansai-ben (Casual)
 - <font size="5"><code>お<ruby>母<rt>かあ</rt></ruby>さん</code></font> Mãe
     - <font size="5"><code><ruby>母<rt>はは</rt></ruby></code></font> (Minha) Mãe
@@ -371,7 +369,7 @@
     - <font size="5"><code><ruby>母<rt>はは</rt>親<rt>おや</rt></ruby></code></font> (Uma) Mãe (De um terceiro ou em geral)
         - Também é uma forma mais formal de se referir à própria mãe.
     - <font size="5"><code>お<ruby>母<rt>か</rt></ruby>ん</code></font> Kansai-ben (Casual)
-    - `ママ` Mamãe (anglicanismo)
+    - `ママ` Mamãe (anglicismo)
 - <font size="5"><code><ruby>兄<rt>きょう</rt>弟<rt>だい</rt></ruby></code></font> Irmãos (Em geral ou masculinos)
     - <font size="5"><code><ruby>兄<rt>きょう</rt>弟<rt>だい</rt>姉<rt>し</rt>妹<rt>まい</rt></ruby></code></font> Irmãos (Em geral)
 - <font size="5"><code><ruby>姉<rt>し</rt>妹<rt>まい</rt></ruby></code></font> Irmãs
@@ -396,7 +394,7 @@
     - <font size="5"><code><ruby>祖<rt>そ</rt>父<rt>ふ</rt></ruby></code></font> (Meu) avô
     - <font size="5"><code><ruby>曾<rt>そう</rt>祖<rt>そ</rt>父<rt>ふ</rt></ruby></code></font> Bisavô
     - <font size="5"><code><ruby>高<rt>こう</rt>祖<rt>そ</rt>父<rt>ふ</rt></ruby></code></font> Trisavô/Tataravô
-- <font size="5"><code>お<ruby>婆<rt>ばあ</rt></ruby>さん</code></font> Avó
+- <font size="5"><code>お<ruby>祖母<rt>ばあ</rt></ruby>さん</code></font> Avó
     - <font size="5"><code><ruby>祖<rt>そ</rt>母<rt>ぼ</rt></ruby></code></font> (Minha) avó
     - <font size="5"><code><ruby>曾<rt>そう</rt>祖<rt>そ</rt>母<rt>ぼ</rt></ruby></code></font> Bisavó
     - <font size="5"><code><ruby>高<rt>こう</rt>祖<rt>そ</rt>母<rt>ぼ</rt></ruby></code></font> Trisavó/Tataravó
@@ -444,7 +442,7 @@
     - <font size="5"><code>お<ruby>嫁<rt>よめ</rt></ruby>さん</code></font> Alternativo
     - <font size="5"><code><ruby>妻<rt>つま</rt></ruby></code></font> (Minha) esposa
         - <font size="5"><code><ruby>家<rt>か</rt>内<rt>ない</rt></ruby></code></font> Kenjougo, antiquado
-        - <font size="5"><code><ruby>夫<rt>ふ</rt>人<rt>じん</rt></ruby></code></font> Sonkeigo, arcaico
+        - <font size="5"><code><ruby>夫<rt>ふ</rt>人<rt>じん</rt></ruby></code></font> Sonkeigo, formal
             - Também usado como um sufixo de tratamento, similar a "senhora" ou "madame".
 - <font size="5"><code><ruby>恋<rt>こい</rt>人<rt>びと</rt></ruby></code></font> Parceiro/Amante
 - <font size="5"><code><ruby>婿<rt>むこ</rt></ruby></code></font> Noivo/Genro
@@ -479,7 +477,7 @@
 
 - `ホストファミリー` Família anfitriã
 
-## Grupos, Instituções e Departamentos
+## Grupos, Instituições e Departamentos
 
 - <font size="5"><code><ruby>警<rt>けい</rt>察<rt>さつ</rt></ruby></code></font> Polícia
 - <font size="5"><code><ruby>幕<rt>ばく</rt>府<rt>ふ</rt></ruby></code></font> Xogunato
@@ -518,7 +516,7 @@
 - <font size="5"><code><ruby>将<rt>しょう</rt>軍<rt>ぐん</rt></ruby></code></font> Xogum
     - <font size="5"><code><ruby>征<rt>せい</rt>夷<rt>い</rt>大<rt>たい</rt>将<rt>しょう</rt>軍<rt>ぐん</rt></ruby></code></font> Termo oficial
         - "Comandante-chefe das Forças Expedicionárias contra os Bárbaros".
-    - Líderes militares apontados pelo Imperador e líderes não-oficiais do Japão durante a maior parte do milênio 1000. Título hereditário.
+    - Líderes militares apontados pelo Imperador e líderes não-oficiais do Japão entre os séculos XII e XIX. Título hereditário.
     - Tecnicamente significa "general", mas o termo se tornou intrínseco aos líderes militares do Japão, e portanto hoje não é utilizado para referenciar generais em um sentido moderno da palavra.
 - <font size="5"><code><ruby>大<rt>だい</rt>名<rt>みょう</rt></ruby></code></font> Daimiô
     - Senhores feudais subordinados aos xoguns.
@@ -538,7 +536,7 @@
 ### Específicas
 
 - <font size="5"><code><ruby>葛<rt>かつ</rt>飾<rt>しか</rt>北<rt>ほく</rt>斎<rt>さい</rt></ruby></code></font> Katsushika Hokusai
-- `だるま` Monge Bodidarma
+- `だるま` Daruma (boneco baseado no monge Bodidarma)
 
 ## Divindades
 

@@ -51,14 +51,14 @@
     - <font size="5"><code><ruby>脇<rt>わき</rt></ruby>・<ruby>脇<rt>わき</rt></ruby>の<ruby>下<rt>した</rt></ruby></code></font> Axila
     - <font size="5"><code><ruby>肘<rt>ひじ</rt></ruby></code></font> Cotovelo
     - <font size="5"><code><ruby>手<rt>て</rt>首<rt>くび</rt></ruby></code></font> Pulso/Punho
-- <font size="5"><code><ruby>胴<rt>どう</rt></ruby>・<ruby>胴<rt>どう</rt>体<rt>たい</rt></ruby></code></font> Tórax
+- <font size="5"><code><ruby>胴<rt>どう</rt></ruby>・<ruby>胴<rt>どう</rt>体<rt>たい</rt></ruby></code></font> Tronco
 - <font size="5"><code><ruby>胸<rt>むね</rt></ruby></code></font> Peito
 - <font size="5"><code><ruby>背<rt>せ</rt>中<rt>なか</rt></ruby></code></font> Costas
 - <font size="5"><code><ruby>腹<rt>はら</rt></ruby></code></font> Barriga/Abdômen/Estômago
     - <font size="5"><code>お<ruby>腹<rt>なか</rt></ruby></code></font> Mais casual e comum
     - `へそ` Umbigo
-- <font size="5"><code><ruby>下<rt>した</rt>腹<rt>はら</rt></ruby></code></font> Abdômen
-- <font size="5"><code><ruby>脇<rt>わき</rt>腹<rt>ばら</rt></ruby></code></font> Costela
+- <font size="5"><code><ruby>下<rt>した</rt>腹<rt>はら</rt></ruby></code></font> Baixo-ventre
+- <font size="5"><code><ruby>脇<rt>わき</rt>腹<rt>ばら</rt></ruby></code></font> Flanco/Lateral do abdômen
 - <font size="5"><code><ruby>腰<rt>こし</rt></ruby></code></font> Cintura/Lombar
 
 ### <ruby>手<rt>て</rt></ruby> - Mão
@@ -66,7 +66,7 @@
 - <font size="5"><code><ruby>指<rt>ゆび</rt></ruby></code></font> Dedo
     - <font size="5"><code><ruby>親<rt>おや</rt>指<rt>ゆび</rt></ruby></code></font> Polegar (Dedo pai)
     - <font size="5"><code><ruby>人<rt>ひと</rt>差<rt>さ</rt></ruby>し<ruby>指<rt>ゆび</rt></ruby></code></font> Indicador
-    - <font size="5"><code><ruby>中<rt>なか</rt>指<rt>ゆび</rt></ruby></code></font> Do meio
+    - <font size="5"><code><ruby>中<rt>なか</rt>指<rt>ゆび</rt></ruby></code></font> Dedo médio
     - <font size="5"><code><ruby>薬<rt>くすり</rt>指<rt>ゆび</rt></ruby></code></font> Anelar (Dedo do remédio)
     - <font size="5"><code><ruby>小<rt>こ</rt>指<rt>ゆび</rt></ruby></code></font> Dedinho
     - <font size="5"><code><ruby>爪<rt>つめ</rt></ruby></code></font> Unha
@@ -83,7 +83,7 @@
     - <font size="5"><code><ruby>肛<rt>こう</rt>門<rt>もん</rt></ruby></code></font> Ânus
         - <font size="5"><code>ケツの<ruby>穴<rt>あな</rt></ruby></code></font> Vulgar
 - <font size="5"><code><ruby>陰<rt>いん</rt>茎<rt>けい</rt></ruby></code></font> Pênis
-    - `ちんちん` Vulgar
+    - `ちんちん` Infantil/Casual
         - `チン` Abreviação
 - <font size="5"><code><ruby>膣<rt>ちつ</rt></ruby></code></font> Vagina
     - `おまんこ` Vulgar
@@ -94,15 +94,15 @@
     - `ふくらはぎ` Panturrilha
     - `すね` Canela
     - <font size="5"><code><ruby>足<rt>あし</rt>首<rt>くび</rt></ruby></code></font> Tornozelo
-        - `くるぶし` Tornozelo/Osso do tornozelo
+        - `くるぶし` Maléolo/Osso do tornozelo
     - <font size="5"><code><ruby>足<rt>あし</rt></ruby></code></font> Pé
         - <font size="5"><code><ruby>素<rt>す</rt>足<rt>あし</rt></ruby></code></font> Pé descalço
-        - <font size="5"><code>つま<ruby>先<rt>さき</rt></ruby></code></font> Dedo
+        - <font size="5"><code>つま<ruby>先<rt>さき</rt></ruby></code></font> Ponta do pé/Dedos do pé
         - `かかと` Calcanhar
         - <font size="5"><code><ruby>足<rt>あし</rt>元<rt>もと</rt></ruby></code></font> Debaixo dos pés
         - <font size="5"><code><ruby>足<rt>あし</rt></ruby>の<ruby>裏<rt>うら</rt></ruby></code></font> Sola
 
-## <ruby>内<rt>ない</rt>臓<rt>ぞう</rt></ruby> - Orgãos internos
+## <ruby>内<rt>ない</rt>臓<rt>ぞう</rt></ruby> - Órgãos internos
 
 - <font size="5"><code><ruby>脳<rt>のう</rt></ruby></code></font> Cérebro
 - <font size="5"><code><ruby>甲<rt>こう</rt>状<rt>じょう</rt>腺<rt>せん</rt></ruby></code></font> Tireoide
@@ -138,7 +138,7 @@
 
 - `そばかす` Sarda
 - `ほくろ` Pinta
-- `あざ` Marca de nascença
+- `あざ` Hematoma/Marca de nascença
 - `にきび` Espinha
 - `いぼ` Verruga
 - `しわ` Ruga

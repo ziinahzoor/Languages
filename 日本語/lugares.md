@@ -1,6 +1,6 @@
 # <ruby>所<rt>ところ</rt></ruby> - Lugares
 
-**<font size="5"><code><ruby>所<rt>ところ</rt></ruby></code></font> também pode ser "área".**.
+**<font size="5"><code><ruby>所<rt>ところ</rt></ruby></code></font> também pode ser "área".**
 
 > [!IMPORTANT]
 > A palavra <font size="5"><code><ruby>所<rt>ところ</rt></ruby></code></font> na verdade possui um sentido bem mais amplo. Pode englobar conceitos bem mais figurativos, como "parte" ou "aspecto" (da personalidade de alguém por exemplo), ou até mesmo temporais como "estar prestes a/no limiar de" quando usado após um verbo no presente, "agora mesmo" na forma progressiva ou "acabar de" no passado.
@@ -8,7 +8,7 @@
 
 **<font size="5"><code><ruby>場<rt>ば</rt>所<rt>しょ</rt></ruby></code></font> também significa "lugar", mas é mais específico que 所**
 
-**Para indicar uma loja que vende alguma coisa, é só adicionar o sufixo <font size="5"><code><ruby>屋<rt>や</rt></ruby></code></font>. Ex.: <font size="5"><code>ぴざ<ruby>屋<rt>や</rt></ruby></code></font> "pizzaria". Para outras instituições públicas ou formais se usa <font size="5"><code><ruby>館<rt>かん</rt></ruby></code></font>.**
+**Para indicar uma loja que vende alguma coisa, é só adicionar o sufixo <font size="5"><code><ruby>屋<rt>や</rt></ruby></code></font>. Ex.: <font size="5"><code>ピザ<ruby>屋<rt>や</rt></ruby></code></font> "pizzaria". Para outras instituições públicas ou formais se usa <font size="5"><code><ruby>館<rt>かん</rt></ruby></code></font>.**
 
 **<font size="5"><code><ruby>室<rt>しつ</rt></ruby></code></font> costuma indicar uma sala ou cômodo.**
 
@@ -28,7 +28,7 @@
 - <font size="5"><code><ruby>売<rt>う</rt></ruby>り<ruby>場<rt>ば</rt></ruby></code></font> Ponto de venda/Área de vendas/Área comercial/Balcão de vendas
 - <font size="5"><code><ruby>店<rt>みせ</rt></ruby></code></font> Loja
     - `ショップ` Alternativa
-    - <font size="5"><code>お<ruby>店<rt>みせ</rt></ruby></code></font> Sonkeigo
+    - <font size="5"><code>お<ruby>店<rt>みせ</rt></ruby></code></font> Teineigo
     - <font size="5"><code><ruby>店<rt>てん</rt>内<rt>ない</rt></ruby></code></font> Dentro da loja
         - Geralmente é usado para dizer que vai se consumir um produto no local ao invés de levar pra casa.
 - <font size="5"><code><ruby>本<rt>ほん</rt>店<rt>てん</rt></ruby></code></font> Loja matriz/Loja principal
@@ -43,7 +43,7 @@
 - <font size="5"><code><ruby>都<rt>と</rt></ruby></code></font> Metrópole
     - Geralmente se refere a Tóquio ou a região metropolitana de Tóquio.
 - `ホテル` Hotel
-- `ぶんぼうぐ` Papelaria
+- <font size="5"><code><ruby>文<rt>ぶん</rt>房<rt>ぼう</rt>具<rt>ぐ</rt>屋<rt>や</rt></ruby></code></font> Papelaria
 - `コンビニ` Loja de conveniência
 - `デパート` Loja de departamento
     - <font size="5"><code>デパ<ruby>地<rt>ち</rt>下<rt>か</rt></ruby></code></font> Praça de alimentação encontrada no subsolo de algumas lojas de departamento
@@ -58,7 +58,7 @@
         - <font size="5"><code><ruby>中<rt>ちゅう</rt>学<rt>がく</rt></ruby></code></font> Abreviação
     - <font size="5"><code><ruby>高<rt>こう</rt>等<rt>とう</rt>学<rt>がっ</rt>校<rt>こう</rt></ruby></code></font> Ensino Médio (3 séries)
         - <font size="5"><code><ruby>高<rt>こう</rt>校<rt>こう</rt></ruby></code></font> Abreviação
-    - `スクール` Anglicanismo
+    - `スクール` Anglicismo
         - Geralmente se refere a escolas fora do contexto acadêmico, como escola de direção, escola de conversação, etc.
 - <font size="5"><code><ruby>大<rt>だい</rt>学<rt>がく</rt></ruby></code></font> Universidade
     - <font size="5"><code><ruby>学<rt>がく</rt>部<rt>ぶ</rt></ruby></code></font> Faculdade
@@ -66,10 +66,9 @@
     - <font size="5"><code><ruby>工<rt>こう</rt>学<rt>がく</rt>部<rt>ぶ</rt></ruby></code></font> Faculdade de Engenharia
 - <font size="5"><code><ruby>塾<rt>じゅく</rt></ruby></code></font> Cursinho/Escola preparatória
 - <font size="5"><code><ruby>教<rt>きょう</rt>室<rt>しつ</rt></ruby></code></font> Sala de aula
-- `ギム` Academia
 - `レストラン` Restaurante
     - `ファミレス` Restaurante de família/Restaurante casual
-- `キャンプ` Campo
+- `キャンプ` Acampamento
 - <font size="5"><code><ruby>畑<rt>はたけ</rt></ruby></code></font> Campo/Plantação
 - <font size="5"><code><ruby>飛<rt>ひ</rt>行<rt>こう</rt>場<rt>じょう</rt></ruby></code></font> Aeródromo
 - <font size="5"><code><ruby>空<rt>くう</rt>港<rt>こう</rt></ruby></code></font> Aeroporto
@@ -87,9 +86,7 @@
 - <font size="5"><code><ruby>町<rt>まち</rt>外<rt>はず</rt></ruby>れ</code></font> Periferia/Subúrbio
 - <font size="5"><code><ruby>丁<rt>ちょう</rt>目<rt>め</rt></ruby></code></font> Distrito/Bloco
 - `ホーム` Plataforma
-- `かいさつ` Portão de embarque
 - <font size="5"><code><ruby>乗<rt>の</rt></ruby>り<ruby>換<rt>か</rt></ruby>え</code></font> Escala/Conexão (de trens)
-- `ちか` Subsolo
 - `エレベーター` Elevador
 - `エスカレーター` Escada rolante
 - `カフェ` Café
@@ -116,7 +113,7 @@
 - <font size="5"><code><ruby>広<rt>ひろ</rt>場<rt>ば</rt></ruby></code></font> Praça
 - <font size="5"><code><ruby>温<rt>おん</rt>泉<rt>せん</rt></ruby></code></font> Fontes termais
 - <font size="5"><code><ruby>温<rt>おん</rt>泉<rt>せん</rt>宿<rt>やど</rt></ruby></code></font> Hotel termal
-- <font size="5"><code><ruby>大<rt>だい</rt>浴<rt>よく</rt>場<rt>じょう</rt></ruby></code></font> Área de banho comunitária
+- <font size="5"><code><ruby>大<rt>だい</rt>浴<rt>よく</rt>場<rt>じょう</rt></ruby></code></font> Área de banho comunitária/Banho público (de hotéis e termas)
 - <font size="5"><code><ruby>職<rt>しょく</rt>場<rt>ば</rt></ruby></code></font> Local de trabalho
 - <font size="5"><code><ruby>会<rt>かい</rt>社<rt>しゃ</rt></ruby></code></font> Empresa (local de trabalho)
 - <font size="5"><code><ruby>企<rt>き</rt>業<rt>ぎょう</rt></ruby></code></font> Empresa (entidade)
@@ -124,17 +121,16 @@
 - <font size="5"><code><ruby>新<rt>しん</rt>聞<rt>ぶん</rt>社<rt>しゃ</rt></ruby></code></font> Jornal
 - `トンネル` Túnel
 - <font size="5"><code><ruby>城<rt>しろ</rt></ruby></code></font> Castelo
-    - <font size="5"><code>お<ruby>城<rt>しろ</rt></ruby></code></font> Sonkeigo
+    - <font size="5"><code>お<ruby>城<rt>しろ</rt></ruby></code></font> Teineigo
 - `ロビー` Entrada/Portaria/Salão
 - <font size="5"><code><ruby>受<rt>うけ</rt>付<rt>つけ</rt></ruby></code></font> Recepção
 - <font size="5"><code><ruby>市<rt>いち</rt>場<rt>ば</rt></ruby></code></font> Feira/Mercado
 - `スーパー` Supermercado
-- `ジム` Ginásio
+- `ジム` Academia/Ginásio
 - `アトラクション` Atração
 - `ショー` Show
 - `コーナー` Seção
 - `バー` Bar
-- `りょう` Dormitório
 - <font size="5"><code><ruby>片<rt>かた</rt>隅<rt>すみ</rt></ruby></code></font> Canto (específico, lugar longe do centro)
 - <font size="5"><code><ruby>隅<rt>すみ</rt></ruby></code></font> Canto (interno)
 - <font size="5"><code><ruby>角<rt>かど</rt></ruby></code></font> Esquina/Canto (externo)
@@ -165,7 +161,6 @@
 - `バスターミナル` Terminal de ônibus
 - <font size="5"><code><ruby>谷<rt>たに</rt></ruby></code></font> Vale
 - <font size="5"><code><ruby>島<rt>しま</rt></ruby></code></font> Ilha
-- `みなと` Porto
 - <font size="5"><code><ruby>海<rt>かい</rt>外<rt>がい</rt></ruby></code></font> Exterior/Além-mar
 - `リゾート` Resort
 - <font size="5"><code><ruby>橋<rt>はし</rt></ruby></code></font> Ponte
@@ -187,7 +182,7 @@
 - <font size="5"><code><ruby>環<rt>かん</rt>境<rt>きょう</rt></ruby></code></font> Ambiente/Meio-ambiente
     - <font size="5"><code><ruby>自<rt>し</rt>然<rt>ぜん</rt>環<rt>かん</rt>境<rt>きょう</rt></ruby></code></font> Meio ambiente
 - <font size="5"><code><ruby>山<rt>やま</rt>道<rt>みち</rt></ruby></code></font> Trilha (montanhosa)
-- <font size="5"><code><ruby>改<rt>かい</rt>札<rt>さつ</rt></ruby></code></font> Bilheteria (de passagens)
+- <font size="5"><code><ruby>改<rt>かい</rt>札<rt>さつ</rt></ruby></code></font> Catraca/Portão de embarque (de estações)
 - <font size="5"><code><ruby>切<rt>きっ</rt>符<rt>ぷ</rt>売<rt>う</rt></ruby>り<ruby>場<rt>ば</rt></ruby></code></font> Bilheteria (de ingressos)
 - `アウトドア` Ar livre
 - <font size="5"><code><ruby>土<rt>と</rt>地<rt>ち</rt></ruby></code></font> Lote/Terreno
@@ -196,7 +191,7 @@
 - <font size="5"><code><ruby>自<rt>じ</rt>転<rt>てん</rt>車<rt>しゃ</rt>置<rt>お</rt></ruby>き<ruby>場<rt>ば</rt></ruby></code></font> Estacionamento de bicicletas
 - <font size="5"><code><ruby>不<rt>ふ</rt>動<rt>どう</rt>産<rt>さん</rt></ruby></code></font> Imobiliária
 - <font size="5"><code><ruby>立<rt>た</rt></ruby>ち<ruby>食<rt>ぐ</rt></ruby>いそば</code></font> Restaurante de soba em pé
-- <font size="5"><code><ruby>食<rt>しょく</rt>堂<rt>どう</rt></ruby></code></font> Lanchonete
+- <font size="5"><code><ruby>食<rt>しょく</rt>堂<rt>どう</rt></ruby></code></font> Refeitório/Restaurante simples
 - <font size="5"><code><ruby>州<rt>しゅう</rt></ruby></code></font> Estado/Província (no conceito ocidental)
 - <font size="5"><code><ruby>研<rt>けん</rt>究<rt>きゅう</rt>室<rt>しつ</rt></ruby></code></font> Laboratório
 - <font size="5"><code><ruby>工<rt>こう</rt>場<rt>じょう</rt></ruby></code></font> Fábrica
@@ -205,6 +200,7 @@
 - <font size="5"><code><ruby>鳥<rt>とり</rt>居<rt>い</rt></ruby></code></font> Portão Torii
 - <font size="5"><code><ruby>港<rt>みなと</rt></ruby></code></font> Porto
 - <font size="5"><code><ruby>田<rt>た</rt></ruby></code></font> Arrozal
+    - <font size="5"><code><ruby>田<rt>た</rt></ruby>んぼ</code></font> Coloquial
 - <font size="5"><code><ruby>寮<rt>りょう</rt></ruby></code></font> Dormitório
 - <font size="5"><code><ruby>会<rt>かい</rt>議<rt>ぎ</rt>室<rt>しつ</rt></ruby></code></font> Sala de conferências
 - <font size="5"><code><ruby>講<rt>こう</rt>堂<rt>どう</rt></ruby></code></font> Auditório
@@ -212,15 +208,11 @@
 - `ガソリンスタンド` Posto de gasolina
 - <font size="5"><code><ruby>旅<rt>りょ</rt>行<rt>こう</rt>会<rt>がい</rt>社<rt>しゃ</rt></ruby></code></font> Agência de viagens
 - <font size="5"><code><ruby>局<rt>きょく</rt></ruby></code></font> Agência/Departamento
-- <font size="5"><code><ruby>大<rt>だい</rt>浴<rt>よく</rt>場<rt>じょう</rt></ruby></code></font> Banheira pública comunitária
 - `ワンルームマンション` Estúdio (apartamento)
-- <font size="5"><code><ruby>職<rt>しょく</rt>場<rt>ば</rt></ruby></code></font> Local de trabalho
-- <font size="5"><code><ruby>土<rt>と</rt>地<rt>ち</rt></ruby></code></font> Lote/Terreno
-- <font size="5"><code><ruby>田<rt>た</rt></ruby>んぼ</code></font> Arrozal
 - <font size="5"><code><ruby>行方<rt>ゆくえ</rt></ruby></code></font> Paradeiro
 - `クラブ` Boate
 - <font size="5"><code><ruby>屋<rt>や</rt>台<rt>たい</rt></ruby></code></font> Banca/Barraquinha/Carrinho
-- <font size="5"><code><ruby>病<rt>びょう</rt>室<rt>しつ</rt></ruby></code></font> Enfermaria
+- <font size="5"><code><ruby>病<rt>びょう</rt>室<rt>しつ</rt></ruby></code></font> Quarto de hospital
 - <font size="5"><code><ruby>百<rt>ひゃく</rt>円<rt>えん</rt>均<rt>きん</rt>一<rt>いち</rt></ruby></code></font> Loja de 1,99
     - <font size="5"><code><ruby>百<rt>ひゃっ</rt>均<rt>きん</rt></ruby></code></font> Abreviação
 - <font size="5"><code><ruby>運<rt>うん</rt>動<rt>どう</rt>場<rt>じょう</rt></ruby></code></font> Campo esportivo
@@ -233,7 +225,7 @@
 ## Estabelecimentos 屋
 
 - <font size="5"><code>パン<ruby>屋<rt>や</rt></ruby></code></font> Padaria
-- <font size="5"><code>ぴざ<ruby>屋<rt>や</rt></ruby></code></font> Pizzaria
+- <font size="5"><code>ピザ<ruby>屋<rt>や</rt></ruby></code></font> Pizzaria
 - <font size="5"><code>ラーメン<ruby>屋<rt>や</rt></ruby></code></font> Restaurante de lámen
 - <font size="5"><code><ruby>蕎<rt>そ</rt>麦<rt>ば</rt>屋<rt>や</rt></ruby></code></font> Restaurante de soba
 - <font size="5"><code><ruby>寿<rt>す</rt>司<rt>し</rt>屋<rt>や</rt></ruby></code></font> Restaurante de sushi
@@ -264,7 +256,7 @@
 - <font size="5"><code><ruby>美<rt>び</rt>容<rt>よう</rt>院<rt>いん</rt></ruby></code></font> Salão de beleza
 - <font size="5"><code><ruby>病<rt>びょう</rt>院<rt>いん</rt></ruby></code></font> Hospital
 
-## <ruby>親<rt>しん</rt>戚<rt>せき</rt>所<rt>ところ</rt></ruby> - Lugares Relativos
+## <ruby>位<rt>い</rt>置<rt>ち</rt></ruby> - Posições relativas
 
 - <font size="5"><code><ruby>隣<rt>となり</rt></ruby></code></font> Ao lado/Próximo/Proximidade
     - Expressa um ponto em uma "linha horizontal". Geralmente indica uma mesma categoria de itens próximos.
@@ -280,7 +272,7 @@
     - É mais abstrato que `前`, não indica uma posição específica, e sim uma direção, algo que vem "primeiro".
 - <font size="5"><code><ruby>後<rt>うし</rt></ruby>ろ</code></font> Atrás/Detrás
 - <font size="5"><code><ruby>前<rt>ぜん</rt>後<rt>ご</rt></ruby></code></font> Frente e trás
-- `フロント` Fronte
+- `フロント` Recepção (de hotel)/Frente
 - <font size="5"><code><ruby>奥<rt>おく</rt></ruby></code></font> Fundos/Interior
 - <font size="5"><code><ruby>中<rt>なか</rt></ruby></code></font> Interior/Dentro
 - <font size="5"><code><ruby>室<rt>しつ</rt>内<rt>ない</rt></ruby></code></font> Interno/Interior/Dentro do cômodo
@@ -290,7 +282,7 @@
 - <font size="5"><code><ruby>真<rt>ま</rt></ruby>ん<ruby>中<rt>なか</rt></ruby></code></font> Meio (exato)/Centro
 - <font size="5"><code><ruby>内<rt>うち</rt>側<rt>がわ</rt></ruby></code></font> Lado interno
 - <font size="5"><code><ruby>外<rt>そと</rt></ruby></code></font> Exterior/Ar livre
-- <font size="5"><code><ruby>向<rt>む</rt></ruby>こう</code></font> Do outro lado/Lado oposto (vísivel)
+- <font size="5"><code><ruby>向<rt>む</rt></ruby>こう</code></font> Do outro lado/Lado oposto (visível)
 - <font size="5"><code><ruby>裏<rt>うら</rt></ruby></code></font> Lado oposto/Atrás/Traseira (oculto)
 - <font size="5"><code><ruby>間<rt>あいだ</rt></ruby></code></font> Espaço entre/Abertura/Brecha/Meio de
 - <font size="5"><code><ruby>出<rt>しゅっ</rt>身<rt>しん</rt></ruby></code></font> Origem (de alguém)
@@ -367,7 +359,7 @@
 - <font size="5"><code><ruby>西<rt>せい</rt>洋<rt>よう</rt></ruby></code></font> (O) Ocidente
 
 > [!TIP]
-> Em direções compostas (ex.: `南西`), as direções verticais costumam vir na frente em contextos científicos, mas geralmente as horizontais aparecem primeiro em nomes de lugares.
+> Em direções compostas (ex.: `南西`), norte e sul geralmente vêm primeiro, mas alguns nomes de lugares mais antigos colocam leste e oeste primeiro, como `東北`.
 
 > [!NOTE]
 > Para regiões, como "região norte", usa-se o sufixo <font size="5"><code><ruby>部<rt>ぶ</rt></ruby></code></font>. Ex.: <font size="5"><code><ruby>北<rt>ほく</rt>部<rt>ぶ</rt></ruby></code></font> "região norte".
@@ -392,7 +384,7 @@
 - <font size="5"><code><ruby>浴<rt>よく</rt>室<rt>しつ</rt></ruby></code></font> Sala de banho
     - <font size="5"><code><ruby>風<rt>ふ</rt>呂<rt>ろ</rt>場<rt>ば</rt></ruby></code></font> Casual
 - <font size="5"><code><ruby>台<rt>だい</rt>所<rt>どころ</rt></ruby></code></font> Cozinha
-    - `キッチン` Geralmente usado com cozinhas industriais
+    - `キッチン` Comum em casas e apartamentos modernos
 - `リビング` Sala de estar
 - `ダイニング` Sala de jantar
 - `プール` Piscina
@@ -418,7 +410,7 @@
 - <font size="5"><code><ruby>別<rt>べっ</rt>荘<rt>そう</rt></ruby></code></font> Casa de férias
     - Também usado como eufemismo para prisão.
 
-## Lugares espirituiais ou fictícios
+## Lugares espirituais ou fictícios
 
 - <font size="5"><code><ruby>三<rt>さん</rt>途<rt>ず</rt></ruby>の<ruby>川<rt>かわ</rt></ruby></code></font> Rio Sanzu/Rio dos Três Cruzamentos
     - Rio que, na tradição budista, separa o mundo dos vivos do mundo dos mortos.
@@ -461,7 +453,7 @@
 - <font size="5"><code><ruby>日<rt>に</rt>本<rt>ほん</rt></ruby></code></font> Japão
 - <font size="5"><code><ruby>中<rt>ちゅう</rt>国<rt>ごく</rt></ruby></code></font> China
     - <font size="5"><code><ruby>漢<rt>かん</rt></ruby></code></font> Termos compostos
-    - `シャンハイ` Changai
+    - `シャンハイ` Xangai
 - <font size="5"><code><ruby>北<rt>きた</rt>朝<rt>ちょう</rt>鮮<rt>せん</rt></ruby></code></font> Coreia do Norte
 - <font size="5"><code><ruby>韓<rt>かん</rt>国<rt>こく</rt></ruby></code></font> Coreia do Sul
     - `ソウル` Seul
@@ -469,12 +461,12 @@
 - <font size="5"><code><ruby>台<rt>たい</rt>湾<rt>わん</rt></ruby></code></font> Taiwan
 - `マレーシア` Malásia
 - `フィリピン` Filipinas
-- `タイ` Thailândia
+- `タイ` Tailândia
 - `インド` Índia
 
 ### ヨーロッパ - Europa
 
-- `イギリス` Inglaterra
+- `イギリス` Reino Unido/Inglaterra
     - <font size="5"><code><ruby>英<rt>えい</rt>語<rt>ご</rt></ruby></code></font> Inglês (língua)
 - `フランス` França
 - `ロシア` Rússia
@@ -542,7 +534,7 @@
 
 **As prefeituras costumam colocar o indicativo como sufixo. Ex.: 東京都 (Tóquio-to).**
 
-### <ruby>都<rt>と</rt></ruby> - Metrópolis
+### <ruby>都<rt>と</rt></ruby> - Metrópole
 
 - <font size="5"><code><ruby>東<rt>とう</rt>京<rt>きょう</rt></ruby></code></font>
     - <font size="5"><code><ruby>江<rt>え</rt>戸<rt>ど</rt></ruby></code></font> Nome histórico
@@ -575,7 +567,6 @@
 
 #### <ruby>市<rt>し</rt></ruby> - Cidades
 
-- <font size="5"><code><ruby>千<rt>ち</rt>葉<rt>ば</rt></ruby></code></font> Chiba
 - <font size="5"><code><ruby>武<rt>む</rt>蔵<rt>さし</rt>野<rt>の</rt></ruby></code></font> Musashino
     - <font size="5"><code><ruby>吉<rt>きち</rt>祥<rt>じょう</rt>寺<rt>じ</rt></ruby></code></font> Kichijoji
 
@@ -598,6 +589,7 @@
 **Existem 43.**
 
 - <font size="5"><code><ruby>愛<rt>あい</rt>知<rt>ち</rt></ruby></code></font> Aichi
+- <font size="5"><code><ruby>千<rt>ち</rt>葉<rt>ば</rt></ruby></code></font> Chiba
     - <font size="5"><code><ruby>名<rt>な</rt>古<rt>ご</rt>屋<rt>や</rt></ruby></code></font> Nagoya
 - <font size="5"><code><ruby>神奈川<rt>かながわ</rt></ruby></code></font> Kanagawa
     - <font size="5"><code><ruby>横<rt>よこ</rt>浜<rt>はま</rt></ruby></code></font> Yokohama
@@ -630,9 +622,9 @@
       <span style="color:#B4B4B4">Kyushu</span>
   </strong>
 
-### Linhas de metrô de Tóquio
+### Linhas de trem e metrô de Tóquio
 
 - <font size="5"><code><ruby>山<rt>やま</rt>手<rt>のて</rt>線<rt>せん</rt></ruby></code></font> Linha Yamanote (Linha verde-amarelada)
-    - Conecta Ginza, Shibuya, Shinkuju e Ikebukuro.
+    - Conecta Tóquio, Shinagawa, Shibuya, Shinjuku e Ikebukuro.
     - Pertence à empresa JR East, e não à Tokyo Metro Co.
 - <font size="5"><code><ruby>銀<rt>ぎん</rt>座<rt>ざ</rt>線<rt>せん</rt></ruby></code></font> Linha Ginza (Linha 3 - Laranja)

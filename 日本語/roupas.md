@@ -13,7 +13,8 @@
 - `コンタクトレンズ` Lentes de contato
     - `コンタクト` Abreviação
 - `マスク` Máscara
-- `イアリング` Brinco
+- `イヤリング` Brinco (de pressão ou clipe)
+    - `ピアス` Brinco (para orelha furada)
 - <font size="5"><code><ruby>兜<rt>かぶと</rt></ruby></code></font> Elmo
 
 ## Corpo
@@ -24,7 +25,7 @@
     - `Ｙシャツ・ワイシャツ` Camisa social
 - `ブラウス` Blusa
 - `セーター` Suéter
-- `パーカー` Moletom
+- `パーカー` Moletom com capuz
 - `トレーナー` Moletom (esportivo)
 - <font size="5"><code><ruby>上<rt>うわ</rt>着<rt>ぎ</rt></ruby></code></font> Jaqueta/Casaco
     - Qualquer coisa que cobre a blusa.
@@ -35,7 +36,7 @@
 - `ドレス` Vestido formal
 - <font size="5"><code><ruby>水<rt>みず</rt>着<rt>ぎ</rt></ruby></code></font> Traje de banho
 - `ネクタイ` Gravata
-- `スカーフ` Cachecol
+- `スカーフ` Lenço (de pescoço)
 - <font size="5"><code><ruby>制<rt>せい</rt>服<rt>ふく</rt></ruby></code></font> Uniforme
 - `スーツ` Traje/Terno
 - <font size="5"><code><ruby>背広<rt>せびろ</rt></ruby></code></font> Terno
@@ -47,17 +48,18 @@
 - <font size="5"><code><ruby>手<rt>て</rt>袋<rt>ぶくろ</rt></ruby></code></font> Luva
 - <font size="5"><code><ruby>鞄<rt>かばん</rt></ruby></code></font> Bolsa
 - <font size="5"><code><ruby>腕<rt>うで</rt>時計<rt>どけい</rt></ruby></code></font> Relógio de pulso
-- `ブレスレット` Bracelete
+- `ブレスレット` Pulseira/Bracelete
 - <font size="5"><code><ruby>指<rt>ゆび</rt>輪<rt>わ</rt></ruby></code></font> Anel
 - <font size="5"><code><ruby>袖<rt>そで</rt></ruby></code></font> Manga
     - <font size="5"><code><ruby>半<rt>はん</rt>袖<rt>そで</rt></ruby></code></font> Mangas curtas
     - <font size="5"><code><ruby>長<rt>なが</rt>袖<rt>そで</rt></ruby></code></font> Mangas longas
 
-## あし - Pernas
+## <ruby>脚<rt>あし</rt></ruby> - Pernas
 
 - `ベルト` Cinto
 - <font size="5"><code><ruby>帯<rt>おび</rt></ruby></code></font> Cinta/Faixa
-- `パンツ` Roupa de baixo
+- `パンツ` Cueca/Calcinha
+    - No contexto de moda, também pode significar "calça".
 - `ズボン` Calça
 - `ジーンズ` Jeans
 - `ショートパンツ` Short

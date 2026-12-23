@@ -21,7 +21,7 @@
             <th>Kanji</th>
             <th>Wago</th>
             <th>Kango</th>
-            <th>Garaigo</th>
+            <th>Gairaigo</th>
             <th>Arábico</th>
         </tr>
     </thead>
@@ -29,7 +29,7 @@
         <th>零・〇</th>
         <td>なし・まる</td>
         <td>れい</td>
-        <th>ぜろ</th>
+        <th>ゼロ</th>
         <td>0</td>
     </tr>
     <tr>
@@ -151,11 +151,9 @@
 
 **Depois do dez geralmente só se usa kango.**
 
-**Para formar números maiores, basta combiná-los: 45 -> 四十伍.**
+**Para formar números maiores, basta combiná-los: 45 -> 四十五.**
 
-**`四`, `七` e `九` são evitados pela pronúncia parecer com `死` (morte), `一` e `苦` (sofrimento), respectivamente.**
-
-**<font size="5"><code><ruby>点<rt>てん</rt></ruby></code></font> demarca o ponto decimal.**
+**As leituras `し` (四) e `く` (九) são evitadas por soarem como `死` (morte) e `苦` (sofrimento), enquanto `しち` (七) é evitada por ser facilmente confundida com `いち` (一).**
 
 **Ao falar, costuma-se pausar a cada 4 números. O ponto decimal é considerado como um.**
 
@@ -221,7 +219,7 @@
 ### <font size="5"><code><ruby>第<rt>だい</rt></ruby>・<ruby>目<rt>め</rt></ruby></code></font> Afixos ordinais
 
 - `第` é um prefixo e é utilizado para indicar uma ordem categorizada. Ex.: `第一話` "Episódio 1".
-    - Mais honorífico. Usa a forma kango, inclusive para o contador.
+    - Mais formal. Usa a forma kango, inclusive para o contador.
 - `目` é um sufixo e é utilizado para indicar ordem após qualquer contador que seja válido. Ex.: `二回目` "a segunda vez", `五日目` "o quinto dia".
     - Indica ordem relativa, não-categorizada.
     - Mais casual. Usa a forma já utilizada pelo contador que o segue.
@@ -297,7 +295,7 @@
 
 - Pode ser traduzido como "vezes".
 - Quando é incerto se vai repetir, usar <font size="5"><code><ruby>度<rt>ど</rt></ruby></code></font>. Também usar para ocorrências de um evento.
-- Para indicar a frequência em um período, usa-se `[período]に[frequência]`. Ex.: `週に一回` "Uma vez por semana, `二週間三回` "Três vezes a cada duas semanas".
+- Para indicar a frequência em um período, usa-se `[período]に[frequência]`. Ex.: `週に一回` "Uma vez por semana", `二週間に三回` "Três vezes a cada duas semanas".
     - Também podem ser usados outros contadores temporais para indicar a frequência. Ex.: `月に一日` "Um dia por mês".
 
 ### <font size="5"><code><ruby>度<rt>ど</rt></ruby></code></font> Ocasiões, Repetições
@@ -323,9 +321,9 @@
 
 - O zero antes do ponto decimal deve ser lido como `れい`. Os outros tanto faz.
 
-### <font size="5"><code><ruby>本<rt>ほん</rt></ruby></code></font> Coisas alongadas ou que se extendem
+### <font size="5"><code><ruby>本<rt>ほん</rt></ruby></code></font> Coisas alongadas ou que se estendem
 
-- Serve para coisas abstratas que se extendem, como shows, filmes, projetos, trajetórias.
+- Serve para coisas abstratas que se estendem, como shows, filmes, projetos, trajetórias.
 - Instrumentos.
 - Também serve para cassetes (pela fita interna ser longa) e jogos (por se "originarem" das fitas) ou softwares em geral.
 
@@ -366,7 +364,7 @@
 
 - Usado para pares de meias, sapatos, etc.
 
-### <font size="5"><code><ruby>組<rt>くみ</rt></ruby></code></font> Pessoas e pares de luvas
+### <font size="5"><code><ruby>組<rt>くみ</rt></ruby></code></font> Grupos e conjuntos (pares de pessoas, luvas, etc.)
 
 - 1 e 2 usam wago.
 
@@ -387,7 +385,7 @@
 
 ### <font size="5"><code><ruby>着<rt>ちゃく</rt></ruby></code></font> Roupas e trajes
 
-### <font size="5"><code><ruby>号<rt>ごう</rt>車<rt>しゃ</rt></ruby></code></font> Número de trem ou trilho
+### <font size="5"><code><ruby>号<rt>ごう</rt>車<rt>しゃ</rt></ruby></code></font> Número do vagão
 
 ### <font size="5"><code><ruby>行<rt>ぎょう</rt>目<rt>め</rt></ruby></code></font> Linhas (de texto, ordinais)
 

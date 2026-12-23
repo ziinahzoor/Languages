@@ -11,7 +11,7 @@
 - <font size="5"><code><ruby>半<rt>はん</rt></ruby></code></font> Meia-hora
 - <font size="5"><code><ruby>時<rt>じ</rt></ruby></code></font> Hora
 - <font size="5"><code><ruby>日<rt>にち・ひ</rt></ruby></code></font> Dia
-    - Geralmente é lido `ひ` quando se refere ao período ou evento temporal e `にち` quando se refere à dias específicos e durações, como dias da semana ou do mês (geralmente palavras compostas).
+    - Geralmente é lido `ひ` quando se refere ao período ou evento temporal e `にち` quando se refere a dias específicos e durações, como dias da semana ou do mês (geralmente palavras compostas).
     - <font size="5"><code><ruby>半<rt>はん</rt>日<rt>にち</rt></ruby></code></font> Meio dia/Metade do dia
 - <font size="5"><code><ruby>週<rt>しゅう</rt></ruby></code></font> Semana
     - <font size="5"><code><ruby>曜<rt>よう</rt>日<rt>び</rt></ruby></code></font> Dia da semana
@@ -26,9 +26,9 @@
     - Em expressões relativas também não segue as regras e estas devem ser decoradas.
     - <font size="5"><code><ruby>本<rt>ほん</rt>年<rt>ねん</rt></ruby></code></font> Este ano (formal)
     - <font size="5"><code><ruby>年<rt>ねん</rt>度<rt>ど</rt></ruby></code></font> Ano fiscal
-        - Geralmente começa no dia 1 de Abril.
+        - Geralmente começa no dia 1º de abril.
     - <font size="5"><code><ruby>元<rt>がん</rt>年<rt>ねん</rt></ruby></code></font> Primeiro ano de uma era imperial
-- <font size="5"><code><ruby>世><rt>せい</rt>紀<rt>き</rt></ruby></code></font> Século
+- <font size="5"><code><ruby>世<rt>せい</rt>紀<rt>き</rt></ruby></code></font> Século
 
 ### Períodos do dia
 
@@ -43,7 +43,7 @@
     - Se refere ao início da manhã ou a manhã em si.
 - <font size="5"><code><ruby>午<rt>ご</rt>前<rt>ぜん</rt>中<rt>ちゅう</rt></ruby></code></font> (De/Na) manhã
     - Se refere ao período antes de meio-dia ou "durante a manhã".
-- <font size="5"><code><ruby>昼<rt>ひる</rt></ruby></code></font> Dia (Período antes da noite)/Meio dia
+- <font size="5"><code><ruby>昼<rt>ひる</rt></ruby></code></font> Dia (Período antes da noite)/Meio-dia
     - Mais comum como meio-dia.
 - <font size="5"><code><ruby>昼<rt>ひる</rt>間<rt>ま</rt></ruby></code></font> Dia (Período antes da noite)/De dia/Durante o dia
     - Mais comumente usada.
@@ -53,7 +53,7 @@
 - <font size="5"><code><ruby>夕<rt>ゆう</rt></ruby>べ</code></font> Anoitecer (Depois das 7)
     - Também utilizado para se referir à noite anterior.
     - <font size="5"><code><ruby>晩<rt>ばん</rt></ruby></code></font> Alternativa
-        - Não é muito utilizada.
+        - Mais comum em compostos, como `今晩` e `晩ご飯`.
 - <font size="5"><code><ruby>夜<rt>よる</rt></ruby></code></font> Noite
 
 ### Períodos do ano
@@ -80,7 +80,7 @@
 - <font size="5"><code><ruby>来<rt>らい</rt></ruby></code></font> Próximo(a)
 - <font size="5"><code><ruby>再<rt>さ</rt>来<rt>らい</rt></ruby></code></font> Seguinte/Depois do(a) próximo(a)
 
-**<font size=5>`年`</font> é <font size="5"><code><ruby>毎<rt>まい</rt>年<rt>とし</rt></ruby></code></font>, <font size="5"><code><ruby>前<rt>ぜん</rt>年<rt>ねん</rt></ruby></code></font>, <font size="5"><code><ruby>今<rt>こ</rt>年<rt>とし</rt></ruby></code></font>, <font size="5"><code><ruby>来<rt>らい</rt>年<rt>ねん</rt></ruby></code></font> e <font size="5"><code><ruby>再<rt>さ</rt>来<rt>らい</rt>年<rt>ねん</rt></ruby></code></font>, respectivamente**
+**<font size=5>`年`</font> é <font size="5"><code><ruby>毎<rt>まい</rt>年<rt>とし</rt></ruby></code></font>, <font size="5"><code><ruby>去<rt>きょ</rt>年<rt>ねん</rt></ruby></code></font>, <font size="5"><code><ruby>今<rt>こ</rt>年<rt>とし</rt></ruby></code></font>, <font size="5"><code><ruby>来<rt>らい</rt>年<rt>ねん</rt></ruby></code></font> e <font size="5"><code><ruby>再<rt>さ</rt>来<rt>らい</rt>年<rt>ねん</rt></ruby></code></font>, respectivamente**
 
 - <font size="5"><code><ruby>去<rt>きょ</rt>年<rt>ねん</rt></ruby></code></font> é mais comum na conversação.
 - <font size="5"><code><ruby>昨<rt>さく</rt>年<rt>ねん</rt></ruby></code></font> é mais formal e literário.
@@ -189,7 +189,7 @@
 - <font size="5"><code><ruby>一<rt>いっ</rt>生<rt>しょう</rt></ruby></code></font> A vida inteira
 - <font size="5"><code><ruby>長<rt>なが</rt>年<rt>ねん</rt></ruby></code></font> Muito tempo
 - <font size="5"><code><ruby>日<rt>にち</rt>常<rt>じょう</rt></ruby></code></font> Diário/Rotineiro/Ordinário
-- <font size="5"><code><ruby>日<rt>にっ</rt>数<rt>すう</rt></ruby></code></font> Alguns dias
+- <font size="5"><code><ruby>日<rt>にっ</rt>数<rt>すう</rt></ruby></code></font> Número de dias
 - <font size="5"><code><ruby>時<rt>じ</rt>期<rt>き</rt></ruby></code></font> Tempo/Hora/Período/Época
 
 ## <ruby>月<rt>つき</rt></ruby> - Meses
@@ -209,7 +209,7 @@
 
 ## <ruby>週<rt>しゅう</rt>間<rt>かん</rt></ruby> - Semana
 
-**Derivam dos nomes dos planetas como em outras línguas.**
+**Derivam dos nomes dos astros (Sol, Lua e cinco planetas), como em outras línguas.**
 
 - <font size="5"><code><ruby>月<rt>げつ</rt>曜<rt>よう</rt>日<rt>び</rt></ruby></code></font> Segunda-feira
 - <font size="5"><code><ruby>火<rt>か</rt>曜<rt>よう</rt>日<rt>び</rt></ruby></code></font> Terça-feira
@@ -262,6 +262,7 @@
 - <font size="5"><code><ruby>父<rt>ちち</rt></ruby>の<ruby>日<rt>ひ</rt></ruby></code></font> Dia dos pais (Terceiro domingo de Junho)
 - `クリスマス` Natal
 - <font size="5"><code><ruby>年<rt>ねん</rt>末<rt>まつ</rt></ruby></code></font> Fim de ano
+- <font size="5"><code><ruby>大<rt>おお</rt>晦日<rt>みそか</rt></ruby></code></font> Véspera de Ano Novo (31 de dezembro)
 
 ## <ruby>和<rt>わ</rt>暦<rt>れき</rt></ruby> - O Calendário Japonês
 
@@ -270,7 +271,7 @@
 
 **A história japonesa é demarcada por <font size="5"><code><ruby>時<rt>じ</rt>代<rt>だい</rt></ruby></code></font> "períodos". Cada período consistia de <font size="5"><code><ruby>元<rt>げん</rt>号<rt>ごう</rt></ruby>・<ruby>年<rt>ねん</rt>号<rt>ごう</rt></ruby></code></font> "eras", intervalos menores definidos pelos imperadores. Os reinados de cada imperador podiam ter várias eras, e cada período podia incluir o reinado de vários imperadores.**
 
-**Desde a era Meiji, o Japão adotou um sistema de unificação dos períodos e eras, onde cada era consiste a um período e as eras são determinadas por um único reinado. Essa prática de associar uma era a um único imperador é chamada <font size="5"><code><ruby>一<rt>いっ</rt>世<rt>せい</rt>一<rt>いち</rt>元<rt>げん</rt></ruby></code></font>. O nome da era é baseado em que o imperador quer que o período seja associado.**
+**Desde a era Meiji, o Japão adotou um sistema de unificação dos períodos e eras, onde cada era corresponde a um período e as eras são determinadas por um único reinado. Essa prática de associar uma era a um único imperador é chamada <font size="5"><code><ruby>一<rt>いっ</rt>世<rt>せい</rt>一<rt>いち</rt>元<rt>げん</rt></ruby></code></font>. O nome da era reflete aquilo a que se deseja associar o período.**
 
 **Ao morrer o imperador recebe como nome póstumo o nome de seu período/era.**
 
@@ -280,10 +281,10 @@
 
 - <font size="5"><code><ruby>飛鳥<rt>あすか</rt></ruby></code></font> Asuka (538 - 710)
     - Formação do Estado Japonês com base no Chinês.
-    - Introdução ao budismo.
+    - Introdução do budismo.
     - Mudança do nome do país de <font size="5"><code><ruby>倭<rt>わ</rt></ruby></code></font> para <font size="5"><code><ruby>日<rt>にっ</rt>本<rt>ぽん</rt></ruby></code></font>.
 - <font size="5"><code><ruby>奈<rt>な</rt>良<rt>ら</rt></ruby></code></font> Nara (710 - 794)
-    - Estabelecimento da primeira capital japonesa: <font size="5"><code><ruby>平<rt>へい</rt>城<rt>じょう</rt>京<rt>きょう</rt></ruby></code></font>, Nara atualmente.
+    - Estabelecimento da primeira capital permanente japonesa: <font size="5"><code><ruby>平<rt>へい</rt>城<rt>じょう</rt>京<rt>きょう</rt></ruby></code></font>, Nara atualmente.
     - Alta influência chinesa.
 - <font size="5"><code><ruby>平<rt>へい</rt>安<rt>あん</rt></ruby></code></font> Heian (794 - 1185)
     - Crescimento da cultura aristocrática.
@@ -315,10 +316,10 @@
     - Contato com europeus.
     - Propagação das armas de fogo e do cristianismo.
 - <font size="5"><code><ruby>江<rt>え</rt>戸<rt>ど</rt></ruby></code></font> Edo (1603 - 1868)
-    - Uníco período no que consiste o período pré-moderno no Japão.
+    - Único período que constitui o período pré-moderno no Japão.
     - Também chamado <font size="5"><code><ruby>徳<rt>とく</rt>川<rt>がわ</rt></ruby></code></font>.
-    - Marcado pela urbanização, paz, política isolacionista e ascenção da cultura mercantil.
-    - Edo, futuramente Tóquio, se torna capital não-oficial do Japão.
+    - Marcado pela urbanização, paz, política isolacionista e ascensão da cultura mercantil.
+    - Edo, futuramente Tóquio, se torna o centro político de fato do Japão.
 
 ### Eras Modernas
 
@@ -328,7 +329,7 @@
     - Criação das formas de governo modernas e das forças militares modernas, marcando o fim dos xogunatos.
     - Edo é renomeada para Tóquio e é oficializada capital do Japão.
 - <font size="5"><code><ruby>大<rt>たい</rt>正<rt>しょう</rt></ruby></code></font> Taishou (1912 - 1926)
-    - Ascenção dos movimentos democráticos.
+    - Ascensão dos movimentos democráticos.
     - Primeira Guerra Mundial.
 - <font size="5"><code><ruby>昭<rt>しょう</rt>和<rt>わ</rt></ruby></code></font> Shouwa (1926 - 1989)
     - Expansão militar
@@ -347,7 +348,7 @@
 **Existem 16 feriados nacionais por ano. Para emendar com o fim de semana, alguns feriados são realizados em segundas-feiras específicas ao invés de dias específicos, sistema chamado de "Segunda-feira Feliz".**
 
 > [!NOTE]
-> Pela quantidade de feriados na semana, o período entre 29 de abril e 5 de maio é chamado de <font size="5"><code><ruby>黄<rt>おう</rt>金<rt>ごん</rt>週<rt>しゅう</rt>間<rt>かん</rt></ruby></code></font>, "Semana de Ouro". Durante esse período, as escolas e empresas costumam tornar todos os dias feriados, mesmo que não sejam oficiais.
+> Pela quantidade de feriados na semana, o período entre 29 de abril e 5 de maio é chamado de <font size="5"><code><ruby>黄<rt>おう</rt>金<rt>ごん</rt>週<rt>しゅう</rt>間<rt>かん</rt></ruby></code></font> ou `ゴールデンウィーク`, "Semana de Ouro". Durante esse período, as escolas e empresas costumam tornar todos os dias feriados, mesmo que não sejam oficiais.
 
 - <font size="5"><code><ruby>元<rt>がん</rt>日<rt>じつ</rt></ruby></code></font> Ano Novo (1° de janeiro)
 - <font size="5"><code><ruby>成<rt>せい</rt>人<rt>じん</rt></ruby>の<ruby>日<rt>ひ</rt></ruby></code></font> Dia da Maioridade (2ª segunda-feira de janeiro)
@@ -365,7 +366,6 @@
 - <font size="5"><code>スポーツの<ruby>日<rt>ひ</rt></ruby></code></font> Dia dos Esportes (2ª segunda-feira de outubro)
 - <font size="5"><code><ruby>文<rt>ぶん</rt>化<rt>か</rt></ruby>の<ruby>日<rt>ひ</rt></ruby></code></font> Dia da Cultura (3 de novembro)
 - <font size="5"><code><ruby>勤<rt>きん</rt>労<rt>ろう</rt>感<rt>かん</rt>謝<rt>しゃ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby></code></font> Dia de Ação de Graças pelo Trabalho (23 de novembro)
-- <font size="5"><code><ruby>大<rt>おお</rt>晦日<rt>みそか</rt></ruby></code></font> Véspera de Ano Novo (31 de dezembro)
 
 ## <ruby>天<rt>てん</rt>気<rt>き</rt></ruby> - Clima
 
@@ -378,9 +378,9 @@
     - Também pode significar "chuva".
     - <font size="5"><code><ruby>大<rt>おお</rt>雨<rt>あめ</rt></ruby></code></font> Chuva forte
     - <font size="5"><code><ruby>小<rt>こ</rt>雨<rt>さめ</rt></ruby></code></font> Garoa/Chuvisco
-- `あらし` Tempestuoso
+- `あらし` Tempestade/Tempestuoso
 - <font size="5"><code><ruby>雪<rt>ゆき</rt></ruby></code></font> Nevoso
-- Também pode significar "neve".
+    - Também pode significar "neve".
 - `ふぶき` Nevasca
 - <font size="5"><code><ruby>気<rt>き</rt>温<rt>おん</rt></ruby></code></font> Temperatura (do ar)
 

@@ -218,13 +218,13 @@
     </tr>
     <tr>
         <td><font size="5">夂</font></td>
-        <td>Inverno</td>
+        <td>Ir (topo de inverno)</td>
         <td>ふゆがしら</td>
         <td>(ちかんむり, Kanmuri)</td>
     </tr>
     <tr>
         <td><font size="5">夊</font></td>
-        <td>Variante de inverno</td>
+        <td>Ir devagar</td>
         <td>すいにょう</td>
         <td>Usado somente em posição Nyou ou Ashi. (なつあし, Ashi)</td>
     </tr>
@@ -332,7 +332,7 @@
     </tr>
     <tr>
         <td><font size="5">广</font></td>
-        <td>Penhasco</td>
+        <td>Abrigo/Telhado inclinado</td>
         <td>まだれ</td>
         <td>Usado somente em posição Tare</td>
     </tr>
@@ -387,7 +387,7 @@
     </tr>
     <tr>
         <td><font size="5">戈</font></td>
-        <td>Lança</td>
+        <td>Alabarda</td>
         <td>ほこ・ほこづくり・ほこがまえ</td>
         <td></td>
     </tr>
@@ -435,7 +435,7 @@
     </tr>
     <tr>
         <td><font size="5">方</font></td>
-        <td>Caminho</td>
+        <td>Quadrado/Direção</td>
         <td>ほう</td>
         <td>(ほうへん・かたへん, Hen)</td>
     </tr>
@@ -563,7 +563,7 @@
     </tr>
     <tr>
         <td><font size="5">片</font></td>
-        <td>Cortar</td>
+        <td>Lasca/Fatia</td>
         <td>かた</td>
         <td>(かたへん, Hen)</td>
     </tr>
@@ -678,7 +678,7 @@
     </tr>
     <tr>
         <td><font size="5">矛</font></td>
-        <td>Alabarda</td>
+        <td>Lança</td>
         <td>ほこ・むのほこ</td>
         <td>(ほこへん, Hen)</td>
     </tr>
@@ -708,7 +708,7 @@
     </tr>
     <tr>
         <td><font size="5">禾</font></td>
-        <td>Árvore de dois galhos</td>
+        <td>Grão/Cereal</td>
         <td>のぎ</td>
         <td>(のぎへん, Hen)</td>
     </tr>
@@ -775,7 +775,7 @@
     </tr>
     <tr>
         <td><font size="5">而</font></td>
-        <td>Rastelo</td>
+        <td>E (conjunção)/Barba</td>
         <td>しかして・しこうして</td>
         <td></td>
     </tr>
@@ -1053,7 +1053,7 @@
     </tr>
     <tr>
         <td><font size="5">隹</font></td>
-        <td>Pássaro velho</td>
+        <td>Pássaro (de cauda curta)</td>
         <td>ふるとり</td>
         <td></td>
     </tr>
@@ -1108,7 +1108,7 @@
     </tr>
     <tr>
         <td><font size="5">頁</font></td>
-        <td>Concha grande</td>
+        <td>Cabeça/Página</td>
         <td>おおがい・いちのかい</td>
         <td>Usado somente em posição Tsukuri</td>
     </tr>
@@ -1132,7 +1132,7 @@
     </tr>
     <tr>
         <td><font size="5">首</font></td>
-        <td>Pescoço</td>
+        <td>Cabeça/Pescoço</td>
         <td>くび</td>
         <td></td>
     </tr>
@@ -1199,7 +1199,7 @@
         <td>(うおへん, Hen)</td>
     </tr>
     <tr>
-        <td><font size="5"></font>鳥</td>
+        <td><font size="5">鳥</font></td>
         <td>Pássaro</td>
         <td>とり・とりへん</td>
         <td></td>

@@ -9,7 +9,7 @@
 - <font size="5"><code><ruby>実<rt>じつ</rt></ruby>は</code></font> Na verdade
 - `だいじょうぶですか` Está tudo bem?
 - `いただきます` Vamos comer!
-    - Literalmente "a saúde está mal"
+    - Literalmente "recebo (humildemente)"
 - `ねぇ` Oi!/Ei!
 - `おい` Ei! (Mais rude)
 - `どうやって` Como/De que maneira
@@ -43,12 +43,12 @@
     - Costuma ser abreviado para apenas `〜ように`, especialmente após a conjugação `ます` dos verbos.
     - É similar à construção `といい`.
 - `〜にみえる` Parece (subjetivo, observação visual)
-- `〜とみえる` Concluí-se que/Parece que (objetivo)
+- `〜とみえる` Conclui-se que/Parece que (objetivo)
 - `について` Sobre/A respeito de
     - `についてどうおもう？` O que você acha de...?
     - <font size="5"><code>に<ruby>関<rt>かん</rt></ruby>して</code></font> Mais formal
         - Pode-se ligar a substantivos usando a forma de dicionário do verbo: `に関する`
-- <font size="5"><code>に<ruby>対<rt>たい</rt></ruby>して</code></font> Em direção a (towards)/Contra/Em contraste a
+- <font size="5"><code>に<ruby>対<rt>たい</rt></ruby>して</code></font> Em direção a (towards)/Contra/Em contraste a/Em relação a/Com respeito a/Em oposição a
     - Pode-se ligar a substantivos usando a forma de dicionário do verbo: `に対する`
 - <font size="5"><code>に<ruby>基<rt>もと</rt></ruby>づいて</code></font> Baseado em
 - `…とおり` Como esperado/Como prometido
@@ -66,7 +66,7 @@
 - `ははーん` A-ha!
 - <font size="5"><code>…の<ruby>中<rt>なか</rt></ruby>で</code></font> Entre/Dentro de
     - <font size="5"><code>…の<ruby>中<rt>なか</rt></ruby>で…が<ruby>一<rt>いち</rt>番<rt>ばん</rt></ruby></code></font> De todos..., ...é o melhor.
-- `そんなことない` Isso não é verdade
+- `そんなことない・そんなことはない` Isso não é verdade/Que nada
 - `〜の上に` Além de...
 - <font size="5"><code><ruby>久<rt>ひさ</rt></ruby>しぶり</code></font> Há quanto tempo
 - <font size="5"><code>いい<ruby>子<rt>こ</rt></ruby></code></font> Bom garoto
@@ -101,7 +101,7 @@
     - <font size="5"><code>かも<ruby>知<rt>し</rt></ruby>らん</code></font> Abreviação (Mais masculina)
     - <font size="5"><code>かも<ruby>知<rt>し</rt></ruby>れん</code></font> Abreviação
 - `ことによると` Talvez
-    - Mais encontrado no inicío de frases de forma discursiva, sem se ligar a um predicado.
+    - Mais encontrado no início de frases de forma discursiva, sem se ligar a um predicado.
 - `によると・によれば` De acordo com
     - É bastante usado como `ところによると` após verbos.
     - <font size="5"><code><ruby>聞<rt>き</rt></ruby>くところによると</code></font> Pelo que ouvi
@@ -165,7 +165,6 @@
 - <font size="5"><code><ruby>長<rt>なが</rt></ruby>い<ruby>間<rt>あいだ</rt></ruby></code></font> Muito tempo/Por muito tempo
 - `のせいで` Por causa de/Por culpa de
 - `なんとか` Alguma coisa/E tal/Fulano de tal
-- <font size="5"><code><ruby>構<rt>かま</rt></ruby>わない</code></font> Sem problema/Não importa/Não me importo
 - `わけがない` Não é possível que/Não tem como
     - Indica incredulidade.
     - `わけない` Abreviação
@@ -179,12 +178,11 @@
 - <font size="5"><code>と<ruby>言<rt>い</rt></ruby>うのも</code></font> O motivo disso é/A razão disso é
     - Geralmente escrito em kana.
     - Usado no começo da frase.
-- <font size="5"><code>に<ruby>対<rt>たい</rt></ruby>して</code></font> Em relação a/Com respeito a/Em oposição a
 - `ほっといて` Me deixa em paz!/Sai fora!
-- <font size="5"><code><ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つい</rt></ruby>て</code></font> Se acalme!
+- <font size="5"><code><ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つ</rt></ruby>いて</code></font> Se acalme!
 - <font size="5"><code><ruby>何<rt>なに</rt>様<rt>さま</rt></ruby>のつもり</code></font> Quem você pensa que é?!
     - <font size="5"><code><ruby>何<rt>なに</rt>様<rt>さま</rt></ruby></code></font> Abreviação
-- <font size="5"><code><ruby>昔<rt>むかし</rt></ruby>々</code></font> Era uma vez/Há muito tempo atrás
+- <font size="5"><code><ruby>昔<rt>むかし</rt>々<rt>むかし</rt></ruby></code></font> Era uma vez/Há muito tempo atrás
 - <font size="5"><code><ruby>一<rt>いっ</rt>生<rt>しょう</rt></ruby>に<ruby>一<rt>いち</rt>度<rt>ど</rt></ruby></code></font> Uma vez na vida
 - `そのため（に）` Por causa disso
 - <font size="5"><code>その<ruby>頃<rt>ころ</rt></ruby></code></font> Naquele momento/Naquela época
@@ -192,14 +190,13 @@
 - `どうしよう` O que eu vou fazer?!
 - <font size="5"><code>に<ruby>比<rt>くら</rt></ruby>べ・と<ruby>比<rt>くら</rt></ruby>べ</code></font> Em comparação a
     - Utiliza conjugações do verbo `比べる`. Pode ser comumente encontrado como `に比べて・と比べて` ou em qualquer forma condicional, como `に比べたら・と比べたら`.
-- <font size="5"><code><ruby>違<rt>ちが</rt></ruby>いない・に<ruby>違<rt>ちが</rt></ruby>いない</code></font> Sem dúvida/Sem erro/Com certeza
+- <font size="5"><code><ruby>違<rt>ちが</rt></ruby>いない・に<ruby>違<rt>ちが</rt></ruby>いない</code></font> Sem dúvida/Sem erro/Com certeza/Não há dúvidas de que
 - `よかったら` Se estiver ok/Se você quiser/Se você não se importar
-    - `よろしかったら` Sonkeigo
+    - `よろしかったら` Mais educado
 - <font size="5"><code><ruby>顔<rt>かお</rt></ruby>が<ruby>青<rt>あお</rt></ruby>い</code></font> Estar pálido
 - <font size="5"><code>ご<ruby>存<rt>ぞん</rt>知<rt>じ</rt></ruby>の<ruby>通<rt>とお</rt></ruby>り</code></font> Como você sabe/Como você está ciente (Sonkeigo)
 - <font size="5"><code><ruby>始<rt>はじ</rt></ruby>めは</code></font> A princípio
 - `ウケる` Engraçado/Hilário
-- `そんなことはない` Acho que não
 - <font size="5"><code><ruby>代<rt>か</rt></ruby>わりに</code></font> Ao invés de/No lugar de/Em troca de
 - `できれば` Se possível
 - <font size="5"><code>の<ruby>紹<rt>しょう</rt>介<rt>かい</rt></ruby>で</code></font> Através de/Pela introdução de
@@ -217,7 +214,7 @@
     - Ex.: `言い出したのは俺の方だ` "Fui eu quem disse".
     - `A` trivialmente necessita do conector `な` para se ligar caso seja um substantivo.
 - `そのうち` No seu tempo/Em algum momento/Um dia desses
-    - Também indicado para indicar "X deles/X dos" quando se referindo a membros de algum grupo, ligando-se a um substantivo com `の`.
+    - Também usado para indicar "X deles/X dos" quando se referindo a membros de algum grupo, ligando-se a um substantivo com `の`.
 - `まだまだです` Ainda não cheguei lá/Ainda tenho muito chão pra percorrer
 - `なの` Quer dizer/Isso!/Certo?
     - É muito utilizado (mais por mulheres) no fim de frases e tem função similar aos explicativos `のです・んです`, tanto para afirmações quanto para questionamentos, geralmente para clarificação ou definição sobre algum tópico.
@@ -281,9 +278,8 @@
     - Usado para indicar a magnitude de algo. Geralmente poético ou dramático.
 - `どうしても` Não importa o quê/Aconteça o que acontecer/De qualquer maneira/De todo jeito/A qualquer custo
 - <font size="5"><code>と<ruby>同<rt>おな</rt></ruby>じくらい</code></font> Quase o mesmo que/Praticamente igual a
-- <font size="5"><code>と<ruby>同<rt>おな</rt></ruby>で</code></font> Assim como/Igualzinho a
+- <font size="5"><code>と<ruby>同<rt>おな</rt></ruby>じで</code></font> Assim como/Igualzinho a
 - <font size="5"><code>と<ruby>違<rt>ちが</rt></ruby>って</code></font> Ao contrário de/Diferente de
-- <font size="5"><code>に<ruby>違<rt>ちが</rt></ruby>いない</code></font> Não há dúvidas de que
 - <font size="5"><code>に<ruby>限<rt>かぎ</rt></ruby>る</code></font> Não há nada melhor que
 - <font size="5"><code>とは<ruby>限<rt>かぎ</rt></ruby>らない</code></font> Não necessariamente/Não é garantido que
 - `そうもない` É bem improvável que/Não parece que
@@ -291,11 +287,11 @@
 
 ## Provérbios
 
-- <font size="5"><code><ruby>鬼<rt>おに</rt></ruby>の<ruby>目<rt>め</rt></ruby>にも<ruby>涙<rt>なみだ</rt></ruby></code></font> Até o diabo pode pode chorar
+- <font size="5"><code><ruby>鬼<rt>おに</rt></ruby>の<ruby>目<rt>め</rt></ruby>にも<ruby>涙<rt>なみだ</rt></ruby></code></font> Até o diabo pode chorar
     - Literalmente "até mesmo nos olhos de um Oni há lágrimas".
 - <font size="5"><code><ruby>狐<rt>きつね</rt></ruby>の<ruby>嫁<rt>よめ</rt>入<rt>い</rt></ruby>り</code></font> Chuva de sol
     - Se refere a quando está chovendo, porém o dia está ensolarado.
-    - Literalmente "casamento de raposa". Devido ao fato de raposas serem seres mitológicos no folclore japonês, e portanto usarem truques para enganar os sentidos humanos. É dito que elas criam chuvas de sol para distrair os humanos de seus assistirem seus casamentos, já que é considerado má sorte presenciar tal acontecimento.
+    - Literalmente "casamento de raposa". Devido ao fato de raposas serem seres mitológicos no folclore japonês, e portanto usarem truques para enganar os sentidos humanos. É dito que elas criam chuvas de sol para distrair os humanos e impedir que assistam a seus casamentos.em seus casamentos, já que é considerado má sorte presenciar tal acontecimento.
 
 ## <ruby>汚<rt>きたな</rt></ruby>い<ruby>言<rt>こと</rt>葉<rt>ば</rt></ruby> - Linguagem de baixo calão
 
