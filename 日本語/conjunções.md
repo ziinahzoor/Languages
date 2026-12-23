@@ -43,6 +43,8 @@
     - Costuma indicar que se lembrou de algo. "Ah,...".
 - `また` E/Além disso
     - Costuma complementar a informação anterior, sem necessariamente adicionar carga emocional.
+    - `また～も` Adicionalmente/Além disso
+        - `また～でも・また～ても` Mais ênfase
 - `または` Ou
     - Mais formal que usar a partícula `か`.
     - Exclusivo, apenas uma opção.
@@ -126,6 +128,8 @@
     - Usado para sincronizar ações, inicío de alguma atividade, ao tirar fotos, etc.
 - `おや` Oh!/Opa! (Surpresa)
 - `いや・いやあ` Oh!/Oh, céus! (Surpresa, ligeiramente apologética)
+- `まったく` Meu Deus!/Minha nossa!
+    - `まったくだ` Exatamente!/Com certeza!
 
 ## <ruby>相<rt>あい</rt>槌<rt>づち</rt></ruby> - Interjeições de atenção
 

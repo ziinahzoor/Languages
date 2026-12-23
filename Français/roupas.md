@@ -75,3 +75,4 @@
     - `À manches longues` De manga comprida
     - `À manches courtes` De manga curta
 - `Col` Gola/Colarinho 🚹
+- `Déguisement` Disfarce/Fantasia 🚹

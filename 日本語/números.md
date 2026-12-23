@@ -1,5 +1,7 @@
 # <ruby>数<rt>すう</rt>字<rt>じ</rt></ruby> - Números
 
+**<font size="5"><code><ruby>数<rt>すう</rt>字<rt>じ</rt></ruby></code></font> se refere aos numerais, algarismos, enquanto <font size="5"><code><ruby>数<rt>かず</rt></ruby></code></font> se refere a uma quantidade, contagem.**
+
 **<font size="5"><code><ruby>番<rt>ばん</rt>号<rt>ごう</rt></ruby></code></font>** é utilizado para se referir a números específicos que identifiquem alguma coisa (uma série de dígitos), como um número de celular ou quarto.
 
 **Usam as formas <font size="5"><code><ruby>和<rt>わ</rt>語<rt>ご</rt></ruby></code></font> (palavra nativa), <font size="5"><code><ruby>漢<rt>かん</rt>語<rt>ご</rt></ruby></code></font> (palavra chinesa), e <font size="5"><code><ruby>外<rt>がい</rt>来<rt>らい</rt>語<rt>ご</rt></ruby></code></font> (palavra estrangeira).**
@@ -172,6 +174,10 @@
 - <font size="5"><code><ruby>掛<rt>か</rt></ruby>ける</code></font> Multiplicar
 - <font size="5"><code><ruby>割<rt>わ</rt></ruby>る</code></font> Dividir
 - <font size="5"><code><ruby>平<rt>へい</rt>均<rt>きん</rt></ruby></code></font> Média
+
+### Conjuntos
+
+- <font size="5"><code><ruby>整<rt>せい</rt>数<rt>すう</rt></ruby></code></font> Inteiros
 
 ### Frações, decimais e multiplicadores
 

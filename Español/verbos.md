@@ -8,12 +8,14 @@
 - `Estar`
     - `Estar fabricado` Ser fabricado
     - `Estar listo` Estar pronto
+    - `Estar por` Estar quase
     - `Estar al tanto` Estar ciente/Estar a par
     - `Estar de acuerdo` Estar de acordo
     - `Estar a tope` Estar lotado
     - `Estar de baja` Estar de licença
     - `Estar de moda` Estar na moda
     - `Estar de suerte` Estar com sorte
+    - `Estar de paso` Estar de passagem
     - `Estar de broma` Estar brincando
     - `Estar que trina` Estar furioso
 - `Hablar` Falar
@@ -82,7 +84,7 @@
 - `Viajar`
 - `Cantar`
 - `Quedar` Ficar/Juntar-se
-    - `Quedarse` Manter
+    - `Quedarse` Ficar/Manter-se
     - `Quedarse en blanco` Dar branco
 - `Cambiar` Trocar
 - `Pensar`
@@ -244,6 +246,8 @@
 - `Planchar` Passar roupa
 - `Maquillarse` Maquiar-se
 - `Sacar` Tirar/Sacar
+    - `Sacar de quicio` Tirar do sério/Irritar
+    - `Sacar las oposiciones` Passar em concurso público
 - `Relajarse` Relaxar
 - `Imaginar`
 - `Colgar` Pendurar
@@ -275,6 +279,7 @@
 - `Costarse` Ser difícil
 - `Callarse` Calar-se
 - `Fijarse` Perceber/Notar
+    - `Fijarse en` Prestar atenção em
 - `Caducar` Vencer/Passar da validade
 - `Derrochar` Desperdiçar
 - `Agotar` Esgotar
@@ -285,6 +290,11 @@
 - `Alabar` Elogiar
 - `Atascar` Obstruir/Travar
 - `Recaudar` Arrecadar
+- `Aguantar` Aguentar
+- `Vaguear` Vadiar/Ficar à toa
+- `Trasnochar` Virar a noite
+- `Desembocar` Desaguar
+- `Estropearse` Estragar-se
 
 ## Los verbos -er
 
@@ -356,6 +366,7 @@
         - Também vale para pessoas.
 - `Mover` Mover/Mexer
 - `Romper` Quebrar
+    - `Romper por` Irromper em/Começar a
 - `Nacer` Nascer
 - `Vender`
 - `Suceder` Acontecer
@@ -377,6 +388,8 @@
 - `Cocer` Cozinhar
 - `Soler` Costumar
 - `Fallecer` Falecer
+- `Aborrecer` Aborrecer
+- `Distraerse` Distrair-se
 
 ## Los verbos -ir
 
@@ -436,3 +449,5 @@
 - Recibir
 - `Aburrirse` Entediar-se
 - `Invertir` Investir/Inverter
+- `Agrandir` Ampliar/Alargar
+- `Sufrir` Sofrer

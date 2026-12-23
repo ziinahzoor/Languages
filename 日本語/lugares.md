@@ -61,6 +61,9 @@
     - `スクール` Anglicanismo
         - Geralmente se refere a escolas fora do contexto acadêmico, como escola de direção, escola de conversação, etc.
 - <font size="5"><code><ruby>大<rt>だい</rt>学<rt>がく</rt></ruby></code></font> Universidade
+    - <font size="5"><code><ruby>学<rt>がく</rt>部<rt>ぶ</rt></ruby></code></font> Faculdade
+    - <font size="5"><code><ruby>理<rt>り</rt>学<rt>がく</rt>部<rt>ぶ</rt></ruby></code></font> Faculdade de Ciências
+    - <font size="5"><code><ruby>工<rt>こう</rt>学<rt>がく</rt>部<rt>ぶ</rt></ruby></code></font> Faculdade de Engenharia
 - <font size="5"><code><ruby>塾<rt>じゅく</rt></ruby></code></font> Cursinho/Escola preparatória
 - <font size="5"><code><ruby>教<rt>きょう</rt>室<rt>しつ</rt></ruby></code></font> Sala de aula
 - `ギム` Academia
@@ -159,6 +162,7 @@
     - Ruas transformadas em áreas comerciais livres de carros.
     - Literalmente "paraíso de pedestres".
 - `バスターミナル` Terminal de ônibus
+- <font size="5"><code><ruby>谷<rt>たに</rt></ruby></code></font> Vale
 - <font size="5"><code><ruby>島<rt>しま</rt></ruby></code></font> Ilha
 - `みなと` Porto
 - <font size="5"><code><ruby>海<rt>かい</rt>外<rt>がい</rt></ruby></code></font> Exterior/Além-mar
@@ -192,7 +196,7 @@
 - <font size="5"><code><ruby>不<rt>ふ</rt>動<rt>どう</rt>産<rt>さん</rt></ruby></code></font> Imobiliária
 - <font size="5"><code><ruby>立<rt>た</rt></ruby>ち<ruby>食<rt>ぐ</rt></ruby>いそば</code></font> Restaurante de soba em pé
 - <font size="5"><code><ruby>食<rt>しょく</rt>堂<rt>どう</rt></ruby></code></font> Lanchonete
-- <font size="5"><code><ruby>州<rt>しゅう</rt></ruby></code></font> Estado (no conceito ocidental)
+- <font size="5"><code><ruby>州<rt>しゅう</rt></ruby></code></font> Estado/Província (no conceito ocidental)
 - <font size="5"><code><ruby>研<rt>けん</rt>究<rt>きゅう</rt>室<rt>しつ</rt></ruby></code></font> Laboratório
 - <font size="5"><code><ruby>工<rt>こう</rt>場<rt>じょう</rt></ruby></code></font> Fábrica
 - <font size="5"><code><ruby>教<rt>きょう</rt>会<rt>かい</rt></ruby></code></font> Igreja
@@ -220,6 +224,10 @@
     - <font size="5"><code><ruby>百<rt>ひゃっ</rt>均<rt>きん</rt></rt></ruby></code></font> Abreviação
 - <font size="5"><code><ruby>運<rt>うん</rt>動<rt>どう</rt>場<rt>じょう</rt></ruby></code></font> Campo esportivo
 - <font size="5"><code><ruby>市<rt>し</rt>役<rt>やく</rt>所<rt>しょ</rt></ruby></code></font> Prefeitura
+- <font size="5"><code><ruby>牧<rt>ぼく</rt>場<rt>じょう</rt></ruby></code></font> Fazenda (de pecuária)/Rancho
+- <font size="5"><code><ruby>客<rt>きゃく</rt>室<rt>しつ</rt></ruby></code></font> Quarto de hóspedes
+    - Geralmente um quarto de hotel ou uma cabine de passageiros de navio ou avião.
+- <font size="5"><code><ruby>宇<rt>う</rt>宙<rt>ちゅう</rt></ruby></code></font> Espaço sideral/Universo
 
 ## Estabelecimentos 屋
 
@@ -275,7 +283,10 @@
 - <font size="5"><code><ruby>奥<rt>おく</rt></ruby></code></font> Fundos/Interior
 - <font size="5"><code><ruby>中<rt>なか</rt></ruby></code></font> Interior/Dentro
 - <font size="5"><code><ruby>室<rt>しつ</rt>内<rt>ない</rt></ruby></code></font> Interno/Interior/Dentro do cômodo
-- <font size="5"><code><ruby>真<rt>ま</rt></ruby>ん<ruby>中<rt>なか</rt></ruby></code></font> Meio/Centro
+- <font size="5"><code><ruby>中<rt>ちゅう</rt>央<rt>おう</rt></ruby></code></font> Centro (posição central)
+- <font size="5"><code><ruby>中<rt>ちゅう</rt>心<rt>しん</rt></ruby></code></font> Centro
+    - Mais usado para contextos não-espaciais.
+- <font size="5"><code><ruby>真<rt>ま</rt></ruby>ん<ruby>中<rt>なか</rt></ruby></code></font> Meio (exato)/Centro
 - <font size="5"><code><ruby>内<rt>うち</rt>側<rt>がわ</rt></ruby></code></font> Lado interno
 - <font size="5"><code><ruby>外<rt>そと</rt></ruby></code></font> Exterior/Ar livre
 - <font size="5"><code><ruby>向<rt>む</rt></ruby>こう</code></font> Do outro lado/Lado oposto (vísivel)
@@ -327,6 +338,8 @@
 
 - Também é possível usar <font size="5"><code><ruby>手<rt>て</rt></ruby></code></font> ao invés de <font size="5"><code><ruby>側<rt>がわ</rt></ruby></code></font> para indicar o lado, porém possui uma nuance mais relativa à visão da pessoa.
 - <font size="5"><code><ruby>前<rt>ぜん</rt>方<rt>ぽう</rt></ruby></code></font> Adiante/Para a frente
+- <font size="5"><code><ruby>左<rt>さ</rt>右<rt>ゆう</rt></ruby></code></font> Direita e esquerda
+    - Também pode indicar "influência".
 
 #### Pontos Cardeais
 
@@ -354,6 +367,9 @@
 
 > [!TIP]
 > Em direções compostas (ex.: `南西`), as direções verticais costumam vir na frente em contextos científicos, mas geralmente as horizontais aparecem primeiro em nomes de lugares.
+
+> [!NOTE]
+> Para regiões, como "região norte", usa-se o sufixo <font size="5"><code><ruby>部<rt>ぶ</rt></ruby></code></font>. Ex.: <font size="5"><code><ruby>北<rt>ほく</rt>部<rt>ぶ</rt></ruby></code></font> "região norte".
 
 ## <ruby>家<rt>いえ</rt></ruby> - Casa
 

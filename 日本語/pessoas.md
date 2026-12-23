@@ -16,6 +16,7 @@
     - Comumente encontrado como sufixo.
     - <font size="5"><code><ruby>一<rt>いち</rt>員<rt>いん</rt></ruby></code></font> (Um) membro
     - <font size="5"><code><ruby>全<rt>ぜん</rt>員<rt>いん</rt></ruby></code></font> Todos (os membros de um grupo)
+- <font size="5"><code><ruby>会<rt>かい</rt>員<rt>いん</rt></ruby></code></font> Membro
 - <font size="5"><code><ruby>大<rt>おお</rt>勢<rt>ぜい</rt></ruby></code></font> Multidão
 - <font size="5"><code><ruby>人<rt>じん</rt>口<rt>こう</rt></ruby></code></font> População
 - <font size="5"><code><ruby>国<rt>こく</rt>民<rt>みん</rt></ruby></code></font> O Povo/A Nação
@@ -50,6 +51,7 @@
     - <font size="5"><code><ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></code></font> Honorífico
     - <font size="5"><code><ruby>女<rt>じょ</rt>子<rt>し</rt></ruby></code></font> Moça
     - `べっぴん` Mulher bonita
+        - <font size="5"><code><ruby>美<rt>び</rt>人<rt>じん</rt></ruby></code></font> Alternativa
 - <font size="5"><code><ruby>女<rt>じょ</rt>性<rt>せい</rt></ruby></code></font> Feminino/Mulher
     - É mais usado para se referir ao sexo biológico, mas também é utilizado para se referir a uma pessoa.
     - É ainda mais respeitoso que <font size="5"><code><ruby>女<rt>おんな</rt></ruby>の<ruby>人<rt>ひと</rt></ruby></code></font>.
@@ -134,10 +136,12 @@
     - Também usado para se referir aos mortos em geral.
 - <font size="5"><code><ruby>死<rt>し</rt>体<rt>たい</rt></ruby></code></font> Cadáver
 - <font size="5"><code><ruby>病<rt>びょう</rt>人<rt>にん</rt></ruby></code></font> Enfermo
+- <font size="5"><code><ruby>候<rt>こう</rt>補<rt>ほ</rt></ruby></code></font> Candidato/Concorrente
+- <font size="5"><code><ruby>未<rt>み</rt>成<rt>せい</rt>年<rt>ねん</rt></ruby></code></font> Menor de idade
 
 ## Relacionais
 
-- <font size="5"><code><ruby>知<rt>し</rt></ruby>り<ruby>合<rt>あ</rt></ruby>い</code></font> Conhecido
+- <font size="5"><codre><ruby>知<rt>し</rt></ruby>り<ruby>合<rt>あ</rt></ruby>い</codre></font> Conhecido
 - <font size="5"><code><ruby>友<rt>とも</rt>達<rt>だち</rt></ruby></code></font> Amigo
     - <font size="5"><code><ruby>友<rt>ゆう</rt>人<rt>じん</rt></ruby></code></font> Formal
 - <font size="5"><code><ruby>仲<rt>なか</rt>良<rt>よ</rt></ruby>し</code></font> Amigo próximo
@@ -155,6 +159,7 @@
 - <font size="5"><code><ruby>客<rt>きゃく</rt></ruby></code></font> Visitante/Convidado/Cliente (Consumidor)
     - <font size="5"><code>お<ruby>客<rt>きゃく</rt></ruby>さん</code></font> Sonkeigo
     - `ゲスト` Convidado (Evento)
+- <font size="5"><code><ruby>来<rt>らい</rt>客<rt>きゃく</rt></ruby></code></font> Visitante
 - <font size="5"><code>きんじょの<ruby>人<rt>ひと</rt></ruby></code></font> Vizinho
 - <font size="5"><code><ruby>愛<rt>あい</rt>人<rt>じん</rt></ruby></code></font> Amante (extraconjugal)
 - <font size="5"><code><ruby>相<rt>あい</rt>手<rt>て</rt></ruby></code></font> Outra parte/Destinatário/Companheiro/Oponente
@@ -246,7 +251,7 @@
 
 ### Profissões 士
 
-**Indica alguém com uma licença.**
+**Indica alguém com uma licença ou certificado.**
 
 - <font size="5"><code><ruby>弁<rt>べん</rt>護<rt>ご</rt>士<rt>し</rt></ruby></code></font> Advogado
 - <font size="5"><code><ruby>会<rt>かい</rt>計<rt>けい</rt>士<rt>し</rt></ruby></code></font> Contador
@@ -255,7 +260,7 @@
 
 ### Profissões 師
 
-**Indica um especialista.**
+**Indica um profissional com habilidades especializadas, geralmente médicas, de ensino ou voltadas ao artesanato.**
 
 - <font size="5"><code><ruby>教<rt>きょう</rt>師<rt>し</rt></ruby></code></font> Professor (escolar/universitário)
     - Também usado para falar da profissão.
@@ -265,7 +270,7 @@
 
 ### Profissões 者
 
-**Indica uma pessoa que pratica a profissão.**
+**Indica uma pessoa que pratica a profissão. Quase literalmente "pessoa que faz X".**
 
 - <font size="5"><code><ruby>医<rt>い</rt>者<rt>しゃ</rt></ruby></code></font> Médico
     - <font size="5"><code><ruby>医<rt>い</rt>師<rt>し</rt></ruby></code></font> Formal
@@ -284,17 +289,19 @@
 
 ### Profissões 家
 
-**Indica a ocupação.**
+**Indica a ocupação. Geralmente trabalho criativo ou intelectual, ligado à identidade da pessoa.**
 
-- <font size="5"><code><ruby>漫<rt>まん</rt>画<rt>が</rt>家<rt>か</rt></ruby></code></font> Mangaká
-- <font size="5"><code><ruby>落<rt>らく</rt>語<rt>ご</rt>家<rt>か</rt></ruby></code></font> Ragukoka/Contador de rakugo
+- <font size="5"><code><ruby>落<rt>らく</rt>語<rt>ご</rt>家<rt>か</rt></ruby></code></font> Rakugoka/Contador de rakugo
 - <font size="5"><code><ruby>作<rt>さっ</rt>家<rt>か</rt></ruby></code></font> Escritor
 - <font size="5"><code><ruby>画<rt>が</rt>家<rt>か</rt></ruby></code></font> Pintor
+- <font size="5"><code><ruby>漫<rt>まん</rt>画<rt>が</rt>家<rt>か</rt></ruby></code></font> Mangaká
 - <font size="5"><code><ruby>音<rt>おん</rt>楽<rt>がく</rt>家<rt>か</rt></ruby></code></font> Músico
+- <font size="5"><code><ruby>政<rt>せい</rt>治<rt>じ</rt>家<rt>か</rt></ruby></code></font> Político
+- <font size="5"><code><ruby>小<rt>しょう</rt>説<rt>せつ</rt>家<rt>か</rt></ruby></code></font> Romancista
 
 ### Profissões 手
 
-**Indica uma pessoa que performa algo.**
+**Indica uma pessoa que performa algo; uma ação específica.**
 
 - <font size="5"><code><ruby>歌<rt>か</rt>手<rt>しゅ</rt></ruby></code></font> Cantor
 - <font size="5"><code><ruby>運<rt>うん</rt>転<rt>てん</rt>手<rt>しゅ</rt></ruby></code></font> Motorista
@@ -303,6 +310,7 @@
 
 ### Posições hierárquicas
 
+- <font size="5"><code><ruby>手<rt>て</rt>伝<rt>つだ</rt></ruby>い</code></font> Ajudante/Assistente
 - <font size="5"><code><ruby>会<rt>かい</rt>長<rt>ちょう</rt></ruby></code></font> Diretor/Presidente (empresa)
 - <font size="5"><code><ruby>社<rt>しゃ</rt>長<rt>ちょう</rt></ruby></code></font> Diretor-executivo/Presidente-executivo/CEO (empresa)
 - <font size="5"><code><ruby>副<rt>ふく</rt>社<rt>しゃ</rt>長<rt>ちょう</rt></ruby></code></font> Vice-diretor/Vice-presidente (empresa)
@@ -320,6 +328,7 @@
 - <font size="5"><code><ruby>主<rt>しゅ</rt>将<rt>しょう</rt></ruby></code></font> Capitão (de time)
 - <font size="5"><code><ruby>船<rt>せん</rt>長<rt>ちょう</rt></ruby></code></font> Capitão (de navio)
 - <font size="5"><code><ruby>機<rt>き</rt>長<rt>ちょう</rt></ruby></code></font> Capitão (de aeronave)
+- `キャプテン` Capitão (líder)
 
 ### Outras
 
@@ -479,6 +488,7 @@
 - <font size="5"><code><ruby>軍<rt>ぐん</rt>隊<rt>たい</rt></ruby></code></font> Forças Armadas/Exército/Tropas
 - <font size="5"><code><ruby>議<rt>ぎ</rt>会<rt>かい</rt></ruby></code></font> Congresso/Parlamento/Assembleia Legislativa
 - <font size="5"><code><ruby>組<rt>くみ</rt>合<rt>あい</rt></ruby></code></font> Sindicato/Associação
+- `ギャング` Gangue
 
 ## Conjuntos
 

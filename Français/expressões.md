@@ -145,6 +145,7 @@
     - `Pas la peine` Abreviação
 - `Être logique` Fazer sentido
 - `Marché conclu` Negócio fechado
+- `Quoi d'autre` O que mais
 
 ## Verlan
 

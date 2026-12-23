@@ -95,6 +95,7 @@
 
 - `Função de citação-tópico`: é a junção das funções das duas partículas, tornando uma citação o tópico da frase.
     - Geralmente indica que uma palavra ou frase vai ser definida ou explicada. Ou ainda, serve para enfatizar a partícula `と`.
+    - Abreviação de `というのは`.
 - `Função de surpresa`: mostra que a frase é uma situação inesperada. "O fato que", "estou surpreso que", "não esperava que", "não sabia que".
 - `Função contrastiva`: conecta duas orações de sentidos opostos. Geralmente acompanha verbos que indicam esse contraste. "Diferente de", "em contraste com".
     - Pode-se usar ainda `とはいえ` para ser mais concessivo ao invés de comparativo. "Apesar de".
@@ -164,9 +165,15 @@
 
 ### なんて
 
+> [!IMPORTANT]
+> É melhor traduzido em todas as situações como o "tipo" do português.
+
 - "Quem diria", "pensar que".
 - Similar a `など` porém com uma nuance de desdém, indicando algo indesejado.
 - Também pode ser encontrada como `なんか`, de maneira mais informal.
+    - Intercambiáveis, porém `なんか` é mais usado com palavras não-conjugáveis, enquanto `なんて` é mais usado com palavras conjugáveis.
+- Também usado com pronomes, geralmente indicando humildade ao falar de si ou como insulto ao falar de outras pessoas.
+- Também pode ser usado como palavra de preenchimento (outro uso similar a "tipo").
 
 ## <ruby>終<rt>しゅう</rt>助<rt>じょ</rt>詞<rt>し</rt></ruby> - Finalizadoras
 
@@ -460,6 +467,8 @@
     - Ao ser usada com substantivos e adjetivos-な, precisa de `だ`.
     - Pode-se pensar como UMA forma `て` para motivos.
     - Pode ser usada para listar apenas um motivo, mas isso gera a nuance de haverem outros.
+    - Costuma ser casual.
+- `Função enfática casual`: utilizada no fim de frases para enfatizar o sentimento, também usada como gíria com frases imperativas.
 
 ### けど
 

@@ -68,7 +68,9 @@
 - `Calor`
 - `Frío` Frio
 - `LLuvia` Chuva
+- `Llovizna` Garoa
 - `Huracán` Furacão
+- `Ráfaga` Rajada/Lufada
 
 ## Las Estaciones - Estações
 

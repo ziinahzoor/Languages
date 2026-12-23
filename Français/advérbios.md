@@ -78,6 +78,7 @@
 - `Néanmoins` No entanto/Contudo
 - `Désormais` De agora em diante
 - `Sans doute` Sem dúvida
+- `Tant pis` Tanto faz/Que pena/Fazer o quê
 
 ## Locutions adverbiales - Locuções adverbiais
 

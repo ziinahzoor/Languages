@@ -43,15 +43,16 @@
 
 - <font size="5"><code><ruby>大<rt>だい</rt>丈<rt>じょう</rt>夫<rt>ぶ</rt></ruby></code></font> Bem/Ok
 - `うまく` Bem/Com sucesso/Com êxito/Habilidosamente
-- `しっかり` Firmemente/Apropriadamente/Inteiramente/Completamente
     - Costuma ser utilizado ao realizar ações apropriadamente, de forma completa ou suficiente.
-- `きちんと` Apropriadamente/Precisamente
 - `ちょうど` Exatamente/Precisamente
     - Geralmente usado de forma temporal pra indicar "acabar de", "agora há pouco" ou qualquer situação que tenha acontecido há pouquíssimo tempo.
 - <font size="5"><code><ruby>本<rt>ほん</rt>当<rt>とう</rt></ruby>に</code></font> Realmente/Verdadeiramente
     - `ほんまに` Kansai-ben
 - <font size="5"><code><ruby>誠<rt>まこと</rt></ruby>に</code></font> Sinceramente/Verdadeiramente
 - `ちゃんと` Adequadamente/Diligentemente/Apropriadamente/Corretamente
+    - Muitas vezes também é utilizado para dizer que "realizar a ação" é adequado, e não necessariamente realizá-la de forma adequada.
+- `きちんと` Meticulosamente/Apropriadamente/Precisamente
+- `しっかり` Firmemente/Apropriadamente/Inteiramente/Completamente
 - <font size="5"><code><ruby>速<rt>はや</rt></ruby>く</code></font> Rapidamente
 - <font size="5"><code><ruby>速<rt>はや</rt></ruby>めに</code></font> Um pouco mais rápido
 - <font size="5"><code><ruby>遅<rt>おそ</rt></ruby>く</code></font> Vagarosamente
@@ -103,6 +104,7 @@
     - Também pode ser usado de forma nominativa com o mesmo sentido: `さすがの味ですね` "O sabor é de se esperar, não é?!".
 - <font size="5"><code><ruby>偶<rt>ぐう</rt>然<rt>ぜん</rt></ruby></code></font> Por acaso
 - <font size="5"><code><ruby>絶<rt>ぜっ</rt>対<rt>たい</rt></ruby>・<ruby>絶<rt>ぜっ</rt>対<rt>たい</rt></ruby>に</code></font> Absolutamente/Definitivamente
+    - Geralmente indica uma suposição.
 - `のんびり` De maneira despreocupada/De maneira relaxada/No lazer
     - Advérbio-と
 - `すぐ` Diretamente/Na hora
@@ -146,6 +148,7 @@
 - `じかに` Diretamente/Em pessoa
 - <font size="5"><code><ruby>勝<rt>かっ</rt>手<rt>て</rt></ruby>に</code></font> Arbitrariamente/Sem pedir/Sem permissão
 - <font size="5"><code><ruby>無<rt>む</rt>理<rt>り</rt></ruby>やり</code></font> À força/Contra a vontade
+- <font size="5"><code><ruby>本<rt>ほん</rt>来<rt>らい</rt></ruby></code></font> Originalmente/Por natureza/Em princípio
 - <font size="5"><code><ruby>元<rt>もと</rt>々<rt>もと</rt></ruby></code></font> Originalmente/Por natureza/Desde o início
 - <font size="5"><code><ruby>単<rt>たん</rt></ruby>に</code></font> Simplesmente/Meramente
 - `ばかに` Ridiculamente
@@ -156,6 +159,7 @@
 - <font size="5"><code><ruby>前<rt>まえ</rt>向<rt>む</rt></ruby>きに</code></font> Positivamente
 - <font size="5"><code><ruby>殊<rt>こと</rt></ruby>に</code></font> Especialmente/Particularmente
 - <font size="5"><code><ruby>急<rt>きゅう</rt>激<rt>げき</rt></ruby>に</code></font> Drasticamente
+- `いきなり` Abruptamente/De repente/Do nada/De forma inesperada
 
 ## Intensidade/Quantidade
 
@@ -185,9 +189,15 @@
     - `あんまり` Casual
     - Geralmente usado com frases negativas
     - Polar inverso de `とても`.
-    - Significa "mais que/mais de" quando usado como sufixo em frases afirmativas.
+    - Significa "demais/mais que/mais de" quando usado como sufixo em frases afirmativas.
 - `あまりに` Tão... que
+    - Pode ser usado tanto para modificar o que vem antes quanto o que vem depois. No primeiro caso, `あまり` atua como substantivo, e no último, como advérbio.
+        - No primeiro caso, a partícula é opcional em contextos casuais.
+        - No segundo caso, ao acompanhar um substantivo, este deve vir entre o advérbio (com `の`) e a partícula.
+        - No segundo caso, também é comum sufixar ainda a partícula `も` para efeito enfático.
+    - Mais literalmente "Devido a um excesso de X, ...".
 - `なかなか` Bem/Bastante/Consideravelmente/Relativamente/Moderadamente
+    - Tem um leve tom de surpresa.
     - Simplesmente não/De jeito nenhum/De nenhuma maneira/Dificilmente (com frases negativas)
 - `かなり` Bastante/Consideravelmente
     - Também costuma ser usado de forma "adjetiva", ligando a substantivos com `の`.
@@ -288,6 +298,7 @@
 - <font size="5"><code><ruby>決<rt>け</rt></ruby>して・<ruby>決<rt>けっ</rt></ruby>して</code></font> Nunca/De forma alguma/Asseguradamente não
     - Usado com frases negativas.
 - <font size="5"><code><ruby>滅<rt>めっ</rt>多<rt>た</rt></ruby>に</code></font> Raramente
+    - Costuma ser usado com verbos no negativo.
 - <font size="5"><code><ruby>時<rt>とき</rt>々<rt>どき</rt></ruby></code></font> Às vezes (frequência)
 - <font size="5"><code><ruby>時<rt>とき</rt></ruby>には</code></font> Tem vezes que/Às vezes (cenário específico ou exceção)
 - `たまに` Ocasionalmente/De vem em quando
@@ -327,23 +338,30 @@
 - <font size="5"><code><ruby>先<rt>さき</rt></ruby>に</code></font> Antes/Anteriormente/Primeiro/De antemão
 - <font size="5"><code><ruby>時<rt>じ</rt>間<rt>かん</rt>通<rt>どお</rt></ruby>り</code></font> Na hora
 - <font size="5"><code><ruby>中<rt>なか</rt></ruby></code></font> Enquanto/Ao que
-- <font size="5"><code><ruby>間<rt>あいだ</rt></ruby></code></font> Enquanto/Entre
+- <font size="5"><code><ruby>間<rt>あいだ</rt></ruby></code></font> Enquanto/Entre (o intervalo todo)
     - <font size="5"><code><ruby>間<rt>あいだ</rt></ruby>に</code></font> Indica que o segundo evento começa e termina durante o intervalo do primeiro.
+        - Ou seja, em algum momento dentro do intervalo.
         - Sem a partícula, geralmente nos referimos a hábitos.
     - Indica um intervalo, um período específico em que algo acontece.
     - Indica que uma ação ocorre durante certo estado ou condição, diferente de `ながら`, que indica duas ações simultâneas.
     - Requer `の` após substantivos e `な` após adjetivos-な.
+    - Também pode ser usado espacialmente.
 - `うちに` Enquanto/Enquanto ainda
     - Tem a nuance de algo acontecer durante um intervalo ou condição ideal, ou seja, uma janela de oportunidade.
-    - Ao que `間に` geralmente indica todo o intervalo, `うちに` costuma indicar um ponto específico de um intervalo.
+    - Ou também quando uma ação ocorre simultaneamente a uma ação separada (seja realizada pela própria ou por outra pessoa). Mas diferente de `ながら`, as ações não são realizadas em paralelo, mas sim uma ação ocorre durante a outra.
+    - Ao que `間に` geralmente indica um intervalo ESPECÍFICO, `うちに` costuma indicar um ponto específico de um intervalo INDEFINIDO em que o estado se mantém inalterado.
+    - Não se liga a verbos no pretérito.
     - `ないうちに` Antes que/Sem que
         - Usado com a forma negativa de verbos. É semelhante à `前に`, porém indica que o resultado é desfavorável.
+    - `そのうちに` Um dia desses/Mais cedo ou mais tarde
 - `いったん` Um pouco (temporal)/Por enquanto/Uma vez que
 - <font size="5"><code><ruby>時<rt>じ</rt>間<rt>かん</rt>通<rt>どお</rt></ruby>り</code></font> Na hora (exata)
 - <font size="5"><code>いつの<ruby>間<rt>ま</rt></ruby>にか</code></font> Antes que alguém perceba/Antes que eu percebesse
 - <font size="5"><code><ruby>日<rt>ひ</rt>々<rt>び</rt></ruby></code></font> Cada dia/Dia após dia/Dia a dia
 - <font size="5"><code><ruby>年<rt>ねん</rt>々<rt>ねん</rt></ruby></code></font> Cada ano/Ano após ano
 - <font size="5"><code><ruby>先<rt>せん</rt>日<rt>じつ</rt></ruby></code></font> Outro dia/Esses dias/Um dia desses/Há poucos dias
+- <font size="5"><code>この<ruby>間<rt>あいだ</rt></ruby></code></font> Outro dia/Recentemente
+    - `こないだ` Abreviação
 - `たびに` Cada vez que/Sempre que
 - <font size="5"><code><ruby>改<rt>あらた</rt></ruby>めて</code></font> De novo/Outra vez
     - Tem a nuance de realizar novamente, mas com uma nova perspectiva.
@@ -376,6 +394,7 @@
         - Às vezes também pode significar "como", mas nesse caso é mais comum usar `なにで`.
     - `なぜ` Honorífico/Formal
         - Também é mais "racional", usado mais para saber a motivação sem nuances de emoção.
+- <font size="5"><code><ruby>一<rt>いっ</rt>体<rt>たい</rt></ruby></code></font> (Que/Quem/Onde) diabos...?
 
 ## Ordem
 
@@ -418,6 +437,10 @@
     - Costuma ser usado para indicar que algo é o oposto do esperado.
 - `なんでも` Pelo que ouvi dizer/Aparentemente
     - Usado no início de frases.
+- `せっかく` Com tanto esforço/Com muito sacrifício/A duras penas
+- <font size="5"><code><ruby>割<rt>わり</rt></ruby>に</code></font> Relativamente/Comparativamente
+    - É mais utilizado como expressão, para indicar "apesar". Neste caso, atua como sufixo ao invés de advérbio.
+- `ついでに` Aproveitando que/Já que/Aproveitando a ocasião
 
 ## Auxiliares
 
@@ -430,8 +453,8 @@
         - `はずない` Casual
 - `べき` Deve/Deveria (moral)
     - Indica um dever moral ou ético, ou seja, baseado no que se espera que seja feito. Costuma trazer um tom um pouco julgamental. Isso é diferente das outras formas que indicar "dever" como `なければ` e `なくては`, que geralmente indicam necessidades pessoais, regras ou obrigações e são baseadas em circunstâncias.
-    - Usado após a forma de dicionário do verbo.
-        - `する` pode ser tanto `するべき` quanto `すべき`.
+    - Usado após a forma de dicionário do verbo e costuma vir acompanhado da cópula. Para a negação, nega-se a cópula.
+        - `する` pode ser tanto `するべき` quanto `すべき`, o último sendo mais formal.
 
 ## Sufixos
 
@@ -446,6 +469,7 @@
     - Também é usado para introduzir algo que segue, em relação à ideia do que vem "abaixo".
 - <font size="5"><code><ruby>未<rt>み</rt>満<rt>まん</rt></ruby></code></font> Menos de/Abaixo de (Exclusivo)
     - Costuma indicar um limite inferior.
+- <font size="5"><code><ruby>内<rt>ない</rt></ruby></code></font> Dentro
 - <font size="5"><code><ruby>以<rt>い</rt>前<rt>ぜん</rt></ruby></code></font> Antes de
 - <font size="5"><code><ruby>以<rt>い</rt>内<rt>ない</rt></ruby></code></font> Dentro de
 - <font size="5"><code><ruby>以<rt>い</rt>外<rt>がい</rt></ruby></code></font> Exceto/Além de
@@ -455,8 +479,9 @@
 - <font size="5"><code><ruby>過<rt>す</rt></ruby>ぎ</code></font> Após/Acima de/Excessivamente
     - Indica algo que passou de um determinado valor ou limite.
     - Geralmente usado após contadores.
-- <font size="5"><code><ruby>中<rt>ちゅう・じゅう</rt></ruby></code></font> Durante/Enquanto/Por todo o(a)
-    - Pode ser usado para espaço e tempo, geralmente com substantivo.
+- <font size="5"><code><ruby>中<rt>ちゅう・じゅう</rt></ruby></code></font> Durante/No meio de/Enquanto/Por todo o(a)
+    - Usado após substantivos.
+    - Pode ser usado para espaço e tempo.
     - Costuma ser usado com `に`.
     - Costuma ser lido como `ちゅう` quando indica um processo em que o espaço/tempo pode mudar dependendo da situação ou pessoa, como reuniões, aulas, visitas. "No processo de".
     - Costuma ser lido como `じゅう` quando indica que o espaço/tempo não muda, independente da situação, como um dia, um ano, casa, cidade, país.
@@ -479,6 +504,14 @@
     - Usado após contadores.
 - `だらけ` Coberto de/Cheio de
     - Utilizado com qualquer coisa que possa se espalhar.
+- <font size="5"><code><ruby>並<rt>なら</rt></ruby>んで</code></font> Tão... quanto
+    - Costuma vir após a partícula `と`.
+    - Indica qualquer grau de comparação ou alinhamento a outra coisa.
+- <font size="5"><code><ruby>化<rt>か</rt></ruby></code></font> -ização/-ficação
+    - Usado com substantivos para indicar que algo se torna ou se transforma em algo. Ex.: `近代化` "modernização", `国際化` "internacionalização".
+    - Pode ser usado com o verbo `する` para indicar que alguém está realizando a ação de tornar algo em algo. Ex.: `近代化する` "modernizar", `国際化する` "internacionalizar".
+- <font size="5"><code><ruby>当<rt>あ</rt></ruby>たり</code></font> Cada/Por/A cada
+    - Usado após contadores.
 
 ## Prefixos
 

@@ -67,14 +67,14 @@
 - <font size="5"><code>…の<ruby>中<rt>なか</rt></ruby>で</code></font> Entre/Dentro de
     - <font size="5"><code>…の<ruby>中<rt>なか</rt></ruby>で…が<ruby>一<rt>いち</rt>番<rt>ばん</rt></ruby></code></font> De todos..., ...é o melhor.
 - `そんなことない` Isso não é verdade
-- `...の上に` Além de...
+- `〜の上に` Além de...
 - <font size="5"><code><ruby>久<rt>ひさ</rt></ruby>しぶり</code></font> Há quanto tempo
 - <font size="5"><code>いい<ruby>子<rt>こ</rt></ruby></code></font> Bom garoto
 - <font size="5"><code><ruby>仕<rt>し</rt>方<rt>かた</rt></ruby>がない</code></font> Não tem jeito/Fazer o quê
     - `しょうがない` Casual
     - `しゃーない` Kansai-ben
 - `なしで` Sem
-- `...よろしいですか` Você gostaria de...?
+- `〜よろしいですか` Você gostaria de...?
     - Usado para oferecer algo, como um garçom oferecer um prato.
 - <font size="5"><code><ruby>向<rt>む</rt></ruby>け</code></font> Para (voltado para/intencionado para)
     - Sufixo
@@ -109,11 +109,21 @@
     - Comumente usado para recusas.
 - `としても` Mesmo se
 - `ということ` O fato que
+- `〜というのは` ... significa
+    - Usado para definições.
 - `ということは` Isso significa
 - `ということだ` É dito que/Significa que
 - `とのことだ` É dito que/Ouvi dizer que
 - `というわけだ` É por isso que/Essa é a razão para
 - `AというB` O/Um B chamado A.
+- `というより` Em vez de/Ao invés de/Mais X que Y.
+- <font size="5"><code>という<ruby>意<rt>い</rt>味<rt>み</rt></ruby>だ</code></font> Isso significa
+- `かというと・かといえば` O motivo de/A razão pela qual
+    - Usado com frases iniciadas por algum pronome interrogativo que indica motivo, como `どうして` ou `なぜ`.
+- `かというと・かといえば` Se eu dissesse que/Se me perguntar/Se eu tivesse que escolher
+    - Usado com frases iniciadas por algum pronome interrogativo, como `何で`, `何`, `どちら`, `誰` e `どの`.
+- <font size="5"><code>あっという<ruby>間<rt>ま</rt></ruby>に</code></font> Num piscar de olhos
+    - Literalmente "no intervalo de dizer um 'ah'".
 - `ごとに` Cada/A cada/Toda
     - Acontece todas as vezes, sem exceção
     - Sufixal
@@ -193,7 +203,6 @@
 - <font size="5"><code><ruby>代<rt>か</rt></ruby>わりに</code></font> Ao invés de/No lugar de/Em troca de
 - `できれば` Se possível
 - <font size="5"><code>の<ruby>紹<rt>しょう</rt>介<rt>かい</rt></ruby>で</code></font> Através de/Pela introdução de
-- <font size="5"><code>という<ruby>意<rt>い</rt>味<rt>み</rt></ruby>だ</code></font> Isso significa
 - `ただの` Nada além de/Apenas/Um simples
 - <font size="5"><code>その<ruby>他<rt>ほか</rt></ruby></code></font> E o resto/E os outros/Além de
     - Geralmente vem após a partícula `と`.
@@ -225,8 +234,6 @@
 - `ことがある` Tem vezes que/Às vezes
     - Usado com verbos e adjetivos no presente.
     - `こともある` Mas também tem vezes que
-- <font size="5"><code>あっという<ruby>間<rt>ま</rt></ruby>に</code></font> Num piscar de olhos
-    - Literalmente "no intervalo de dizer um 'ah'".
 - <font size="5"><code>に<ruby>合<rt>あ</rt></ruby>わせて</code></font> De acordo com
 - <font size="5"><code>に<ruby>合<rt>あ</rt></ruby>った</code></font> Que combina com
 - <font size="5"><code>その<ruby>結<rt>けっ</rt>果<rt>か</rt></ruby></code></font> Como resultado/Como consequência
@@ -238,6 +245,9 @@
 - `たとえ〜ても・たとえ〜でも` Supondo/Mesmo que seja o caso de
 - <font size="5"><code><ruby>訳<rt>わけ</rt></ruby>だ</code></font> Por isso/Por isso que/Então
 - <font size="5"><code><ruby>訳<rt>わけ</rt></ruby>ではない</code></font> Não é que/Não significa que/Não é como se
+    - Negação de uma conclusão.
+- `ないことはない` Não é que não
+    - Possibilidade parcial.
 - <font size="5"><code>と<ruby>同<rt>どう</rt>時<rt>じ</rt></ruby>に</code></font> Ao mesmo tempo/Ao mesmo tempo que
     - Substantivos e adjetivos-な se ligam utilizando `である`, porém é frequentemente omitido.
 - <font size="5"><code><ruby>関<rt>かん</rt>係<rt>けい</rt></ruby>がある</code></font> Ter relação (com)/Estar envolvido (com/em)
@@ -251,10 +261,6 @@
 - <font size="5"><code><ruby>構<rt>かま</rt></ruby>わない</code></font> Sem problema/Não importa/Não me importo
 - `からいうと・からいって・からいえば` Em termos de/Do ponto de vista de
     - Para usar com pessoas, costuma ser na forma <font size="5"><code>～の<ruby>立<rt>たち</rt>場<rt>ば</rt></ruby>からいうと</code></font> "posição", ou <font size="5"><code>～の<ruby>視<rt>し</rt>点<rt>てん</rt></ruby>からいうと</code></font> "ponto de vista".
-- `かというと・かといえば` O motivo de/A razão pela qual
-    - Usado com frases iniciadas por algum pronome interrogativo que indica motivo, como `どうして` ou `なぜ`.
-- `かというと・かといえば` Se eu dissesse que/Se me perguntar/Se eu tivesse que escolher
-    - Usado com frases iniciadas por algum pronome interrogativo, como `何で`, `何`, `どちら`, `誰` e `どの`.
 - `でいうと` Se dissermos que/Em termos de
     - Costuma ser utilizado com `に当たる` "ser equivalente".
 - <font size="5"><code><ruby>一<rt>ひと</rt>言<rt>こと</rt></ruby>で<ruby>言<rt>い</rt></ruby>うと</code></font> Em uma só palavra/Resumindo
@@ -264,17 +270,23 @@
 - `ことだから` Já que.../Como se trata de...
     - Vem depois da forma atributiva das palavras.
     - Indica uma justificativa.
-- `というより` Em vez de/Ao invés de/Mais X que Y.
 - `AはもちろんB` Não somente A, mas (também) B.
     - É bem formal.
 - <font size="5"><code>を<ruby>始<rt>はじ</rt></ruby>め</code></font> Não somente/Começando com
 - `まるで～ようだ・まるで～みたいだ` É como se fosse.../É como se estivesse...
 - `そこまで` Tão longe/Até esse ponto
-- <font size="5"><code>は<ruby>言<rt>い</rt></ruby>うまでもない</code></font> Nem é preciso dizer/É óbvio
+- <font size="5"><code><ruby>言<rt>い</rt></ruby>うまでもない</code></font> Nem é preciso dizer/É óbvio que
 - `わけにはいかない` Não pode ser que/Não poder arriscar que/Não poder se dar ao luxo de
 - `ことか` Só Deus sabe/Quão
     - Usado para indicar a magnitude de algo. Geralmente poético ou dramático.
 - `どうしても` Não importa o quê/Aconteça o que acontecer/De qualquer maneira/De todo jeito/A qualquer custo
+- <font size="5"><code>と<ruby>同<rt>おな</rt></ruby>じくらい</code></font> Quase o mesmo que/Praticamente igual a
+- <font size="5"><code>と<ruby>同<rt>おな</rt></ruby>で</code></font> Assim como/Igualzinho a
+- <font size="5"><code>と<ruby>違<rt>ちが</rt></ruby>って</code></font> Ao contrário de/Diferente de
+- <font size="5"><code>に<ruby>違<rt>ちが</rt></ruby>いない</code></font> Não há dúvidas de que
+- <font size="5"><code>に<ruby>限<rt>かぎ</rt></ruby>る</code></font> Não há nada melhor que
+- <font size="5"><code>とは<ruby>限<rt>かぎ</rt></ruby>らない</code></font> Não necessariamente/Não é garantido que
+- `そうもない` É bem improvável que/Não parece que
 
 ## Provérbios
 

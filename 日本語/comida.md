@@ -1,8 +1,11 @@
 # <ruby>食<rt>た</rt></ruby>べ<ruby>物<rt>もの</rt></ruby> - Comida
 
 - <font size="5"><code><ruby>食<rt>しょく</rt>品<rt>ひん</rt></ruby></code></font> Alimento/Produto alimentar
+    - Comida como produto. Geralmente acompanhado de outras palavras.
 - <font size="5"><code><ruby>食<rt>しょく</rt>料<rt>りょう</rt></ruby></code></font> Alimento/Mantimento
+    - Comida como recurso.
 - <font size="5"><code><ruby>食<rt>しょく</rt>料<rt>りょう</rt>品<rt>ひん</rt></ruby></code></font> Alimento/Mantimento
+    - Comida como compras.
 - <font size="5"><code><ruby>材<rt>ざい</rt>料<rt>りょう</rt></ruby></code></font> Ingrediente
 - `おかず` Acompanhamento
 - `まっちゃ` Broto de chá verde
@@ -135,6 +138,7 @@
 
 - <font size="5"><code><ruby>水<rt>みず</rt></ruby></code></font> Água
     - <font size="5"><code><ruby>飲<rt>の</rt></ruby>み<ruby>水<rt>みず</rt></ruby></code></font> Água potável
+        - <font size="5"><code><ruby>飲<rt>いん</rt>料<rt>りょう</rt>水<rt>すい</rt></ruby></code></font> Formal
     - <font size="5"><code><ruby>湯<rt>ゆ</rt></ruby></code></font> Água quente
         - <font size="5"><code>お<ruby>湯<rt>ゆ</rt></ruby></code></font> Teineigo
     - <font size="5"><code><ruby>冷<rt>ひ</rt></ruby>や</code></font> Água gelada

@@ -493,6 +493,9 @@
 - `Bâiller` Bocejar
 - `Hausser` Aumentar/Elevar
     - `Hausser les épaules` Dar de ombros
+- `Oser` Ousar
+- `Détartrer` Descalcificar/Desincrustar
+- `Rincer` Enxaguar
 
 ## -ir Verbes
 
@@ -758,7 +761,8 @@
 ## Les Verbes Défectueux - Verbos Defectivos
 
 - `Voici` Aqui está
-- `Voilà` Lá está
+- `Voilà` Aqui está/Lá está
+    - `Te voilá` Aí está você
 
 ## Impessoais
 

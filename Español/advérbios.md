@@ -112,9 +112,14 @@
 - `Por lo visto` Pelo visto
 - `De hecho` De fato/Na verdade
 - `De lo más/De los más` Extremamente/Do mais/Dos mais
+- `Asimismo` Além disso/De mesmo modo
+- `Teniendo en cuenta` Tendo em conta/Levando em consideração
+- `Por lo menos` Pelo menos
+- `Aun así` Mesmo assim
 
 ## De modo
 
+- `En concreto` Especificamente/Em particular/Em especial
 - `Inmediatamente` Imediatamente
 - `Rápidamente` Rapidamente
 - `Probablemente` Provavelmente

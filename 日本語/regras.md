@@ -155,8 +155,8 @@
 >[!NOTE]
 > **自立語 - Palavras com sentido léxico (possuem um significado)**</br>
 > **付属語 - Palavras com sentido gramático (ajudam na construção da frase)**</br>
-> **活用語 - Palavras conjugáveis**</br>
-> **非活用語 - Palavras não-conjugáveis**
+> **活用語 - Palavras conjugáveis; também chamadas de <font size="5"><code><ruby>用<rt>よう</rt>言<rt>げん</rt></ruby></code></font>**</br>
+> **非活用語 - Palavras não-conjugáveis; também chamadas de <font size="5"><code><ruby>体<rt>たい</rt>言<rt>げん</rt></ruby></code></font>**
 <!-- prettier-ignore-end -->
 
 ## Palavras dedutivas

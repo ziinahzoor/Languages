@@ -246,6 +246,7 @@
 - `Fregona` Esfregão/Mop 🚺
 - `Vacuna` Vacina
 - `Portada` Capa (de álbum, revista, jornal, livro)
+- `Grada` Degrau 🚺
 
 ## Abstratos
 
@@ -472,6 +473,7 @@
 - `Amenaza` Ameaça
 - `Obra maestra` Obra-prima
 - `Atasco` Obstrução/Trava/Congestionamento
+- `Titulación` Qualificação
 
 ### Sentimentos
 
@@ -520,6 +522,7 @@
     - `Motor`
     - `Rueda` Roda
     - `Neumático` Pneu
+    - `Todoterreno` 4x4
 - `Bicicleta`
     - `Bici`
 - `Motocicleta`
@@ -604,6 +607,7 @@
 - `Subasta` Leilão 🚺
 - `Rodaje` Gravação 🚹
 - `Doblaje` Dublagem 🚹
+- `Oposiciones` Concurso público 🚺
 
 ### Compras
 

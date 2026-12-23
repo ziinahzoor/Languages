@@ -55,7 +55,7 @@
 - `Soie` Seda
 - `Métal` Metal
 - `Verre` Vidro
-- `Paillette` Lantejoula/Glitter 🚺
+- `Paillette` Lantejoula/Paetê/Glitter 🚺
 - `Velours` Veludo
 - `Charbon` Carvão
 
@@ -108,7 +108,9 @@
 - `Cafetière` Cafeteira
 - `Poêle` Frigideira
 - `Casserole` Panela/Caçarola
+- `Bouilloire` Chaleira
 - `Batteur électrique` Batedeira 🚹
+- `Brasero` Braseiro
 
 ### La Salle de Bain - Banheiro
 
@@ -298,6 +300,10 @@
 - `Mouchoir` Lenço
 - `Trousse` Kit/Estojo 🚺
 - `Sac de couchage` Saco de dormir
+- `Tuyau` Tubo
+- `Marteau` Martelo
+- `Minuteur` Temporizador
+- `Sifflet` Apito
 
 ### Les Appareils Électriques et Électroniques - Elétricos e Eletrônicos
 
@@ -340,6 +346,7 @@
 - `Logiciel` Programa/Software
 - `Ordinateur` Computador
     - `Ordinateur portable` Laptop
+    - `Ordi` Abreviação
 - `Souris` Mouse 🚺
 - `Clavier` Teclado
 - `Moniteur` Monitor
@@ -903,6 +910,7 @@
 - `Reportage` Reportagem 🚹
 - `Vidéo` Vídeo 🚺
 - `Application` Aplicativo 🚺
+    - `Appli` Abreviação
 - `Yoga` Ioga
 - `Guerre` Guerra
 - `Accident` Acidente

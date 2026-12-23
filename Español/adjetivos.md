@@ -313,3 +313,5 @@
 - `Adicto` Viciado
 - `Atento` Atencioso
 - `Terco` Teimoso
+- `Patoso` Desajeitado/Desengonçado
+- `Frondoso` Frondoso/Arborizado/Exuberante

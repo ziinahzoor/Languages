@@ -14,6 +14,7 @@
 - `Si bien` Embora/Apesar de
 - `En cambio` Por outro lado
 - `Aunque` Embora/Mesmo que/Apesar/Ainda que
+- `Puesto que` Já que/Dado que
 
 ## Locuções conjuntivas
 

@@ -61,6 +61,7 @@
 - `Heroína`
 - `Inmobiliaria` Imobiliária
 - `Bailaor` Dançarino de flamenco
+- `Huésped` Hóspede
 
 ## Profissões
 

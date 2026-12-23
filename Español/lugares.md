@@ -106,6 +106,7 @@
 - `Ciudad` Cidade (City)
 - `Pueblo` Cidade (Town)
 - `Aldea` Aldeia
+- `Municipio` Município
 - `Escuela` Escola
 - `Colegio` Escola 🚹
     - Na Espanha se refere especificamente à escola primária.
@@ -214,3 +215,6 @@
 - `Chiringuito` Bar de praia/Quiosque/Barraca de praia 🚹
 - `Mesón` Taverna 🚹
 - `Taquilla` Bilheteria
+- `Acuífero` Aquífero
+- `Cauce` Leito/Canal (de rio)
+- `Marisma` Marisma/Pântano salgado 🚺

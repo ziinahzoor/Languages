@@ -178,6 +178,8 @@
 - <font size="5"><code><ruby>図<rt>ずう</rt>々<rt>ずう</rt></ruby>しい</code></font> Insolente/Descarado/Sem-vergonha
 - <font size="5"><code><ruby>頼<rt>たの</rt></ruby>もしい</code></font> Confiável
 - <font size="5"><code><ruby>頼<rt>たよ</rt></ruby>りない</code></font> Não-confiável
+- <font size="5"><code><ruby>苦<rt>くる</rt></ruby>しい</code></font> Doloroso
+- `とんでもない` Impensável/Inimaginável/Absurdo
 
 ## <ruby>形<rt>けい</rt>容<rt>よう</rt>動<rt>どう</rt>詞<rt>し</rt></ruby> - Adjetivos な
 
@@ -208,6 +210,7 @@
 - <font size="5"><code><ruby>無<rt>む</rt>駄<rt>だ</rt></ruby></code></font> Inútil/Fútil/Desperdiçador
 - `カラフル` Colorido
 - `ひさしぶり` Faz muito tempo
+- <font size="5"><code><ruby>重<rt>じゅう</rt>大<rt>だい</rt></ruby></code></font> Sério/Importante/Significativo
 - <font size="5"><code><ruby>真<rt>ま</rt>面<rt>じ</rt>目<rt>め</rt></ruby></code></font> Honesto/Sério
     - `マジ` Casual
     - Alguém que trabalha duro.
@@ -241,7 +244,7 @@
 - <font size="5"><code><ruby>貴<rt>き</rt>重<rt>ちょう</rt></ruby></code></font> Precioso/Valioso
 - <font size="5"><code><ruby>暇<rt>ひま</rt></ruby></code></font> Livre/Disponível/Desocupado
 - <font size="5"><code><ruby>自<rt>じ</rt>由<rt>ゆう</rt></ruby></code></font> Livre (de liberdade)
-- <font size="5"><code><ruby>嫌<rt>いや</rt></ruby></code></font> Desgostável/Não querível/Relutante
+- <font size="5"><code><ruby>嫌<rt>いや</rt></ruby></code></font> Desagradável/Desgostável/Não querível/Relutante
     - É mais utilizado com situações.
 - <font size="5"><code><ruby>上手<rt>じょうず</rt></ruby></code></font> Hábil/Habilidoso/Bom em
     - `うまい` Casual `い`
@@ -293,7 +296,7 @@
 - <font size="5"><code><ruby>別<rt>べつ</rt></ruby></code></font> Diferente/Distinto
 - <font size="5"><code><ruby>別<rt>べつ</rt>々<rt>べつ</rt></ruby></code></font> Separado
 - <font size="5"><code><ruby>特<rt>とく</rt>別<rt>べつ</rt></ruby></code></font> Especial
-- <font size="5"><code><ruby>急<rt>きゅう</rt></ruby></code></font> Súbito/Urgente/Íngreme
+- <font size="5"><code><ruby>急<rt>きゅう</rt></ruby></code></font> Súbito/Abrupto/Urgente/Íngreme
 - <font size="5"><code><ruby>急<rt>きゅう</rt>激<rt>げき</rt></ruby></code></font> Drástico/Súbito/Abrupto
 - <font size="5"><code><ruby>結<rt>けっ</rt>構<rt>こう</rt></ruby></code></font> Legal/Agradável/Esplêndido
     - Indica que algo é suficiente, satisfatório.
@@ -348,6 +351,11 @@
 - <font size="5"><code><ruby>上<rt>じょう</rt>品<rt>ひん</rt></ruby></code></font> Elegante/Refinado
 - <font size="5"><code><ruby>不<rt>ふ</rt>注<rt>ちゅう</rt>意<rt>い</rt></ruby></code></font> Desatento/Descuidado
 - <font size="5"><code><ruby>順<rt>じゅん</rt>調<rt>ちょう</rt></ruby></code></font> Favorável/Suave
+- <font size="5"><code><ruby>直<rt>ちょく</rt>接<rt>せつ</rt></ruby></code></font> Direto/Imediato/Pessoal
+- <font size="5"><code><ruby>主<rt>しゅ</rt>要<rt>よう</rt></ruby></code></font> Principal/Primário
+- <font size="5"><code><ruby>正<rt>せい</rt>式<rt>しき</rt></ruby></code></font> Oficial
+- <font size="5"><code><ruby>確<rt>かく</rt>実<rt>じつ</rt></ruby></code></font> Garantido/Infalível/Confiável
+- `わがまま` Egoísta
 
 ## Adjetivos たる
 
@@ -410,6 +418,9 @@
 - <font size="5"><code><ruby>大<rt>たい</rt></ruby>した</code></font> Grande coisa/Considerável/Significativo
 - <font size="5"><code><ruby>単<rt>たん</rt></ruby>なる</code></font> Mero
     - Costuma ser usado em contextos negativos.
+- <font size="5"><code><ruby>大<rt>たい</rt></ruby>した</code></font> Sério/Importante/Considerável
+- `ちゃんとした` Apropriado/Decente
+- `きちんとした` Meticuloso/Detalhado
 
 ## Adjetivos-verbo
 
@@ -422,6 +433,7 @@
     - <font size="5"><code><ruby>大<rt>だい</rt>好<rt>す</rt>き</ruby></code></font> Amável (Amar) `な`
     - Também pode significar "preferível/preferido". "Preferido" também pode ser representado pelo substantivo <font size="5"><code>お<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>り</code></font> (Teineigo), que possui uma nuance de ser algo mais especial.
 - <font size="5"><code><ruby>嫌<rt>きら</rt>い</ruby></code></font> Desgostável/Odiável (Desgostar) `な`
+    - <font size="5"><code><ruby>大<rt>だい</rt>嫌<rt>きら</rt>い</ruby></code></font> Detestável `な`
     - É mais utilizado com objetos e pessoas.
     - Tem uma conotação mais forte que `嫌`.
 - <font size="5"><code><ruby>痛<rt>い</rt>たい</ruby></code></font> Doloroso/Vergonhoso (Doer)

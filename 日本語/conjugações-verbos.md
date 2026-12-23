@@ -199,8 +199,9 @@
 <h3 id="var_causativo-passiva"><ruby>使<rt>し</rt>役<rt>えき</rt>受<rt>うけ</rt>身<rt>み</rt>形<rt>けい</rt></ruby> - Forma causativo-passiva (せられる)</h3>
 
 - `させられる` para verbos ichidan.
+    - Verbos godan, exceto os terminados em `す`, podem ser abreviados de `せられる` → `される`. Ex.: `書かせられる` → `書かされる`.
 - Junção da forma passiva à forma causativa, o que significa "ser feito a fazer algo".
-- A pessoa forçada é o sujeito da frase e a pessoa que força é objeto indireto.
+- A pessoa forçada é o sujeito da frase e a pessoa que força é objeto indireto. Ou seja, as partículas se invertem em relação à forma causativa.
 
 ---
 
@@ -528,6 +529,11 @@
 <h4>う/よう + と<ruby>思<rt>おも</rt></ruby>う - Forma de pensamento</h4>
 
 - Indica que você acha que vai fazer algo. Ex.: `帰ろうと思う` "Acho que vou voltar pra casa".
+
+<h4>う/よう + とする - Forma de tentativa</h4>
+
+- Indica que houve uma tentativa de realizar uma ação. Ex.: `帰ろうとした` "Tentei voltar pra casa".
+- Diferente da forma `てみる`, que indica uma tentativa de fazer algo para ver o resultado, a forma `う/よう + とする` indica que houve uma tentativa de realizar a ação em si, com a possibilidade implícita de falhar.
 
 <h4>う/よう + としない - Forma de má vontade</h4>
 

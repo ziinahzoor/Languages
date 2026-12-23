@@ -44,6 +44,25 @@
 - `Estar como una cabra` Ser louco/Estar louco/Estar maluco
 - `Estar como un toro` Ser forte/Estar forte
 - `Ser un rata` Ser pão-duro/Ser mão-de-vaca
+- `Si me dan a elegir` Se eu puder escolher/Se eu pudesse escolher
+- `¡Y que lo digas!` Nem me fale!
+- `No cabe duda de que` Não há dúvida de que
+- `¡De eso nada!` Nada disso!/De jeito nenhum!
+- `¡Venga ya!` Fala sério!/Não acredito!
+- `¡Y tanto!` Pode crer!/E como!
+- `Siempre que no` Desde que não/Contanto que não
+- `Ni pensarlo` Nem pensar
+- `Com miras a` Visando
+- `No sea que/No vaya a ser que` Para o caso de/Para que não/Vai que
+- `Huir de los patrones` Fugir dos padrões
+- `Lo que pasa es que` O que acontece é que
+- `Ponérselo los pelos de punta` Ficar arrepiado/Ficar com os cabelos em pé
+- `De justicia` Justo
+- `¡Lo que hay que oír!` É cada uma que a gente escuta!
+- `A mi juicio` Na minha opinião
+- `Colgar las botas` Pendurar as chuteiras
+- `Cueste lo que cueste` Custe o que custar
+- `Hagan lo que hagan` Façam o que fizerem
 
 ## Gírias
 

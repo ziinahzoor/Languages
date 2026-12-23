@@ -37,11 +37,11 @@
 - <font size="5"><code><ruby>真<rt>ま</rt>夜<rt>よ</rt>中<rt>なか</rt></ruby></code></font> Meia-noite
 - <font size="5"><code><ruby>夜<rt>よ</rt>中<rt>なか</rt></ruby></code></font> Madrugada
 - <font size="5"><code><ruby>夜<rt>よ</rt>明<rt>あ</rt></ruby>け</code></font> Amanhecer/Alvorecer
-- <font size="5"><code><ruby>朝<rt>あさ</rt>日<rt>ひ</rt></ruby></code></font> Nascer do Sol
+- <font size="5"><code><ruby>日<rt>ひ</rt></ruby>の<ruby>出<rt>で</rt></ruby></code></font> Nascer do Sol
 - <font size="5"><code><ruby>早<rt>そう</rt>朝<rt>ちょう</rt></ruby></code></font> Cedo de manhã
-- <font size="5"><code><ruby>朝<rt>あさ</rt></ruby>・<ruby>日<rt>ひ</rt></ruby>の<ruby>出<rt>で</rt></ruby></code></font> Manhã
+- <font size="5"><code><ruby>朝<rt>あさ</rt></ruby></code></font> Manhã
     - Se refere ao início da manhã ou a manhã em si.
-- <font size="5"><code><ruby>午<rt>ご</rt>前<rt>ぜん</rt>中<rt>ちゅう</rt></ruby></code></font> (Na) manhã
+- <font size="5"><code><ruby>午<rt>ご</rt>前<rt>ぜん</rt>中<rt>ちゅう</rt></ruby></code></font> (De/Na) manhã
     - Se refere ao período antes de meio-dia ou "durante a manhã".
 - <font size="5"><code><ruby>昼<rt>ひる</rt></ruby></code></font> Dia (Período antes da noite)/Meio dia
     - Mais comum como meio-dia.
@@ -144,7 +144,7 @@
 - <font size="5"><code><ruby>昔<rt>むかし</rt></ruby></code></font> Velhos tempos
     - Mais nostálgico, sentimental e pessoal.
 - <font size="5"><code>この<ruby>頃<rt>ごろ</rt></ruby></code></font> Hoje em dia/Esses dias
-- `これから` Daqui pra frente/De agora em diante
+- `これから` Agora mesmo/Daqui pra frente/De agora em diante
 - <font size="5"><code><ruby>今<rt>こん</rt>後<rt>ご</rt></ruby></code></font> De agora em diante
 - <font size="5"><code><ruby>前<rt>ぜん</rt>回<rt>かい</rt></ruby></code></font> Da última vez
 - <font size="5"><code><ruby>次<rt>じ</rt>回<rt>かい</rt></ruby></code></font> Da próxima vez
@@ -171,7 +171,8 @@
 - <font size="5"><code><ruby>昼<rt>ひる</rt>寝<rt>ね</rt></ruby></code></font> Soneca da tarde/Siesta
 - `さいご` Último
 - <font size="5"><code><ruby>暇<rt>ひま</rt></ruby>な<ruby>時<rt>とき</rt></ruby>・<ruby>暇<rt>ひま</rt></ruby></code></font> Tempo livre
-- <font size="5"><code><ruby>瞬<rt>しゅん</rt>間<rt>かん</rt></ruby></code></font> Momento/Instante
+- <font size="5"><code><ruby>一<rt>いっ</rt>瞬<rt>しゅん</rt></ruby></code></font> Momento/Instante (tempo curto)
+- <font size="5"><code><ruby>瞬<rt>しゅん</rt>間<rt>かん</rt></ruby></code></font> Momento/Instante (exato)
 - <font size="5"><code><ruby>時<rt>とき</rt></ruby></code></font> Momento/Ocasião/Quando
     - Muito utilizado para indicar "quando/naquele momento". Com substantivos, trivialmente necessita da partícula `の`.
     - Quando escrito em kanji, geralmente indica um momento. Quando escrito em kana, geralmente se refere a uma situação.
@@ -187,6 +188,7 @@
 - <font size="5"><code><ruby>一<rt>いっ</rt>生<rt>しょう</rt></ruby></code></font> A vida inteira
 - <font size="5"><code><ruby>長<rt>なが</rt>年<rt>ねん</rt></ruby></code></font> Muito tempo
 - <font size="5"><code><ruby>日<rt>にち</rt>常<rt>じょう</rt></ruby></code></font> Diário/Rotineiro/Ordinário
+- <font size="5"><code><ruby>日<rt>にっ</rt>数<rt>すう</rt></ruby></code></font> Alguns dias
 
 ## <ruby>月<rt>つき</rt></ruby> - Meses
 
@@ -257,6 +259,7 @@
 - <font size="5"><code><ruby>母<rt>はは</rt></ruby>の<ruby>日<rt>ひ</rt></ruby></code></font> Dia das mães (Segundo domingo de Maio)
 - <font size="5"><code><ruby>父<rt>ちち</rt></ruby>の<ruby>日<rt>ひ</rt></ruby></code></font> Dia dos pais (Terceiro domingo de Junho)
 - `クリスマス` Natal
+- <font size="5"><code><ruby>年<rt>ねん</rt>末<rt>まつ</rt></ruby></code></font> Fim de ano
 
 ## <ruby>和<rt>わ</rt>暦<rt>れき</rt></ruby> - O Calendário Japonês
 

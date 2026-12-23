@@ -181,6 +181,7 @@
 
 - Indica que a ação foi feita com antecedência, em preparação ou antecipação a alguma coisa, seja para facilitar, prevenir ou por qualquer outro motivo, como a construção "deixar feito" ou "fazer de antemão".
 - Em mangás e programas de TV costuma ser abreviado para `とく` e `どく`.
+- Costuma ser bastante utilizada em tarefas, principalmente ao solicitar que alguém faça algo para você, como "Faça isso para mim".
 
 <h2 id="var_sequencial">Forma て+から - Sequencial</h2>
 
@@ -193,7 +194,8 @@
 - Indica que algo foi feito acidentalmente ou de forma não-intencional, como a construção "acabar fazendo".
 - Também indica que uma ação foi feita completamente. As funções só podem ser diferenciadas pelo contexto.
 - Se colocarmos em um sentido único, é dizer que algo chegou em um ponto em que não é possível voltar atrás, mesmo que seja algo temporário.
-    - Ou seja, similar ao "ficou" do português. Ex.: `彼は恐怖で青くなってしまった` "Ele ficou (completamente ou não intencionalmente) azul de medo".
+    - Ou seja, similar ao "ficou" ou ao "acabar [verbo]" do português. Ex.: `彼は恐怖で青くなってしまった` "Ele ficou (completamente ou não intencionalmente) azul de medo".
+    - No presente ou volitivo, tem mais o sentido de "terminar de [verbo]".
 - `しまう` é um verbo que significa "terminar" ou "acabar".
 - Pode ser abreviada para `ちゃう` (て) ou `じゃう` (で).
 

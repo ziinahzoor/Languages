@@ -92,6 +92,9 @@
 - Abreviar `です` para `っす`
 - Abreviar a forma `ている` para `てる`.
 - Usar `って` ao invés de `は`.
+    - Originalmente vem de `という`.
+- `という` pode ser abreviado para `っていう`, `って`, ou mais casualmente e masculino `っつう・つ`.
+    - Note que as abreviações não costumam ser utilizadas para construções gramaticais.
 
 ## Linguagem formal e linguagem polida
 

@@ -278,7 +278,7 @@
     - É na verdade um prefixo.
     - Mais utilizado com kanjis compostos e palavras em katakana.
     - Seu uso mais comum é para identificar itens que fazem parte de uma sequência.
-    - <font size="5"><code><ruby>各<rt>おの</rt>々</ruby></code></font> Cada um
+    - <font size="5"><code><ruby>各<rt>おの</rt>々<rt>おの</rt></ruby></code></font> Cada um
         - Usado primariamente com pessoas.
 
 ## Possessivos

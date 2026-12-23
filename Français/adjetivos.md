@@ -307,6 +307,7 @@
     - Também é uma gíria para "astuto", "esperto" ou "sagaz".
 - `Poli` Educado
 - `Sensé` Sensato
+- `Sage` Comportado/Modesto/Casto
 
 ## Gosto
 
@@ -464,6 +465,7 @@
 - `Décevant` Decepcionante
 - `En sueur` Suando
 - `Dans tous ses états` Agitado/Em pânico
+- `Grognon` Grunhido/Mau-humorado
 
 ## Qualidade
 
