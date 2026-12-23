@@ -98,7 +98,7 @@
 
 - `Χόλ` Salão/Saguão ✴️
 - `Διάδρομος` Corredor
-- `Pόδα` Roda
+- `Ρόδα` Roda
 - `Δωμάτιο` Quarto/Cômodo ✴️
 - `Υπνοδωμάτιο` Quarto ✴️
 - `Κουζίνα` Cozinha

@@ -156,7 +156,7 @@
 - `Μιλάω` Falar
 - `Φοράω` Vestir
 - `Αγαπάω` Amar
-- `Kολυμπάω` Nadar
+- `Κολυμπάω` Nadar
 - `Περπατάω` Andar
 - `Πάω` Ir (Forma alternativa)
 - `Τραγουδάω` Cantar
@@ -172,7 +172,7 @@
 - `Πουλάω` Vender
     - `Πωλώ` Mais usado em propagandas
 - `Πονάω` Doer
-- `Kρατάω` Segurar
+- `Κρατάω` Segurar
 - `Περνάω` Passar/Atravessar/Cruzar
     - Também usado como "confundir".
 - `Συναντάω` Encontrar/Conhecer
@@ -181,14 +181,14 @@
 - `Φιλάω` Beijar
 - `Γεννάω` Parir/Dar a luz
 - `Χτυπάω` Acertar/Bater/Machucar-se
-    - `Kτυπάω` Formal
+    - `Κτυπάω` Formal
 
 ## Verbos -ώ
 
 - `Μπορώ` Poder
     - `Μπορεί` Terceira pessoa do singular usada pro impessoal "talvez".
 - `Χρησιμοποιώ` Usar
-- `Kαλώ` Chamar
+- `Καλώ` Chamar
 - `Ευχαριστώ` Agradecer
 - `Εννοώ` Significar (elaboração)
 - `Προσπαθώ` Tentar
@@ -221,7 +221,7 @@
 - `Φαντάζομαι` Imaginar
     - Não é exatamente depoente pois possui uma forma ativa, porém ela tem outro sentido.
 - `Επισκέπτομαι` Visitar
-- `Kάθομαι` Sentar
+- `Κάθομαι` Sentar
 - `Αρνούμαι` Negar/Recusar
 - `Σκέφτομαι` Pensar/Ponderar
     - `Σκέπτομαι` Forma alternativa

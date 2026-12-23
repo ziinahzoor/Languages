@@ -46,7 +46,7 @@
 - `Κουρασμένος` Cansado
 - `Καλός` Bom
 - `Ωραίος` Bom/Agradável/Bonito
-- `Kακός` Ruim/Mau
+- `Κακός` Ruim/Mau
 - `Υπέροχος` Maravilhoso
 - `Εξαιρετικός` Excelente
 - `Γενικός` Geral

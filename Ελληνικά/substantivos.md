@@ -229,7 +229,7 @@
 ## Transporte
 
 - `Ταξί` Táxi ✴️
-- `Pόδα` Roda
+- `Ρόδα` Roda
 - `Στόλος` Frota naval 🚹
 
 ## Linguagens

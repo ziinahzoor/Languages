@@ -77,7 +77,7 @@
 - As formas femininas costumam terminar em `-η` e `-α`.
 - As formas neutras costumam terminar em `-ο`, `-ύ`, `-ί` e `-ικο`.
 
-## Οι Πτώσειç και ο Πληθυντικός - Casos 🚺 e Plural
+## Οι Πτώσεις και ο Πληθυντικός - Casos 🚺 e Plural
 
 - Existem 4 casos. As terminações seguem a tabela:
 
@@ -185,18 +185,18 @@
     <tr>
         <th rowspan="3">Singular</th>
         <th>Nominativo</th>
-        <td rowspan="2">τo</td>
+        <td rowspan="2">το</td>
         <td>ο</td>
         <td>η</td>
     </tr>
     <tr>
         <th>Acusativo</th>
-        <td>τoν</td>
+        <td>τον</td>
         <td>τη(ν)</td>
     </tr>
     <tr>
         <th>Genitivo</th>
-        <td colspan="2">τoυ</td>
+        <td colspan="2">του</td>
         <td>της</td>
     </tr>
     <tr>
@@ -207,7 +207,7 @@
     </tr>
     <tr>
         <th>Acusativo</th>
-        <td>τoυς</td>
+        <td>τους</td>
         <td>τις</td>
     </tr>
     <tr>
@@ -245,7 +245,7 @@
     </tr>
     <tr>
         <th>Genitivo</th>
-        <td colspan="2">ένóς</td>
+        <td colspan="2">ένός</td>
         <td rowspan="2">μίας/μιας</td>
     </tr>
 </table>

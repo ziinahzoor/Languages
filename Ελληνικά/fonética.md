@@ -9,9 +9,9 @@
 - É utilizado em uma das três últimas sílabas da palavra.
     - Não é usado em palavras monossilábicas, com exceção de `ή`, `μού` e algumas outras em que o acento diferencia de outra palavra.
     - Também não é usado em palavras capitalizadas.
-- Quando a o pronome genitivo enclítico vem após alguma palavra proparoxítona, a última sílaba desta palavra também deve receber acento. Ex.: `O δάσκαλόç μου` "Meu professor".
-    - Quando isso ocorre, a palavra e o pronome costumam ser pronunciados como uma única palavra: `"δάσκαλόçμου"`
-- Quando um pronome pessoal é utilizado em uma posição que pode ser confundido com um adjetivo possessivo, é utilizado um acento no pronome para diferenciação. Ex.: `Ο δάσκαλόç μου είπε` "MEU professor disse"/ `Ο δάσκαλόç μού είπε` "O professor ME disse".
+- Quando a o pronome genitivo enclítico vem após alguma palavra proparoxítona, a última sílaba desta palavra também deve receber acento. Ex.: `Ο δάσκαλός μου` "Meu professor".
+    - Quando isso ocorre, a palavra e o pronome costumam ser pronunciados como uma única palavra: `"δάσκαλόςμου"`
+- Quando um pronome pessoal é utilizado em uma posição que pode ser confundido com um adjetivo possessivo, é utilizado um acento no pronome para diferenciação. Ex.: `Ο δάσκαλός μου είπε` "MEU professor disse"/ `Ο δάσκαλός μού είπε` "O professor ME disse".
 
 ## Sons
 
