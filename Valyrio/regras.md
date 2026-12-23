@@ -39,7 +39,7 @@
     </tr>
     <tr>
         <th>Verbos</th>
-        <td>Conjugados em tempo, pessoa e voz; Terminam em <code>-gon</code> ou <code>-agon</code></td>
+        <td>Conjugados em pessoa, número, tempo, aspecto, modo e voz; Terminam em <code>-gon</code> ou <code>-agon</code></td>
     </tr>
     <tr>
         <th>Cópula</th>
@@ -64,10 +64,10 @@
     - Na forma em que precede, no dativo e locativo perde o `-t`, exceto se a próxima palavra começar com vogal. No instrumental e comitativo perde-se a última vogal ou sílaba.
 - Alguns substantivos em sua forma instrumental podem preceder outros substantivos, atuando como adjetivos. Porém, eles não concordam em gênero e número com os substantivos que modificam.
 - Existem duas classes de verbos: final-vogal (terminados em `-gon`) e final-consoante (terminados em `-agon`).
-- Não existe palavra pra "e", geralmente se alonga a última vogal da lista, colocando a tonicidade na sua sílaba.
+- Não existe palavra para "e" entre substantivos (`se` liga apenas orações). Geralmente se alonga a última vogal da lista, colocando a tonicidade na sua sílaba.
 - Geralmente a sílaba tônica é a penúltima. Às vezes é a antepenúltima.
 - `hr` não é uma combinação válida em Valiriano.
-- Ao contrário das línguas românticas, a generalização geralmente é feita pelo feminino: `muña` (mãe) → `muñar` (pais)
+- Ao contrário das línguas românicas, a generalização geralmente é feita pelo feminino: `muña` (mãe) → `muñar` (pais)
 - Para formar a negação, basta usar o verbo no subjuntivo + `daor`.
 - O causativo é formado pelo verbo `sahagon`.
 - Para locuções verbais, o verbo auxiliar vem primeiro (no infinitivo) e o principal por último (conjugado).
@@ -102,21 +102,21 @@
 - No plural, dobra-se a última consoante e a última vogal se torna `-i`.
 - Também existe o instrumental-passivo. Veja nas [conjugações](conjugações.md#instrumental-passivo).
 
-## Comitativo
+### Comitativo
 
 - Funciona como o instrumental, mas para coisas animadas.
-- Adiciona-se `-m` (maioria dos substantivos) ou `-m` (terceira declensão ou vogal-tema `o`) ao genitivo, e então adiciona-se a vogal tema.
+- Adiciona-se `-m` (maioria dos substantivos) ou `-m` (terceira declinação ou vogal-tema `o`) ao genitivo, e então adiciona-se a vogal tema.
     - Se o genitivo termina em `-io`, no comitativo se torna `ȳ`.
 - O plural é igual ao instrumental.
 
-## Declensões
+## Declinações
 
-- Primeira declensão `a`: Substantivos terminados em `-a` e `-ar`.
-- Segunda declensão `y`: Substantivos terminados em `-y` e `-ys`.
-- Terceira declensão `o`: Substantivos terminados em `-o`, `-os`, `-on` e `-or`.
-- Quarta declensão `e`: Substantivos terminados em `-e`, `-es` e `-en`.
-- Quinta declensão `i`: Substantivos terminados em `-i`, `-is` e `-ir`.
-- Sexta declensão: Palavras estrangeiras, coletivos e paucais reanalisados. São sempre lunares.
+- Primeira declinação `a`: Substantivos terminados em `-a` e `-ar`.
+- Segunda declinação `y`: Substantivos terminados em `-y` e `-ys`.
+- Terceira declinação `o`: Substantivos terminados em `-o`, `-os`, `-on` e `-or`.
+- Quarta declinação `e`: Substantivos terminados em `-e`, `-es` e `-en`.
+- Quinta declinação `i`: Substantivos terminados em `-i`, `-is` e `-ir`.
+- Sexta declinação: Palavras estrangeiras, coletivos e paucais reanalisados. São sempre lunares.
 
 ## Transformações, Contrações e Elisões
 
@@ -128,7 +128,7 @@
 - `nr` → `dr` (alonga-se a última vogal)
 - `mr` → `br` (alonga-se a última vogal)
 
-#### Contrações da terceira declensão
+#### Contrações da terceira declinação
 
 - `hos` → `s`
 - `kos` → `ks`
@@ -172,7 +172,7 @@
 
 ## Baixo Valiriano ou Valiriano Bastardo
 
-**São dialetos falado em Essos, derivados do Alto Valiriano.**
+**São dialetos falados em Essos, derivados do Alto Valiriano.**
 
 ### Valiriano Astapori
 

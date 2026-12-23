@@ -90,7 +90,7 @@
 | Jeme     | -ilēt      |
 | Pōnta    | -ilis      |
 
-- Para raízes terminadas em vogais o primeiro `i` da conjungação substitui a vogal e se transforma conforme ela:
+- Para raízes terminadas em vogais o primeiro `i` da conjugação substitui a vogal e se transforma conforme ela:
     - `-a`, `-o` → `-ē`
     - `-e`, `-i`, `-u` → `-ī`
 
@@ -105,10 +105,10 @@
 | Jeme     | -ilāt      |
 | Pōnta    | -ilzi      |
 
-- Para raízes terminadas em vogais o primeiro `i` da conjungação substitui a vogal e se transforma conforme ela:
+- Para raízes terminadas em vogais o primeiro `i` da conjugação substitui a vogal e se transforma conforme ela:
     - `-a`, `-o` → `-ē`
     - `-e`, `-i`, `-u` → `-ī`
-- Para o verbo `sagon`, a raíz no futuro é `kes-`
+- Para o verbo `sagon`, a raiz no futuro é `kes-`
 
 ---
 
@@ -131,7 +131,7 @@
 | -------- | ---------- |
 | Nyke     | -ton       |
 | Ao       | -tō        |
-| Ziry/Ūja | -tos,      |
+| Ziry/Ūja | -tos       |
 | Īlon     | -toty      |
 | Jeme     | -tōt       |
 | Pōnta    | -tosy      |
@@ -175,7 +175,7 @@
 > ◆ Vogal-tema alongada.
 
 - Para comandos negativos, usa-se o infinitivo + `daor`.
-- Para comandos para referentes que não estão na segunda pessoa, usa-se o vocativo de quem-se está dando o comando (também vale para os pronomes) + infinitivo. Para o negativo basta acrescentar `daor`.
+- Para comandos para referentes que não estão na segunda pessoa, usa-se o vocativo de quem se está dando o comando (também vale para os pronomes) + infinitivo. Para o negativo basta acrescentar `daor`.
     - Tal construção funciona como o volitivo.
 
 ---
@@ -210,7 +210,7 @@
 
 ### Oblíquo-aplicativo
 
-- É um marcador de valência: Tranforma um objeto indireto em objeto direto.
+- É um marcador de valência: Transforma um objeto indireto em objeto direto.
 - Prefixa-se `i-` ou `j-` ao verbo.
     - As regras não são claras quanto a qual utilizar.
 - Prefixos adicionais (vêm antes dos prefixos oblíquo-aplicativos):

@@ -1,6 +1,6 @@
 # De Gênero
 
-\*\*As palavras em Alto Valiriano se dividem em quatro gêneros: Lunar, Solar, Aquático e Terrestre.
+**As palavras em Alto Valiriano se dividem em quatro gêneros: Lunar, Solar, Aquático e Terrestre.**
 
 | Gênero | `🌙`  | `☀️`  | `🌱` | `🌊` |
 | ------ | ----- | ----- | ---- | ---- |
@@ -14,7 +14,7 @@
 - Geralmente associada a coisas envolvendo humanos.
 - Palavras terminadas em `-illa` são aquáticas, não lunares.
 
-## ☀️ Vēzenkon qorgror - Solar
+## ☀️ Vēzenkon qogror - Solar
 
 - Terminam em `-s` ou `-z`.
 - Acusativo é similar ao lunar.
@@ -23,7 +23,7 @@
 
 ## 🌱 Tegōñior qogror - Terrestre
 
-- Terminam em `-n` e aceita `o` Como vogal-tema.
+- Terminam em `-n` e aceitam `o` como vogal-tema.
 - Terminam em `-a` no plural.
 - Nominativo e acusativo são iguais.
 - Classe mais simples.
