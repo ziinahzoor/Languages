@@ -1,4 +1,4 @@
-# Fraser - Frases
+# Frases
 
 - `Tack` Obrigado/Por favor
     - `Tack så mycket` Muito obrigado

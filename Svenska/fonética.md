@@ -1,4 +1,4 @@
-# Fonetik og Fonologi - Fonética e Fonologia
+# Fonética e Fonologia
 
 - `å` [oː]
 - `ä` [æ/ɛ]

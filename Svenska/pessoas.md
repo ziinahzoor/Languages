@@ -1,4 +1,4 @@
-# Folket - Pessoas ✴️
+# Människorna - Pessoas
 
 - `Skådespelare` Ator
 - `Chef` Chefe

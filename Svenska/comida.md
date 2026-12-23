@@ -9,7 +9,7 @@
 - `Sallad` Salada
 - `Ris` Arroz ✴️
 
-## Drycken - Bebidas
+## Dryckerna - Bebidas
 
 - `Vatten` Água ✴️
 - `Kaffe` Café
