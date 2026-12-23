@@ -3,11 +3,11 @@
 <table>
 	<tr>
 		<th>Estrutura</th>
-		<td>SVO</td>
+		<td>V2: Geralmente SVO</td>
 	</tr>
 	<tr>
 		<th>Caracteres especiais</th>
-		<td>æ, ø, å, ä, ö</td>
+		<td>å, ä, ö</td>
 	</tr>
 	<tr>
 		<th>Pronomes</th>
@@ -39,7 +39,7 @@
 	</tr>
 	<tr>
 		<th>Verbos</th>
-		<td>Conjugados apenas em tempo; Terminam em <code>-a</code>, <code>-e</code> ou <code>-i</code></td>
+		<td>Conjugados em tempo, modo e voz, mas não em pessoa; Terminam geralmente em <code>-a</code> (verbos curtos terminam em outra vogal: <code>bo</code>, <code>gå</code>, <code>se</code>)</td>
 	</tr>
 	<tr>
 		<th>Cópula</th>
@@ -51,13 +51,16 @@
 	</tr>
 	<tr>
 		<th>Tempos verbais</th>
-		<td>2: Presente e pretérito</td>
+		<td>2: Presente e pretérito (o futuro e os tempos compostos usam auxiliares)</td>
 	</tr>
 	<tr>
 		<th>Vozes verbais</th>
 		<td>2: Ativa e passiva</td>
 	</tr>
 </table>
+
+- Perguntas são feitas invertendo o verbo e o sujeito: `Du är` → `Är du?`.
+- A negação `inte` vem depois do verbo na oração principal, mas antes dele na oração subordinada.
 
 ## Genusen - Gênero ✴️
 
@@ -92,7 +95,7 @@
 
 #### Dubbel bestämdhet - Dupla determinação
 
-**Artigos definidos usados quando o substantivo é qualificado por um adjetivo ou numeral. São usados antes do determinante.**
+**Artigos definidos usados quando o substantivo é qualificado por um adjetivo ou numeral. Vêm antes do adjetivo, e o substantivo continua com o sufixo definido: `den stora bilen` "o carro grande".**
 
 - `Den` Singular comum
 - `Det` Singular neutro

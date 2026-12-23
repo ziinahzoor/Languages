@@ -1,11 +1,18 @@
 # Fonética e Fonologia
 
-- `å` [oː]
+## Sons
+
+- `a` [ɑː] ou [a]
+- `e` [eː] ou [ɛ]
+- `i` [iː] ou [ɪ]
+- `o` [uː] ou [ɔ]
+- `u` [ʉː] ou [ɵ]
+- `å` [oː] ou [ɔ]
 - `ä` [æ/ɛ]
 - `ö` [œ/ø]
 - `y` [ʏ/y]
 - `kj` [ɕ]
-- `tj` [tɕ]
+- `tj` [ɕ]
 - `rd` [ɖ]
 - `rl` [ɭ]
 - `rn` [ɳ]
@@ -15,9 +22,9 @@
 - `sk` [ɧ] (Antes de "e", "i", "y", "ä" e "ö")
 - `sch` [ɧ/ʃ]
 - `skj` [ɧ/ʃ]
-- `stj` [ʃ]
-- `ti` [ʃ]
-- `si` [ʃ]
+- `stj` [ɧ]
+- `ti` [ɧ] em `-tion`
+- `si` [ɧ] em `-sion`
 - `j` [j]
 - `dj` [j]
 - `gj` [j]
@@ -26,3 +33,4 @@
 - `g` [j] (Antes de "e", "i", "y", "ä" e "ö")
 - `k` [ɕ] (Antes de "e", "i", "y", "ä" e "ö")
 - `ng` [ŋ]
+- `r` [r] ou [ʁ] (sul da Suécia)
