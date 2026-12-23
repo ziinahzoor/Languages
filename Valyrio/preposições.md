@@ -1,6 +1,6 @@
 # Preposições
 
-- `Va` Em direção a/Até (Towards/Up to)
+- `Va` Em direção a/Até
     - Complemento geralmente está no locativo.
 - `Hen` De (Lugar de origem de algo)/Por causa de
     - Complemento geralmente está no locativo.

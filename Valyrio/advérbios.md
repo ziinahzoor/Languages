@@ -11,7 +11,7 @@
 - `Issa` Sim
 - `Daor` Não
 - `Sȳrī` Bem
-- `Skorȳso` Por que/Por que/Porque
+- `Skorȳso` Por que/Porque
 - `Drīvose` Na verdade
 - `Arlī` De novo
 - `Drējī` Realmente/Verdadeiramente/Muito (Intensidade)

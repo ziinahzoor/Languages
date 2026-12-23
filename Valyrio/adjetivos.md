@@ -8,10 +8,10 @@
 > [!IMPORTANT]
 > Adjetivos são agrupados em classes:
 >
-> - Classe I: Possui uma forma para cada um dos gêneros e sua raíz pode ter qualquer forma.
-> - Classe II: Possui uma forma para lunar e solar e outra forma para aquático e terreste. Sua raíz costuma terminar em `-j`, `-l`, `-n`, `-ñ` ou `-r`.
-> 		- Classe IIr: Adjetivos de classe II terminados em `-r` cuja forma lunar/solar singular nomitativa e acusativa costuma terminar em `-z`.
-> - Classe III: Possui uma forma para lunar e solar e outra forma para aquático e terreste. Sua raíz costuma terminar em aglomerados de consoantes terminados em `-l`, `-n`, `-r` ou `-v`.
+> - Classe I: Possui uma forma para cada um dos gêneros e sua raiz pode ter qualquer forma.
+> - Classe II: Possui uma forma para lunar e solar e outra forma para aquático e terrestre. Sua raiz costuma terminar em `-j`, `-l`, `-n`, `-ñ` ou `-r`.
+> 		- Classe IIr: Adjetivos de classe II terminados em `-r` cuja forma lunar/solar singular nominativa e acusativa costuma terminar em `-z`.
+> - Classe III: Possui uma forma para lunar e solar e outra forma para aquático e terrestre. Sua raiz costuma terminar em aglomerados de consoantes terminados em `-l`, `-n`, `-r` ou `-v`.
 > 		- `ȳ` se torna `io` nas formas prepositivas lunar/solar.
 <!-- prettier-ignore-end -->
 

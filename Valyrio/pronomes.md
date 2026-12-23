@@ -99,7 +99,7 @@
 > [!TIP]
 > Os pronomes possessivos são apenas as contrapartes terrestres dos retos.
 
-- Note que os reflexivos também podem ser conjugados.
+- Note que os reflexivos também podem ser declinados.
 
 ## Interrogativos Singulares
 
