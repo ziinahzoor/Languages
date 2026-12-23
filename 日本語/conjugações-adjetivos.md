@@ -157,8 +157,7 @@
 - A forma adverbial também costuma ser utilizada para tratar alguns adjetivos como substantivos no português (de certa forma como preposições). Ex: `遅く` "tarde" (literalmente "tardemente"), `近く` "perto" (literalmente "pertamente").
 - Outro uso é `〜くは…ない` para dizer que algo não é necessariamente ou particularmente o adjetivo.
     - Note que de forma positiva, é mais comum utilizar `必ず` do que esta construção.
-- Ao encadear adjetivos para descrever um substantivo, podemos usar tanto a forma continuativa quando a forma base do adjetivo. Ex.: `
-広くてきれいな家` ou `広いきれいな家`. Não é possível usar a forma base para encadear adjetivos se eles não forem ligados a um substantivo.
+- Ao encadear adjetivos para descrever um substantivo, podemos usar tanto a forma continuativa quanto a forma base do adjetivo. Ex.: `広くてきれいな家` ou `広いきれいな家`. Não é possível usar a forma base para encadear adjetivos se eles não forem ligados a um substantivo.
 - Usada com `する` para indicar "fazer/tornar [ADJETIVO]".
 
 > [!NOTE]

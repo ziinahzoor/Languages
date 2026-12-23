@@ -1,4 +1,4 @@
-# て<ruby>形<rt>けい</rt>の<ruby>活<rt>かつ</rt>用<rt>よう</rt></ruby> - Conjugações da forma て
+# て<ruby>形<rt>けい</rt></ruby>の<ruby>活<rt>かつ</rt>用<rt>よう</rt></ruby> - Conjugações da forma て
 
 <table>
     <tr>

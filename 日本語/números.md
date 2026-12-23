@@ -373,7 +373,7 @@
 ### <font size="5"><code><ruby>男<rt>なん</rt></ruby>・<ruby>女<rt>じょ</rt></ruby></code></font> Ordem de nascimento
 
 - Usado para demonstrar a ordem de nascimento dos filhos.
-- <font size="5"><code><ruby>男<rt>なん</rt></ruby></code></font> é usado para homens e <font size="5"><code><ruby><ruby>女<rt>じょ</rt></ruby></code></font> para mulheres.
+- <font size="5"><code><ruby>男<rt>なん</rt></ruby></code></font> é usado para homens e <font size="5"><code><ruby>女<rt>じょ</rt></ruby></code></font> para mulheres.
 - 2 é lido <font size="5"><code><ruby>次<rt>じ</rt></ruby></code></font> ao invés de <font size="5"><code><ruby>二<rt>に</rt></ruby></code></font>.
 
 > [!IMPORTANT]

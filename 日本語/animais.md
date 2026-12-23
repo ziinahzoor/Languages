@@ -103,7 +103,7 @@
 - `ドラゴン` Dragão
 - <font size="5"><code><ruby>竜<rt>りゅう</rt></ruby></code></font> Dragão chinês
 
-## <ruby>干<rt>え</rt>支<rt>と</rt> - Zodíaco Chinês
+## <ruby>干<rt>え</rt>支<rt>と</rt></ruby> - Zodíaco Chinês
 
 - <font size="5"><code><ruby>子<rt>ね</rt></ruby></code></font> Rato
 - <font size="5"><code><ruby>丑<rt>うし</rt></ruby></code></font> Boi

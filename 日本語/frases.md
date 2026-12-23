@@ -58,7 +58,7 @@
     - Mais usado com pedidos físicos e tangíveis.
 - <font size="5"><code>お<ruby>願<rt>ねが</rt></ruby>いします</code></font> Por favor (Kenjougo)
     - Mais usado em situações formais, e para pedir serviços e favores.
-    - <font size="5"><code><ruby>お<ruby>願<rt>ねが</rt></ruby>い</code></font> Abreviação (interjeição)
+    - <font size="5"><code>お<ruby>願<rt>ねが</rt></ruby>い</code></font> Abreviação (interjeição)
 - <font size="5"><code>ちょっと<ruby>待<rt>ま</rt></ruby>って</code></font> Espere um pouco
     - <font size="5"><code><ruby>少<rt>しょう</rt>々</ruby>お<ruby>待<rt>ま</rt></ruby>ちください</code></font> Espere um pouco por favor
 - <font size="5"><code>よろしくお<ruby>願<rt>ねが</rt></ruby>い<ruby>申<rt>もう</rt></ruby>し<ruby>上<rt>あ</rt></ruby>げます</code></font> Agradeço a compreensão

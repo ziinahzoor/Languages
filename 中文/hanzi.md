@@ -1,4 +1,4 @@
-# <ruby>汉<rt>hàn</rt>字<rt>zì</rt></ruby></code></font> - Hanzi
+# <ruby>汉<rt>hàn</rt>字<rt>zì</rt></ruby> - Hanzi
 
 - A escrita chinesa é dividida em dois tipos de caracteres: Tradicional e Simplificado.
     - Os caracteres simplificados, trivialmente, não são nada mais que restruturações dos caracteres tradicionais de forma menos complexa.

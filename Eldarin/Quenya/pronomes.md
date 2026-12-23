@@ -63,7 +63,7 @@
 		<td rowspan="2" colspan="2">-s</td>
 		<td rowspan="2">
 			<p>-rya</p>
-			<p>-ya (contração)</p>		
+			<p>-ya (contração)</p>
 		</td>
 	</tr>
 		<th>Animado</th>

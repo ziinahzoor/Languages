@@ -22,7 +22,7 @@
 > - Dentro do discurso respeitoso, ainda diferenciamos conforme o ambiente e a relação que temos com a pessoa. Podemos utilizar discursos totalmente diferentes de acordo com a pessoa ser um estranho na rua, um colega de trabalho, um chefe ou um cliente. Aqui, ainda consideramos onde devemos exaltar a pessoa e nos rebaixar, com o sonkeigo e kenjougo.
 
 > [!NOTE]
-> Os termos <font size="5"><code><ruby>常<rt>じょう</rt>体<rt>たい</rt></code></font> e <font size="5"><code><ruby>敬<rt>けい</rt>体<rt>たい</rt></ruby></code></font> são mais usados como termos de paridade para destacar se o estilo de escrita é direto/plano ou educado.
+> Os termos <font size="5"><code><ruby>常<rt>じょう</rt>体<rt>たい</rt></ruby></code></font> e <font size="5"><code><ruby>敬<rt>けい</rt>体<rt>たい</rt></ruby></code></font> são mais usados como termos de paridade para destacar se o estilo de escrita é direto/plano ou educado.
 
 **Outro conceito importante relacionado ao respeito no japonês é o <font size="5"><code><ruby>建<rt>たて</rt>前<rt>まえ</rt></ruby></code></font>, o "rosto" ou "atitude" que se exibe em público, buscando sempre demonstrar humildade ao falar de si mesmo e enaltecer a pessoa com quem se fala. Esse conceito é oposto ao <font size="5"><code><ruby>本<rt>ほん</rt>音<rt>ね</rt></ruby></code></font>, que consiste na verdadeira opinião.**
 
@@ -82,7 +82,7 @@
 ## タメ<ruby>口<rt>ぐち</rt></ruby>・くだけた<ruby>言<rt>い</rt></ruby>い<ruby>方<rt>かた</rt></ruby> - Discurso casual/informal
 
 > [!NOTE]
-> O termo <font size="5"><code><ruby>タメ<ruby>口<rt>ぐち</rt></code></font> se refere ao aspecto social do discurso casual, "falar casualmente com alguém", enquanto <font size="5"><code>くだけた<ruby>言<rt>い</rt></ruby>い<ruby>方<rt>かた</rt></code></font> se refere ao estilo linguístico, "forma casual de falar".
+> O termo <font size="5"><code>タメ<ruby>口<rt>ぐち</rt></ruby></code></font> se refere ao aspecto social do discurso casual, "falar casualmente com alguém", enquanto <font size="5"><code>くだけた<ruby>言<rt>い</rt></ruby>い<ruby>方<rt>かた</rt></ruby></code></font> se refere ao estilo linguístico, "forma casual de falar".
 
 - Utiliza a linguagem `普通体`.
 

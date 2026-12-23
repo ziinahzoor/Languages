@@ -43,35 +43,35 @@
         <th rowspan="2">Não-passado</th>
         <th>Afirmativa</th>
         <td>だ</td>
-        <td>です</code></td>
+        <td>です</td>
     </tr>
     <tr>
         <th>Negativa</th>
         <td>じゃない</td>
-        <td>ではありません</code></td>
+        <td>ではありません</td>
     </tr>
     </tr>
     <tr>
         <th rowspan="2">Passado</th>
         <th>Afirmativa</th>
         <td>だった</td>
-        <td>でした</code></td>
+        <td>でした</td>
     </tr>
     <tr>
         <th>Negativa</th>
         <td>じゃなかった</td>
-        <td>ではありませんでした</code></td>
+        <td>ではありませんでした</td>
     </tr>
         <tr>
         <th rowspan="2">Volicional/Provável</th>
         <th>Afirmativa</th>
         <td>だろう</td>
-        <td>でしょう</code></td>
+        <td>でしょう</td>
     </tr>
     <tr>
         <th>Negativa</th>
         <td>ではないだろう</td>
-        <td>ではないでしょう</code></td>
+        <td>ではないでしょう</td>
     </tr>
 </table>
 
@@ -409,7 +409,7 @@
     - Também é usado após a forma conjuntiva de outros verbos para indicar que a ação foi feita reciprocamente. Ex.: `取り合う` "Lutar um com o outro"; `助け合う` "Ajudar um ao outro"
     - <font size="5"><code><ruby>口<rt>くち</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う</code></font> Ser do gosto/Ser do agrado (paladar)
     - <font size="5"><code><ruby>間<rt>ま</rt></ruby>に<ruby>合<rt>あ</rt></ruby>う</code></font> Estar a tempo (de)/Chegar a tempo (para)
-    - <font size="5"><code><ruby>似<rt>に</rt>合<rt>あ</rt>う</ruby></ruby></code></font> Combinar/Servir bem
+    - <font size="5"><code><ruby>似<rt>に</rt>合<rt>あ</rt></ruby>う</code></font> Combinar/Servir bem
     - <font size="5"><code><ruby>釣<rt>つ</rt></ruby>り<ruby>合<rt>あ</rt></ruby>う</code></font> Equilibrar/Adequar-se (I)
     - <font size="5"><code><ruby>話<rt>はな</rt></ruby>し<ruby>合<rt>あ</rt></ruby>う</code></font> Discutir/Conversar (juntos)
 - <font size="5"><code><ruby>使<rt>つか</rt>う</ruby></code></font> Usar/Utilizar

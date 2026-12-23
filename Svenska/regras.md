@@ -35,7 +35,7 @@
 	</tr>
 	<tr>
 		<th>Adjetivos</th>
-		<td>São flexionados em gênero, número e definição do artigo; Precedem o substantivo</a></td>
+		<td>São flexionados em gênero, número e definição do artigo; Precedem o substantivo</td>
 	</tr>
 	<tr>
 		<th>Verbos</th>

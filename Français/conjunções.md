@@ -37,7 +37,7 @@
     - `D'ac` Abreviação
 - `Aïe` Ai/Au
     - `Ouïe`
-    - `Ouille``
+    - `Ouille`
 - `Beurk` Eca
 - `Chut` Xiu
 - `Ouf` Ufa

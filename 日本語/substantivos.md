@@ -1687,7 +1687,7 @@
 - <font size="5"><code><ruby>端<rt>たん</rt>午<rt>ご</rt></ruby>の<ruby>節<rt>せっ</rt>句<rt>く</rt></ruby></code></font> Festival dos Meninos
 - <font size="5"><code><ruby>七<rt>しち</rt>五<rt>ご</rt>三<rt>さん</rt></ruby></code></font> Shichi-Go-San
 
-### <ruby>勉<rt>べん</rt>強<rt>きょう</rt></ruby></code> - Estudo
+### <ruby>勉<rt>べん</rt>強<rt>きょう</rt></ruby> - Estudo
 
 - <font size="5"><code><ruby>教<rt>きょう</rt>育<rt>いく</rt></ruby></code></font> Educação/Ensino/Treinamento
 - `レッスン` Lição

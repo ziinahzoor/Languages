@@ -1,3 +1,0 @@
-# Partículas
-
--   `Вот` Aqui (está)

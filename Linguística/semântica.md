@@ -16,6 +16,6 @@
     - `Paronímia ou parônimo`: escrita e pronúncia diferentes, porém semelhantes. Ex.: Cavaleiro e cavalheiro.
 - `Polissemia`: propriedade que uma só palavra tem de apresentar diferentes significados, ou seja, uma característica dos homófonos perfeitos.
 - `Hiperonímia ou hiperônimo`: relação estabelecida por uma palavra de sentido mais genérico em relação a uma mais específica. Ex.: Animal é hiperônimo de cavalo.
-- `Hiponímia ou hipônimo´: relação estabelecida por uma palavra de sentido mais específico em relação a uma mais genérica. Ex.: Cavalo é hipônimo de animal.
+- `Hiponímia ou hipônimo`: relação estabelecida por uma palavra de sentido mais específico em relação a uma mais genérica. Ex.: Cavalo é hipônimo de animal.
 - `Denotação ou sentido denotativo ou literal`: uso de uma palavra com seu sentido original: Ex.: Você tem uma casa de PEDRA.
 - `Conotação ou sentido conotativo ou figurado`: uso de uma palavra com sentido diferente, subjetivo, cultural ou emocional. Ex.: Você tem um coração de PEDRA.

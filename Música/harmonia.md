@@ -113,15 +113,15 @@
 > Os conceitos aqui são as síncopes do ponto de vista harmônico. Para o ponto de vista rítmico, veja em [ritmo](./ritmo.md).
 
 - _Suspensão_ (Suspension): atrasa o movimento de uma voz até a harmonia mudar. É um evento em três partes:
-    1.  _Preparação_ (Preparation): nota tocada no acorde anterior.
-    2.  _Suspensão_ (Suspension): a mesma nota é mantida sobre o outro acorde.
-    3.  _Resolução_ (Resolution): a nota é deixada em um passo para baixo.
+    1. _Preparação_ (Preparation): nota tocada no acorde anterior.
+    2. _Suspensão_ (Suspension): a mesma nota é mantida sobre o outro acorde.
+    3. _Resolução_ (Resolution): a nota é deixada em um passo para baixo.
     - Uma suspensão é sempre acentuada.
     - Pode ocorrer tanto em uma voz superior quanto inferior. Nas superiores, as mais utilizadas são as progressões de intervalo 4→3, 6→5, 7→6 e 9→8. Nas inferiores (geralmente baixo) as mais utilizadas são 2→3, 4→5, 5→6 e 7→8.
 - _Retardo_ (Retardation): uma suspensão que se resolve em um passo para cima.
 - _Antecipação_ (Antecipation): adianta o movimento de uma voz para antes da harmonia mudar. É um evento em três partes
-    1.  _Preparação_ (Preparation): nota tocada no acorde anterior.
-    2.  _Antecipação_ (Antecipation): nota alcançada por passo ou salto (geralmente passo), antes da mudança de acorde.
-    3.  _Resolução_ (Resolution): a nota é mantida sobre o outro acorde.
+    1. _Preparação_ (Preparation): nota tocada no acorde anterior.
+    2. _Antecipação_ (Antecipation): nota alcançada por passo ou salto (geralmente passo), antes da mudança de acorde.
+    3. _Resolução_ (Resolution): a nota é mantida sobre o outro acorde.
     - Uma antecipação é sempre não-acentuada.
     - É como o inverso de uma suspensão.

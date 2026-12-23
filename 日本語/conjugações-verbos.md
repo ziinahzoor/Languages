@@ -194,7 +194,7 @@
     - `する` → `させる`
     - `くる` → `こさせる`
 - A forma causativa pode ser ainda ligada com a forma-て a verbos de recebimento (como `もらう` e `いただく`) para indicar "tomar a liberdade de", "ter a honra de". Ex.: `手伝わせてもらう` "tomar a liberdade de ajudar"; `見させてもらう` "ter a honra de ver".
-- Casualmente abreviada para `す` (godan) e ``さす` (ichidan). Ex.: `食べさせる` → `食べさす`, `書かせる` → `書かす`.
+- Casualmente abreviada para `す` (godan) e `さす` (ichidan). Ex.: `食べさせる` → `食べさす`, `書かせる` → `書かす`.
 
 <h3 id="var_causativo-passiva"><ruby>使<rt>し</rt>役<rt>えき</rt>受<rt>うけ</rt>身<rt>み</rt>形<rt>けい</rt></ruby> - Forma causativo-passiva (せられる)</h3>
 
@@ -440,7 +440,7 @@
     - `られる` para verbos ichidan. Na conversação, o `ら` geralmente não é dito, o que é chamado de <font size="5"><code><ruby>ら</ruby><ruby>抜<rt>ぬ</rt></ruby>き<ruby>言<rt>こと</rt>葉<rt>ば</rt></ruby></code></font>. Também se aplica ao verbo `来る`.
 - Este verbo é a forma potencial: demonstra a capacidade da ação ser feita.
 - Verbos na forma potencial acompanham as partículas `を` ou `が`, sendo a última mais comum.
-- Em contextos formais, utiliza-se a forma plana + `ことができる.
+- Em contextos formais, utiliza-se a forma plana + `ことができる`.
     - Essa forma também é utilizada para indicar que uma situação é possível. Ex.: `この部屋は使うことができる` "Este quarto pode ser usado".
 - Verbos-する intuitivamente devem usam a forma potencial de `する`: `できる`. Ex.: `運転ができる` "Eu posso dirigir".
     - `Substantivo-verbo` + `することができる` em contextos formais. Ex.: `運転することができる` "Eu posso dirigir".

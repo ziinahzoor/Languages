@@ -1,12 +1,12 @@
 # Linguagens
 
-**Repositório dedicado ao aprendizado de diversas linguagens reais e fictícias, contendo regrais gramaticais, vocabulário, pronúncia, dicas, variações regionais e aspectos culturais dos países que as utilizam.**
+**Repositório dedicado ao aprendizado de diversas linguagens reais e fictícias, contendo regras gramaticais, vocabulário, pronúncia, dicas, variações regionais e aspectos culturais dos países que as utilizam.**
 
 > [!IMPORTANT]
 > Os substantivos, adjetivos e outros elementos aqui em sua maior parte estão em sua forma masculina. Note também que, exceto quando explicitado através dos emojis 🚹 (masculino) 🚺 (feminino) ✴️ (neutro), os elementos seguem o mesmo gênero que possuem na tradução utilizada em português. Em linguagens que possuem outros gêneros, estes também são explicitados com emojis, como o Alto Valiriano.
 
 > [!IMPORTANT]
-> Quanto à fonologia, em cada linguagem os sons mais distoantes comparados ao português serão exemplificados conforme o [Alfabeto Fonético Internacional (IPA)](ipa.md).
+> Quanto à fonologia, em cada linguagem os sons mais destoantes comparados ao português serão exemplificados conforme o [Alfabeto Fonético Internacional (IPA)](ipa.md).
 
 > [!IMPORTANT]
 > Nas seções de pronomes, note que por similaridade semântica, também estão inclusos alguns advérbios, principalmente os interrogativos.
@@ -31,7 +31,7 @@
 - [Latim](Latinum/regras.md)
 - [Sueco](Svenska/regras.md)
 - [Dinamarquês](Dansk/regras.md)
-- Norueguês
+- [Norueguês](Norsk/regras.md)
 - [Coreano](한국어/regras.md)
 - [Russo](Русский/regras.md)
 - [Árabe](العربية/regras.md)

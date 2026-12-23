@@ -457,7 +457,7 @@
 - <font size="5"><code><ruby>元<rt>もと</rt>彼<rt>かれ</rt></ruby></code></font> Ex-namorado
 - <font size="5"><code><ruby>舅<rt>しゅうと</rt></ruby></code></font> Sogro
 - <font size="5"><code><ruby>姑<rt>しゅうとめ</rt></ruby></code></font> Sogra
-- <font size="5"><code><ruby>義<rt>ぎ</rt>父<rt>ふ</rt></ruby></ruby></code></font> Sogro/Pai adotivo/Padrasto
+- <font size="5"><code><ruby>義<rt>ぎ</rt>父<rt>ふ</rt></ruby></code></font> Sogro/Pai adotivo/Padrasto
 - <font size="5"><code><ruby>義<rt>ぎ</rt>母<rt>ぼ</rt></ruby></code></font> Sogra/Mãe adotiva/Madrasta
 - <font size="5"><code><ruby>義<rt>ぎ</rt>兄<rt>きょう</rt>弟<rt>だい</rt></ruby></code></font> Cunhado/Irmão-adotivo
 - <font size="5"><code><ruby>義<rt>ぎ</rt>兄<rt>けい</rt></ruby></code></font> Cunhado/Irmão-adotivo (Mais velho)

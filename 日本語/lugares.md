@@ -619,11 +619,11 @@
 "/>
 
 - <strong>
-      <span style="color:#EF7979">Hokkaido</span>, 
-      <span style="color:#EFE979">Tohoku</span>, 
-      <span style="color:#87EF79">Kanto</span>, 
-      <span style="color:#79EFDB">Chubu</span>, 
-      <span style="color:#9579EF">Kansai</span>, 
+      <span style="color:#EF7979">Hokkaido</span>,
+      <span style="color:#EFE979">Tohoku</span>,
+      <span style="color:#87EF79">Kanto</span>,
+      <span style="color:#79EFDB">Chubu</span>,
+      <span style="color:#9579EF">Kansai</span>,
       <span style="color:#EFB179">Chugoku</span>,
       <span style="color:#CC79EF">Shikoku</span>,
       <span style="color:#B4B4B4">Kyushu</span>
