@@ -2,7 +2,7 @@
 
 **Como substantivos, são sempre masculinos.**
 
-**Cores derivadas de substantivos costumam ser invariáveis em gênero e número. Cores com mais de duas palavras também.**
+**Cores derivadas de substantivos (como `orange` e `marron`) costumam ser invariáveis em gênero e número. Cores compostas (de duas ou mais palavras) também. Ex.: `des yeux bleu clair`.**
 
 **Claro e escuro são `clair` e `foncé`, respectivamente.**
 
@@ -21,18 +21,18 @@
 - `Jaune` Amarelo
 - `Orange` Laranja
     - Invariável
-- `Brun` Marrom
-    - `Marron` Castanho
-        - Invariável
-        - `Châtain` Alternativa
+- `Marron` Marrom
+    - Invariável
+- `Brun` Castanho-escuro/Moreno
+- `Châtain` Castanho (cabelo)
 
 ## Tons refinados
 
 - `Écarlate` Escarlate
     - Variável
-- `Fauve` Bronze
+- `Fauve` Fulvo
     - Variável
-- `Incarnat` Escarlate
+- `Incarnat` Encarnado
     - Variável
 - `Mauve` Malva
     - Variável

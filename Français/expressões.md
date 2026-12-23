@@ -13,7 +13,7 @@
 - `Ah bon?` É mesmo?
 - `Quoi?` O quê?
 - `Mais non` Claro que não
-- `Ça ne vas pas?` Tem algo de errado?
+- `Ça ne va pas?` Tem algo de errado?
 - `Ça va aller` Vai ficar tudo bem
 - `J'en ai marre` Estou cansado/farto
 - `Je m'en fiche` Não me importo/Não ligo
@@ -36,13 +36,14 @@
 - `C'est dommage` Que pena
     - `Dommage`
     - `Quel dommage`
-- `Être for en...` Ser bom em...
+- `Être fort en...` Ser bom em...
 - `Oh là là` Uau
-- `Bravo` Bem feito
+- `Bravo` Muito bem!/Parabéns!
 - `C'est trop de la balle` Isso é muito da hora
 - `C'est de la bombe/C'est de la boulette` Isso é demais/Isso é o máximo
 - `C'est une tuerie` Isso é do caramba/Isso é bom demais
-- `Qui dit..., dit...` Onde há fumaça, há fogo
+- `Qui dit..., dit...` Quem diz..., diz... (uma coisa implica a outra)
+    - Ex.: `Qui dit vacances, dit soleil` "Férias significam sol".
 - `Se prendre un râteau` Ser rejeitado
 - `Poser un lapin` Dar um bolo
 - `Être fauché comme les blés` Estar quebrado/Estar sem um tostão furado nos bolsos/Estar pobre
@@ -58,13 +59,13 @@
 - `Je ne pense pas` Acho que não/Creio que não
 - `Coup de barre` Cansaço súbito
 - `Auberge espagnole` República (Grupo de pessoas de origens e culturas diferentes)
-- `Il n'en n'est rien` Não é assim/Não é o caso/Não é nada disso
+- `Il n'en est rien` Não é assim/Não é o caso/Não é nada disso
 - `Ça vous ennuie si` Você se importa se
-- `Je vous en prie` Eu te imploro
+- `Je vous en prie` De nada/Por favor/Fique à vontade (formal)
 - `Veuillez trouver ci-joint` Segue em anexo
 - `D'après vous` Na sua opinião
 - `Être sur la bonne voie` Estar no caminho certo
-- `En plein essor` Em ascenção
+- `En plein essor` Em ascensão
 - `Sans déconner` Sem brincadeira/Não me diga
     - Serve tanto para enfatizar algo quanto para sarcasmo.
 - `Laisse tomber` Deixa pra lá
@@ -90,12 +91,12 @@
 - `Allez-y/Vas-y` Vá em frente
 - `Raccrocher au nez` Desligar na cara
 - `À ta place` No seu lugar
-- `À savoir` Quem sabe
+- `À savoir` A saber/Ou seja
 - `Je n'en sais rien` Não tenho ideia
 - `C'est tiguidou` Tudo joia (Quebec)
 - `Tchin, Tchin!` Tintim
 - `Coûter un bras` Custar os olhos da cara (custar um braço, literalmente)
-- `Comme un lundi` Mais ou menos/Assim-assim
+- `Comme un lundi` Desanimado (como numa segunda-feira)
 - `Je pète le feu` Estou cheio de energia
 - `Je suis au bout de ma vie` Estou esgotado
 - `Ça me rend...` Isso me deixa...
@@ -166,19 +167,19 @@
 - `À oilpé` Pelado
 - `Reuch` Caro
 - `Pécho` Beijar/Namorar
-- `Teubé` Estúpid
+- `Teubé` Estúpido (`bête`)
 - `Tof` Foto
 - `Keuf` Polícia
-- `Nawak` Mentira
+- `Nawak` Besteira/Qualquer coisa (`n'importe quoi`)
 
 ## Ofensas e linguagem de baixo calão
 
 - `Merde` M\*rda
 - `Putain` P\*rra
 - `Andouille` Burro/Estúpido
-- `Glandu` Burro
+- `Glandu` Vagabundo/Imbecil
 - `Tabarnak` Caramba (Quebec)
-- `Beauf` Bruto/Estúpido
+- `Beauf` Brega/Grosseirão
 - `Naze` Idiota
 - `Chiant` Pé no saco
 - `Branleur` Preguiçoso/P\*nheteiro

@@ -8,7 +8,8 @@
 - `Chien` Cachorro
 - `Girafe` Girafa
 - `Chèvre` Cabra
-- `Mouton` Ovelha 🚹
+- `Mouton` Carneiro/Ovelha
+    - `Brebis` Ovelha (fêmea)
     - `Agneau` Cordeiro
 - `Cochon` Porco
 - `Vache` Vaca
@@ -47,22 +48,25 @@
 - `Canard` Pato
 - `Mouette` Gaivota
 - `Pingouin` Pinguim
+    - Tecnicamente, `pingouin` é a torda (ave do Atlântico Norte) e o pinguim é `manchot`, mas no dia a dia `pingouin` é usado para ambos.
 
-## Anfíbios
+## Anfíbios e Répteis
 
-- `Grenouille` Sapo 🚺
+- `Grenouille` Rã
+    - `Crapaud` Sapo
 - `Serpent` Cobra 🚹
     - `Boa` Jiboia (família) 🚹
 
 ## Les Insectes et Les Arachnides - Insetos e Aracnídeos
 
-- `Aragnée` Aranha
-- `Mouche` Mosquito 🚺
+- `Araignée` Aranha
+- `Mouche` Mosca
+- `Moustique` Mosquito
 - `Papillon` Borboleta 🚹
 - `Abeille` Abelha
 - `Puce` Pulga
 
-## Moluscos e Artrópodes
+## Moluscos e Crustáceos
 
 - `Escargot` Caracol
 - `Crevette` Camarão 🚺
@@ -77,7 +81,7 @@
 
 ## Partes do corpo
 
-- `Fourrure` Pelo/Pele 🚺
+- `Fourrure` Pelagem/Pele
 - `Aigrette` Penacho/Crista 🚺
 - `Arête` Espinha de peixe
 - `Queue` Cauda/Rabo 🚺

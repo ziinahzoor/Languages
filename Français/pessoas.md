@@ -2,7 +2,7 @@
 
 - `Foule` Multidão
 - `Humain` Humano
-- `Gens` Gente
+- `Gens` Pessoas/Gente
 - `Public` Público
 - `Homme` Homem
     - `Père au foyer` Dono de casa (que fica cuidando dos filhos)
@@ -22,14 +22,14 @@
 - `Bébé` Bebê
 - `Voisin` Vizinho
 - `Monsieur` Senhor
-    - É pronunciado como "mesieur".
+    - É pronunciado como "messiê" [məsjø].
     - `Messieurs` Senhores
     - `M.` Abreviação
 - `Madame` Senhora
-    - `Mesdames` Senhoras (Plural raro)
+    - `Mesdames` Senhoras
     - `Mme` Abreviação
 - `Mademoiselle` Senhorita
-- `Élève` Estudante/Púpilo
+- `Élève` Aluno/Estudante (escolar)
 - `Étudiant` Estudante/Universitário
 - `Patron` Patrão
 - `Chef` Chefe
@@ -45,7 +45,7 @@
 - `Locataire` Locatário/Inquilino
 - `Colocataire` Colega de quarto
     - `Coloc` Abreviação
-- `Copain/Copine` Colega
+- `Copain/Copine` Amigo/Colega
     - `Copain de classe` Colega de classe
 - `Membre` Membro
 - `Personnel` Pessoal
@@ -80,10 +80,10 @@
 - `Dame` Dama
 - `Ex`
 - `Concurrent` Concorrente
-- `Intervenant` Parte interessada/Stakeholder 🚹
+- `Intervenant` Palestrante/Participante (de um evento)
 - `Maître` Mestre
     - `Maitre` Pós-reforma de 90
-- `Maîtresse` Amante
+- `Maîtresse` Professora (do fundamental)/Amante
 - `Abonné` Inscrito/Seguidor
 - `Panier percé` Gastador/Perdulário
 - `Influenceur` Influenciador
@@ -96,13 +96,13 @@
 - `Lanceur d'alerte` Denunciante
 - `Expat` Expatriado
 - `Repat` Repatriado
-- `Héros` Heroi
+- `Héros` Herói
 - `Héroïne` Heroína
 - `Internaute` Internauta
 - `Modérateur` Moderador
 - `Protagoniste` Protagonista
 - `Transfuge` Desertor/Traidor
-- `Jeune fille` Donzela/Solteira
+- `Jeune fille` Moça/Jovem
 - `Garant` Fiador
 - `Caution` Fiador 🚺
 - `Supporter` Torcedor/Fã
@@ -134,14 +134,14 @@
     - `Corbeau` Autor anônimo
 - `Acteur` Ator
 - `Actrice` Atriz
-- `Comédien` Ator
+- `Comédien` Ator (principalmente de teatro)
 - `Maitre-nageur` Salva-vidas
 - `Entraîneur` Treinador
     - `Entraineur` Pós-reforma de 90
 - `Chanteur` Cantor
 - `Danseur` Dançarino
 - `Cuisinier` Cozinheiro
-    - `Cordon bleu` Cozinho experiente (gíria)
+    - `Cordon bleu` Cozinheiro de mão cheia (expressão)
 - `Ingénieur` Engenheiro
 - `Photographe` Fotógrafo
 - `Directeur` Diretor
@@ -161,9 +161,9 @@
 - `Infirmier` Enfermeiro
 - `Hacker`
 - `Dentiste` Dentista
-- `Agriculteur` Fazendeiro
+- `Agriculteur` Agricultor/Fazendeiro
 - `Gérant` Gerente
-- `Responsable` Gerente
+- `Responsable` Responsável/Gerente
 - `Manageur` Gerente
 - `Chef de projet` Gerente de projetos
 - `Humoriste` Comediante/Humorista
@@ -185,7 +185,7 @@
 - `Sculpteur` Escultor
 - `Secouriste` Socorrista
 - `Président` Presidente
-- `Governeur` Governador
+- `Gouverneur` Governador
 - `Maire` Prefeito
 - `Fonctionnaire` Funcionário público
 - `Plombier` Encanador
@@ -200,13 +200,13 @@
 - `Romancier` Romancista
 - `Commissaire-priseur` Leiloeiro
 - `Facteur` Carteiro
-- `Gendarme`
+- `Gendarme` Policial militar (gendarmaria)
 - `Coureur` Corredor
 - `Livreur` Entregador
 
 ## La famille - Família
 
-- `Parent` Pai/Mãe
+- `Parent` Pai/Mãe/Parente
 - `Père` Pai
     - `Papa` Papai
 - `Mère` Mãe
@@ -227,10 +227,10 @@
 - `Petits-enfants` Netos
 - `Petite-fille` Neta
 - `Petit-fils` Neto
-- `Copain` Companheiro
-- `Copine` Companheira
-- `Petit-ami` Namorado
-- `Petite-amie` Namorada
+- `Copain` Namorado/Companheiro
+- `Copine` Namorada/Companheira
+- `Petit ami` Namorado
+- `Petite amie` Namorada
 - `Cousin` Primo
 - `Oncle` Tio
 - `Tante` Tia

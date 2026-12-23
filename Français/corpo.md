@@ -1,7 +1,8 @@
 # Le Corps - Corpo
 
 - `Tête` Cabeça
-    - `Cheveu` Cabelo
+    - `Cheveu` Cabelo (fio)
+        - Geralmente usado no plural: `cheveux`.
         - `Coupe de cheveux` Corte de cabelo
     - `Visage` Rosto
         - `Bouille` Gíria 🚺
@@ -36,7 +37,7 @@
     - `Pied` Pé
 - `Peau` Pele
 
-## Internos
+## Les Organes Internes - Órgãos internos
 
 - `Cœur` Coração
 - `Cerveau` Cérebro

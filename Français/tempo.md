@@ -2,7 +2,7 @@
 
 > [!TIP]
 > Para dizer as horas, usar o impessoal `Il est...`.
-> Não costuma-se dizer a palavra "minutos" após especificar os minutos na horas. Ex.: `Il est quatre heures vingt` "São quatro horas e vinte minutos".
+> Não se costuma dizer a palavra "minutos" após especificar os minutos nas horas. Ex.: `Il est quatre heures vingt` "São quatro horas e vinte minutos".
 
 > [!TIP]
 > Para dizer o dia atual, usa-se `nous sommes.../on est...`. Para o mês atual, o mesmo se aplica, acrescentando-se `en`.
@@ -13,17 +13,21 @@
 - `Minute` Minuto 🚺
 - `Heure` Hora
     - `Heure de route` Hora de carro/Hora de estrada
-- `Demie` Meia hora
-- `Quart` Um quarto de hora
+- `Demi(e)` Meia
+    - `Et demie` E meia. Ex.: `Il est trois heures et demie` "São três e meia".
+- `Quart` Quarto de hora
+    - `Et quart` E quinze
+    - `Moins le quart` Quinze para
 - `Jour` Dia
     - `Jour de repos` Dia de descanso
 - `An` Ano
+    - `Année` Ano (duração, ênfase) 🚺
 - `Semaine` Semana
-- `Weekend` Fim de semana
-    - `Week-end` Pré-acordo de 90
+- `Week-end` Fim de semana
+    - `Weekend` Pós-reforma de 90
 - `Mois` Mês
 - `Semestre`
-- `Sièce` Século
+- `Siècle` Século
 
 ## Períodos do dia
 
@@ -39,9 +43,8 @@
 - `Début` Começo
 - `Instant` Instante
 - `Moment` Momento
-- `Férie` Feriado
-    - `Jour férié` Feriado público
-    - `Pont` Feriado prolongado
+- `Jour férié` Feriado
+    - `Pont` Feriado prolongado ("ponte")
 - `Temps partiel` Meio-período
 - `Temps plein` Período integral
 - `Pause-déjeuner` Pausa para o almoço
@@ -61,7 +64,7 @@
 ### Ao dia
 
 - `Avant-hier` Anteontem
-    - `L’avant-veille` Dois dias antes
+    - `L'avant-veille` Dois dias antes
 - `Hier` Ontem
     - `Veille` Véspera/Dia anterior 🚺
     - `Ce jour-là` Aquele dia
@@ -74,14 +77,14 @@
 ### Ao momento
 
 - `Maintenant` Agora
-- `Bientôt` Logo
+- `Bientôt` Logo/Em breve
 - `Tôt` Cedo
 - `Tard` Tarde
 
 ## Outros
 
 - `Horaire` Horário
-- `Planning` Cronograma/Linha do tempo 🚹
+- `Planning` Cronograma/Planejamento 🚹
 - `Emploi du temps` Cronograma/Programação 🚹
 - `Agenda`
 - `Date` Data
@@ -139,7 +142,7 @@
 - `Printemps` Primavera 🚹
 - `Été` Verão
 
-## Les Fériés - Feriados
+## Les Jours fériés - Feriados
 
 - `Pâques` Páscoa
 - `Noël` Natal

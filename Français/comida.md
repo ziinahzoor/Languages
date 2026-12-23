@@ -1,4 +1,4 @@
-# Les Nourritures - Comida
+# La Nourriture - Comida
 
 - `Aliment` Alimento
 - `Ingrédient` Ingrediente
@@ -9,9 +9,9 @@
 - `Chocolat` Chocolate
 - `Viande` Carne (comestível)
     - `Porc` Carne de porco 🚹
-    - `Bœuf` Bife (carne de vaca)
+    - `Bœuf` Carne bovina 🚹
     - `Veau` Vitela 🚹
-- `Lardon` Bacon
+- `Lardon` Bacon em cubos/Toucinho
 - `Pain` Pão
 - `Fromage` Queijo
 - `Jambon` Presunto
@@ -27,10 +27,10 @@
 - `Yaourt` Iogurte
 - `Miel` Mel
 - `Beurre` Manteiga 🚹
-- `Céréal` Cereal
+- `Céréale` Cereal 🚺
 - `Sucrerie` Doce 🚺
     - Qualquer comida doce, como bolos, tortas, doces propriamente ditos, etc.
-- `Bonbon` Doce/Confeito
+- `Bonbon` Bala/Doce
 - `Biscuit` Biscoito
 - `Crêpe` Crepe 🚺
 - `Soupe` Sopa
@@ -41,11 +41,11 @@
 - `Ail` Alho
 - `Saucisse` Salsicha
 - `Crème` Creme
-- `Purée` Purê/Mingau 🚺
+- `Purée` Purê 🚺
 - `Pain grillé` Torrada 🚹
 - `Sushi`
-- `Frite salée` Batata frita
-- `Poivre` Pimenta (Tempero)
+- `Frites` Batatas fritas
+- `Poivre` Pimenta-do-reino 🚹
 - `Épice` Tempero 🚺
 - `Omelette` Omelete
 - `Crème fraîche` Nata
@@ -54,7 +54,7 @@
 - `Camembert`
 - `Steak` Bife
 - `Hamburger` Hambúrguer
-- `Fruit de mer` Fruto do mar
+- `Fruits de mer` Frutos do mar
 - `Moutarde` Mostarda
 - `Sauce` Molho 🚺
 - `Tarte` Torta
@@ -77,7 +77,7 @@
 - `Pulpe` Polpa (fibrosa, cheia de suco)
     - Ex.: do tomate, laranja, ou polpa congelada para suco.
 
-## Les Légumes - Vegetais
+## Les Légumes - Legumes e Verduras
 
 - `Pomme de terre` Batata
 - `Riz` Arroz
@@ -106,12 +106,12 @@
 - `Pomme` Maçã
 - `Pêche` Pêssego 🚺
 - `Citron` Limão (amarelo)
-- `Lime` Limão (verde) F
+- `Lime` Limão (verde) 🚺
     - `Limon`
 - `Pastèque` Melancia
 - `Melon` Melão
 - `Poire` Pera
-- `Raisin` Uva
+- `Raisin` Uva 🚹
 - `Mangue` Manga
 - `Olive` Azeitona
 - `Ananas` Abacaxi
@@ -183,4 +183,4 @@
     - `Chocolatine` Usado na região sudoeste da França 🚺
     - Croissant de chocolate
 - `Éclair` Éclair/Bomba 🚹
-    - Viennoiserie de massa choux com cobertura e recheio de creme.
+    - Pâtisserie de massa choux com cobertura e recheio de creme.

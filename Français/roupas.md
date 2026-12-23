@@ -7,7 +7,7 @@
 - `Lunettes de soleil` Óculos de sol
 - `Lentille` Lente de contato
 - `Casquette` Boné 🚺
-- `Bucle d'oreille` Brinco 🚺
+- `Boucle d'oreille` Brinco 🚺
 - `Casque` Capacete
 - `Bonnet` Gorro
 - `Cache-œil` Tapa-olho
@@ -20,7 +20,7 @@
 - `Veste` Jaqueta
 - `Manteau` Casaco
 - `Chemise` Camisa
-- `Maillot de bain` Traje de banho
+- `Maillot de bain` Maiô/Roupa de banho
 - `Pyjama` Pijama
 - `Sweat-shirt` Moletom
     - `Sweat` Abreviação
@@ -29,7 +29,7 @@
 - `Uniforme`
 - `Sous-vêtement` Roupa de baixo 🚹
 - `Soutien-gorge` Sutiã
-- `Survêtement` Traje de treino
+- `Survêtement` Agasalho esportivo
 - `Gilet jaune` Colete amarelo
 - `Pull` Suéter
 - `Costume` Terno
@@ -37,8 +37,8 @@
 
 ## Les Bras - Braços
 
-- `Bague` Anel/Argola 🚺
-- `Bracelet` Bracelete
+- `Bague` Anel 🚺
+- `Bracelet` Pulseira/Bracelete
 - `Gant` Luva 🚹
 
 ## Les Jambes - Pernas

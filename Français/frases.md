@@ -45,7 +45,7 @@
 ## Solicitações
 
 - `Excuse-moi` Com licença
-- `S'il te/vous plait` Por favor
+- `S'il te/vous plaît` Por favor
     - `Stp` Abreviação
 - `Va-t'en` Vai embora
 - `Ne t'inquiète pas` Não se preocupe
@@ -53,8 +53,8 @@
 
 ## Arrependimento
 
-- `Je suis désolé` Lamento
-    - `Désolée` Me desculpe
+- `Je suis désolé(e)` Sinto muito/Lamento
+    - `Désolé(e)` Desculpe
         - `Dsl` Abreviação
 
 ## Felicitações
@@ -64,7 +64,7 @@
 ## Desejos
 
 - `Bonne chance` Boa sorte
-    - `Bon courage` Alternativa
+    - `Bon courage` Força!/Coragem! (para tarefas difíceis)
 
 ## Agradecimento
 

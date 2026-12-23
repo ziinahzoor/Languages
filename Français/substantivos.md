@@ -21,25 +21,25 @@
 - `Vent` Vento
 - `Étoile` Estrela
 - `Sable` Areia 🚹
-- `Environnement` Meio-ambiente
+- `Environnement` Meio ambiente
 - `Pollution` Poluição
 - `Éclair` Raio/Relâmpago
 - `Poussière` Poeira
 - `Fumée` Fumaça
-- `Ombre` Sombra/Escuridão
+- `Ombre` Sombra
 - `Cascade` Cachoeira
 - `Bulle` Bolha
 - `Goutte` Gota
 - `Réchauffement climatique` Aquecimento global
 - `Énergie` Energia
 - `Dune` Duna
-- `Mousse` Espuma
+- `Mousse` Espuma/Musgo
 - `Atmosphère` Atmosfera
 
 ### Les Arbres et les Plantes - Árvores 🚹 e Plantas
 
 - `Gui` Visco
-- `Herbe` Grama
+- `Herbe` Grama/Erva
 - `Feuille` Folha
 - `Fleur` Flor
 - `Rose` Rosa
@@ -85,20 +85,21 @@
 ### La Cuisine - Cozinha
 
 - `Tasse` Xícara 🚺
-- `Verre` Taça 🚹
+- `Verre` Copo
+    - `Verre à pied` Taça 🚹
 - `Bouteille` Garrafa
-- `Plat` Prato
+- `Plat` Prato (comida)/Travessa
 - `Couvert` Talher
-- `Vaisselle` Vasilha/Louça
+- `Vaisselle` Louça
 - `Cuillère` Colher
     - `Cuillère à café` Colher de chá
     - `Cuillère à soupe` Colher de sopa
 - `Fourchette` Garfo 🚺
 - `Couteau` Faca 🚹
-- `Assiette` Prato 🚺
+- `Assiette` Prato (louça) 🚺
 - `Four` Forno
 - `Bol` Tigela 🚹
-- `Saladier` Tigela 🚹
+- `Saladier` Saladeira/Tigela 🚹
 - `Carafe` Jarra
     - `Pichet` França Ocidental 🚹
 - `Évier` Pia 🚹
@@ -120,11 +121,11 @@
 - `Lavabo` Pia 🚹
 - `Miroir` Espelho
 - `Brosse` Escova
-    - `Brosse à dent` Escova de dentes
+    - `Brosse à dents` Escova de dentes
 - `Dentifrice` Pasta de dentes 🚹
 - `Pansement` Curativo/Bandagem
-- `Savon` Sabonete 🚺
-- `Shampoing` Xampú
+- `Savon` Sabonete
+- `Shampoing` Xampu
 - `Peigne` Pente
 - `Sèche-cheveux` Secador de cabelo
 - `Baignoire` Banheira
@@ -134,16 +135,16 @@
 - `Lit` Cama 🚹
     - `Pieu` Gíria 🚹
     - `Lit superposé` Beliche 🚹
-- `Armoire` Guarda-roupas
+- `Armoire` Guarda-roupa
 - `Drap` Lençol
 - `Table de chevet` Mesa de cabeceira
-- `Liseuse` Mesa de cabeceira
+- `Liseuse` Leitor de livros digitais/Luminária de leitura
 
 ### Quintal
 
 - `Pelouse` Gramado
-- `Boîte aux lettres` Caixa de correios
-    - `Boîte postale` Alternativa
+- `Boîte aux lettres` Caixa de correio
+    - `Boîte postale` Caixa postal
 
 ### Outros
 
@@ -198,25 +199,25 @@
     - `Boite` Pós-reforma de 90
 - `Escalier` Escada
 - `Échelle` Escada de mão
-- `Coussin` Travesseiro
+- `Coussin` Almofada
 - `Étagère` Estante/Prateleira
 - `Rideau` Cortina 🚹
 - `Bijou` Joia
 - `Timbre` Selo
-- `Plan` Mapa (Geográfico)
-- `Carte` Mapa (Guias e diagramas)
+- `Plan` Mapa (de cidade)/Planta
+- `Carte` Mapa (geográfico)/Cartão
 - `Parapluie` Guarda-chuva
 - `Enveloppe` Envelope
 - `Document` Documento
 - `Fichier` Arquivo
 - `Dossier` Pasta 🚹
 - `Ascenseur` Elevador
-- `Couverture` Coberta/Cobertor
+- `Couverture` Cobertor/Capa (de livro)
 - `Laine` Lã
 - `Parfum` Perfume
 - `Carte d'identité` Carteira de identidade
 - `Magazine` Revista
-- `Joeut` Brinquedo
+- `Jouet` Brinquedo
 - `Formulaire` Formulário
 - `Tapis` Tapete
 - `Meuble` Móvel
@@ -231,16 +232,16 @@
 - `Robinet` Torneira 🚹
 - `Maquillage` Maquiagem 🚹
 - `Crème solaire` Protetor solar 🚺
-- `Affiche` Poster 🚺
-- `Canette` Lata
-    - `Boîte de conserve` Lata de comida enlatada
+- `Affiche` Pôster/Cartaz 🚺
+- `Canette` Lata (de bebida)
+    - `Boîte de conserve` Lata de conserva
 - `Serviette` Guardanapo 🚺
 - `Seau` Balde
-- `Serpillère` Esfregão 🚺
+- `Serpillière` Esfregão/Pano de chão 🚺
 - `Ordonnance` Receita médica
 - `Pinceau` Pincel
 - `Casier` Armário/Cacife/Guarda-volumes
-- `Courrier` Correio
+- `Courrier` Correio/Correspondência
 - `Calendrier` Calendário
 - `Pelle` Pá
 - `Bouquet` Buquê
@@ -254,7 +255,7 @@
 - `Cachet` Comprimido
 - `Bougie` Vela
 - `Panneau` Placa/Painel 🚹
-- `Fontaine` Fonte
+- `Fontaine` Fonte/Chafariz
 - `Pot` Pote
 - `Brochure` Folheto/Panfleto 🚺
 - `Éponge` Esponja
@@ -267,7 +268,7 @@
 - `Jumelles` Binóculos 🚺
 - `Manette` Alavanca
 - `Étiquette` Etiqueta/Rótulo 🚺
-- `Chariot` Carrinho
+- `Chariot` Carrinho (de compras)
 - `Panier` Cesta 🚹
 - `Carte Vitale` Cartão Vital 🚺
     - Cartão de plano de saúde do serviço de saúde público francês.
@@ -281,7 +282,7 @@
 - `Bouton` Botão
 - `Vitre` Vidraça/Vidro 🚺
 - `Classeur` Fichário
-- `Devis` Aparelho
+- `Devis` Orçamento
 - `Marque-page` Marcador de página
 - `Accoudoir` Braço/Apoio de braço
 - `Haut-parleur` Alto-falante
@@ -293,7 +294,7 @@
 - `Serre-joint` Sargento (ferramenta)
 - `Ruban` Fita 🚹
 - `Sac de couchage` Saco de dormir
-- `Tuyau` Tubo
+- `Tuyau` Cano/Mangueira/Tubo
 - `Marteau` Martelo
 - `Minuteur` Temporizador
 - `Sifflet` Apito
@@ -301,8 +302,8 @@
 ### Les Appareils Électriques et Électroniques - Elétricos e Eletrônicos
 
 - `Prise` Tomada
-- `Ampoule` Lâmpada de teto
-- `Lampe` Lâmpada/Luminária
+- `Ampoule` Lâmpada (bulbo)
+- `Lampe` Luminária/Abajur
 - `Appareil` Aparelho
 - `Télévision` Televisão
     - `Télé` TV
@@ -322,7 +323,7 @@
     - `Appareil photo numérique` Câmera digital 🚹
 - `Micro-ondes` Micro-ondas
 - `Machine` Máquina
-- `Machine à café` Cafeteira
+- `Machine à café` Máquina de café/Cafeteira
 - `Ventilateur` Ventilador
 - `Batterie` Bateria
 - `Pile` Pilha
@@ -338,7 +339,7 @@
 
 - `Logiciel` Programa/Software
 - `Ordinateur` Computador
-    - `Ordinateur portable` Laptop
+    - `Ordinateur portable` Notebook/Laptop
     - `Ordi` Abreviação
 - `Souris` Mouse 🚺
 - `Clavier` Teclado
@@ -346,7 +347,7 @@
 - `Feuille de calcul` Planilha
 - `Système d'exploitation` Sistema operacional
 - `Compte de messagerie` Conta de e-mail
-- `Objet connecté` Dispositivo vestível
+- `Objet connecté` Dispositivo conectado (IoT)
 - `Intelligence artificielle` Inteligência artificial
 - `Like` Curtida 🚹
 - `Hashtag` 🚹
@@ -367,13 +368,13 @@
 - `Anniversaire` Aniversário 🚹
 - `Lune de miel` Lua de mel
 - `Aide` Ajuda
-- `Classe`
-- `Beaux` Beleza
+- `Classe` Turma/Classe
+- `Beauté` Beleza
 - `Question` Pergunta
 - `Place` Lugar/Assento
 - `Vacances` Férias
 - `Réservation` Reserva
-- `Prénom` Nome
+- `Prénom` Nome (próprio)
 - `Nom de famille` Sobrenome
 - `Message` Mensagem
 - `Âge` Idade
@@ -388,12 +389,12 @@
 - `Santé` Saúde
 - `Destination` Destino
 - `Nationalité` Nacionalidade
-- `Reunión` Reunião
+- `Réunion` Reunião
 - `Projet` Projeto
 - `Raison` Razão
-- `E-mail` Endereço de email
-    - `Mail` E-mail (Carta eletrônica)
-- `Courriel` E-mail (Sistema)
+- `E-mail` E-mail (mensagem ou endereço)
+    - `Mail` Abreviação comum na França
+    - `Courriel` Termo oficial, comum em Quebec
 - `Mot` Palavra
 - `Page` Página
 - `Leçon` Lição
@@ -408,13 +409,13 @@
 - `Grève` Greve
 - `Genre` Gênero/Tipo
 - `Bruit` Barulho
-- `Itinéraire` Rota
+- `Itinéraire` Rota/Itinerário
 - `Urgence` Urgência/Emergência
 - `Secours` Socorro
 - `Langue` Língua
 - `Langage` Linguagem 🚹
 - `Linguistique` Linguística
-- `Créole` Crioulo (linguagem)
+- `Créole` Crioulo (língua)
 - `Dialecte` Dialeto
 - `Diglossie` Diglossia
 - `Phrase` Frase
@@ -424,7 +425,7 @@
         - Também pode significar "noticiário".
 - `Intox` Notícia falsa
 - `Fait` Fato
-    - `Fait divers` Fato chocante
+    - `Fait divers` Notícia policial/de variedades (crimes, acidentes)
 - `Liaison` Ligação/Vínculo 🚺
 - `Renseignement` Informação/Pista 🚹
 - `Vie` Vida
@@ -434,19 +435,19 @@
 - `Écriture` Escrita
 - `Partie` Parte
 - `Degré` Grau
-- `Rupture` Término
+- `Rupture` Término (de relacionamento)/Ruptura
 - `Enfance` Infância
 - `Grâce` Graça
 - `Exercice` Exercício
 - `Vocabulaire` Vocabulário
 - `Fois` Vez
-- `Journée` Jornada
+- `Journée` Dia (duração)/Jornada
 - `Repos` Repouso/Descanso
 - `Sourire` Sorriso
 - `Taille` Tamanho/Altura
-- `Poiture` Tamanho do calçado 🚺
+- `Pointure` Número do calçado 🚺
 - `Promotion` Promoção
-- `Ménage` União (entre duas pessoas)
+- `Ménage` Casal/Lar
 - `Vue` Visão/Vista
 - `Tranche` Fatia
 - `Pause` Pausa/Intervalo
@@ -458,24 +459,25 @@
 - `Électricité` Eletricidade
 - `Goût` Gosto
 - `Trou` Buraco
-- `Mode` Moda
+- `Mode` Moda (`la mode`)/Modo (`le mode`)
 - `Habitude` Hábito 🚺
 - `Espèce` Espécie
-    - Também serve pra dinheiro
+    - No plural, `espèces` significa dinheiro vivo. Ex.: `payer en espèces`.
 - `Code` Código
 - `Compte` Conta 🚹
     - `Compte bancaire` Conta bancária 🚹
 - `Mémoire` Memória
 - `Permis` Permissão/Licença 🚹
+    - `Permis de conduire` Carteira de motorista 🚹
 - `Embouteillage` Engarrafamento
 - `Ligne` Linha
 - `Instruction` Instrução
-- `Pacte Civil de Solidarité` União civil
+- `Pacte Civil de Solidarité` União civil registrada (próxima da união estável)
     - `PACS` Abreviação
-- `Concubinage` Morar juntos
-- `Union libre` União estável
+- `Concubinage` Concubinato/Morar junto (sem casar)
+- `Union libre` União livre (sinônimo de `concubinage`)
 - `Mariage` Casamento
-- `Bazar` Velharia/Porcaria 🚹
+- `Bazar` Bagunça/Tralhas 🚹
 - `Liste` Lista
     - `Liste de courses` Lista de compras
 - `Note` Nota
@@ -500,7 +502,7 @@
     - Também é utilizado para se referir a uma canção/música.
 - `Part` Parte/Fatia/Pedaço
     - `De la part de` Da parte de
-- `Bout` Ponta/Migalha/Pedaço
+- `Bout` Ponta/Extremidade/Pedacinho
 - `Commentaire` Comentário
 - `Niveau` Nível
 - `Détail` Detalhe
@@ -510,7 +512,7 @@
     - Também se refere a um toque de telefone ou campainha.
 - `Loyer` Aluguel
 - `Culture` Cultura
-- `Accent` Sotaque
+- `Accent` Sotaque/Acento
 - `Vérité` Verdade
 - `Mensonge` Mentira 🚹
 - `Blague` Piada
@@ -523,7 +525,7 @@
 - `Talent` Talento
 - `Succès` Sucesso
 - `Réussite` Sucesso/Êxito 🚺
-- `Échec` Falha 🚹
+- `Échec` Fracasso/Falha 🚹
 - `Argot` Gíria 🚹
 - `Départ` Partida 🚹
 - `Arrivée` Chegada
@@ -531,13 +533,13 @@
 - `Régime` Regime/Dieta
 - `Responsabilité` Responsabilidade
 - `Livraison` Entrega
-- `Retrouvaille` Reencontro
+- `Retrouvailles` Reencontro 🚺
 - `Dépaysement` Mudança de ambiente ou hábitos
 - `Intention` Intenção
-- `Mélange` Mistura 🚺
+- `Mélange` Mistura 🚹
 - `Odeur` Cheiro 🚺
 - `Saveur` Sabor 🚺
-- `Nouvelle` Notícia
+- `Nouvelle` Notícia/Conto (novela)
 - `Sujet` Assunto
 - `Mort` Morte
 - `Rôle` Papel/Função 🚹
@@ -584,7 +586,7 @@
 - `Performance` Desempenho 🚺
 - `Donnée` Dado 🚺
     - `Données personnelles` Dados pessoais 🚺
-    - `Coordonées` Dados de contato 🚺
+    - `Coordonnées` Dados de contato 🚺
 - `Augmentation` Aumento 🚺
 - `Manque` Falta/Ausência 🚹
 - `Échéance` Prazo/Vencimento 🚺
@@ -593,10 +595,10 @@
 - `Étape` Etapa
 - `Malentendu` Mal-entendido
 - `Stéréotype` Estereótipo
-- `Démarche` Raciocínio 🚺
+- `Démarche` Procedimento/Abordagem/Trâmite 🚺
 - `Pouvoir` Poder
 - `Harcèlement` Assédio/Bullying
-- `Cadre` Quadro
+- `Cadre` Moldura/Quadro/Contexto
 - `Chute` Queda
     - Também se refere à parte final de uma piada
 - `Câlin` Abraço
@@ -606,11 +608,12 @@
 - `Record` Recorde
 - `Virage` Curva 🚹
 - `Facture` Conta/Fatura
-- `Charge` Cobrança
+- `Charge` Carga/Encargo
+    - `Charges` Despesas (de condomínio, contas)
 - `Sûreté` Segurança (contra atos maliciosos)
-- `Securité` Segurança (contra acidentes e atos não-intencionais)
+- `Sécurité` Segurança (contra acidentes e atos não-intencionais)
 - `Excès` Excesso
-- `Service cliente` Serviço de atendimento ao client
+- `Service client` Serviço de atendimento ao cliente
 - `Confinement` Confinamento
 - `Panne d'électricité` Falta de energia
 - `Fuite` Vazamento 🚺
@@ -620,13 +623,14 @@
 - `Hasard` Acaso/Coincidência 🚹
 - `Cas` Caso
 - `Maîtrise` Domínio/Maestria 🚺
-- `Rubrique` Categoria/Cabeçalho 🚺
+- `Rubrique` Seção/Coluna (de jornal)/Categoria 🚺
 - `Gaspillage` Desperdício
 - `Geste` Gesto
-- `Torchon` Artigo escrito de má qualidade
+- `Torchon` Pano de prato
+    - Também usado para um texto mal escrito.
 - `Gros titre` Manchete
 - `Sous-titre` Subtítulo
-- `Saison` Temporada
+- `Saison` Estação/Temporada
 - `Intrigue` Enredo/Trama 🚺
 - `Innovation` Inovação
 - `Tas` Pilha/Monte 🚹
@@ -659,16 +663,16 @@
 - `Prétexte` Pretexto
 - `Mondialisation` Globalização
 - `Interdépendance` Interdependência
-- `Racine` Raíz
+- `Racine` Raiz
 - `Main-d'œuvre` Mão de obra
 - `Savoir-faire` Saber-fazer/Conhecimento prático/Conhecimento especializado
 - `Mésaventure` Desventura/Infortúnio 🚺
 - `Mutuelle` Plano de saúde (privado) 🚺
-- `Coup de gueule` Bravata/Desabafo 🚹
+- `Coup de gueule` Desabafo/Protesto inflamado 🚹
 - `Diktat de la beauté` Padrão de beleza
 - `Discrimination` Discriminação
 - `Sexisme` Sexismo
-- `Jeunisme` Etarismo
+- `Jeunisme` Culto à juventude/Etarismo
 - `Parité` Paridade/Igualdade
     - Geralmente se refere à igualdade de gênero
 - `Misogynie` Misoginia
@@ -679,14 +683,14 @@
 - `Légende` Lenda
 - `Mythe` Mito
 - `Morale` Moral
-- `Dénouement` Resultado/Fim
+- `Dénouement` Desfecho
 - `Politique de confidentialité` Política de privacidade
 - `Publicité ciblée` Publicidade direcionada
 - `Géolocalisation` Geolocalização
 - `Reconnaissance faciale` Reconhecimento facial 🚺
 - `Vidéosurveillance` Videovigilância
 - `Réforme` Reforma
-    - `Réforme des retraits` Reforma da previdência
+    - `Réforme des retraites` Reforma da previdência
 - `Revendication` Reivindicação
 - `Mobilisation` Mobilização
 - `Retraite` Aposentadoria
@@ -731,7 +735,7 @@
 - `Emploi du temps` Cronograma
 - `Laïcité` Laicidade
 - `Principe` Princípio
-- `Devise` Lema 🚺
+- `Devise` Lema/Moeda (estrangeira) 🚺
 - `Prononciation` Pronúncia
 - `Objectif` Objetivo
 - `Éducation` Educação
@@ -747,7 +751,7 @@
 - `Relevé` Declaração/Extrato 🚹
 - `Chapitre` Capítulo
 - `Pli` Dobra 🚹
-- `Croqui` Esboço
+- `Croquis` Esboço
 - `Piqûre` Picada/Agulhada
 - `Sagesse` Sabedoria
 - `Suite` Continuação/Sequência
@@ -764,7 +768,7 @@
 - `Sentiment` Sentimento
 - `Humeur` Humor (estado de espírito) 🚺
 - `Humour` Humor (graça)
-- `Envie` Ciúme/Inveja/Desejo
+- `Envie` Vontade/Desejo/Inveja
 - `Surprise` Surpresa
 - `Honte` Vergonha
 - `Faim` Fome
@@ -804,7 +808,7 @@
 
 - `Mètre` Metro
 - `Kilomètre` Quilômetro
-- `Gramme` Grama 🚹
+- `Gramme` Grama
 - `Kilo` Quilo
 - `Litre` Litro
 
@@ -822,15 +826,15 @@
 - `Point d'interrogation` Ponto de interrogação
 - `Points de suspension` Reticências
 - `Point-virgule` Ponto e vírgula
-- `Deux-points` Dois pontos
-- `Apostrophe` Apóstrofe
+- `Deux-points` Dois-pontos
+- `Apostrophe` Apóstrofo
 - `Guillemets` Aspas
 - `Trait d'union` Hífen
 - `Arobase` Arroba
 
 ## Transporte
 
-- `Vol` Vôo
+- `Vol` Voo/Roubo
 - `Siège` Assento
     - `Côté couloir` Assento no corredor
     - `Côté fenêtre` Assento na janela
@@ -847,20 +851,20 @@
 
 - `Voiture` Carro 🚺
     - `Bagnole/Caisse` Gírias 🚺
-    - `Char` Quebecois 🚹
+    - `Char` Quebec
 - `Camion` Caminhão
 - `Camionnette` Van
-- `Train` Trem 🚺
-- `Avión` Avião
+- `Train` Trem
+- `Avion` Avião
 - `Métro` Metrô (Veículo)
 - `Bus` Ônibus
 - `Trottinette` Patinete
 - `Skateboard` Skate
 - `Vélo` Bicicleta 🚹
 - `Bateau` Barco
-    - `Voilier` Barco à vela
+    - `Voilier` Veleiro
 - `Hélicoptère` Helicóptero
-- `Tram` Bonde
+- `Tram` Bonde/VLT
 - `Moto`
 - `Ambulance` Ambulância
 
@@ -882,7 +886,7 @@
 - `Feuilleton` Série/Novela 🚹
     - Em tese, é usado para séries cujos episódios não são independentes, ou seja, cujas histórias não se iniciam e terminam no mesmo episódio. Mas hoje é mais utilizado para se referir a novelas.
 - `Série`
-    - Em tese. especifica uma série com episódios independentes, mas hoje costumar ser utilizado para englobar qualquer tipo de série.
+    - Em tese, especifica uma série com episódios independentes, mas hoje costuma ser utilizado para englobar qualquer tipo de série.
 - `Film` Filme
     - `Court-métrage` Curta-metragem
     - `Long-métrage` Longa-metragem
@@ -910,20 +914,20 @@
 - `Marque` Marca
 - `Règle` Regra
 - `Échecs` Xadrez
-- `Loisir` Hobby
-- `Cuisson` Culinária
+- `Loisir` Lazer/Hobby
+- `Cuisson` Cozimento
 - `Photographie` Fotografia
 - `Roman` Romance (livro)
 - `Poème` Poema
 - `Bande dessinée` História em quadrinhos
 - `Comédie musicale` Musical 🚺
 - `Toboggan` Escorregador/Tobogã
-- `Feu d’artifice` Fogo de artifício
+- `Feu d'artifice` Fogos de artifício
 - `Tourisme` Turismo
 - `Blog`
 - `Révision` Revisão
 - `Essor` Voo/Decolagem/Elevação
-    - Figurativamente, "ascenção", "crescimento".
+    - Figurativamente, "ascensão", "crescimento".
 - `Entretien` Entrevista 🚹
 - `Livraison à domicile` Entrega a domicílio
 - `Chasse` Caça
@@ -938,7 +942,7 @@
 - `Chirurgie` Cirurgia
 - `Vente aux enchères` Leilão 🚺
 - `Tournage` Filmagem 🚹
-- `La mise en scène` Direção (teatro, cinema)
+- `Mise en scène` Direção (teatro, cinema)
 - `Montage` Edição 🚹
 - `Grasse matinée` Dormir até mais tarde 🚺
 - `Défilé` Desfile
@@ -956,7 +960,7 @@
 - `Taf/Taff` Trabalho (Abreviação)
 - `Boulot` Trampo
 - `Petit boulot` Bico
-- `Corvée` Labuta
+- `Corvée` Tarefa penosa/Labuta
 - `Métier` Ocupação/Trabalho
 - `Profession` Profissão
 - `Emploi` Emprego
@@ -972,7 +976,7 @@
 - `Contrat à durée indéterminée` Contrato por tempo indeterminado
     - `CDI` Abreviação
 - `Réduction du Temps de Travail` Redução do tempo de trabalho
-    - Solução para evitar que trabalhadores franceses trabalhem mais de 35 horas semanais, garantindo horas as extras trabalhadas como tempo de descanso.
+    - Sistema que compensa as horas trabalhadas além das 35 semanais com dias de folga.
     - `RTT` Abreviação
 - `Entretien d'embauche` Entrevista de emprego 🚹
 - `Télétravail` Teletrabalho/Home office
@@ -986,9 +990,9 @@
 ### Les Événements - Eventos
 
 - `Concert` Concerto
-- `Matinée` Festa (de manhã)
-- `Soirée` Festa (à noite)
-- `Avant-première` Premiere (de filme)
+- `Matinée` Manhã (duração)/Matinê
+- `Soirée` Noite (duração)/Festa (à noite)
+- `Avant-première` Pré-estreia
 - `Exposition` Exposição
 - `Festival`
 - `Fête` Festa
@@ -1018,7 +1022,7 @@
 - `Menu` Cardápio (de preço fixo)
 - `Pourboire` Gorjeta 🚹
 - `Addition` Conta
-- `Ticket` Recibo
+- `Ticket` Bilhete/Recibo
     - `Ticket de caisse` Recibo de compra
 - `Chèque` Cheque
 - `Distributeur` Caixa eletrônico
@@ -1026,20 +1030,21 @@
 - `Bon` Cupom/Vale/Voucher
     - `Bon de réduction` Cupom de desconto
 - `Caisse` Caixa
-- `Solde` Promoção
+- `Solde` Saldo (bancário)
+    - `Soldes` Liquidação (de temporada)
 - `Souvenir` Lembrancinha
 - `Produit` Produto
 - `Vente` Venda
 - `Commerce de détail/Vente au détail` Varejo 🚺
 - `Bourse` Bolsa (benefício financeiro)
-- `Caution` Caução 🚺
+- `Caution` Caução
 - `Produit Intérieur Brut` Produto Interno Bruto
     - `PIB` Abreviação
 - `Inflation` Inflação
 - `Relevé d'identité bancaire` Dados bancários
     - `RIB` Acrônimo
 - `Bail` Arrendamento/Contrato de aluguel
-- `Dépot de garantie` Caução
+- `Dépôt de garantie` Caução
 - `Bonne affaire` Bom negócio 🚺
 
 ### L'Étude - Estudo 🚺
@@ -1048,11 +1053,11 @@
 - `Matière` Matéria
 - `Cours` Aula/Curso
 - `Devoir` Tarefa/Dever
-- `Examen` Prova
+- `Examen` Prova/Exame
 - `Manuel` Livro didático/Manual
 - `Article` Artigo
 - `Trousse` Estojo 🚺
-- `Tableau` Quadro
+- `Tableau` Quadro (lousa)
 - `Règle` Régua
 - `Gomme` Borracha
 - `Rédaction` Redação
@@ -1070,10 +1075,10 @@
 - `Doctorat` Doutorado
 - `Unité d'Enseignement` Módulo/Matéria de faculdade 🚺
     - `UE` Abreviação
-- `Cours magistral` Palestra 🚹
+- `Cours magistral` Aula expositiva (para turmas grandes) 🚹
 - `Travail Dirigé` Trabalho dirigido
     - `TD` Abreviação
-- `Filière` Curso universitário 🚺
+- `Filière` Curso/Área de estudo 🚺
 
 #### Áreas do conhecimento
 
@@ -1089,7 +1094,7 @@
 - `Médecine` Medicina
 - `Droit` Direito
 - `Informatique` Ciência da computação
-- `Finance` Finança
+- `Finance` Finanças
 - `Ressources humaines` Recursos humanos 🚺
 - `Lettres` Letras
 - `Littérature` Literatura
@@ -1120,22 +1125,22 @@
 - `Basket-ball` Basquete
     - `Basket` Coloquial
 - `Base-ball` Beisebol
-- `Volleyball/Voley-ball` Vôlei
+- `Volley-ball/Volleyball` Vôlei
     - `Volley` Coloquial
 - `Handball` Handebol
 - `Tennis` Tênis
-- `Boxe` 🚺
-- `Footing` Caminhada 🚹
+- `Boxe` Boxe 🚺
+- `Footing` Corrida leve/Cooper 🚹
 - `Course` Corrida
 - `Rugby` Rúgbi
 - `Snowboard`
 - `Golf` Golfe
 - `Hockey` Hóquei
 - `Cyclisme` Ciclismo
-- `Lutte` Luta livre
+- `Lutte` Luta (livre)
 - `Natation` Natação
 - `Surf` Surfe
-- `Pétanque` Bocha
+- `Pétanque` Petanca/Bocha
 - `Jeux Olympiques` Jogos Olímpicos
 - `Club` Clube/Time
 - `Raquette` Raquete
@@ -1152,7 +1157,7 @@
 - `Musique` Música
     - `Zik` Verlan
 - `Chanson` Canção
-    - `Toune` Quebecois
+    - `Toune` Quebec
 - `Chant` Canção/Canto 🚹
 - `Album` Álbum
 - `Rap`
@@ -1163,7 +1168,7 @@
 ### Les Instruments - Instrumentos
 
 - `Piano`
-- `Guitare` Guitarra
+- `Guitare` Violão/Guitarra
 - `Violon` Violino
 - `Batterie` Bateria
 - `Trompette` Trompete 🚺

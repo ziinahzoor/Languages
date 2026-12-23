@@ -2,7 +2,7 @@
 
 > [!NOTE]
 > Cidades e ilhas costumam acompanhar a preposição `à`.
-> Países e regiões masculinas costumas utilizar a preposição `au`, enquanto que os terminados em `-e`, geralmente femininos, costumam usar a preposição `en`.
+> Países e regiões masculinos costumam usar a preposição `au` (`aux` no plural), enquanto os terminados em `-e`, geralmente femininos, e os masculinos iniciados por vogal usam `en`. Ex.: `au Canada`, `aux États-Unis`, `en France`, `en Iran`.
 
 ## Les Mers et les Océans - Os Mares e Oceanos
 
@@ -29,19 +29,19 @@
 ### Europe - Europa
 
 - `Royaume-Uni` Reino Unido
-    - `Angleterre` Inglaterre
+    - `Angleterre` Inglaterra
     - `Écosse` Escócia
 - `Espagne` Espanha
 - `Allemagne` Alemanha
 - `France` França
 - `Italie` Itália
     - `Venise` Veneza
-- `Suisse` Suiça
+- `Suisse` Suíça
 - `Grèce` Grécia
 - `Portugal`
 - `Pays-Bas` Países Baixos
 
-#### Escandinávia
+#### Scandinavie - Escandinávia
 
 - `Danemark` Dinamarca 🚹
 - `Suède` Suécia
@@ -69,7 +69,7 @@
 - `Seine` Sena 🚺
 - `Arc de Triomphe` Arco do Triunfo
 - `Montmartre`
-- `Sacre-Cœur`
+- `Sacré-Cœur`
 
 ## Les Lieux Relatifs - Lugares Relativos
 
@@ -77,7 +77,7 @@
 - `Là` Lá/Ali
     - `Là-bas` Lá (longe)
 - `Dedans` Dentro
-- `Dehors` De fora
+- `Dehors` Fora/Lá fora
 - `À côté` Perto/Próximo (Ao lado)
 - `Près` Perto/Próximo
 - `Loin` Longe
@@ -133,7 +133,7 @@
     - Sem chuveiro/banheira
     - Costuma-se dizer `les toilettes` na França e `la toilette` em Quebec
 - `Salle de bain` Banheiro 🚺
-- `Pièce` Quarto/Cômodo
+- `Pièce` Cômodo
 - `Salon` Sala de estar
 - `Chambre` Quarto
 - `Cuisine` Cozinha
@@ -204,21 +204,21 @@
 - `Route` Estrada
 - `Autoroute` Rodovia
 - `Avenue` Avenida
-- `Immeuble` Imóvel
+- `Immeuble` Prédio/Edifício
 - `Pont` Ponte
 - `Salle de classe` Sala de aula
 - `Salle de sport` Academia
 - `Gymnase` Ginásio
-- `Metro` Metrô
+- `Métro` Metrô
 - `Montagne` Montanha
-- `Recéption` Recepção
+- `Réception` Recepção
 - `Tour` Torre
 - `Arrêt` Parada
 - `Bibliothèque` Biblioteca
 - `Librairie` Livraria
 - `Monde` Mundo
 - `Entreprise` Empresa
-- `Bureau de Poste` Correios
+- `Bureau de poste` Correios
     - `Poste` Abreviação 🚺
 - `Arrondissement` Distrito
 - `Quartier` Bairro
@@ -283,12 +283,12 @@
     - `Amphi` Abreviação
 - `Boucherie` Açougue 🚺
 - `Université` Universidade (pública)
-- `Grande école` Universidade (particular)
+- `Grande école` Instituição de ensino superior de elite (com seleção rigorosa)
 - `Faculté` Faculdade
     - `Fac` Abreviação
 - `Cité universitaire` Residência universitária
     - `Cité U` Abreviação
-- `Bibliothéque universitaire` Biblioteca universitária
+- `Bibliothèque universitaire` Biblioteca universitária
     - `BU` Abreviação
 - `Restaurant universitaire` Restaurante universitário
     - `Resto U` Abreviação
@@ -300,9 +300,9 @@
 - `Gorge` Desfiladeiro/Cânion 🚺
 - `Frontière` Fronteira
 - `Chalet` Chalé
-- `Télésiège` Teleférico
+- `Télésiège` Teleférico de cadeiras
 - `Milieu naturel` Habitat natural
-- `Terroir` Território
+- `Terroir` Região agrícola (com características próprias de solo e clima)
 - `Secteur` Setor
 - `Galerie` Galeria
 - `Raccourci` Atalho
