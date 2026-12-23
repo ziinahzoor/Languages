@@ -1,4 +1,4 @@
-# Adjetivos
+# Adjektivene - Adjetivos
 
 **Os adjetivos são conjugados.**
 

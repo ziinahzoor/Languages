@@ -1,4 +1,4 @@
-# Verbos
+# Verbene - Verbos
 
 > [!NOTE]
 > Em Nynorsk os verbos podem ter terminação `-e`, `-a`, ou ambas ("Kløyvd infinitiv").

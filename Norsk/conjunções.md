@@ -1,4 +1,4 @@
-# Conjunções
+# Konjunksjonene - Conjunções
 
 - `Eller` Ou
 - `Og` E

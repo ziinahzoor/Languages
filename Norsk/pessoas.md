@@ -1,4 +1,4 @@
-# Pessoas
+# Menneskene - Pessoas ✴️
 
 - `Mann` Homem
 - `Kvinne` Mulher

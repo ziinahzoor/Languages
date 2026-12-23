@@ -1,4 +1,4 @@
-# Lugares
+# Stedene - Lugares ✴️
 
 - `By` Cidade 🚹
 - `Restaurant` Restaurante

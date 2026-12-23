@@ -1,4 +1,4 @@
-# Tempo
+# Tiden - Tempo
 
 - `Helg` Fim de semana 🚺
 - `Morgen` Manhã 🚹

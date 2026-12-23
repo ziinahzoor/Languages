@@ -1,4 +1,4 @@
-# Animais
+# Dyrene - Animais ✴️
 
 - `Katt` Gato
 - `Hund` Cachorro

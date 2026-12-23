@@ -1,4 +1,4 @@
-# Conjugações
+# Bøyningene - Conjugações
 
 ## Indicativo
 
