@@ -1,6 +1,6 @@
-# Los Adjectivos - Adjetivos
+# Los Adjetivos - Adjetivos
 
-## Nacionalidade
+## La Nacionalidad - Nacionalidade
 
 - `Europeo` Europeu
 - `Español` Espanhol
@@ -18,7 +18,7 @@
 - `Abierto` Aberto
 - `Cerrado` Fechado
 - `Grande`
-    - `Gran` Prenominal
+    - `Gran` Prenominal (masculino e feminino singular). Geralmente tem o sentido de "grandioso/ótimo". Ex.: `Un gran hombre` "Um grande homem".
 - `Mediano` Médio
 - `Pequeño` Pequeno
 - `Caro`
@@ -27,16 +27,16 @@
 - `Inteligente`
 - `Bello` Belo
 - `Bonito`
-- `Hermoso` Bonito
+- `Hermoso` Lindo/Formoso
 - `Lindo`
 - `Guapo` Bonito (Pessoas)
 - `Perfecto` Perfeito
 - `Interesante` Interessante
-- `Interesado` Interessado
-    - "Oportunista" quando usado com `ser`.
+- `Interesado` Interessado (com `estar`)
+    - Interesseiro (com `ser`)
 - `Cansado`
 - `Diferente`
-- `Distinto`
+- `Distinto` Diferente/Distinto
 - `Demasiado` Muito/Excessivo
 - `Cómodo` Confortável
 - `Confortable` Confortável
@@ -54,14 +54,14 @@
     - `Mal` Prenominal (apenas masculino)
 - `Nuevo` Novo
 - `Viejo` Velho
-- `Jóven` Jovem
+- `Joven` Jovem
 - `Alto`
 - `Bajo` Baixo
 - `Importante`
 - `Delicioso`
 - `Listo` Pronto (Com `estar`)
     - Inteligente (Com `ser`)
-- `Verde` Imaturo
+- `Verde` Verde (não maduro)/Imaturo
 - `Ocupado`
 - `Mayor` Maior/Mais velho
     - Também usado para pessoas idosas. Ex.: `Una persona mayor` "Uma pessoa idosa".
@@ -70,15 +70,15 @@
 - `Preocupado`
 - `Famoso`
 - `Emocionante`
-- `Emocionada`
+- `Emocionado`
 - `Enojado` Com raiva (América Latina)
     - `Enfadado` Espanha
-- `Sorprendido` Surpreendido
+- `Sorprendido` Surpreso
 - `Último`
 - `Saludable` Saudável
 - `Largo` Longo/Largo
 - `Ancho` Largo/Amplo
-- `Moderna`
+- `Moderno`
 - `Exquisito` Delicioso
 - `Extra`
 - `Extraño` Estranho
@@ -97,21 +97,21 @@
 - `Popular`
 - `Peligroso` Perigoso
 - `Próximo`
-- `Listo` Pronto
 - `Salado` Salgado
 - `Dulce` Doce
 - `Picante`
 - `Soso` Insosso
 - `Crudo` Cru
-- `Cálido` Morno
+- `Cálido` Quente (agradável)/Caloroso
+    - `Tibio` Morno
 - `Caliente` Quente
-- `Caluroso` Caloroso/Quente (Clima)
-    - Que causa calor
+- `Caluroso` Quente (clima)/Caloroso
+    - Usado para o clima ou dias que causam calor. Em sentido figurado, "caloroso". Ex.: `Una bienvenida calurosa` "Uma recepção calorosa".
 - `Frío` Frio
 - `Lento`
 - `Ligero` Leve
-- `Seguro` (Com `ser`)
-    - Certo (Com `estar`)
+- `Seguro`
+    - Certo (de ter certeza) quando usado com `estar`. Ex.: `Estoy seguro` "Tenho certeza".
 - `Cercano` Próximo
 - `Final`
 - `Pasado` Passado/Último
@@ -128,7 +128,7 @@
 - `Dificilísimo` Dificílimo
 - `Facilísimo` Facílimo
 - `Buenísimo` Muito bom
-- `Malísimo` Muito mal
+- `Malísimo` Péssimo/Muito ruim
 - `Disponible` Disponível
 - `Tranquilo`
 - `Amable` Amável
@@ -151,12 +151,11 @@
 - `Solo` Sozinho
 - `Agradable` Agradável
 - `Loco` Louco
-- `Enfadado` Bravo/Enraivecido
 - `Satisfecho` Satisfeito
 - `Casado`
 - `Soleado` Ensolarado
 - `Mojado` Molhado
-- `Seca`
+- `Seco`
 - `Fresco`
 - `Roto` Quebrado
 - `Vacío` Vazio
@@ -174,8 +173,9 @@
 - `Terrible` Terrível
 - `Nacional`
 - `Gratis` Grátis/Gratuito
-- `Alejado` Longe
-- `Molesto` Chateado
+- `Alejado` Afastado/Distante
+- `Molesto` Chateado (com `estar`)
+    - Incômodo (com `ser`)
 - `Horrible` Horrível
 - `Normal`
 - `Usual` Normal/Comum
@@ -191,7 +191,6 @@
 - `Igual`
 - `De moda` Na moda
 - `Cierto` Certo/Verdadeiro
-- `Mal` Errado
 - `Eléctrico` Elétrico
 - `Suficiente`
     - Geralmente vem antes do substantivo
@@ -199,19 +198,18 @@
 - `Verdadero` Verdadeiro
 - `Atractivo` Atraente
 - `Real`
+    - Também significa "real" no sentido de "da realeza".
 - `Extranjero` Estrangeiro
     - "Exterior" quando falando de lugares.
 - `Ruidoso` Barulhento
 - `Rico`
     - Quando usado com comida ou para elogiar alguém, significa "gostoso" (geralmente quando usado com `estar`).
 - `En línea` Online
-- `Trasera` Traseira
+- `Trasero` Traseiro
 - `Vivo`
     - Também tem o sentido de "brilhante" para cores.
 - `Redondo`
 - `Cuadrado` Quadrado
-- `Seguro`
-    - Também pode significar "certo" (de ter certeza) quando usado com `estar`.
 - `Común` Comum
 - `Libre` Livre
 - `Perdido` Perdido/Desaparecido
@@ -226,20 +224,20 @@
 - `Breve`
 - `Usado`
 - `Creativo` Criativo
-- `Hispano`
-- `Experto` Especialista
+- `Hispano` Hispânico
+- `Experto` Especialista/Experiente
 - `Exacto` Exato
 - `Alegre`
 - `Encantado`
-- `Silecioso`
+    - Também usado como "prazer em conhecer". Ex.: `Encantado de conocerte`.
+- `Silencioso`
 - `Curioso`
 - `Frecuente` Frequente
 - `Mundial`
 - `Reciente` Recente
 - `Actual` Atual
 - `Total`
-- `Útil`
-- `Mareado` Tonto
+- `Mareado` Tonto/Enjoado
 - `Personal` Pessoal
 - `Imposible` Impossível
 - `Obvio` Óbvio
@@ -256,7 +254,7 @@
 - `Directo` Direto
 - `Hispanohablante` Falante de espanhol
 - `Antiguo` Antigo
-- `Espetacular`
+- `Espectacular` Espetacular
 - `Típico`
 - `Adicional`
 - `Raro` Estranho/Raro
@@ -286,7 +284,7 @@
 - `Asustado` Assustado
 - `Acogedor` Acolhedor
 - `De cine` Fantástico/Incrível
-- `Cutre` Maltrapilho/Surrado
+- `Cutre` Malfeito/Vagabundo/Cafona (Espanha)
 - `Hortera` Cafona
 - `Chulo` Legal/Bonito
 - `Mono` Fofo (Espanha)
@@ -300,7 +298,7 @@
 - `Húmedo` Úmido
 - `Fatal`
     - Também usado para indicar que algo é ruim ou terrível.
-- `Tierno` Terno/Delicado
+- `Tierno` Terno/Meigo/Macio (comida)
 - `Predecible` Previsível
 - `Entretenido` Divertido
 - `Deprimente`
@@ -312,7 +310,7 @@
 - `Caradura` Cara-de-pau/Sem-vergonha
 - `Enganchado` Viciado
 - `Adicto` Viciado
-- `Atento` Atencioso
+- `Atento` Atento/Atencioso
 - `Terco` Teimoso
 - `Patoso` Desajeitado/Desengonçado
 - `Frondoso` Frondoso/Arborizado/Exuberante

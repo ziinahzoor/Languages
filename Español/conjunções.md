@@ -14,15 +14,16 @@
 - `Que`
 - `Pues` Bem/Pois
 - `Si` Se
-- `Sino` Mas/Senão
+- `Sino` Mas sim/Senão
+    - Usado após uma negação para corrigir a informação. Ex.: `No es rojo, sino azul` "Não é vermelho, mas sim azul".
 - `Tanto como` Tanto quanto
 - `Si bien` Embora/Apesar de
 - `En cambio` Por outro lado
-- `Aunque` Embora/Mesmo que/Apesar/Ainda que
+- `Aunque` Embora/Mesmo que/Apesar de que/Ainda que
 - `Puesto que` Já que/Dado que
 - `Ni... ni...` Nem... nem...
 
-## Locuções conjuntivas
+## Locuciones conjuntivas - Locuções conjuntivas
 
 - `Así que` Por isto/Então
 - `Siempre que` Desde que/Contanto que/Sempre que
@@ -32,7 +33,7 @@
 - `En cuanto` Assim que
     - `Tan pronto como` Alternativa
 
-# Interjeições
+# Las Interjecciones - Interjeições
 
 - `Ay` Ai
 - `Vaya` Uau

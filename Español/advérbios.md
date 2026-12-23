@@ -6,14 +6,15 @@
 - `Sí` Sim
 - `Muy` Muito (Intensidade)
 - `Mucho` Muito (Quantidade)
-- `Demasiado` Muito/Demais/Excessivamente
+- `Demasiado` Muito/Demais/Excessivamente/Em excesso
 - `Poco` Pouco
 - `Más` Mais
 - `Menos`
 - `También` Também
 - `Bien` Bem
-- `Mal`
-- `Todavía` Ainda (Yet)
+- `Mal` Mal/Errado
+    - Ex.: `Está mal` "Está errado".
+- `Todavía` Ainda
 - `Luego` Depois/Logo
 - `A menudo` Frequentemente
 - `Siempre` Sempre
@@ -27,10 +28,9 @@
 - `Mejor` Melhor
 - `Peor` Pior
 - `Solo` Só/Apenas
-- `Demasiado` Demais/Em excesso
 - `Tan` Tão
 - `Como` Como/Quanto
-- `Pronto` Logo
+- `Pronto` Logo/Em breve/Cedo
 - `Rápido`
 - `Despacio` Devagar
 - `Por supuesto` Claro/Óbvio
@@ -38,7 +38,8 @@
 - `De vez en cuando` De vez em quando
 - `Jamás` Jamais
 - `Tampoco` Tampouco/Nem
-- `Si mejor` Ao invés
+- `En vez de` Em vez de/Ao invés de
+    - `En lugar de` Alternativa
 - `A lo mejor` Talvez
 - `Tal vez` Talvez
 - `Quizás` Talvez/Quiçá
@@ -49,7 +50,8 @@
 - `Casi` Quase
 - `Mientras tanto` Enquanto isso
 - `Alrededor` Ao redor
-- `Recién` Recentemente
+- `Recién` Recém/Recentemente
+    - Na América Latina, também significa "acabar de". Ex.: `Recién llegué` "Acabei de chegar".
 - `Etcétera`
 - `En realidad` Na verdade
 - `De todas formas` De toda forma
@@ -64,7 +66,6 @@
 - `Por el momento` Por ora
 - `Por suerte` Por sorte
 - `Por ciento` Por cento
-- `De verdad` De verdade
 - `De una vez por todas` De uma vez por todas
 - `A ciegas` Às cegas
 - `A tiempo` A tempo
@@ -81,18 +82,16 @@
 - `Algo` Um tanto
 - `Al final` No fim/No final
 - `Puede que` Pode ser que
-    - Acompanha o subjuntivo
-- `De pronto` De repente
+    - Acompanha o subjuntivo.
 - `Por cierto` A propósito
 - `En definitiva` Em geral/Em suma
 - `Desde luego` Certamente
-- `Asimismo` Da mesma forma/Além disso
+- `Asimismo` Da mesma forma/Além disso/Do mesmo modo
 - `Por lo tanto` Portanto
 - `Al parecer` Ao que parece
 - `Por lo visto` Pelo visto
 - `De hecho` De fato/Na verdade
 - `De lo más/De los más` Extremamente/Do mais/Dos mais
-- `Asimismo` Além disso/De mesmo modo
 - `Teniendo en cuenta` Tendo em conta/Levando em consideração
 - `Por lo menos` Pelo menos
 - `Aun así` Mesmo assim
@@ -105,7 +104,7 @@
 - `Probablemente` Provavelmente
 - `Lentamente`
 - `Desafortunadamente` Infelizmente
-- `Usualmente` Geralmente
+- `Usualmente` Normalmente/Geralmente
 - `Generalmente` Geralmente
 - `Frecuentemente` Frequentemente
 - `Fácilmente` Facilmente
@@ -113,7 +112,7 @@
 - `Gravemente`
 - `Claramente`
 - `Completamente`
-- `Possiblemente` Possivelmente
+- `Posiblemente` Possivelmente
 - `Finalmente`
 - `Incluso` Até/Mesmo
 - `Especialmente`
@@ -129,3 +128,4 @@
 ## Prefixos
 
 - `Requete` Muito/Bastante
+    - Ex.: `Requetebién` "Muito bem".

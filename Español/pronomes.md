@@ -15,7 +15,7 @@
             <th>Oblicuo directo</th>
             <th>Oblicuo indirecto</th>
             <th>Preposicionales</th>
-            <th>Adjectivos Posesivos</th>
+            <th>Adjetivos Posesivos</th>
             <th>Posesivos</th>
         </tr>
     </thead>
@@ -26,7 +26,7 @@
         <th>Reflexivos</th>
         <th>Oblíquo Direto</th>
         <th>Oblíquo Indireto</th>
-        <th>Preposionais</th>
+        <th>Preposicionais</th>
         <th>Adjetivos Possessivos</th>
         <th>Possessivos</th>
     </tr>
@@ -76,14 +76,14 @@
         <td colspan="2">nuestro(s)/nuestra(s)</td>
     </tr>
     <tr>
-        <th>Segunda (Voseo)</th>
+        <th>Segunda (Informal, Espanha)</th>
         <td>vosotros(as)</td>
         <td colspan="3">os</td>
         <td>vosotros(as)</td>
         <td colspan="2">vuestro(s)/vuestra(s)</td>
     </tr>
     <tr>
-        <th>Segunda</th>
+        <th>Segunda (Formal; também informal na América Latina)</th>
         <td>ustedes</td>
         <td rowspan="2">se</td>
         <td rowspan="2">los/las</td>
@@ -99,7 +99,7 @@
     </tr>
 </table>
 
-- O adjetivo possessívo é utilizado antes do substantivo, enquanto o pronome é utilizado depois (quando usado com substantivo).
+- O adjetivo possessivo é utilizado antes do substantivo, enquanto o pronome é utilizado depois (quando usado com substantivo).
 - O indireto sempre deve vir antes do direto na frase.
 - Quando há um verbo composto (dois verbos), os oblíquos podem vir antes do primeiro ou adicionados como sufixo no segundo (no infinitivo).
 - `Le` e `les` se tornam `se` antes de `lo`, `la`, `los` e `las`.
@@ -115,10 +115,11 @@
 - `Nadie` Ninguém
 - `Alguien` Alguém
 - `Nada`
-- `Algo`
-- `Todo`
+- `Algo` Algo/Alguma coisa
+- `Todo` Tudo/Todo
 - `Cada`
-- `Cualquier` Qualquer
+- `Cualquier` Qualquer (prenominal)
+- `Cualquiera` Qualquer um
 - `Otro` Outro
 - `Ambos`
 
@@ -131,7 +132,10 @@
 - `Quién` Quem
     - `Quiénes` Plural
 - `Cuál` Qual
-- `Cuántos` Quantos
+    - `Cuáles` Plural
+- `Cuánto` Quanto
+    - `Cuántos` Plural
+- `Cómo` Como
 - `Cuándo` Quando
 - `Dónde` Onde
 - `Adónde` Aonde
@@ -139,15 +143,15 @@
 
 ## Reflexivos
 
-- Em construções com verbos auxiliares, o pronome reflexivo vem antes de ambos os verbos, diferente do português. Ex.: `Me estoy bañando` "Estou me banhando".
+- Em construções com verbos auxiliares, o pronome reflexivo pode vir antes de ambos os verbos ou ser afixado ao segundo (no infinitivo ou gerúndio). Ex.: `Me estoy bañando` ou `Estoy bañándome` "Estou me banhando".
 - No infinitivo, gerúndio e imperativo, o reflexivo pode ser afixado à conjugação. Ex.: `Lavarme`, `Lavándome`, `Lávate`
-    - Com exceção do infinitivo, também adiciona-se um acento agudo na antepenúltima sílaba.
+    - Quando o afixo desloca a sílaba tônica, adiciona-se um acento gráfico para manter a pronúncia original. Ex.: `Lavando` → `Lavándome`.
     - O imperativo negativo não aceita o afixo, somente o afirmativo.
 
 ### Reflexivo aspectual/intensivo
 
 - O reflexivo `se` (ou os outros reflexivos) possuem um uso mais amplo que no português, sendo usado para ações que não são necessariamente reflexivas.
-- Ele costuma indicar a finalização ou completude da ação. Também pode indicar intenção ou esforço por parte do sujeito. Por fim, também pode ser utilizado enfaticamente para deliminar quantidades ou especificar do que se fala.
+- Ele costuma indicar a finalização ou completude da ação. Também pode indicar intenção ou esforço por parte do sujeito. Por fim, também pode ser utilizado enfaticamente para delimitar quantidades ou especificar do que se fala.
 - É bastante usado com os verbos `comer`, `beber`, `tomar` e `fumar`.
 - Ex.: `Comí un pastel` indica que se comeu um bolo sem especificar a quantidade (pode ter sido um pedaço ou ele inteiro). `Me comí un pastel` indica que se comeu um bolo inteiro.
 
