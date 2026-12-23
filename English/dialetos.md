@@ -4,29 +4,41 @@
 
 ### Received Pronunciation
 
-- Também chamado de `RP`, `Queen's English` ou `BBC English`
+- Também chamado de `RP`, `King's English` (antes `Queen's English`) ou `BBC English`.
 - É o inglês padrão geralmente visto em programas jornalísticos.
 
 ### Cockney
 
 - Sotaque mais visto em Londres.
-- `th` no começo da palavra geralmente tem som `f` ou `v` no meio dela
-- Costuma omitir o `t`.
+- `th` vira `f` ou `v`: `think` → `fink`, `brother` → `bruvver`.
+- O `t` entre vogais ou no fim da palavra vira uma oclusiva glotal: `water` [ˈwɔːʔə].
 - Costuma omitir o `h` no começo da palavra.
-- Costuma-se pronunciar um leve `æ` antes de `l`.
+- O `l` no fim da sílaba soa como uma vogal: `milk` [mɪʊk].
 
 ### Estuary
 
+- Mistura de RP e Cockney, comum no sudeste da Inglaterra.
+- Também usa a oclusiva glotal no lugar do `t`.
+
 ### Irlandês
+
+- `th` soa como `t` ou `d`: `think` → `tink`.
+- O `r` é pronunciado em todas as posições.
 
 ### Escocês
 
-- Costuma usar `ôô` ao invés de `ou`.
+- `ou` soa como [u]: `house` → `hoose`.
 - Costuma usar `i` ao invés de `ea`.
 
 ### Galês
 
+- Tem entonação cantada.
+- O `r` costuma ser vibrante, como o `r` de "caro".
+
 ## Estados Unidos
+
+- O `r` é pronunciado em todas as posições.
+- O `t` entre vogais vira um tepe, como o `r` de "caro": `water` [ˈwɑɾɚ].
 
 ## Shakespeariano
 
