@@ -20,10 +20,10 @@
     - Mais usado para similaridades.
 - `Εξαιτίας` Por causa de
     - `Λόγω` Formal
-- `Κατά` Contra
+- `Κατά` Contra/Durante/De acordo com
 - `Προς` Em direção a/Para
 - `Αντί` Ao invés de
-- `Παρά` Menos
+- `Παρά` Apesar de/Menos
     - Ao falar de tempo, significa "para", no mesmo sentido. Ex.: `έξι παρά είκοσι πέντε` "vinte e cinco para as seis".
 
 ## Locuções prepositivas
@@ -34,11 +34,11 @@
 - `Κοντά σε` Perto de
 - `Ανάμεσα σε` Entre
 
-# Partículas
+# Τα Μόρια - Partículas ✴️
 
 - `Δεν` Negação (de verbos no indicativo)
     - `Δε` Pode ser usado antes de qualquer palavra que não inicia com `κ`, `τ`, `π`, `ξ`, `ψ`, `γκ`, `ντ` ou `μπ`
 - `Μην` Negação (de verbos no subjuntivo ou imperativo)
     - `Μη` Pode ser usado antes de qualquer palavra que não inicia com `κ`, `τ`, `π`, `ξ`, `ψ`, `γκ`, `ντ` ou `μπ`
-- `Να` Usada para conectar verbos em locuções verbais, tornando o último verbo um gerúndio ou para formar o modo subjuntivo (imperativos, desejos, hipotéticos).
+- `Να` Usada para conectar verbos em locuções verbais, tomando o lugar do infinitivo de outras línguas, ou para formar o modo subjuntivo (imperativos, desejos, hipotéticos).
 - `Πάρα` Intensificação (tão, tanto)

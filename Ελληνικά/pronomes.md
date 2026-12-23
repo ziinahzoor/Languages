@@ -204,20 +204,25 @@
 
 ## Relativos
 
+- `Που` Que/O qual
+    - É o relativo mais comum, e não leva acento (diferente de `πού` "onde").
+- `Ο οποίος` O qual
+    - Conjugável. Mais formal.
 - `Όσος` Tanto quanto
     - `Όσο κι` Por mais que
 
 ## Indefinidos
 
 - `Όλα` Tudo
-- `Όλος` Todos
-    - Conjugável
+- `Όλος` Todo/Inteiro
+    - Conjugável. No plural (`όλοι`) significa "todos".
 - `Κάθε` Todo/Cada
 - `Κάτι` Algo
 - `Καθένας` Cada um/Todos
 - `Κάποιος` Alguém/Algum
     - Conjugável
-- `Μερικός ` Algum
+- `Μερικοί` Alguns
+    - Conjugável. Geralmente usado no plural.
 - `Τίποτα` Nada
 - `Κανένας` Ninguém/Nenhum
     - `Καμιά` Feminino

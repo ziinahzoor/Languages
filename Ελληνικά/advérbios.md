@@ -6,19 +6,19 @@
 - `Πολύ` Muito
 - `Λίγο` Pouco
 - `Καλά` Bem
-- `Καλώς` Bem
+- `Καλώς` Bem (Formal)
 - `Άσχημα` Mal
 - `Πώς` Como (maneira)
 - `Ως` Como (de tal maneira que)
 - `Έξω` Fora
-- `Μέσα` Em/No/Dentro
+- `Μέσα` Dentro
 - `Ανάμεσα` Entre
 - `Μεταξύ` Entre
 - `Δίπλα` Próximo/Ao lado
 - `Πίσω` Atrás
 - `Πάνω` Acima/Em cima
 - `Κάτω` Abaixo/Embaixo
-- `Πριν` Antes/Atrás
+- `Πριν` Antes/Há (tempo)
 - `Μετά` Depois
 - `Εκτός` Exceto
 - `Δις` Duas vezes
@@ -38,14 +38,14 @@
 - `Επιπλέον` Além disso/Aliás
 - `Πάντα` Sempre
 - `Ακόμα` Ainda
-    - `Ακόμα κι` Mesmo se
+    - `Ακόμα κι` Até mesmo/Mesmo que
 - `Μόνο` Só/Somente
 - `Απλώς` Apenas/Só
 - `Ήδη` Já
 - `Επίσης` Também
 - `Ακριβώς` Exatamente/Precisamente/Em ponto
-- `Πια` Não mais
-- `Άλλο` Não mais
+- `Πια` Mais (com negação: "não mais")/Enfim
+- `Άλλο` Mais (com negação: "não mais")
 - `Ξανά` De novo/Novamente
 - `Ποτέ` Nunca
 - `Μαζί` Junto/Juntos/Com
@@ -54,7 +54,8 @@
 - `Τελείως` Completamente/Totalmente
 - `Επιτέλους` Finalmente
 - `Οπουδήποτε` Em qualquer lugar
-- `Πουθενά` Em algum lugar
+- `Πουθενά` Em lugar nenhum
+    - Em perguntas, significa "em algum lugar".
 - `Γύρω` Por volta/Aproximadamente/Ao redor
 - `Περίπου` Aproximadamente/Cerca de
 - `Σχεδόν` Quase
@@ -64,9 +65,9 @@
     - Quando sozinho indica incerteza.
     - Quando acompanhado de `να` + subjuntivo indica possibilidade.
 - `Καθόλου` De jeito nenhum/De forma alguma
-- `Οπωσδήποτε` De qualquer forma
+- `Οπωσδήποτε` Sem falta/Com certeza
 - `Δωρεάν` Grátis/Gratuito/Gratuitamente
-- `Μόλις` Quase/Acabar de
+- `Μόλις` Acabar de/Por pouco
 - `Σιγά` Devagar/Lentamente/Silenciosamente (intensidade)
     - `Σιγά σιγά` Pouco a pouco
 - `Αργά` Devagar/Lentamente (velocidade)
@@ -95,7 +96,7 @@
 - `Αμέσως` Imediatamente/Agora mesmo
 - `Ευχαρίστως` Com prazer
 - `Ευχάριστα` Agradavelmente/De bom grado
-- `Υπερβολικά` Tão/Excessivamente
+- `Υπερβολικά` Excessivamente/Demais
 - `Εντελώς` Completamente/Inteiramente
 - `Λανθασμένα` Incorretamente
 - `Τελικά` Afinal de contas/No fim das contas/Finalmente

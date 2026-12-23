@@ -6,22 +6,22 @@
     - `Και να` Mesmo se/Mesmo que
 - `Ή` Ou
 - `Αλλά` Mas
-- `Όμως` Entretanto
+- `Όμως` Porém/Entretanto
 - `Αν` Se
-    - `Αν και` Apesar de que
+    - `Αν και` Embora/Apesar de que
 - `Λοιπόν` Então/Bem
-- `Οπότε` Então
+- `Οπότε` Então/Portanto
 - `Όποτε` Sempre que
 - `Ενώ` Enquanto
 - `Καθώς` Enquanto
 - `Πως` Que
     - `Ότι` Alternativo (Mais usado em contextos formais)
 - `Όταν` Quando
-- `Επειδή` Porque/Por causa
+- `Επειδή` Porque
 - `Ωστόσο` No entanto/Apesar de tudo/Ainda assim
 - `Δηλαδή` Isto é/Em outras palavras
-- `Μήπως` Talvez
-- `Αφού` Depois/Já que
+- `Μήπως` Por acaso/Será que
+- `Αφού` Depois que/Já que
 - `Μόλις` Assim que/Uma vez que
 
 # Τα Επιφωνήματα - Interjeições ✴️

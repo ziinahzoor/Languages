@@ -7,19 +7,18 @@
 - `Μακρύς` Longo
 - `Πλατύς` Largo/Amplo
 - `Φαρδύς` Frouxo/Largo
-- `Πολύς` Muito/Demais
+- `Πολύς` Muito
 - `Λιγότερος` Menos
 - `Περισσότερος` Mais (Comparativo)
 - `Μισός` Metade
 - `Νόστιμος` Saboroso/Delicioso/Gostoso
 - `Φρέσκος` Fresco
-- `Εντάξει` Ok
 - `Δερμάτινος` De couro
 - `Μάλλινος` De lã
 - `Ξύλινος` De madeira
 - `Κλειστός` Fechado
 - `Ανοιχτός` Aberto/Ligado/Aceso/Claro/Pálido
-- `Βαθύς` Escuro/Profundo
+- `Βαθύς` Profundo/Escuro (cores)
 - `Σκούρος` Escuro
     - Geralmente usado com cores e tons.
 - `Ανοιχτόχρωμος` De cor clara
@@ -42,7 +41,7 @@
 - `Δυνατός` Forte
 - `Αδύναμος` Fraco
 - `Χοντρός` Gordo
-- `Αδύνατος` Magro
+- `Αδύνατος` Magro/Impossível
 - `Κουρασμένος` Cansado
 - `Καλός` Bom
 - `Ωραίος` Bom/Agradável/Bonito
@@ -50,7 +49,7 @@
 - `Υπέροχος` Maravilhoso
 - `Εξαιρετικός` Excelente
 - `Γενικός` Geral
-- `Σκέτος` Puro
+- `Σκέτος` Puro/Sem nada (Ex.: café sem açúcar)
 - `Τοπικός` Local
 - `Πραγματικός` Real/Factual
 - `Επόμενος` Próximo/Seguinte
@@ -71,7 +70,7 @@
 - `Απαραίτητος` Necessário
 - `Φυσιολογικός` Normal/Natural
 - `Ολόκληρος` Inteiro
-- `Τελικός` Último
+- `Τελικός` Final
 - `Στρατιωτικός` Militar
 - `Γρήγορος` Rápido
 - `Ζωντανός` Vivo
@@ -129,7 +128,7 @@
 
 ## Nacionalidades
 
-**As línguagens geralmente são formadas pelo plural neutro dos adjetivos.**
+**Os nomes das línguas geralmente são formados pelo plural neutro dos adjetivos. Ex.: `Ελληνικά` "Grego".**
 
 **Os adjetivos não podem ser utilizados para indicar uma pessoa de determinada nacionalidade.**
 
