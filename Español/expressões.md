@@ -58,6 +58,8 @@
 - `Colgar las botas` Pendurar as chuteiras
 - `Cueste lo que cueste` Custe o que custar
 - `Hagan lo que hagan` Façam o que fizerem
+- `¿Y si mejor...?` E se, em vez disso,...?
+    - Usado para sugerir uma alternativa. Ex.: `¿Y si mejor vamos a la playa?` "E se, em vez disso, a gente for à praia?"
 
 ## Gírias
 

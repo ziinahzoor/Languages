@@ -26,6 +26,7 @@
 - `Ya` Já
 - `De verdad` De verdade/Realmente
 - `Mejor` Melhor
+    - Coloquialmente, também significa "em vez disso/de preferência". Ex.: `Mejor vamos mañana` "Melhor irmos amanhã".
 - `Peor` Pior
 - `Solo` Só/Apenas
 - `Tan` Tão
