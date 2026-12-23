@@ -1,6 +1,6 @@
 # Conjugações
 
-**A forma de dicionário dos verbos é dada por sua raíz ou `sundo` ao invés de seu infinitivo.**
+**A forma de dicionário dos verbos é dada por sua raiz ou `sundo` ao invés de seu infinitivo.**
 
 > [!IMPORTANT]
 > A _vogal-base_ ou `sundóma` é a primeira vogal do verbo (sem considerar prefixos).
@@ -10,12 +10,12 @@
 
 **Existem três classes de verbos: básicos, derivados e verbos-u.**
 
-- Verbos básicos, primitivos ou fortes: A raíz termina em consoante.
+- Verbos básicos, primitivos ou fortes: A raiz termina em consoante.
 - Verbos derivados, fracos ou verbos-a: Produzidos com um sufixo verbal terminado em `-a`.
-- Verbos-u: A raíz termina em `-u`.
+- Verbos-u: A raiz termina em `-u`.
 
 > [!IMPORTANT]
-> Se o verbo não utilizar um sufixo pronomial (o sujeito é um substantivo), então deve usar os sufixos `-r` (plural) ou `-t` (dual).
+> Se o verbo não utilizar um sufixo pronominal (o sujeito é um substantivo), então deve usar os sufixos `-r` (plural) ou `-t` (dual).
 
 ---
 
@@ -25,7 +25,7 @@
 
 - Usado para o presente simples e fatos atemporais.
 - Para verbos básicos, adiciona-se `-ë` quando não há nenhum sufixo presente e `-i` quando há.
-- Para os outros tipos, usa-se a raíz inalterada.
+- Para os outros tipos, usa-se a raiz inalterada.
 - Plural: `-ir`.
 - O aorista do verbo `ná-` é `na` (plural `nar`).
 
@@ -39,7 +39,7 @@
 
 - Consiste em três alterações:
     1. Sufixar `-ië`;
-    2. Alongar a sundóma;
+    2. Alongar a sundóma (exceto em ditongos e aglomerados de consoantes);
     3. Realizar o _aumento_.
 - Em verbos básicos iniciados em consoante as três alterações ocorrem.
 - Em verbos derivados e verbos-u troca-se a última vogal (ou `-ya`) por `-ië`.
@@ -50,7 +50,7 @@
 
 ## Pretérito Simples
 
-- Adiciona-se `-në` à raíz.
+- Adiciona-se `-në` à raiz.
     - `lnë` → `llë`
 - Quando o verbo termina em algumas consoantes, ocorre metátese:
     - `tnë` → `ntë`
@@ -63,7 +63,7 @@
 - O passado do verbo `ná` é `nánë` (plural `náner`) ou `né` (plural `nér`).
     - Se flexionado em pessoa, usa-se `né`/`në` + sufixo longo ou `ane` + sufixo curto.
 
-## Pretério Imperfeito
+## Pretérito Imperfeito
 
 - Adiciona-se o sufixo do pretérito simples `-në` ao presente contínuo.
 
@@ -71,10 +71,6 @@
 
 - Indica ações costumeiras, habituais (que eram feitas no passado).
 - Sufixa-se a sundóma (se terminado em consoante) e adiciona-se `-lyanë`.
-
-## Pretérito Perfeito
-
-- Prefixa a sundóma ao verbo, alonga-se a sundóma (exceto em ditongos e aglomerados de consoantes) e adiciona-se (substitui-se em verbos derivados e verbos-u) `-ië`.
 
 ## Mais-que-perfeito
 
@@ -114,7 +110,7 @@
 # Infinitivo
 
 - Geral: É igual à conjugação do tempo aorista do indicativo.
-- Particular: Usado com objetos (geralmente sufixos pronomiais), como "comer isto". Adiciona-se `-ita`, o sufixo acusativo (objeto) e então o sufixo possessivo (sujeito).
+- Particular: Usado com objetos (geralmente sufixos pronominais), como "comer isto". Adiciona-se `-ita`, o sufixo acusativo (objeto) e então o sufixo possessivo (sujeito).
     - Só pode ser usado com verbos transitivos.
 
 ---
@@ -130,7 +126,7 @@
 
 - Formal: Utiliza-se a partícula `á` antes do verbo na forma aorista. Note que se há pronome, ele é sufixado à partícula ao invés do verbo.
 - Informal: Utiliza-se o verbo no aorista sozinho.
-- Informal (Mais rude, ordenativa): Utiliza-se o verbo no aorista, removendo o final `-ë` e sufixando a particula `á`.
+- Informal (Mais rude, ordenativa): Utiliza-se o verbo no aorista, removendo o final `-ë` e sufixando a partícula `á`.
 - Pode-se sufixar o pronome independente à partícula para dizer algo como "deixe-me..." ou o dativo para dizer algo como "...para mim".
 
 ---
@@ -154,7 +150,7 @@
 ## Ativo
 
 - Indica uma ação que ocorre no presente. Ex.: "O cavalo CORRENDO".
-- Sufixa-se `-ila` ao verbo. Também alonga-se a sundóma ou, alternativamente, se realiza um _ómataima_: inserir a sundóma entre a raíz do verbo e o sufixo.
+- Sufixa-se `-ila` ao verbo. Também alonga-se a sundóma ou, alternativamente, se realiza um _ómataima_: inserir a sundóma entre a raiz do verbo e o sufixo.
 - Verbos-u perdem o `i` do sufixo
 - Em verbos derivados o `i` do sufixo é opcional.
 
@@ -185,12 +181,12 @@
     - Ativo: adiciona-se `-ila`.
     - Passivo: adiciona-se `-ina`.
 
-## Participio Perfectivo
+## Particípio Perfectivo
 
 - Indica que a ação foi terminada.
 - Adiciona-se `-nwa`.
-- Plura: `-nwë`.
-- Se ligam a verbos básico por `i`.
+- Plural: `-nwë`.
+- Se ligam a verbos básicos por `i`.
 
 ## Adverbial
 

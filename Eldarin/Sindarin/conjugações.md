@@ -1,12 +1,12 @@
 # Conjugações
 
-**Verbos são flexionados em tempo e em sujeito (como sufixos)**
+**Verbos são flexionados em tempo e em sujeito (como sufixos).**
 
-**Existem três classes de verbos: básicos, derivados e verbos-u.**
+**Existem três classes de verbos: básicos, derivados e meio-fortes.**
 
 **A vogal-base é a primeira vogal do verbo (sem considerar prefixos).**
 
-- Verbos básicos ou fortes: A raíz termina em consoante.
+- Verbos básicos ou fortes: A raiz termina em consoante.
 - Verbos derivados ou fracos: Produzidos com um sufixo verbal terminado em `-a`.
 - Verbos meio-fortes: Possuem `-a` somente nas formas flexionadas.
 
@@ -16,25 +16,25 @@
 
 ## Presente
 
-- Para a terceira pessoa, é simplesmente a raíz do verbo. Se for monossilábico, a vogal-base é alongada.
-- Se usado com o sufixo pronomial, adiciona-se um `i` entre a raíz e o sufixo e a vogal-base sofre i-afecção interna. No plural ainda recebe o sufixo `-r`.
-- Se usado com sufixo pronomial, os derivados trocam o final `-a` por `-o`.
-- Em verbos meio-fortes, o `-a` não aparece na terceira pessoa, mas reaparece com o sufixo pronomial e em específico não sofre i-afecção.
+- Para a terceira pessoa, é simplesmente a raiz do verbo. Se for monossilábico, a vogal-base é alongada.
+- Se usado com o sufixo pronominal, adiciona-se um `i` entre a raiz e o sufixo e a vogal-base sofre i-afecção interna. No plural ainda recebe o sufixo `-r`.
+- Se usado com sufixo pronominal, os derivados trocam o final `-a` por `-o`.
+- Em verbos meio-fortes, o `-a` não aparece na terceira pessoa, mas reaparece com o sufixo pronominal e em específico não sofre i-afecção.
 
 ## Passado
 
-- Para verbos derivados e intransitivos, adiciona-se `-s` na terceira pessoa ou `-sse` + o sufixo pronomial se usado com pronomes.
-- Para verbos derivados e transitivos, adiciona-se `-nt` na terceira pessoa ou `-nne` + o sufixo pronomial se usado com pronomes.
-- Para os meio-fortes, segue-se a lógica dos derivados transitivos, retirando a última sílaba da raíz antes.
+- Para verbos derivados e intransitivos, adiciona-se `-s` na terceira pessoa ou `-sse` + o sufixo pronominal se usado com pronomes.
+- Para verbos derivados e transitivos, adiciona-se `-nt` na terceira pessoa ou `-nne` + o sufixo pronominal se usado com pronomes.
+- Para os meio-fortes, segue-se a lógica dos derivados transitivos, retirando a última sílaba da raiz antes.
 - Para os básicos, existem dois tipos:
-    - O primeiro são os terminados em `-b`, `-d` e `-g`, que se tornam `-mp`, `-nt` e `-nc`, respectivamente na terceira pessoa, e `-mme`, `-nne` e `-nge` com os sufixos pronomiais.
-    - O segundo consiste dos demais verbos: a vogal-base é alterada via mutação de alongamento de vogal. Para sufixos pronomiais, adiciona-se `e` entre o verbo e o sufixo.
+    - O primeiro são os terminados em `-b`, `-d` e `-g`, que se tornam `-mp`, `-nt` e `-nc`, respectivamente na terceira pessoa, e `-mme`, `-nne` e `-nge` com os sufixos pronominais.
+    - O segundo consiste dos demais verbos: a vogal-base é alterada via mutação de alongamento de vogal. Para sufixos pronominais, adiciona-se `e` entre o verbo e o sufixo.
     - Em ambos se prefixa a vogal-base caso não haja nenhum prefixo, causando mutação suave na primeira consoante.
 
 ## Futuro
 
 - Adiciona-se o sufixo `-(a)tha`.
-- Se usado com sufixo pronomial, os derivados trocam o final `-a` por `-o`.
+- Se usado com sufixo pronominal, os derivados trocam o final `-a` por `-o`.
 
 ---
 

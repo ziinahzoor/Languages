@@ -35,19 +35,19 @@
     </tr>
     <tr>
         <th>Adjetivos</th>
-        <td>São flexionados em número; Geralmente predecem o substantivo</td>
+        <td>São flexionados em número; Geralmente precedem o substantivo</td>
     </tr>
     <tr>
         <th>Verbos</th>
-        <td>Conjugados em tempo, pessoa (através de sufixos) e voz</td>
+        <td>Conjugados em tempo, pessoa e número (através de sufixos) e voz</td>
     </tr>
     <tr>
         <th>Cópula</th>
-        <td>Verbo <code>-na</code></td>
+        <td>Verbo <code>ná</code></td>
     </tr>
 	<tr>
 		<th>Formas verbais</th>
-		<td>5 finitas: Indicativo, subjuntivo, imperativo, proibitivo e optativo; 2 não-finitas: Infinitivo, gerúndio e particípio</td>
+		<td>5 finitas: Indicativo, subjuntivo, imperativo, proibitivo e optativo; 3 não-finitas: Infinitivo, gerúndio e particípio</td>
 	</tr>
 	<tr>
 		<th>Tempos verbais</th>
@@ -64,7 +64,7 @@
 - Em frases predicativas, a cópula costuma ser opcional.
 - É uma linguagem fortemente sufixal.
 - A ordem dos sufixos segue: tempo verbal → sufixo nominativo (sujeito) → sufixo acusativo (objeto) → flexão de número.
-- Ao usar outros sufixos, os sufixos pronomiais devem usar suas versões curtas.
+- Ao usar outros sufixos, os sufixos pronominais devem usar suas versões curtas.
 
 ## Tonicidade
 
@@ -80,7 +80,7 @@
 
 - Vogais longas são denotadas com acento agudo.
 - As consoantes duplas são: `cc`, `ll`, `mm`, `nn`, `pp`, `rr`, `ss` e `tt`.
-- No inglês o "e" não é pronunciado em algumas situações. Quenya ele é sempre pronunciado. Dessa forma, costuma-se usar a trema para indicar:
+- No inglês o "e" não é pronunciado em algumas situações. Em Quenya, ele é sempre pronunciado. Dessa forma, costuma-se usar a trema para indicar:
     - No fim da palavra, e nas combinações `ëa` e `ëo`.
     - O "o" também usa trema na combinação `öa`.
 - `b`, `d` e `g` são encontradas apenas em aglomerados de consoantes.
@@ -95,27 +95,16 @@
 - O `n` antes de `l`, `r`, `s` e `m` é absorvido e se torna uma duplicação da consoante.
     - O `n` depois do `l` costuma ter o mesmo comportamento.
 
-## Adjetivos
-
-- Concordam em número com os substantivos.
-- Plural: Os terminados em `-a` se tornam `-ë`. Os terminados em consoante ou `-ë` se tornam `-i`.
-
 ## Artigo
 
 - Só existe um artigo, que é o artigo definido `i`.
 
 ## Negação
 
-Negação
-Se coloca antes do verbo
-Vá/ava para recusar pedidos. O imperativo negativo tbm usa
-TB existe o prefixo ú mais usado com coisas que indicam coisas erradas, dificuldade ou impossibilidade
-Ú TB é uma preposição que indica "sem"
-
 - Usa-se `lá/la` ou `ui` antes do verbo para negar fatos.
     - Em frases copulativas, essa negação em si funciona como cópula, não sendo necessário usar o verbo copulativo. Nesse caso, a negação também pode ser flexionada em tempo.
 - Usa-se `vá/ava` antes do verbo para recusas e proibições (imperativo negativo).
-- Independente da forma, os sufixos pronomiais se ligam à negação ao invés do verbo.
+- Independente da forma, os sufixos pronominais se ligam à negação ao invés do verbo.
 - Conceitos podem ser transformados em seus antônimos com os prefixos `la-` e `al(a)-` (sem a vogal antes de outra vogal). Ex.: `ista` "sabedoria" → `laista` "ignorância".
     - Também existe o prefixo `ú-`, mas esse indica a ausência de alguma coisa ou qualidade, geralmente algo ruim ou imoral.
 - Também existe a preposição `ú`, que usada com o genitivo dos substantivos indica ausência ou falta. Ex.: `cala` "luz" → `ú calo` "sem luz"
@@ -149,11 +138,11 @@ TB existe o prefixo ú mais usado com coisas que indicam coisas erradas, dificul
 - É usado para pares de coisas.
 - Para pares naturais usa-se o dual-u: Adiciona-se (ou substitui-se caso termine em vogal) `-u`. Ex.: Lábios, mãos.
 - Para outros pares utiliza-se o dual-t: Adiciona-se `-t` ou `-et` se termina em consoante. Caso a palavra tenha "t" ou "d" (ou alguma consoante em alguns casos), geralmente se usa o dual-u.
-- Somente adjetivos não possuem forma dual.
+- Adjetivos não possuem forma dual.
 
 ## Adjetivos
 
-**Geralmente terminam em `-a`, `-ë` ou `-n` e precedem o substantivo.**
+**Geralmente terminam em `-a`, `-ë` ou `-n`, precedem o substantivo e concordam em número com ele.**
 
 **Podem ser transformados em advérbios com o sufixo `-vë`, mas quase sempre são usados diretamente sem sufixo após o verbo na função de advérbios.**
 
@@ -165,11 +154,6 @@ TB existe o prefixo ú mais usado com coisas que indicam coisas erradas, dificul
 
 ### Flexão de Grau
 
-Lá comparativo é homônimo ao negativo
-Usa-se o prefixo intensivo caso não exista necessidade de comparar
-O intensivo é An antes de t, k, f, s, h, v, w, and vowels
-O superlativo é dado pelo intensivo + substantivo no genitivo
-
 #### Comparativo
 
 - É dado pela construção `[A] (ná) [adjetivo] lá [B]` "A é mais [adjetivo] que B". Pode ser intensificado utilizando o superlativo no adjetivo.
@@ -177,7 +161,7 @@ O superlativo é dado pelo intensivo + substantivo no genitivo
 
 #### Superlativo
 
-- Superlativo absoluto sintético ou intensivo: Aumenta a intensidade do adjetivo. Ex.: "alto" → "altíssimo".
+- Superlativo absoluto sintético ou intensivo: Aumenta a intensidade do adjetivo, sem comparar. Ex.: "alto" → "altíssimo".
     - Antes de `p`, `n`, `l` e `r` se prefixa `am-`. Nos outros casos, se prefixa `an-`.
 - Relativo: Compara um substantivo com todos os outros. Ex.: "o mais doce".
     - Usa-se o intensivo com o substantivo no genitivo.
@@ -206,7 +190,7 @@ O superlativo é dado pelo intensivo + substantivo no genitivo
 - Denota posse. Ex.: "O martelo DO ferreiro".
 - Se termina em `-l`, `-n`, `-r` ou `-t`, adiciona-se `-wa`. Do contrário, adiciona-se `-va`.
 - Plural: `-iva`.
-- Dual: `-hta`.
+- Dual: `-twa`.
 - Se o possuído está no plural, o possuidor é flexionado em número também.
 
 ### Dativo
@@ -235,7 +219,7 @@ O superlativo é dado pelo intensivo + substantivo no genitivo
 - Adiciona-se `-nna` (`-enna` se termina em consoante).
 - Plural: `-nnar` (`-innar` se termina em consoante).
 - Dual: `-nta`.
-- Se a raíz termina em `-n` esse se junta ao sufixo.
+- Se a raiz termina em `-n` esse se junta ao sufixo.
 
 ### Ablativo
 
@@ -256,7 +240,7 @@ O superlativo é dado pelo intensivo + substantivo no genitivo
 - Adjetivais a partir de substantivos:
     - `-ëa`: Geral
     - `-inqua`: Indicam algo "cheio de", "completamente", como o "-some" ou "-ful" do inglês.
-    - `-enca/lóra`: Indicam algo "sem", "vazio", como o "-less" do inglês.
+    - `-enca/-lóra`: Indicam algo "sem", "vazio", como o "-less" do inglês.
 - Adjetivais a partir de verbos:
     - `-(l)ima`: Indica possibilidade, como o "-able" ou "-ible" do inglês.
         - Se o verbo é primitivo, a sundóma é alongada.

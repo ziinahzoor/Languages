@@ -5,9 +5,9 @@
 ## Vogais
 
 - `a` [a]
-- `á` [ä]
+- `á` [a:]
 - `e` [ɛ]
-- `é` [e:] or [ẹ:]
+- `é` [e:] ou [ẹ:]
 - `í` [i:]
 - `o` [o]
 - `ó` [o:]
@@ -15,17 +15,22 @@
 
 ## Ditongos
 
+- `ai` [aɪ]
+- `au` [aʊ]
+- `eu` [ɛʊ]
+- `iu` [iʊ]
 - `oi` [oɪ]
+- `ui` [uɪ]
 
 ## Consoantes
 
-- `w` [v]
+- `w` [w] ou [v]. O último é mais recente.
 - `c` [k]
 - `þ` [θ] ou [s]. O último é mais recente.
 - `qu` [kw]
 - `x` [ks]
 - `hw` [ʍ]
-- `hr` [ˈr̥]
+- `hr` [r̥]
 - `hl` [ɬ]
 - `ny` [ɲ]
 - `ty` [c̟]
@@ -34,4 +39,4 @@
 
 ## Outros sons
 
-- `ht` [ç] depois de "i" e "e".
+- `ht` [çt] depois de "i" e "e". [xt] nos outros casos.

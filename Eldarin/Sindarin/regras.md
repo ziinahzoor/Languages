@@ -31,7 +31,7 @@
     </tr>
     <tr>
         <th>Artigos</th>
-        <td>1: Definidos</td>
+        <td>1: Definido (<code>i</code>, plural <code>in</code>)</td>
     </tr>
     <tr>
         <th>Adjetivos</th>
@@ -60,7 +60,7 @@
 </table>
 
 - Também conhecido como Élfico-Cinzento.
-- A maior partes das flexões ocorre através de mutações sonoras.
+- A maior parte das flexões ocorre através de mutações sonoras.
 - O objeto direto sofre mutação suave.
 - O objeto indireto costuma vir depois do direto.
 - O objeto indireto também pode ser marcado com a preposição `an`, sofrendo mutação nasal.
@@ -69,7 +69,7 @@
 
 ### Consoantes
 
-| Consoante | Mutação Suave | Mutação Nasal | Mutação Mixa |
+| Consoante | Mutação Suave | Mutação Nasal | Mutação Mista |
 | --------- | ------------- | ------------- | ------------ |
 | p         | b             | ph            | b            |
 | t         | d             | th            | d            |
@@ -120,10 +120,7 @@
 
 ### Plural
 
-- Em geral costuma ser formado pela i-afecção.
-- `a`, `i`, `o`, `u`, `ië` e `lë` adicionam `-r`.
-- `ë` se torna `-i`.
-- Consoantes adicionam `-i`.
+- Em geral costuma ser formado pela i-afecção. Ex.: `adan` → `edain`, `amon` → `emyn`, `orch` → `yrch`, `edhel` → `edhil`.
 
 ### Plural de Classe
 
@@ -142,4 +139,4 @@
 - Costuma ocorrer apenas colocando o "objeto possuído" após o possuidor.
 - Também pode-se prefixar (com hífen) a preposição `na(n)`. Essa preposição possui uma variante definida `en`.
     - `na(n)` causa mutação nasal.
-    - `en` no singular costuma causar mutação mixa. No plural causa mutação nasal e se torna `enin` antes de vogais.
+    - `en` no singular costuma causar mutação mista. No plural causa mutação nasal e se torna `enin` antes de vogais.
