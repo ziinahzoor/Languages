@@ -8,24 +8,27 @@
 - `Hallo` Olá
     - `Hi` Abreviação
 - `Guten Morgen` Bom dia
-- `Guten Tag` Boa tarde
-- `Guten Abend` Boa noite (Evening)
-- `Wie geht's` Como vai?
-- `Es geht` Estou bem
-- `Auf Wiedersehen` Adeus
-- `Es tut mir leid` Me desculpe
+- `Guten Tag` Bom dia/Boa tarde (Olá formal)
+- `Guten Abend` Boa noite (Ao chegar)
+- `Gute Nacht` Boa noite (Ao se despedir ou ir dormir)
+- `Wie geht's?` Como vai?
+    - `Wie geht es Ihnen?` Formal
+- `Es geht` Mais ou menos/Vou indo
+- `Auf Wiedersehen` Até logo/Adeus (formal)
+- `Es tut mir leid` Sinto muito/Me desculpe
 - `Das tut mir leid` Lamento por isso
 - `Bis später` Até mais tarde
 - `Prost` Saúde
 - `Natürlich` Claro
-- `Entschuldigung` Com licença
+- `Entschuldigung` Com licença/Desculpe
 - `Bis bald` Até logo
 - `Keine Ahnung` Não tenho ideia
 - `Wie heißt du?` Como você se chama?
 - `Ich heiße...` Eu me chamo...
 - `Freut mich` Prazer em conhecer
     - `Freut mich auch` Também é um prazer
-- `Ich freue mich` Espero muito por isso
+- `Ich freue mich` Fico feliz
+    - `Ich freue mich auf...` Mal posso esperar por...
 - `Schade` Que pena
-- `Guten appetit` Bom apetite
+- `Guten Appetit` Bom apetite
 - `Alles Gute` Tudo de bom

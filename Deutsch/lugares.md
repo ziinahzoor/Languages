@@ -12,13 +12,12 @@
 
 ## Casa
 
-- `Schlafzimmer` Quato ✴️
+- `Schlafzimmer` Quarto ✴️
 - `Wohnzimmer` Sala de estar ✴️
 - `Badezimmer` Banheiro ✴️
     - `Toilette` Toalete 🚺
 - `Schwimmbad` Piscina ✴️
 - `Küche` Cozinha 🚺
-- `Schlüssel` Chave 🚹
 - `Sitz` Assento
 
 ## Relativos
@@ -47,7 +46,8 @@
 - `Kino` Cinema ✴️
 - `Kirche` Igreja
 - `Kapelle` Capela
-- `Nähe` Vizinha/Proximidade 🚹
+- `Nähe` Proximidade/Arredores
+    - `In der Nähe` Perto
 - `Apotheke` Farmácia
 - `Museum` Museu ✴️
     - `Stadtmuseum` Museu municipal ✴️
@@ -57,12 +57,11 @@
 - `Bäckerei` Padaria
 - `Station` Estação
     - `U-Bahnstation` Estação de metrô
-- `Marktplatz` Mercado
+- `Marktplatz` Praça do mercado 🚹
 - `Aufzug` Elevador
-- `Gleis` Trilho ✴️
-- `Reisezentrum` Centro turístico ✴️
+- `Gleis` Plataforma/Via (de trem) ✴️
+- `Reisezentrum` Centro de atendimento ao viajante (em estações de trem) ✴️
 - `Werkstatt` Oficina
-- `Straße` Rua
 - `Zoo` Zoológico
 - `Bushaltestelle` Ponto de ônibus 🚺
 - `Straße` Rua/Estrada

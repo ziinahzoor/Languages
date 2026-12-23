@@ -7,7 +7,7 @@
 - `Braun` Marrom
 - `Orange` Laranja
 - `Rot` Vermelho
-- `Rosa`
+- `Rosa` Rosa
 - `Grün` Verde
 - `Blau` Azul
 - `Gelb` Amarelo

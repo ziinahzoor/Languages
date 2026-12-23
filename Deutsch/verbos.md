@@ -2,11 +2,11 @@
 
 - `Sein` Ser/Estar
 - `Sehen` Ver
-- `Laufen` Correr
+- `Laufen` Correr/Andar
 - `Brauchen` Precisar
 - `Arbeiten` Trabalhar
 - `Mögen` Gostar
-- `Nehmen` Pegar
+- `Nehmen` Pegar/Tomar
 - `Kochen` Cozinhar
 - `Schwimmen` Nadar
 - `Heißen` Chamar-se
@@ -14,19 +14,19 @@
 - `Haben` Ter
 - `Lieben` Amar
 - `Malen` Pintar
-- `Spielen` Tocar
-- `Sitzen` Sentar
+- `Spielen` Jogar/Brincar/Tocar (instrumento)
+- `Sitzen` Estar sentado
 - `Können` Poder/Ser capaz
-- `Bestellen` Pedir
 - `Gehen` Ir
 - `Kommen` Vir
-- `Fahren` Dirigir/Utilizar um veículo
+- `Fahren` Dirigir/Ir (de veículo)
 - `Bringen` Trazer
-- `Möchten` Gostar (Querer)
+- `Möchten` Gostaria/Querer (educado)
+    - É o Konjunktiv II de `mögen`.
 - `Wollen` Querer
 - `Kosten` Custar
 - `Leben` Viver
-- `Wandern` Caminhar/Vagar
+- `Wandern` Fazer trilha/Caminhar (na natureza)
 - `Lernen` Aprender/Estudar
 - `Sagen` Dizer
 - `Geben` Dar
@@ -35,7 +35,7 @@
 - `Wissen` Saber
 - `Kennen` Conhecer
 - `Vergessen` Esquecer
-- `Joggen` Correr (Jog)
+- `Joggen` Fazer cooper/Correr
 - `Machen` Fazer
 - `Frühstücken` Tomar café da manhã
 - `Surfen` Surfar
@@ -52,25 +52,26 @@
 - `Essen` Comer
 - `Trinken` Beber
 - `Bestellen` Pedir/Encomendar
-- `Spazieren` Caminhar
+- `Spazieren` Passear (a pé)
+    - Geralmente usado como `spazieren gehen`.
 - `Helfen` Ajudar
 - `Besuchen` Visitar
 - `Dauern` Durar
 - `Wiederholen` Repetir
 - `Feiern` Celebrar/Comemorar/Festejar
-- `Abwaschen` Lavar (louça, comida, etc.)
 - `Putzen` Limpar/Esfregar
 - `Verstehen` Entender
 - `Tanzen` Dançar
 - `Campen` Acampar
-- `Grillen` Grelhar
+- `Grillen` Fazer churrasco/Grelhar
 - `Reisen` Viajar
 
 ## Trennbare Verben - Verbos Separáveis ✴️
 
-**São verbos formados por um prefixo (geralmente uma preposição) que se separa do verbo principal e vai para o final da frase em orações coordenadas.**
+**São verbos formados por um prefixo (geralmente uma preposição) que, em orações principais, se separa do verbo e vai para o final da frase. Ex.: `Der Zug fällt aus` "O trem foi cancelado".**
 
 - `Ausfallen` Ser cancelado
+- `Abwaschen` Lavar (a louça)
 
 ## Impessoais
 

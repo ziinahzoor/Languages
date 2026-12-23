@@ -8,7 +8,6 @@
 ## Casa e objetos
 
 - `Fernseher` Televisão 🚹
-- `Videospiel` Videogame ✴️
 - `Tisch` Mesa 🚹
 - `Stuhl` Cadeira 🚹
 - `Teppich` Tapete/Carpete
@@ -22,12 +21,14 @@
 - `Tür` Porta
 - `Glas` Copo ✴️
 - `Fenster` Janela ✴️
+- `Schlüssel` Chave 🚹
 
 ### Objetos pessoais
 
 - `Handy` Celular ✴️
 - `Regenschirm` Guarda-chuva
-- `Tasche` Mochila
+- `Tasche` Bolsa/Sacola/Bolso
+- `Rucksack` Mochila 🚹
 - `Wasserflasche` Garrafa de água
 - `Sonnencreme` Protetor solar 🚺
 - `Geschenk` Presente ✴️
@@ -58,10 +59,10 @@
 ### Condições
 
 - `Kopfschmerzen` Dor de cabeça 🚹
+    - É usado geralmente no plural: `die Kopfschmerzen`.
 
 ## Transporte
 
-- `Taxi` Táxi ✴️
 - `Pass` Passaporte
 - `Fahrkarte` Passagem
 - `Abfahrt` Partida
@@ -75,7 +76,7 @@
     - `Speisewagen` Vagão restaurante
 - `Bus` Ônibus
 - `Taxi` Táxi ✴️
-- `Taxifahrt` Corrida de táxi/Viagem de táxi 🚺
+- `Taxifahrt` Corrida de táxi/Viagem de táxi
 
 ## Atividades
 
@@ -83,12 +84,13 @@
 - `Schach` Xadrez ✴️
 - `Arbeit` Trabalho 🚺
 - `Konzert` Concerto/Show musical ✴️
-- `Jobinterview` Entrevista de emprego 🚹
+- `Jobinterview` Entrevista de emprego ✴️
+    - `Vorstellungsgespräch` Mais comum ✴️
 - `Party` Festa
 - `Picknick` Piquenique ✴️
-- `Hobby` ✴️
+- `Hobby` Hobby/Passatempo ✴️
 - `Film` Filme
-- `Podcast`
+- `Podcast` Podcast
 - `Videospiel` Videogame ✴️
 
 ### Esporte
@@ -105,14 +107,15 @@
 > Algumas moedas não variam em número. Ex.: `Ein Euro`, `Zwei Euro`, `Drei Dollar`.
 
 - `Geld` Dinheiro ✴️
-- `Bar` Dinheiro em espécie ✴️
+- `Bargeld` Dinheiro em espécie ✴️
+    - `Bar` Em dinheiro (advérbio). Ex.: `bar bezahlen` "pagar em dinheiro".
 - `Speisekarte` Cardápio 🚺
 - `Rechnung` Conta
 - `Kasse` Caixa registradora
 - `Geldautomat` Caixa eletrônico
 - `Reservierung` Reserva
 - `Dollar` Dólar
-- `Euro`
+- `Euro` Euro
 - `Tüte` Sacola
 - `Kreditkarte` Cartão de crédito 🚺
 
@@ -122,7 +125,7 @@
 
 ### Música
 
-- `Jazz`
+- `Jazz` Jazz
 
 #### Die Instrumente - Instrumentos ✴️
 

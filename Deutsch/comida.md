@@ -10,10 +10,10 @@
 - `Fleisch` Carne ✴️
 - `Kartoffel` Batata
 - `Pommes` Batata-frita
-- `Döner` Espeto turco
+- `Döner` Kebab (döner)
 - `Suppe` Sopa
 - `Eis` Sorvete ✴️
-    - `Glace` Suiça 🚺
+    - `Glace` Usado na Suíça 🚺
 - `Zucker` Açúcar
 - `Apfelkuchen` Torta de maçã 🚹
 
@@ -27,13 +27,13 @@
 - `Wasser` Água ✴️
     - `Mineralwasser` Água mineral ✴️
 - `Bier` Cerveja ✴️
-- `Apfelschorle` Suco gaseificado de maçã 🚺
+- `Apfelschorle` Suco de maçã com água com gás 🚺
 
 ## Frutas
 
 - `Obstsalat` Salada de frutas 🚹
 - `Orange` Laranja
-- `Tomate` 🚺
+- `Tomate` Tomate 🚺
 - `Erdbeere` Morango 🚺
 
 ## Refeições

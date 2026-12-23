@@ -1,6 +1,6 @@
 # Die Zahlen - Números 🚺
 
-**A ordem dos números é invertida em relação a outras línguas. Primeiro as unidades, depois dezenas. Ex.: `fünfzehn` "quinze".**
+**A ordem dos números é invertida em relação a outras línguas. Primeiro as unidades, depois dezenas. Ex.: `einundzwanzig` "vinte e um", literalmente "um e vinte".**
 
 - `Null` Zero
 - `Eins` Um
@@ -17,6 +17,14 @@
 - `Zwölf` Doze
 - `Zwanzig` Vinte
 - `Dreißig` Trinta
+- `Vierzig` Quarenta
+- `Fünfzig` Cinquenta
+- `Sechzig` Sessenta
+- `Siebzig` Setenta
+- `Achtzig` Oitenta
+- `Neunzig` Noventa
+- `Hundert` Cem
+- `Tausend` Mil
 
 ## Ordinais
 
@@ -25,5 +33,9 @@
     - `Zwote` Coloquial
 - `Dritte` Terceiro
 - `Vierte` Quarto
+- `Fünfte` Quinto
+- `Sechste` Sexto
 - `Siebte` Sétimo
-- `Zenhte` Décimo
+- `Achte` Oitavo
+- `Neunte` Nono
+- `Zehnte` Décimo

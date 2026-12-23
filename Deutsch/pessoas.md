@@ -7,18 +7,18 @@
 - `Junge` Menino
 - `Mädchen` Menina ✴️
 - `Freund` Amigo/Namorado
-    - Para dizer "meu amigo" sem confusão, é mais comum utilizar "Freund von mir".
+    - Para dizer "meu amigo" sem confusão, é mais comum utilizar `ein Freund von mir`.
 - `Partner` Parceiro
 - `Vegetarier` Vegetariano
-- `Mitbewohner` Colega de quarto
+- `Mitbewohner` Colega de apartamento/casa
 - `Hexe` Bruxa
 
 ## Profissões
 
 - `Kanzler` Chanceler
 - `Kellner` Garçom
-- `Artz` Doutor
-- `Schüler` Estudante
+- `Arzt` Médico
+- `Schüler` Aluno (escolar)
 - `Student` Universitário
 - `Lehrer` Professor
 - `Professor` Professor universitário
