@@ -9,20 +9,20 @@
 
 - `Uomo` Homem
 - `Donna` Mulher
-- `Ragazzo` Menino
+- `Ragazzo` Garoto/Rapaz/Namorado
 - `Vegetariano`
 - `Capo` Chefe
 
 ## Grupos
 
-- `Gruppo` Banda 🚹
+- `Gruppo` Grupo/Banda
 
 ## Profissões
 
-**As profissões no feminino geralmente usam a terminação `-essa`.**
+**No feminino, as profissões terminadas em `-o` e `-iere` geralmente trocam a terminação por `-a` e `-iera`, as terminadas em `-tore` por `-trice` e algumas terminadas em `-e` por `-essa`. Ex.: `infermiera`, `attrice`, `dottoressa`.**
 
 - `Infermiere` Enfermeiro
-- `Dottore` Doutor
+- `Dottore` Doutor/Médico
 - `Studente` Estudante
 - `Tassista` Taxista
 - `Ballerino` Dançarino
@@ -40,4 +40,4 @@
 - `Figlio` Filho
 - `Nonno` Avô
 - `Nonna` Avó
-- `Nipote` Sobrinho
+- `Nipote` Sobrinho/Neto

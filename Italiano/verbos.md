@@ -13,7 +13,7 @@
 - `Passeggiare` Passear
 - `Visitare` Visitar
 - `Fare` Fazer
-    - `Fare sport` Exercitar
+    - `Fare sport` Praticar esportes
     - `Fare shopping` Fazer compras
     - `Fare male` Doer
 - `Cantare` Cantar
@@ -21,11 +21,11 @@
 - `Guidare` Dirigir
 - `Giocare` Jogar
 - `Cercare` Buscar/Procurar
-- `Andare` Andar/Ir
+- `Andare` Ir
 - `Trovare` Achar
 - `Preoccupare` Preocupar
-- `Se manquer` Sentir saudade/falta
-    - Funciona ao contrário do português: `io te manco` é "você sente minha falta"
+- `Mancare` Faltar/Sentir falta
+    - Funciona ao contrário do português: `mi manchi` é "sinto sua falta" e `ti manco` é "você sente minha falta"
 - `Aiutare` Ajudar
 - `Provare` Provar/Experimentar
 - `Cenare` Jantar
@@ -35,6 +35,7 @@
 ## Verbi -ere
 
 - `Volere` Querer
+- `Stare` Estar/Ficar
 - `Essere` Ser/Estar
 - `Avere` Ter
     - `Avere bisogno` Precisar
@@ -43,14 +44,14 @@
     - `Ci sono` Há (plural)
 - `Vivere` Viver
 - `Piacere` Gostar
-    - Funciona ao contrário do português: `lei me piace` é "eu gosto dela"
+    - Funciona ao contrário do português: `lei mi piace` é "eu gosto dela"
 - `Bere` Beber
 - `Leggere` Ler
-- `Prendere` Pegar
+- `Prendere` Pegar/Tomar
 - `Sapere` Saber
 - `Potere` Poder
 - `Ripetere` Repetir
-- `Devere` Dever
+- `Dovere` Dever
 - `Conoscere` Conhecer
 
 ## Verbi -ire

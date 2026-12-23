@@ -27,7 +27,7 @@
 
 - `Qui` Aqui
 - `Ci` Aqui/Lá
-- `Lì` Alí
+- `Lì` Ali
 - `Là` Lá
 
 ## L'Italia - Itália
@@ -41,7 +41,7 @@
 
 ### America - América
 
-### Americal del Nord - América do Norte
+### America del Nord - América do Norte
 
 - `Canada` Canadá
 - `Messico` México
@@ -67,13 +67,13 @@
 - `Svezia` Suécia
 - `Ucraina` Ucrânia
 
-### Ásia
+### Asia - Ásia
 
 - `Russia` Rússia
 - `Cina` China
 - `Corea del Sud` Coreia do Sul
 - `Giappone` Japão
 
-### África
+### Africa - África
 
 - `Sudafrica` África do Sul

@@ -6,7 +6,7 @@
 
 - `Tavolo` Mesa 🚹
 - `Specchio` Espelho
-- `Bicchiere` Taça 🚹
+- `Bicchiere` Copo
 - `Pillola` Pílula
 
 ## Compras
@@ -15,7 +15,8 @@
 - `Conto` Conta 🚹
 - `Euro`
 - `Scontrino` Nota fiscal/Comprovante
-- `Soldo` Moeda 🚹/Dinheiro
+- `Soldi` Dinheiro
+    - É usado no plural. No singular, `soldo` era uma moeda antiga.
 - `Prenotazione` Reserva
 
 ## Abstrato
@@ -32,7 +33,7 @@
 ## Veículos
 
 - `Autobus` Ônibus
-- `Macchina` Carro
+- `Macchina` Carro 🚺
 - `Treno` Trem
 - `Taxi` Táxi
 

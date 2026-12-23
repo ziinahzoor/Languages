@@ -3,7 +3,7 @@
 - `Nero` Preto
 - `Bianco` Branco
 - `Rosso` Vermelho
-    - `Porpora` Bordô
+    - `Porpora` Púrpura
 - `Verde`
 - `Blu` Azul
     - `Azzurro` Azul-claro

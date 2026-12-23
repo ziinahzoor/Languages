@@ -8,7 +8,7 @@
 - `Torta` Bolo/Torta
 - `Riso` Arroz
 - `Pasta` Massa
-- `Dolce` Doce
+- `Dolce` Doce/Sobremesa
 - `Bistecca` Bife 🚺
 - `Carne`
 
@@ -19,7 +19,7 @@
     - `Cappuccino`
 - `Tè` Chá
 - `Latte` Leite
-- `Frullato` Milkshake
+- `Frullato` Vitamina/Smoothie
 
 ## I Pasti - Refeições
 
