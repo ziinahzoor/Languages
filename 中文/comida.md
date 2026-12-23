@@ -17,7 +17,7 @@
 
 - <font size="6"><code><ruby>苹<rt>píng</rt>果<rt>guǒ</rt></ruby></code></font> Maçã
 - <font size="6"><code><ruby>芒<rt>máng</rt>果<rt>guǒ</rt></ruby></code></font> Manga
-- <font size="6"><code><ruby>瓜<rt>guā</rt></ruby></code></font> Melão
+- <font size="6"><code><ruby>瓜<rt>guā</rt></ruby></code></font> Melão/Cabaça
 - <font size="6"><code><ruby>西<rt>xī</rt>瓜<rt>guā</rt></ruby></code></font> Melancia
 - <font size="6"><code><ruby>菠<rt>bō</rt>萝<rt>luó</rt></ruby></code></font> Abacaxi
 - <font size="6"><code><ruby>柠<rt>níng</rt>檬<rt>méng</rt></ruby></code></font> Limão
@@ -42,5 +42,5 @@
 
 ## Relacionado
 
-- <font size="6"><code><ruby>菜<rt>cài</rt></ruby></code></font> Prato
+- <font size="6"><code><ruby>菜<rt>cài</rt></ruby></code></font> Prato (comida)/Verdura
 - <font size="6"><code><ruby>菜<rt>cài</rt>单<rt>dān</rt></ruby></code></font> Cardápio

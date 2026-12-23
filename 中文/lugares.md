@@ -26,36 +26,37 @@
 
 - <font size="6"><code><ruby>这<rt>zhè</rt>里<rt>lǐ</rt></ruby></code></font> Aqui
     - <font size="6"><code><ruby>这儿<rt>zhèr</rt></ruby></code></font> Erhua
-- <font size="6"><code><ruby>那儿<rt>nàr</rt></ruby></code></font> Ali/Lá
+- <font size="6"><code><ruby>那<rt>nà</rt>里<rt>lǐ</rt></ruby></code></font> Ali/Lá
+    - <font size="6"><code><ruby>那儿<rt>nàr</rt></ruby></code></font> Erhua
 - <font size="6"><code><ruby>上<rt>shàng</rt></ruby></code></font> Em cima/Acima/No topo
 - <font size="6"><code><ruby>下<rt>xià</rt></ruby></code></font> Embaixo/Abaixo
 - <font size="6"><code><ruby>前<rt>qián</rt>面<rt>miàn</rt></ruby>/<ruby>前<rt>qián</rt>边<rt>bian</rt></ruby></code></font> Em frente/Na frente
 - <font size="6"><code><ruby>后<rt>hòu</rt>面<rt>miàn</rt></ruby>/<ruby>后<rt>hòu</rt>边<rt>bian</rt></ruby></code></font> Atrás/Na traseira
-- <font size="6"><code><ruby>附<rt>fù</rt>近<rt>jìn</rt></ruby></code></font> Perto/Próximo de/Do lado/Ao lado
+- <font size="6"><code><ruby>附<rt>fù</rt>近<rt>jìn</rt></ruby></code></font> Perto/Nas proximidades
 - <font size="6"><code><ruby>旁<rt>páng</rt>边<rt>biān</rt></ruby></code></font> Lado/Ao lado
 
 ## <ruby>中<rt>Zhōng</rt>国<rt>guó</rt></ruby> - China
 
-- <font size="6"><code><ruby>北<rt>běi</rt>京<rt>jīng</rt></ruby></code></font> Pequim
-- <font size="6"><code><ruby>上<rt>shàng</rt>海<rt>hǎi</rt></ruby></code></font> Xangai
+- <font size="6"><code><ruby>北<rt>Běi</rt>京<rt>jīng</rt></ruby></code></font> Pequim
+- <font size="6"><code><ruby>上<rt>Shàng</rt>海<rt>hǎi</rt></ruby></code></font> Xangai
 
 ## Países
 
-**Os sufixos <font size="6"><code><ruby>文<rt>wén</rt></ruby></code></font> e <font size="6"><code><ruby>语<rt>yǔ</rt></ruby></code></font> indicam a linguagem do país. O primeiro geralmente se refere à linguagem escrita e o último à falada.**
+**Os sufixos <font size="6"><code><ruby>文<rt>wén</rt></ruby></code></font> e <font size="6"><code><ruby>语<rt>yǔ</rt></ruby></code></font> indicam a língua do país. O primeiro geralmente se refere à língua escrita e o último à falada.**
 
 **O sufixo <font size="6"><code><ruby>人<rt>rén</rt></ruby></code></font> indica a nacionalidade da pessoa.**
 
 ### América
 
 - <font size="6"><code><ruby>美<rt>Měi</rt>国<rt>guó</rt></ruby></code></font> Estados Unidos
-    - <font size="6"><code><ruby>纽<rt>niǔ</rt>约<rt>yuē</rt></ruby></code></font> Nova Iorque
-- <font size="6"><code><ruby>加<rt>jiā</rt>拿<rt>ná</rt>大<rt>dà</rt></ruby></code></font> Canadá
+    - <font size="6"><code><ruby>纽<rt>Niǔ</rt>约<rt>yuē</rt></ruby></code></font> Nova Iorque
+- <font size="6"><code><ruby>加<rt>Jiā</rt>拿<rt>ná</rt>大<rt>dà</rt></ruby></code></font> Canadá
 
 ### Europa
 
-- <font size="6"><code><ruby>英<rt>Yīng</rt>国<rt>guó</rt></ruby></code></font> Inglaterra
+- <font size="6"><code><ruby>英<rt>Yīng</rt>国<rt>guó</rt></ruby></code></font> Reino Unido/Inglaterra
     - <font size="6"><code><ruby>英<rt>yīng</rt>文<rt>wén</rt></ruby></code></font> Inglês (língua)
-    - <font size="6"><code><ruby>伦<rt>lún</rt>敦<rt>dūn</rt></ruby></code></font> Londres
+    - <font size="6"><code><ruby>伦<rt>Lún</rt>敦<rt>dūn</rt></ruby></code></font> Londres
 
 ### África
 
@@ -66,10 +67,11 @@
     - <font size="6"><code><ruby>汉<rt>hàn</rt>语<rt>yǔ</rt></ruby></code></font> Chinês (língua)
         - Apesar de se referir a todas as línguas chinesas, incluindo o cantonês, geralmente se refere ao mandarim.
         - <font size="6"><code><ruby>普<rt>pǔ</rt>通<rt>tōng</rt>话<rt>huà</rt></ruby></code></font> Mandarim, chamada "língua comum".
-            - <font size="6"><code><ruby>官<rt>guān</rt>话<rt>huà</rt></ruby></code></font> Mandarim oficial
-        - <font size="6"><code><ruby>国<rt>guó</rt>语<rt>yǔ</rt></ruby></code></font> Usado no Taiwan
-- <font size="6"><code><ruby>日<rt>rì</rt>本<rt>běn</rt></ruby></code></font> Japão
-- <font size="6"><code><ruby>韩<rt>hán</rt>国<rt>guó</rt></ruby></code></font> Coreia do Sul
+            - <font size="6"><code><ruby>官<rt>guān</rt>话<rt>huà</rt></ruby></code></font> Mandarim (grupo de dialetos do norte)
+                - Literalmente "fala dos oficiais".
+        - <font size="6"><code><ruby>国<rt>guó</rt>语<rt>yǔ</rt></ruby></code></font> Mandarim padrão, nome usado em Taiwan
+- <font size="6"><code><ruby>日<rt>Rì</rt>本<rt>běn</rt></ruby></code></font> Japão
+- <font size="6"><code><ruby>韩<rt>Hán</rt>国<rt>guó</rt></ruby></code></font> Coreia do Sul
     - <font size="6"><code><ruby>韩<rt>hán</rt>文<rt>wén</rt></ruby></code></font> Coreano (língua)
 
 ### Oceania

@@ -7,7 +7,7 @@
 - <font size="6"><code><ruby>男<rt>nán</rt>孩<rt>hái</rt></ruby></code></font> Menino
 - <font size="6"><code><ruby>女<rt>nǚ</rt>孩<rt>hái</rt></ruby></code></font> Menina
 - <font size="6"><code><ruby>朋<rt>péng</rt>友<rt>you</rt></ruby></code></font> Amigo
-    - <font size="6"><code><ruby>好<rt>hǎo</rt>朋<rt>péng</rt>友<rt>you</rt></ruby></code></font> Melhor amigo
+    - <font size="6"><code><ruby>好<rt>hǎo</rt>朋<rt>péng</rt>友<rt>you</rt></ruby></code></font> Bom amigo/Amigo próximo
 - <font size="6"><code><ruby>网<rt>wǎng</rt>友<rt>yǒu</rt></ruby></code></font> Amigo virtual
 - <font size="6"><code><ruby>同<rt>tóng</rt>学<rt>xué</rt></ruby></code></font> Colega de classe
 - <font size="6"><code><ruby>同<rt>tóng</rt>事<rt>shì</rt></ruby></code></font> Colega de trabalho

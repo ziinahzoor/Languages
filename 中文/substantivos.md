@@ -2,7 +2,8 @@
 
 ## Natureza
 
-- <font size="6"><code><ruby>木<rt>mù</rt></ruby></code></font> Árvore
+- <font size="6"><code><ruby>树<rt>shù</rt></ruby></code></font> Árvore
+- <font size="6"><code><ruby>木<rt>mù</rt></ruby></code></font> Madeira/Árvore (em compostos)
 - <font size="6"><code><ruby>日<rt>rì</rt></ruby></code></font> Sol
 - <font size="6"><code><ruby>月<rt>yuè</rt></ruby></code></font> Lua
 - <font size="6"><code><ruby>林<rt>lín</rt></ruby></code></font> Bosque
@@ -17,7 +18,6 @@
 
 ## Casa
 
-- <font size="6"><code><ruby>钱<rt>qián</rt></ruby></code></font> Dinheiro
 - <font size="6"><code><ruby>盒<rt>hé</rt>子<rt>zi</rt></ruby></code></font> Caixa/Estojo
 - <font size="6"><code><ruby>沙<rt>shā</rt>发<rt>fā</rt></ruby></code></font> Sofá
 - <font size="6"><code><ruby>桌<rt>zhuō</rt>子<rt>zi</rt></ruby></code></font> Mesa
@@ -34,7 +34,6 @@
 - <font size="6"><code><ruby>名<rt>míng</rt>字<rt>zi</rt></ruby></code></font> Nome
 - <font size="6"><code><ruby>姓<rt>xìng</rt></ruby></code></font> Sobrenome
 - <font size="6"><code><ruby>顺<rt>shùn</rt>序<rt>xù</rt></ruby></code></font> Ordem/Sequência
-- <font size="6"><code><ruby>东<rt>dōng</rt>西<rt>xi</rt></ruby></code></font> Coisa
 
 ### Linguística
 
@@ -66,7 +65,8 @@
 
 ## Compras
 
-- <font size="6"><code><ruby>发<rt>fā</rt>票<rt>piào</rt></ruby></code></font> Recibo
+- <font size="6"><code><ruby>钱<rt>qián</rt></ruby></code></font> Dinheiro
+- <font size="6"><code><ruby>发<rt>fā</rt>票<rt>piào</rt></ruby></code></font> Nota fiscal/Recibo
 
 ## Transporte
 

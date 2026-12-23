@@ -2,14 +2,13 @@
 
 **Verbos compostos são formados por complementos resultantes. Isto é, o primeiro verbo descreve a ação e o segundo verbo (ou adjetivo) descreve um resultado da ação.**
 
-- <font size="6"><code><ruby>是<rt>shi</rt></ruby></code></font> Ser/Estar
+- <font size="6"><code><ruby>是<rt>shì</rt></ruby></code></font> Ser/Estar
     - "Estar" apenas como condições e estados. No sentido de estar presente em algum lugar, usa-se a preposição `在`.
     - Pode ser usado no início de uma frase para demarcar ênfase nela. O fim da parte enfática é dado por <font size="6"><code><ruby>的<rt>de</rt></ruby></code></font>.
-- <font size="6"><code><ruby>在<rt>zài</rt></ruby></code></font> Estar
+- <font size="6"><code><ruby>在<rt>zài</rt></ruby></code></font> Estar (em algum lugar)
 - <font size="6"><code><ruby>有<rt>yǒu</rt></ruby></code></font> Ter/Haver
-    - Também utilizado pro impessoal.
+    - Também usado de forma impessoal, como "há".
     - <font size="6"><code><ruby>没<rt>méi</rt>有<rt>yǒu</rt></ruby></code></font> Não ter
-- <font size="6"><code><ruby>在<rt>zài</rt></ruby></code></font> Estar
 - <font size="6"><code><ruby>叫<rt>jiào</rt></ruby></code></font> Chamar-se/Ser chamado
 - <font size="6"><code><ruby>姓<rt>xìng</rt></ruby></code></font> Chamar-se/Ser chamado (Sobrenome)
 - <font size="6"><code><ruby>说<rt>shuō</rt></ruby></code></font> Falar
@@ -30,15 +29,15 @@
     - Também é usado para indicar "precisar", "dever". Para desambiguação, pode-se usar `需要`
 - <font size="6"><code><ruby>想<rt>xiǎng</rt>要<rt>yào</rt></ruby></code></font> Querer
 - <font size="6"><code><ruby>需<rt>xū</rt>要<rt>yào</rt></ruby></code></font> Precisar
-- <font size="6"><code><ruby>休<rt>xiū</rt></ruby></code></font> Descansar
-- <font size="6"><code><ruby>会<rt>huì</rt></ruby></code></font> Poder/Ser capaz
+- <font size="6"><code><ruby>休<rt>xiū</rt>息<rt>xi</rt></ruby></code></font> Descansar
+- <font size="6"><code><ruby>会<rt>huì</rt></ruby></code></font> Saber (habilidade aprendida)/Ser capaz
     - Também é utilizado para indicar ações futuras
 - <font size="6"><code><ruby>游<rt>yóu</rt>泳<rt>yǒng</rt></ruby></code></font> Nadar
 - <font size="6"><code><ruby>爱<rt>ài</rt></ruby></code></font> Amar
 - <font size="6"><code><ruby>去<rt>qù</rt></ruby></code></font> Ir
 - <font size="6"><code><ruby>上<rt>shàng</rt></ruby></code></font> Ir (comparecer)
 - <font size="6"><code><ruby>回<rt>huí</rt></ruby></code></font> Retornar/Voltar
-- <font size="6"><code><ruby>看<rt>kàn</rt></ruby></code></font> Olhar/Ler
+- <font size="6"><code><ruby>看<rt>kàn</rt></ruby></code></font> Olhar/Assistir/Ler
     - <font size="6"><code><ruby>看<rt>kàn</rt>见<rt>jiàn</rt></ruby></code></font> Ver
         - Também usado para "ver" pessoas.
 - <font size="6"><code><ruby>读<rt>dú</rt></ruby></code></font> Ler
@@ -58,13 +57,12 @@
 - <font size="6"><code><ruby>认<rt>rèn</rt>识<rt>shi</rt></ruby></code></font> Conhecer
 - <font size="6"><code><ruby>坐<rt>zuò</rt></ruby></code></font> Sentar
     - Também usado como "andar de", "embarcar" e "pegar" quando usado com um transporte.
-- <font size="6"><code><ruby>请<rt>qǐng</rt></ruby></code></font> Pedir/Solicitar
+- <font size="6"><code><ruby>请<rt>qǐng</rt></ruby></code></font> Pedir/Solicitar/Convidar
 - <font size="6"><code><ruby>等<rt>děng</rt></ruby></code></font> Esperar
 - <font size="6"><code><ruby>下<rt>xià</rt>雨<rt>yǔ</rt></ruby></code></font> Chover
 - <font size="6"><code><ruby>到<rt>dào</rt></ruby></code></font> Chegar
 - <font size="6"><code><ruby>开<rt>kāi</rt></ruby></code></font> Abrir/Ligar
 - <font size="6"><code><ruby>问<rt>wèn</rt></ruby></code></font> Perguntar
-- <font size="6"><code><ruby>请<rt>qǐng</rt></ruby></code></font> Pedir/Solicitar
 - <font size="6"><code><ruby>听<rt>tīng</rt></ruby></code></font> Ouvir/Escutar
 - <font size="6"><code><ruby>打<rt>dǎ</rt>电<rt>diàn</rt>话<rt>huà</rt></ruby></code></font> Ligar (por telefone)/Telefonar
 - <font size="6"><code><ruby>介<rt>jiè</rt>绍<rt>shào</rt></ruby></code></font> Introduzir/Apresentar/Recomendar/Sugerir

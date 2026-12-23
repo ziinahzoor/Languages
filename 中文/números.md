@@ -17,6 +17,9 @@
 - <font size="6"><code><ruby>九<rt>jiǔ</rt></ruby></code></font> Nove
 - <font size="6"><code><ruby>十<rt>shí</rt></ruby></code></font> Dez
 - <font size="6"><code><ruby>百<rt>bǎi</rt></ruby></code></font> Cem
+- <font size="6"><code><ruby>千<rt>qiān</rt></ruby></code></font> Mil
+- <font size="6"><code><ruby>万<rt>wàn</rt></ruby></code></font> Dez mil
+    - Números grandes são agrupados de quatro em quatro dígitos. Ex.: `十万` "cem mil".
 
 ## Ordinais
 
@@ -35,11 +38,13 @@
 - <font size="6"><code><ruby>天<rt>tiān</rt></ruby></code></font> Dias (cardinal)
 - <font size="6"><code><ruby>号<rt>hào</rt></ruby></code></font> Dia (ordinal)
 - <font size="6"><code><ruby>个<rt>gè</rt>星<rt>xīng</rt>期<rt>qī</rt></ruby></code></font> Semanas
-- <font size="6"><code><ruby>个<rt>gè</rt>月<rt>yuè</rt></ruby></code></font> Mêses
+- <font size="6"><code><ruby>个<rt>gè</rt>月<rt>yuè</rt></ruby></code></font> Meses
 - <font size="6"><code><ruby>年<rt>nián</rt></ruby></code></font> Anos
-    - Anos específicos (ou seja, que não são durações) são escritos em numerais romanos.
+    - Anos específicos (ou seja, que não são durações) são lidos dígito a dígito. Ex.: `二〇二四年` "o ano de 2024".
 - <font size="6"><code><ruby>岁<rt>suì</rt></ruby></code></font> Idade
     - Geralmente acompanhado por <font size="6"><code><ruby>了<rt>le</rt></ruby></code></font>, indicando que a idade foi completada.
-- <font size="6"><code><ruby>口<rt>kǒu</rt>人<rt>rén</rt></ruby></code></font> Membros da família
+- <font size="6"><code><ruby>口<rt>kǒu</rt></ruby></code></font> Membros da família
+    - Ex.: `三口人` "três pessoas (na família)".
 - <font size="6"><code><ruby>本<rt>běn</rt></ruby></code></font> Livros
-- <font size="6"><code><ruby>节<rt>jié</rt>课<rt>kè</rt></ruby></code></font> Sessões (aulas, etc.)
+- <font size="6"><code><ruby>节<rt>jié</rt></ruby></code></font> Aulas/Sessões
+    - Ex.: `两节课` "duas aulas".
