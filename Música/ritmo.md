@@ -8,9 +8,9 @@
 
 **_Tempo rítmico_, _batida_ ou _pulso_ (Beat) é um pulso periódico que ocorre na música. Pode ser _forte_ (Strong beat) ou _fraco_ (Weak beat).**
 
-- É a menor unidade de tempo na música.
+- É a unidade básica de tempo na música.
 - Geralmente é representado por uma semínima.
-- A primeira batida de um [compasso](#compasso) também é chamada _tempo forte_ (Downbeat), enquanto a última também é chamada _tempo fraco_ (Upbeat). Nestes casos, estes conceitos serão referidos pelo seus nomes em inglês.
+- A primeira batida de um [compasso](#compasso) também é chamada _tempo forte_ (Downbeat), enquanto a última também é chamada _tempo fraco_ (Upbeat). Nestes casos, estes conceitos serão referidos pelos seus nomes em inglês.
 
 > [!IMPORTANT]
 > É necessário entender que a batida e a nota são conceitos diferentes:
@@ -18,7 +18,7 @@
 
 ### Divisão da batida
 
-**A _divisão da batida_ é um "espaço de tempo" dentro do [compasso](#compasso), ou seja, um valor ou duração de nota, ou uma pausa. Em um compasso podem existir múltiplas divisões, e teoricamente, todas devem possui a mesma duração.**
+**A _divisão da batida_ é um "espaço de tempo" dentro do [compasso](#compasso), ou seja, um valor ou duração de nota, ou uma pausa. Em um compasso podem existir múltiplas divisões, e teoricamente, todas devem possuir a mesma duração.**
 
 ### Síncope
 
@@ -26,7 +26,7 @@
 
 - Pode ser vista também como pausas ou elementos semelhantes nos tempos fortes da música.
 - Ao carregar um tempo fraco a um tempo forte é chamada _suspensão_ (Suspension).
-- Ao antecipar uma batida forte, deixando-a soar por um tempo, é chamada _antecipação_ (Antecipation).
+- Ao antecipar uma batida forte, deixando-a soar por um tempo, é chamada _antecipação_ (Anticipation).
 
 ## Métrica
 
@@ -35,9 +35,9 @@
 - A métrica pode ser classificada quanto à quantidade de tempos/batidas:
     - Compasso binário ou de dois tempos (Duple meter): Duas batidas. Ex.: forte-fraca.
     - Compasso ternário ou de três tempos (Triple meter): Três batidas. Ex.: forte-fraca-fraca.
-    - Compasso quaternário ou de quatro tempos (Quadruple meter): Quatro batidas. Ex.: forte-fraca-meioforte-fraca.
+    - Compasso quaternário ou de quatro tempos (Quadruple meter): Quatro batidas. Ex.: forte-fraca-meio-forte-fraca.
         - É o mais comum na música ocidental.
-- A métrica também pode ser classificada quanto às divisão do tempo em notas:
+- A métrica também pode ser classificada quanto à divisão do tempo em notas:
     - Compasso simples (Simple meter): Cada tempo é dividido em duas notas. Geralmente representado por semínimas.
     - Compasso composto (Compound meter): Cada tempo é dividido em três notas. Geralmente representado por semínimas pontuadas.
     - Compasso ímpar (Odd meter): Possui tempos divididos em duas e três notas, ou seja, possui tempos simples e compostos.
@@ -55,7 +55,7 @@
 > [!IMPORTANT]
 > Na leitura da pauta, quando um acidente é utilizado, toda nota subsequente na mesma posição vertical deve ser executada como acidental (mesmo sem o acidente indicando), até o fim do compasso.
 > As notas na mesma posição vertical devem sempre seguir o último acidente utilizado até o fim do compasso.
-> Surge aí a necessidade de usar o bequadro (além das armaduras de clave), que serve para específicar que as próximas notas devem ser executadas como naturais.
+> Surge aí a necessidade de usar o bequadro (além das armaduras de clave), que serve para especificar que as próximas notas devem ser executadas como naturais.
 > Pelo compasso encerrar a leitura de um acidente, geralmente se usam _acidentes de cortesia_ (Courtesy accidentals) no compasso seguinte para lembrar de que a nota não deve ser lida como no compasso anterior. Os acidentes de cortesia são denotados por parênteses em volta do acidente.
 
 **A anacruse ou anacrusa (anacrusis/pick-up) é a sequência de notas que vem antes do primeiro tempo forte de uma música. Não é considerada na contagem de compassos.**
@@ -88,8 +88,8 @@
 - A indicação 4/4 é chamada de _compasso comum_, e pode ser denotada por um "c". A indicação 2/2 é chamada _compasso cortado_ ou _alla brève_, e pode ser denotada por um "c" com uma barra vertical trespassada.
 
 > [!TIP]
-> Em compassos simples o valor da batida corresponde à nota referente ao número de baixo. Ex.: Em 6/8, cada batida vale uma oitava nota.
-> Em compassos compostos o valor da batida corresponde à nota mais diretamente mais longa referente à ao número de baixo, pontuada. Ex.: Em 12/16, cada batida vale uma oitava nota pontuada.
+> Em compassos simples o valor da batida corresponde à figura referente ao número de baixo. Ex.: Em 3/8, cada batida vale uma colcheia.
+> Em compassos compostos o valor da batida corresponde à figura imediatamente mais longa que a do número de baixo, pontuada. Ex.: Em 12/16, cada batida vale uma colcheia pontuada.
 
 > [!TIP]
 > Existem diversas indicações semelhantes, como por exemplo 6/8 e 3/4. Para diferenciar, note que 6/8 pode ser dividido em dois tempos com três colcheias cada (binário composto) ou três tempos com duas colcheias cada (ternário simples), mas no último caso, cada par de colcheias "forma" uma semínima, então teríamos uma indicação 3/4. Considerando isto, a outra alternativa com três colcheias por tempo é a única possível para 6/8, fazendo com que a métrica seja composta.

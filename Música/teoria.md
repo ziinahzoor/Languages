@@ -22,7 +22,7 @@
 
 ## Frequência
 
-**A _frequência_ (Frequency) é um conceito físico que diz respeito à quantas vezes uma onda sonora vibra no período de um segundo. É dada em Hertz (Hz).**
+**A _frequência_ (Frequency) é um conceito físico que diz respeito a quantas vezes uma onda sonora vibra no período de um segundo. É dada em Hertz (Hz).**
 
 ## Altura
 
@@ -33,7 +33,7 @@
     - Também podemos analisar a oitava como o intervalo de alturas até que uma se "repita".
 
 > [!TIP]
-> A frequência padrão de afinação é de 440Hz. É chamada `Altura de Stuttgart` (Stuttgart pitch).
+> A frequência padrão de afinação (do A4) é de 440Hz. É chamada `Altura de Stuttgart` (Stuttgart pitch).
 
 ### Classe de Altura
 
@@ -81,7 +81,7 @@
 </table>
 
 > [!NOTE]
-> O nome das notas em português derivam de um hino a São João cantado em um tom acima (ou seja, iniciando em C), descrito abaixo:
+> Os nomes das notas em português derivam de um hino a São João cantado em um tom acima (ou seja, iniciando em C), descrito abaixo:
 
 > **Ut** queant laxis,
 >
@@ -120,12 +120,12 @@
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a3/Music-doublesharp.svg" alt="Sustenido duplo" style="width:5rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 </span>
 
-- As notas acidentais também também são associadas às mesmas 7 letras do alfabeto, porém utilizam símbolos para a diferenciação das naturais.
+- As notas acidentais também são associadas às mesmas 7 letras do alfabeto, porém utilizam símbolos para a diferenciação das naturais.
 - As notas acidentais são divididas em:
     - Sustenida (Sharp): Consiste em subir uma altura (um semitom), ou seja, avançar para a próxima nota. O símbolo das notas sustenidas é: `♯`.
         - Dobrada sustenida/Sustenida dupla (Double sharp): Consiste em subir duas alturas (um tom), ou seja, avançar duas notas. O símbolo das notas sustenidas duplas é `𝄪` ou `♯♯`.
     - Bemol (Flat): Consiste em descer uma altura (um semitom), ou seja, retroceder para a nota anterior. O símbolo das notas bemóis é: `♭`.
-        - Dobrada bemol/Bemol dupla (Double flat): Consiste em descer duas alturas (um tom), ou seja, retroceder duas notas. O símbolo das notas sustenidas duplas é `♭♭`.
+        - Dobrada bemol/Bemol dupla (Double flat): Consiste em descer duas alturas (um tom), ou seja, retroceder duas notas. O símbolo das notas bemóis duplas é `𝄫` ou `♭♭`.
 - A nota entre X e Y pode ser chamada tanto de X♯, quanto Y♭. Isso é chamado de _equivalência enarmônica_ (Enharmonic equivalence/enharmonic spelling).
 - Os símbolos em si, incluindo o bequadro, são chamados _acidentes_ (Accidentals).
 
@@ -138,7 +138,7 @@
 
 ### Notas específicas
 
-- A a frequência padrão de afinação de 440Hz é uma nota `A` denominada `A440`.
+- A frequência padrão de afinação de 440Hz é uma nota `A` denominada `A440`.
 - A nota `C` encontrada nas teclas no meio do piano é dita `C Central` (Middle C).
     - O C Central é o C anterior ao A440, ou seja, está 9 notas antes dele (ou 5 teclas brancas no piano).
     - Tem frequência aproximada de 261.626Hz.
@@ -205,9 +205,9 @@
 
 - Ex.: Ao tocar a escala de G, que possui F#, podemos indicar pela armadura que toda nota F deve ser tocada como F♯, ao invés de marcar cada F como F♯.
 - Na armadura, os bemóis devem vir horizontalmente na ordem `B-E-A-D-G-C-F`, enquanto os sustenidos devem vir na ordem inversa `F-C-G-D-A-E-B`. [Veja mais em [Círculo de Quintas](escalas.md/#círculo-de-quintas)]
-- A armadura define a leitura de toda as instâncias de determinada classe de altura, independente da oitava. Por exemplo, considerando a clave de Sol, se marcarmos na armadura um acidente no F na primeira linha superior, o F no primeiro espaço inferior da pauta também deve ser lido como uma nota acidental.
+- A armadura define a leitura de todas as instâncias de determinada classe de altura, independente da oitava. Por exemplo, considerando a clave de Sol, se marcarmos na armadura um acidente no F na primeira linha superior, o F no primeiro espaço inferior da pauta também deve ser lido como uma nota acidental.
 - Ao mudar a armadura durante a música, deve-se usar acidentes para "cancelar" acidentes anteriores.
-- Uma armadura nunca vai ter bemois e sustenidos simultaneamente.
+- Uma armadura nunca vai ter bemóis e sustenidos simultaneamente.
 - Pela armadura de clave, é possível [calcular quantos acidentais outras escalas possuem a partir de uma escala base](https://www.musictheory.net/lessons/25).
 
 > [!TIP]
@@ -224,14 +224,14 @@
 
 ### Valor ou Duração
 
-- Uma nota (sua duração mais específicamente) é representada por uma figura de duração:
+- Uma nota (sua duração, mais especificamente) é representada por uma figura de duração:
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/4/4a/Parts_of_a_musical_note.svg" alt="Figura de duração" style="width:10rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
 - 1: Colchete (Flag). 2: Haste (Stem). 3: Cabeça de nota (Notehead).
     - As cabeças podem ser abertas (sem preenchimento) ou fechadas (preenchidas).
 - Na pauta, partindo da linha intermediária para cima, a haste das figuras de duração em relação à cabeça aponta para baixo.
-- As figuras de duração possuem relação direta com o [rítmo](ritmo.md), portanto é interessante conhecer os conceitos básicos, como a batida/tempo e o compasso antes.
+- As figuras de duração possuem relação direta com o [ritmo](ritmo.md), portanto é interessante conhecer os conceitos básicos, como a batida/tempo e o compasso antes.
 - Notas podem durar uma batida inteira, várias batidas ou até mesmo serem menores que uma batida.
 
 **As figuras de duração e suas durações, onde a unidade de tempo referencial é um compasso:**
@@ -261,7 +261,7 @@
 	</tr>
 </table>
 
-- Cada uma tem exatamente metade da duração da anterior. A semibreve dura todo o compasso.
+- Cada uma tem exatamente metade da duração da anterior. Em um compasso 4/4, a semibreve dura todo o compasso.
 - Também existe a Breve (Double whole/Breve):
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/d/df/Double_whole_note.svg" alt="Breve" style="width:2rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
@@ -284,7 +284,7 @@
 
 #### Notas ligadas
 
-- As _notas ligadas_ (Tied notes) são duas notas ligadas por uma ligadura/arco (Tenuto tie), onde a primeira é a nota tocada e a segunda é a duração em que a primeira é aumentada.
+- As _notas ligadas_ (Tied notes) são duas notas ligadas por uma ligadura/arco (Tie), onde a primeira é a nota tocada e a segunda é a duração em que a primeira é aumentada.
 
 <img src="../assets/images/notas-ligadas.svg" alt="Pauta Musical" style="width:25rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
@@ -296,7 +296,7 @@
 
 ## Pausas
 
-**Equivalentes silenciosas às notas. Uma _pausa_ (Pause) define uma duração onde não se deve emitir sons.**
+**Equivalentes silenciosas às notas. Uma _pausa_ (Rest) define uma duração onde não se deve emitir sons.**
 
 <img src="https://upload.wikimedia.org/wikipedia/commons/a/a2/Music_rests.svg" alt="Pausas" style="width:50rem; padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;"/>
 
@@ -307,7 +307,7 @@
 
 **Um _intervalo_ (Interval) é a distância percebida entre duas alturas/notas.**
 
-- Intervalos funcionam de maneira circular: Com as 12 notas, existem 13 intervalos básicos entre notas adjacentes.
+- Intervalos funcionam de maneira circular: Com as 12 notas, existem 13 intervalos básicos (de 0 a 12 semitons).
 - Os intervalos são medidos em:
     - Semitom (Semitone/Half step): intervalo entre duas notas adjacentes. Ex.: `A` e `A♯`, `A♯` e `B`, `B` e `C`, etc.
         - É classificado como uma segunda menor.
@@ -326,7 +326,7 @@
 - Corresponde à quantidade de notas entre duas notas. Ex.: A e C = 3 (ou terça). A → B → C.
 - Acidentes não são considerados: Tamanho(A-C) = Tamanho(A-C♯).
     - Portanto também note que, apesar da equivalência enarmônica, Tamanho(A-C♯) != Tamanho(A-D♭). O primeiro é uma terça e o segundo uma quarta.
-- O tamanho entre uma nota e ela mesma é determinado _uníssono_ (Unison), mas não consiste de um intervalo de fato.
+- O tamanho entre uma nota e ela mesma é denominado _uníssono_ (Unison), mas não consiste de um intervalo de fato.
 
 <table>
 	<tr>
@@ -431,11 +431,11 @@
 
 ### Tensão
 
-- _Consoante_ (Consonant): intervalo em que os sons são estáveis e harmonioso, ou seja, combinam, parecem ser o mesmo. Ex.: oitavas.
-    - Os intervalos perfeitos costumam soar mais consoantes.
+- _Consoante_ (Consonant): intervalo em que os sons são estáveis e harmoniosos, ou seja, combinam, parecem ser o mesmo. Ex.: oitavas.
+    - Os intervalos perfeitos costumam soar mais consoantes. Terças e sextas são ditas _consonâncias imperfeitas_.
     - Na harmonia costumam ser considerados consoantes os uníssonos, terças, quintas, sextas e oitavas.
 - _Dissonante_ (Dissonant): intervalo em que os sons são distintos e não parecem combinar. Ex.: semitons.
-    - Os intervalos imperfeitos costumam soar mais dissonantes.
+    - Segundas, sétimas e os intervalos aumentados e diminutos costumam soar dissonantes.
     - Na harmonia costumam ser consideradas dissonantes as segundas, quartas, sétimas e o trítono.
 
 ### Inversões
