@@ -24,7 +24,7 @@
 
 ### 13 - Jack
 
-- Onde se conecta o cabo de alimentação.
+- Onde se conecta o cabo que leva o sinal ao amplificador.
 
 ### 14 - Pino da Correia (Strap Button)
 
@@ -36,7 +36,7 @@
 
 ### 16 - Ponte (Bridge)
 
-- Sustenta as cordas e transmite suas vibrações para os componentes da guitara.
+- Sustenta as cordas e transmite suas vibrações para os componentes da guitarra.
 - Podem ser do tipo "vibrato" e "hardtail". A primeira consiste em uma ponte móvel para a utilização de uma alavanca, já a segunda é fixa e possui mais estabilidade de afinação.
 
 ### 17 - Captadores (Pickups)
@@ -53,7 +53,7 @@
 
 - Ajusta a afinação de uma corda da guitarra.
 
-#### 6 - Pestana/Capotraste (Nut)
+#### 6 - Pestana (Nut)
 
 - Separa o headstock do braço/escala da guitarra.
 
@@ -61,7 +61,7 @@
 
 #### 7 - Casa (Fret)
 
-- A partir da pestana, casa casa consiste em um semitom acima da afinação de cada corda.
+- A partir da pestana, cada casa consiste em um semitom acima da afinação de cada corda.
 - São demarcadas pelos trastes.
 - Geralmente possuem indicadores pintados para facilitar o reconhecimento das posições. A 12ª casa geralmente possui dois indicadores ou um indicador diferente dos demais, justamente por ser uma oitava acima da afinação das cordas.
 

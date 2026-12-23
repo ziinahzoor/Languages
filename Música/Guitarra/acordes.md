@@ -6,37 +6,37 @@
 
 **Acordes tocados nas três primeiras casas, que possuem cordas tocadas abertas, são chamados acordes abertos (open chords).**
 
-- Acordes são nomeados conforme sua nota-raíz ou nota fundamental (a menor nota tocada).
-- Sua qualidade (maior ou menor), depende da terça após a raíz.
+- Acordes são nomeados conforme sua nota-raiz ou nota fundamental (geralmente a nota mais grave tocada).
+- Sua qualidade (maior ou menor) depende da terça após a raiz.
 
 > [!NOTE]
 > Acordes diatônicos são aqueles formados por notas tais quais todas estão dentro de uma clave/tonalidade.
 
 ## Acordes menores (Minor chords)
 
-- Acordes menores são representadas por "m". Se não há "m", então presume-se um acorde maior.
+- Acordes menores são representados por "m". Se não há "m", então presume-se um acorde maior.
 
 ## Acordes diminutos e meio-diminutos (Diminished and half-diminished chords)
 
-- Se a quinta do acorde é diminuta ou meio-diminuta, então a terceira é menor.
+- Se a quinta do acorde é diminuta, então a terça é menor.
     - Diminuto é representado por "dim" ou "o". Sobrepõe o "m".
     - Meio-diminuto é representado por "m7b5" ou "ø"
 
 ## Acordes aumentados
 
-- Se a quinta do acorde é aumentada, então a terceira é maior.
+- Se a quinta do acorde é aumentada, então a terça é maior.
 - Aumentado é representado por "aug" ou "+". Sobrepõe o "m".
 
 ## Power chords
 
-**São acordes consistidos de uma nota raíz e sua quinta perfeita.**
+**São acordes formados por uma nota raiz e sua quinta perfeita.**
 
 - São representados por "5" na nomenclatura. Ex.: C5
 - Não podem ser maiores, menores, diminutos e nem aumentados.
 
 ## Acordes suspensos (Suspended chords)
 
-**São acordes cuja terça é substítuida por uma segunda maior ou quarta perfeita.**
+**São acordes cuja terça é substituída por uma segunda maior ou quarta perfeita.**
 
 - Denotados por "sus2" e "sus4", respectivamente.
 
@@ -44,10 +44,10 @@
 
 **Acordes podem adicionar uma nota para soarem melhor.**
 
-- Sexta maior: Representado por "6".
-- Sétima menor: Representado por "7".
-- Sétima maior: Representado por "maj7".
-- Nona maior: Representado por "add9".
+- Sexta maior: Representada por "6".
+- Sétima menor: Representada por "7".
+- Sétima maior: Representada por "maj7".
+- Nona maior: Representada por "add9".
 
 ### Extensões de acorde (Chord extensions)
 
@@ -57,28 +57,28 @@
 
 ## Acordes com baixo alternativo (Slash chords)
 
-**São acordes onde a menor nota não é a nota-raíz. São denotados por "/X", onde X é a menor nota. Ex.: C/G**.
+**São acordes onde a menor nota não é a nota-raiz. São denotados por "/X", onde X é a menor nota. Ex.: C/G**.
 
 ## Tríades (Triads)
 
-**Acorde feito de três notas: Raíz-Terça-Quinta (Intervalos com base na raíz)**
+**Acorde feito de três notas: Raiz-Terça-Quinta (Intervalos com base na raiz)**
 
 - Power chords e sétimas não são tríades.
 
-**Tenta-se encontrar a nota raíz na menor corda possível, não palhetando cordas menores que esta.**
+**Tenta-se encontrar a nota raiz na menor corda possível, não palhetando cordas menores que esta.**
 
 - Tríade maior: Tom alegre e claro. R-M3-P5
 - Tríade menor: Tom triste e sombrio. R-m3-P5
 - Tríade diminuta: Tom tenso. R-m3-dim5
-- Tríade aumentada: Tom misterioso R-M3-aug5
+- Tríade aumentada: Tom misterioso. R-M3-aug5
 
 ### Aberturas (Voicings)
 
-**Ao tocar acordes, é comum tocar mais do que três cordas ao formar uma tríade. Mesmo assim, ainda é uma triade, pois nessas outras cordas tocam-se as mesmas notas, apenas acentuando seu som. Isso é chamado abertura.**
+**Ao tocar acordes, é comum tocar mais do que três cordas ao formar uma tríade. Mesmo assim, ainda é uma tríade, pois nessas outras cordas tocam-se as mesmas notas, apenas acentuando seu som. Isso é chamado abertura.**
 
 ### Inversões (Inversions)
 
-**Consiste em alterar a ordem da tríade. A posição original é chamada "posição raíz"**
+**Consiste em alterar a ordem da tríade. A posição original é chamada "posição raiz"**
 
 - 1ª Inversão: 3-5-R
 - 2ª Inversão: 5-R-3
@@ -115,7 +115,7 @@
 
 ## Acordes Menores
 
-**Basta descer um semitom na nota mais aguda de sua contraparte maior.**
+**Basta descer um semitom a terça de sua contraparte maior.**
 
 <p>
 <img src="../../assets/images/Cm.png" alt="Cm" style="width:13rem; background-color: #E8F9FD; border-radius: 10px; border: 5px purple solid;

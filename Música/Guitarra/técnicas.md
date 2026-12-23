@@ -1,4 +1,4 @@
-## Técnicas
+# Técnicas
 
 ### Palhetada (Picking)
 
@@ -15,7 +15,7 @@
 
 #### Economy Picking
 
-- Consiste em palhetar em direção à próxima nota. Por exemplo, na palhetada alternada, ao tocar as três últimas cordas, toca-se E↓A↑D↓, enquanto em economy picking toca-se E↓A↓D↑. Ao tocar a mesma corda, usa-se a palhetada alternada.
+- Consiste em palhetar em direção à próxima nota. Por exemplo, na palhetada alternada, ao tocar as três últimas cordas, toca-se E↓A↑D↓, enquanto em economy picking toca-se E↓A↓D↓. Ao tocar a mesma corda, usa-se a palhetada alternada.
 
 ### Legato
 
@@ -55,11 +55,11 @@
 <img src="../../assets/images/bends.png" alt="Bends" width="750px" style="padding: 1rem; background-color: #E8F9FD; border-radius: 10px; border: 2px black solid;
 "/>
 
-- Consiste tocar uma nota e arquear a corda para cima ou para baixo, fazendo-a alcançar outro semitom.
+- Consiste em tocar uma nota e arquear a corda para cima ou para baixo, fazendo-a alcançar outro semitom.
 
 #### Pre-bending
 
-- Como um bend, mas em arqueia-se a corda antes de tocar a nota.
+- Como um bend, mas arqueia-se a corda antes de tocar a nota.
 
 #### Release
 
@@ -84,20 +84,20 @@
 
 ### Harmônicos
 
-- São sobretons (tons com frequência de onde maior que a fundamental) amplificados.
+- São sobretons (tons com frequência de onda maior que a fundamental) amplificados.
 
 #### Naturais
 
 - São encontrados em lugares específicos da escala, mais comumente em cima dos trastes. Ex.: Os trastes entre 5/6, 7/8, 12/13.
 - O harmônico é alcançado tocando levemente a corda com o dedo, sem pressionar, e então palhetando.
-- Geralmente são indicados por "N.H.", "H.N." ou "Harm." acima da tablatura. Ou também por pelo número da casa envolto em "<>" ou um losango, que também pode estar ao lado.
+- Geralmente são indicados por "N.H.", "H.N." ou "Harm." acima da tablatura. Ou também pelo número da casa envolto em "<>" ou um losango, que também pode estar ao lado.
 
 #### Artificiais ou Pinch Harmonics
 
 - São harmônicos alcançados em alguma nota (de forma não-natural).
 - Diferentemente dos naturais, a corda deve ser pressionada.
-- A técnica depende inteiramente da mão de palhetar. Consiste em palhetar a nota com a palheta um pouco mais curvada e quase que imediatamente tocar a corda com a lateral do polegar da palheta. O toque do dedo cancela a frequência fundamental da corda, permitindo que um dos sobretons domine, produzindo um som mais "guinchado".
-- A posição da mão da palheta em relação à ponte e o braço afeta muito no som.
+- A técnica depende inteiramente da mão de palhetar. Consiste em palhetar a nota com a palheta um pouco mais curvada e quase que imediatamente tocar a corda com a lateral do polegar da mão da palheta. O toque do dedo cancela a frequência fundamental da corda, permitindo que um dos sobretons domine, produzindo um som mais "guinchado".
+- A posição da mão da palheta em relação à ponte e o braço afeta muito o som.
 - Geralmente são indicados por "P.H." acima da tablatura.
 
 #### Tap Harmonics
@@ -111,4 +111,4 @@
 
 ### Double-stop ou Díade
 
-- Consiste em tocar duas notas ao mesmo tempo. Geralmente um terça, quarta, quinta, sexta ou oitava.
+- Consiste em tocar duas notas ao mesmo tempo. Geralmente uma terça, quarta, quinta, sexta ou oitava.
