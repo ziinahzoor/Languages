@@ -6,7 +6,7 @@
 - `Nou` Novo
 - `Feliç` Feliz
 - `Trist` Triste
-- `Interessat`
+- `Interessat` Interessado
 - `Encantat` Encantado
 - `Alt` Alto
 - `Gran` Grande

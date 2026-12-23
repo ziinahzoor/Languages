@@ -37,7 +37,7 @@
 		<th>Segunda (Formal)</th>
 		<td>Vostè</td>
 		<td rowspan="2">Son/Sos</td>
-		<td rowspan="2">Sa/Seus</td>
+		<td rowspan="2">Sa/Ses</td>
 		<td rowspan="2">Seu/Seus</td>
 		<td rowspan="2">Seva/Seves (Seua/Seues ◆)</td>
 	</tr>
@@ -65,7 +65,7 @@
 	<tr>
 		<th>Segunda (Formal)</th>
 		<td>Vostès</td>
-		<td rowspan="2" colspan="2">Ilur/Illurs</td>
+		<td rowspan="2" colspan="2">Llur/Llurs</td>
 		<td rowspan="2">Seu/Seus</td>
 		<td rowspan="2">Seva/Seves (Seua/Seues ◆)</td>
 	</tr>
@@ -77,7 +77,8 @@
 
 - ◆: Valência.
 - ❖: Após preposições.
-- Ao usar os possessivos antes do substantivo, deve-se usar um artigo definido antes.
+- Os possessivos tônicos (`meu`, `teu`, `seu`...) usados antes do substantivo vêm acompanhados de artigo definido. Ex.: `el meu llibre` "o meu livro".
+- Os determinantes possessivos átonos (`mon`, `ton`, `son`...) dispensam o artigo. Ex.: `mon pare` "meu pai".
 
 ## Demonstrativos
 
@@ -86,12 +87,12 @@
     - `Eixe` Este/Esse (Dialetos meridionais)
     - `Aqueix` Este/Esse (Dialetos setentrionais)
 - `Aquell` Esse/Aquele
-- `Aixó` Isto/Isso/Aquilo
-- `Allò` Isso/Aquilo
+- `Això` Isto/Isso
+- `Allò` Aquilo
 
 ## Possessivos
 
-**Artigo + possessivo?**
+**Os possessivos tônicos costumam vir com artigo definido: `el meu`, `la meva`.**
 
 - `Meu`
 - `Meva` Minha
@@ -106,6 +107,10 @@
 - `Qui` Quem
 - `Quant` Quanto
 - `Com` Como
+- `Què` Que/O que
+- `Quan` Quando
+- `Per què` Por que
+- `Quin` Qual
 
 ## Indefinidos
 

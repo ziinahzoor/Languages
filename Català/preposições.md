@@ -13,4 +13,4 @@
     - `Del` Contração de `de` + `el`
         - `De l'` Antes de vogal e `h`
 - `En` Em
-    - Em países e cidades, o catalão usa `a`.
+    - Com nomes de lugares, como países e cidades, usa-se `a`. Ex.: `Visc a Barcelona` "Moro em Barcelona".
