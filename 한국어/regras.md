@@ -47,7 +47,7 @@
     </tr>
     <tr>
         <th>Formas verbais</th>
-        <td>7 finitas: Indicativo, retrospectivo, subjuntivo, declarativo, imperativo, interrogativo e prepositivo; 3 não-finitas: Infinitivo, particípio e gerúndio</td>
+        <td>7 finitas: Indicativo, retrospectivo, subjuntivo, declarativo, imperativo, interrogativo e propositivo; 3 não-finitas: Infinitivo, particípio e gerúndio</td>
     </tr>
     <tr>
         <th>Tempos verbais</th>
@@ -59,12 +59,31 @@
     </tr>
 </table>
 
+- Os verbos têm níveis de formalidade: `-습니다` (formal), `-아요`/`-어요` (polido) e a forma simples (informal).
+
 ## Sufixos
+
+### Tópico
+
+- `-은` após consoante, `-는` após vogal.
+
+### Sujeito
+
+- `-이` após consoante, `-가` após vogal.
+
+### Objeto
+
+- `-을` após consoante, `-를` após vogal.
 
 ### Possessivo
 
 - `-의`.
 
+### Lugar
+
+- `-에`: onde algo está ou para onde vai.
+- `-에서`: onde uma ação acontece ou de onde vem.
+
 ### Posição
 
-- Em cima, sobre: `-위`.
+- Posições são substantivos que vêm depois de outro substantivo, seguidos de `-에`: `책상 위에` "em cima da mesa".
