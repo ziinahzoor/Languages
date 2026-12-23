@@ -291,7 +291,7 @@
     - Literalmente "até mesmo nos olhos de um Oni há lágrimas".
 - <font size="5"><code><ruby>狐<rt>きつね</rt></ruby>の<ruby>嫁<rt>よめ</rt>入<rt>い</rt></ruby>り</code></font> Chuva de sol
     - Se refere a quando está chovendo, porém o dia está ensolarado.
-    - Literalmente "casamento de raposa". Devido ao fato de raposas serem seres mitológicos no folclore japonês, e portanto usarem truques para enganar os sentidos humanos. É dito que elas criam chuvas de sol para distrair os humanos e impedir que assistam a seus casamentos.em seus casamentos, já que é considerado má sorte presenciar tal acontecimento.
+    - Literalmente "casamento de raposa". No folclore japonês, as raposas são seres mágicos que usam truques para enganar os sentidos humanos. Diz-se que elas criam chuvas com sol para distrair os humanos e impedir que assistam a seus casamentos, já que presenciar tal acontecimento é considerado má sorte.
 
 ## <ruby>汚<rt>きたな</rt></ruby>い<ruby>言<rt>こと</rt>葉<rt>ば</rt></ruby> - Linguagem de baixo calão
 
