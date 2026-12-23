@@ -1,4 +1,4 @@
-# Adjetivos
+# Прилага́тельные - Adjetivos
 
 - `За́нятый` Ocupada
     - `за́нят` Forma curta

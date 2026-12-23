@@ -1,4 +1,4 @@
-# Pessoas
+# Лю́ди - Pessoas
 
 - `Челове́к` Pessoa
 - `Мужчи́на` Homem

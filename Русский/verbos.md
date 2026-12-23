@@ -1,4 +1,4 @@
-# Verbos
+# Глаго́лы - Verbos
 
 - `Быть` Ser/Estar
 - `Пить` Beber

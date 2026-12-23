@@ -1,4 +1,4 @@
-# Advérbios
+# Наре́чия - Advérbios
 
 - `Да` Sim
 - `Не` Não

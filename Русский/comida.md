@@ -1,4 +1,4 @@
-# Comida
+# Еда́ - Comida
 
 - `Сыр` Queijo
 - `Мя́со` Carne ✴️
