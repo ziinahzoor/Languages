@@ -30,7 +30,6 @@
 - `Inkot` Atrás
 - `Naejot` Em frente
 - `Tolī` Acima
-    Memēpti marchar
 - `Aderī` Rapidamente
 - `Paerī` Devagar
 - `Gevī` Lindamente
