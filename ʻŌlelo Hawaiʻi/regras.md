@@ -7,7 +7,7 @@
     </tr>
     <tr>
         <th>Caracteres especiais</th>
-        <td></td>
+        <td>ʻ (ʻokina), ā, ē, ī, ō, ū (kahakō)</td>
     </tr>
     <tr>
         <th>Pronomes</th>
@@ -35,11 +35,11 @@
     </tr>
     <tr>
         <th>Adjetivos</th>
-        <td>São flexionados em gênero e número; Sucedem o substantivo, exceto determinantes possessivos</td>
+        <td>Não são flexionados; Sucedem o substantivo, exceto determinantes possessivos</td>
     </tr>
     <tr>
         <th>Verbos</th>
-        <td>Conjugados em tempo</td>
+        <td>Não são flexionados: o aspecto é marcado por partículas antes e depois do verbo</td>
     </tr>
     <tr>
         <th>Cópula</th>
@@ -51,7 +51,7 @@
 	</tr>
 	<tr>
 		<th>Tempos verbais</th>
-		<td>3: Presente, progressivo e perfectivo</td>
+		<td>Marcados por partículas: <code>ua</code> (perfectivo), <code>ke ... nei</code> (progressivo) e <code>e ... ana</code> (imperfectivo/futuro)</td>
 	</tr>
 	<tr>
 		<th>Vozes verbais</th>
@@ -61,6 +61,9 @@
 
 - `ʻ` é chamado `ʻokina` e indica uma oclusiva glotal.
 - `¯` é chamado `kahakō` e indica uma vogal longa.
+- O alfabeto tem só 13 letras: `a`, `e`, `i`, `o`, `u`, `h`, `k`, `l`, `m`, `n`, `p`, `w` e a `ʻokina`.
+- As vogais soam como em português; o `w` pode soar [w] ou [v].
+- Não existe verbo "ser": `He kumu au` "Eu sou professor" (lit. "um professor eu").
 
 ## Artigos
 
@@ -70,7 +73,7 @@
 
 ### Definidos
 
-- `Ke` O/A (Para palavras iniciadas em `k`, `e`, `a` e `o`)
+- `Ke` O/A (Para palavras iniciadas em `k`, `e`, `a` e `o`, e algumas iniciadas em `ʻ` e `p`)
 - `Ka` O/A
 - `Nā` Os/As
 
