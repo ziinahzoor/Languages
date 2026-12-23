@@ -1,4 +1,4 @@
-# Corpo
+# Το Σώμα - Corpo ✴️
 
 - `Αυτί` Orelha ✴️
 - `Μαλλιά` Cabelo ✴️ (plural)

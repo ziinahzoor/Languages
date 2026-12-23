@@ -2,6 +2,8 @@
 
 **`Αριθμός` é mais genérico, enquanto que `νούμερο` geralmente se refere a dígitos ou números específicos.**
 
+**Os números 1 (`ένας`/`μία`/`ένα`), 3 (`τρεις`/`τρία`), 4 (`τέσσερις`/`τέσσερα`) e as centenas a partir de 200 (`διακόσιοι`/`διακόσιες`/`διακόσια`) flexionam em gênero. As formas listadas são as neutras, usadas para contar.**
+
 - `Μηδέν` Zero
 - `Ένα` Um
 - `Δύο` Dois
@@ -10,8 +12,11 @@
 - `Πέντε` Cinco
 - `Έξι` Seis
 - `Επτά` Sete
+    - `Εφτά` Coloquial
 - `Οκτώ` Oito
+    - `Οχτώ` Coloquial
 - `Εννέα` Nove
+    - `Εννιά` Coloquial
 - `Δέκα` Dez
 - `Έντεκα` Onze
 - `Δώδεκα` Doze
@@ -44,7 +49,7 @@
 - `Χίλια` (Um) Mil
 - `Χιλιάδα` Mil 🚺
 - `Εκατομμύριο` Milhão ✴️
-- `Άπειρος` Infinito
+- `Άπειρο` Infinito ✴️
 
 ## Ordinais
 

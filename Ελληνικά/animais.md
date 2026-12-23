@@ -1,18 +1,18 @@
-# Το Ζώα - Animais ✴️
+# Τα Ζώα - Animais ✴️
 
 - `Γορίλας` Gorila
 - `Ψάρι` Peixe ✴️
-- `Κοτόπουλο` Galinha ✴️
+- `Κοτόπουλο` Frango ✴️
 - `Σκύλος` Cachorro
     - `Κουτάβι` Filhote ✴️
 - `Γάτα` Gato 🚺
-- `Άλογό` Cavalo ✴️
+- `Άλογο` Cavalo ✴️
 - `Χελώνα` Tartaruga
 - `Πάπια` Pato 🚺
 - `Ελέφαντας` Elefante
 - `Πουλί` Pássaro ✴️
 - `Πελεκάνος` Pelicano
-- `Καβούρι` Carangueijo ✴️
+- `Καβούρι` Caranguejo ✴️
 - `Αρκούδα` Urso 🚺
 - `Αράχνη` Aranha
 - `Ποντίκι` Rato ✴️
@@ -36,6 +36,6 @@
 
 ## Relacionado
 
-- `Κατοικίδιο` Animal de estimação
+- `Κατοικίδιο` Animal de estimação ✴️
 - `Ερπετό` Réptil ✴️
 - `Θηλαστικό` Mamífero ✴️

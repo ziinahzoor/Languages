@@ -8,15 +8,15 @@
 - `Ώρα` Hora
 - `Χθες` Ontem ✴️
 - `Σήμερα` Hoje ✴️
-- `Αύριο` Amanhã 🚺
+- `Αύριο` Amanhã ✴️
 - `Ημέρα` Dia 🚺
     - `Μέρα` Forma alternativa
 - `Πρωί` Manhã ✴️
 - `Μεσημέρι` Meio-dia ✴️
 - `Απόγευμα` Tarde ✴️
-- `Βράδυ` Noite (Evening) ✴️
+- `Βράδυ` Fim de tarde/Noite (até a hora de dormir) ✴️
 - `Νύχτα` Noite
-    - `Απόψε` À noite/Esta notie/Noite passada
+    - `Απόψε` Esta noite/Hoje à noite
 - `Μεσάνυχτα` Meia-noite ✴️
 - `Εβδομάδα` Semana
 - `Σαββατοκύριακο` Fim de semana ✴️
@@ -40,11 +40,12 @@
 - `Σύντομα` Logo
 - `Νωρίς` Cedo
 - `Αργά` Tarde
-- `Κάποτε` Algum dia
+- `Κάποτε` Algum dia/Uma vez (no passado)
 
 ## Durações
 
-- `Εδώ και` Pelo(s) último(s)/Faz
+- `Εδώ και` Há (tempo)/Desde
+    - Para ações que continuam até o presente. Ex.: `εδώ και δύο χρόνια` "há dois anos".
 
 ## Dias da semana
 

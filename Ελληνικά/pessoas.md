@@ -64,12 +64,11 @@
 - `Καλλιτέχνης` Artista
 - `Αστυνομία` Polícia
 - `Αστυνομικός` Policial
-- `Διευθυντής` Diretor
 - `Γραμματέας` Secretário/Recepcionista
 - `Επαγγελματίας` Profissional
 - `Εργάτης` Trabalhador
 - `Δικηγόρος` Advogado
-- `Δικαστής` Juíz
+- `Δικαστής` Juiz
 - `Στρατιώτης` Soldado
 - `Καπετάνιος` Capitão
 - `Φρουρός` Guarda
@@ -84,7 +83,7 @@
 - `Διευθυντής` Diretor/Gerente
 - `Μηχανικός` Mecânico/Engenheiro
 - `Πυροσβέστης` Bombeiro
-- `Καθαριστής` Limpador
+- `Καθαριστής` Faxineiro
 - `Κτηνίατρος` Veterinário
 - `Οδηγός` Motorista
 - `Υδραυλικός` Encanador
@@ -107,10 +106,11 @@
 - `Κόρη` Filha
 - `Αδέλφι` Irmão/Irmã ✴️
 - `Αδελφός` Irmão
-    - `Αδερφός` Irmão
+    - `Αδερφός` Forma alternativa
 - `Αδελφή` Irmã
     - `Αδερφή` Forma alternativa
-- `Σύζυγός/Σύζυγος` Marido/Esposa
+- `Σύζυγος` Marido/Esposa
+- `Ξάδερφος` Primo
 - `Ξαδέρφη` Prima
 - `Θείος` Tio
 - `Θεία` Tia
@@ -120,7 +120,7 @@
 - `Εγγονή` Neta
 - `Νονός` Padrinho
 - `Νονά` Madrinha
-- `Φίλη` Namorada
+- `Φίλη` Amiga/Namorada
     - `Κοπέλα` Alternativa
 
 ## Outras relações

@@ -35,12 +35,11 @@
 - `Δώρο` Presente ✴️
 - `Κουτί` Caixa ✴️
 - `Σεντόνι` Lençol ✴️
-- `Πιστολάκι` Arma/Pistola ✴️
 - `Κλειδί` Chave ✴️
 - `Στυλό` Caneta ✴️
 - `Καλαμάκι` Canudo ✴️
 - `Ξυράφι` Lâmina ✴️
-- `Κουμπαρά` Cofrinho ✴️
+- `Κουμπαράς` Cofrinho
 - `Κλωστή` Fio 🚺
 - `Αποσμητικό` Desodorante ✴️
 - `Σημαία` Bandeira
@@ -49,7 +48,6 @@
 - `Ομπρέλα` Guarda-chuva 🚺
 - `Γράμμα` Carta ✴️
 - `Ψαλίδι` Tesoura ✴️
-- `Συσκευή` Aparelho 🚺
 - `Γόμα` Borracha
 - `Μολύβι` Lápis ✴️
 - `Βελόνα` Agulha
@@ -73,14 +71,14 @@
 - `Καθρέφτης` Espelho
 - `Ράφι` Prateleira ✴️
 - `Κουρτίνα` Cortina
-- `Φως` Luz (elétrica) ✴️
-- `Φωτιστικός` Lâmpada 🚹
+- `Φως` Luz ✴️
+- `Φωτιστικό` Luminária ✴️
 - `Γραφείο` Escrivaninha ✴️
 - `Χαλί` Tapete/Carpete ✴️
 - `Καλοριφέρ` Radiador ✴️
-- `Πολυθρόνα` Poltrona 🚺
+- `Πολυθρόνα` Poltrona
 - `Πυξίδα` Bússola
-- `Υπάρχοντα` Pertences
+- `Υπάρχοντα` Pertences ✴️
 
 ### Sala de estar
 
@@ -135,6 +133,7 @@
 - `Μπαταρία` Bateria/Pilha
 - `Οθόνη` Monitor/Tela 🚺
 - `Πιστολάκι` Secador de cabelo ✴️
+    - Também significa "pistolinha".
 - `Λάμπα` Lâmpada
 - `Κάμερα` Câmera
 - `Συσκευή` Aparelho 🚺
@@ -159,7 +158,6 @@
     - Também usado na gramática.
 - `Κομμάτι` Pedaço ✴️
 - `Χαρακτήρας` Caráter
-- `Φως` Luz ✴️
 - `Ποσό` Quantia/Quantidade ✴️
 - `Ζευγάρι` Par/Casal ✴️
 - `Πλειοψηφία` Maioria
@@ -171,9 +169,9 @@
 - `Διάσταση` Dimensão
 - `Ιδιοκτησία` Propriedade
 - `Μέρος` Parte ✴️
-- `Απόσταση` Distância/Comprimento/Duração 🚺
+- `Απόσταση` Distância
 - `Οδηγία` Instrução/Comando 🚺
-- `Πλοήγηση` Navegação 🚺
+- `Πλοήγηση` Navegação
 - `Όνομα` Nome ✴️
 - `Επώνυμο` Sobrenome ✴️
 - `Φιλί` Beijo ✴️
@@ -182,7 +180,7 @@
 - `Τύπος` Tipo
 - `Επείγον` Urgência ✴️
 - `Ενδιαφέρον` Interesse ✴️
-- `Κακό` Mau ✴️
+- `Κακό` Mal ✴️
 
 ### Medidas
 
@@ -217,9 +215,9 @@
 - `Καριέρα` Carreira
 - `Συνέδριο` Congresso/Conferência ✴️
 - `Μαγειρική` Culinária (como atividade)
-- `Κουζίνα` Culinária (como arte, tipo de comida)
+- `Κουζίνα` Culinária (como arte, tipo de comida)/Cozinha
 - `Γλέντι` Festa ✴️
-- `Συρτάκι` Sirtaki (Dança grega)
+- `Συρτάκι` Sirtaki (Dança grega) ✴️
 - `Εμπόριο` Comércio ✴️
 
 ### Compras
@@ -234,7 +232,7 @@
 
 ## Linguagens
 
-- `Αγγλικά` Inglês
+- `Αγγλικά` Inglês ✴️
 - `Τόνος` Acento agudo
 
 ## Música

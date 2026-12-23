@@ -7,7 +7,7 @@
 ## Corpo
 
 - `Πουκάμισο` Camisa ✴️
-- `Κοντομάνικος` Camiseta 🚹
+- `Κοντομάνικο` Camiseta ✴️
 - `Μπλούζα` Blusa
 - `Παλτό` Casaco ✴️
 - `Φόρεμα` Vestido ✴️

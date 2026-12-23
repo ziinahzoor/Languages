@@ -1,11 +1,11 @@
 # Το Φαγητό - Comida ✴️
 
 - `Ρύζι` Arroz ✴️
-- `Σνακ` Aperitivo ✴️
-- `Τοστ` Torrada ✴️
+- `Σνακ` Lanche/Petisco ✴️
+- `Τοστ` Misto-quente/Sanduíche tostado ✴️
 - `Κουσκούς` Cuscuz ✴️
 - `Γύρος` Gyros 🚹
-    - Carne assada com vegetais num cone de pão sírio
+    - Carne assada em espeto vertical, servida em pão pita com vegetais
 - `Σούπα` Sopa
 - `Πάπρικα` Páprica
 - `Σπαγγέτι` Espaguete ✴️
@@ -18,7 +18,7 @@
 - `Φέτα` Queijo feta 🚺
 - `Κρεμμύδι` Cebola ✴️
 - `Ζυμαρικό` Massa ✴️
-- `Κρέας` Carne 🚹
+- `Κρέας` Carne ✴️
     - `Χοιρινό` Carne de porco ✴️
     - `Βοδινό` Carne de vaca ✴️
     - `Μπριζόλα` Bife 🚺
@@ -26,11 +26,10 @@
 - `Αλάτι` Sal ✴️
 - `Πιπέρι` Pimenta ✴️
 - `Σαλάτα` Salada
-- `Ελαιόλαδο` Azeite ✴️
 - `Σκόρδο` Alho ✴️
-- `Πίτα` Torta
+- `Πίτα` Torta salgada/Pão pita
 - `Παγωτό` Sorvete ✴️
-- `Λουκάνικο` Linguiça
+- `Λουκάνικο` Linguiça ✴️
 - `Σοκολάτα` Chocolate 🚺
 - `Μπισκότο` Biscoito ✴️
 - `Γλυκό` Doce ✴️
@@ -60,7 +59,7 @@
 - `Αχλάδι` Pera ✴️
 - `Ροδάκινο` Pêssego ✴️
 
-## Bebida
+## Τα Ποτά - Bebidas ✴️
 
 - `Νερό` Água ✴️
 - `Ούζο` Uzo/Ouzo (Bebida alcoólica feita com anis) ✴️

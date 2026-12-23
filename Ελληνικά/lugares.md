@@ -56,8 +56,8 @@
 - `Κορυφή` Pico/Cume 🚺
 - `Ζωολογικός κήπος` Zoológico
 - `Διαμέρισμα` Apartamento ✴️
-- `Ίδρυμα` Instituição/Instituto/Fundação
-- `Πανηγύρι` Feira ✴️
+- `Ίδρυμα` Instituição/Instituto/Fundação ✴️
+- `Πανηγύρι` Festa popular/Festival (religioso) ✴️
 - `Φούρνος` Padaria 🚹
 
 ## Relativos
@@ -66,7 +66,7 @@
 - `Εκεί` Aí/Lá
 - `Κέντρο` Centro ✴️
 - `Γωνία` Canto 🚺
-- `Εσωτερικό` Interior 🚺
+- `Εσωτερικό` Interior ✴️
 - `Προορισμός` Destino
 - `Ψηλά` Cima/Para cima
 - `Χαμηλά` Baixo/Para baixo
@@ -96,9 +96,8 @@
 
 ## Το Σπίτι - Casa ✴️
 
-- `Χόλ` Salão/Saguão ✴️
+- `Χολ` Salão/Saguão ✴️
 - `Διάδρομος` Corredor
-- `Ρόδα` Roda
 - `Δωμάτιο` Quarto/Cômodo ✴️
 - `Υπνοδωμάτιο` Quarto ✴️
 - `Κουζίνα` Cozinha
@@ -113,7 +112,7 @@
 - `Τραπεζαρία` Sala de jantar
 - `Σαλόνι` Sala de estar ✴️
 
-## Η Χώρες και Η Ήπειρος - Países e Continentes 🚺
+## Οι Χώρες και οι Ήπειροι - Países e Continentes 🚺
 
 ### Αμερική - América
 
@@ -123,7 +122,6 @@
     - `Ηνωμένες Πολιτείες` Estados Unidos 🚺
     - `ΗΠΑ` EUA 🚺
     - `Καλιφόρνια` Califórnia
-- `Αυστραλία` Austrália
 
 ### Ευρώπη - Europa
 
@@ -147,6 +145,8 @@
 - `Αίγυπτος` Egito
 
 ### Ωκεανία - Oceania
+
+- `Αυστραλία` Austrália
 
 ## Ελλάδα - Grécia
 

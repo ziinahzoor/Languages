@@ -3,7 +3,7 @@
 - `Ροζ` Rosa
 - `Πορτοκαλί` Laranja
 - `Μπλε` Azul
-    - `Γαλάζιο` Azul claro
+    - `Γαλάζιο` Azul-claro
 - `Μαύρο` Preto
 - `Καφέ` Marrom
     - `Καστανό` Marrom/Castanho
@@ -12,6 +12,6 @@
 - `Κόκκινο` Vermelho
 - `Κίτρινο` Amarelo
 - `Λευκό` Branco
-    - `Άσπρο` Forma alternativa derivada do latim
+    - `Άσπρο` Forma alternativa derivada do latim, mais comum na fala
 - `Γκρι` Cinza
 - `Ασπρόμαυρο` Preto e branco

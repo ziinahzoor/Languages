@@ -17,7 +17,7 @@
     - `Μείνω` Dependente
 - `Δίνω` Dar
     - `Δίδω` Formal
-    - `Δίνω το πίσω` Devolver
+    - `Δίνω πίσω` Devolver
 - `Υπάρχω` Existir
     - Também tem a função do impessoal "haver"
 - `Τρέχω` Correr/Fugir/Executar (um programa)
@@ -31,7 +31,7 @@
 - `Πληρώνω` Pagar
 - `Πηγαίνω` Ir
     - `Πάω` Forma alternativa/Dependente (-άω)
-- `Αρέσω ` Ser gostado/Agradar
+- `Αρέσω` Ser gostado/Agradar
     - `Αρέσκω` Forma alternativa
     - É como o verbo "gostar" aparece no grego. Funciona da mesma forma que o espanhol "gustar", porém utiliza o genitivo ao invés do dativo.
 - `Χορεύω` Dançar
@@ -50,7 +50,7 @@
 - `Επαναλαμβάνω` Repetir
 - `Φέρνω` Trazer
 - `Κοστίζω` Custar
-- `Βάζω`
+- `Βάζω` Colocar/Pôr
     - `Βάλω` Dependente
 - `Παίρνω` Pegar/Tomar
     - Também pode ser "chamar".
@@ -80,7 +80,6 @@
 - `Κοιτάζω` Olhar/Examinar
 - `Φεύγω` Partir/Sair
 - `Νιώθω` Sentir
-- `Ρωτάω` Perguntar
 - `Αμφιβάλλω` Duvidar
     - Geralmente acompanha a preposição `για`.
 - `Παρουσιάζω` Apresentar
@@ -94,7 +93,7 @@
 - `Επιτρέπω` Permitir
 - `Προσέχω` Prestar atenção/Observar/Tomar cuidado
 - `Παραλαμβάνω` Receber
-- `Ανατρέφω` Criar (de cuidar)/Trazer à tona/Nutrir
+- `Ανατρέφω` Criar/Educar (filhos)
 - `Αποτυγχάνω` Falhar
     - `Αποτυχαίνω` Alternativa
 - `Κερδίζω` Ganhar
@@ -104,9 +103,6 @@
 - `Πιστεύω` Acreditar/Pensar
 - `Αξίζω` Merecer/Valer
 - `Στεγνώνω` Secar
-- `Πετάω` Voar/Jogar fora/Arremessar
-    - Também pode ser utilizado como "deixar" quando se leva alguém a algum lugar.
-- `Διατηρώ` Preservar/Manter
 - `Υπογράφω` Assinar
 - `Περιέχω` Conter
 - `Βελτιώνω` Melhorar
@@ -140,9 +136,9 @@
 - `Αναφέρω` Mencionar/Citar/Referenciar
 - `Βρέχω` Molhar
 - `Κρύβω` Esconder
-- `Εξαφανίζω` Esconder algo/Destruir
+- `Εξαφανίζω` Fazer desaparecer/Eliminar
 - `Ονομάζω` Chamar/Nomear
-- `Απορρίπτω` Rejeitar/Recusar/Falhar
+- `Απορρίπτω` Rejeitar/Recusar/Reprovar
 - `Επηρεάζω` Influenciar/Persuadir
 - `Κουράζω` Cansar
 - `Προσθέτω` Adicionar
@@ -167,7 +163,7 @@
 - `Ακολουθάω` Seguir
 - `Παρακαλάω` Pedir/Implorar
 - `Μετράω` Contar/Medir
-- `Ξεκινάώ` Começar
+- `Ξεκινάω` Começar
 - `Απαντάω` Responder
 - `Πουλάω` Vender
     - `Πωλώ` Mais usado em propagandas
@@ -179,9 +175,12 @@
 - `Προτιμάω` Preferir
 - `Ξεχνάω` Esquecer
 - `Φιλάω` Beijar
-- `Γεννάω` Parir/Dar a luz
+- `Γεννάω` Parir/Dar à luz
 - `Χτυπάω` Acertar/Bater/Machucar-se
     - `Κτυπάω` Formal
+- `Ρωτάω` Perguntar
+- `Πετάω` Voar/Jogar fora/Arremessar
+    - Também pode ser utilizado como "deixar" quando se leva alguém a algum lugar.
 
 ## Verbos -ώ
 
@@ -194,7 +193,7 @@
 - `Προσπαθώ` Tentar
 - `Ανησυχώ` Preocupar
 - `Θεωρώ` Considerar/Estimar
-- `Εξαρτώ` Depender de
+- `Διατηρώ` Preservar/Manter
 
 ## Verbos depoentes
 
@@ -221,7 +220,7 @@
 - `Φαντάζομαι` Imaginar
     - Não é exatamente depoente pois possui uma forma ativa, porém ela tem outro sentido.
 - `Επισκέπτομαι` Visitar
-- `Κάθομαι` Sentar
+- `Κάθομαι` Sentar-se/Estar sentado
 - `Αρνούμαι` Negar/Recusar
 - `Σκέφτομαι` Pensar/Ponderar
     - `Σκέπτομαι` Forma alternativa
@@ -231,6 +230,8 @@
 - `Σέβομαι` Respeitar
 - `Κατευθύνομαι` Dirigir-se/Mover-se em direção a
 - `Κατάγομαι` Vir de/Descender/Originar-se
+- `Εξαρτώμαι` Depender de
+    - Geralmente usado como `εξαρτάται` "depende".
 
 ## Verbos impessoais
 
@@ -240,4 +241,4 @@
 - `Συμβαίνει` Acontecer/Ocorrer
 - `Πρέπει` Dever/Ter a obrigação
 - `Πρόκειται να` Ir (no futuro)
-    - Usado para acontecimentos
+    - Usado para acontecimentos planejados ou iminentes.
