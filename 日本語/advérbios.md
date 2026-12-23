@@ -75,11 +75,11 @@
 - <font size="5"><code><ruby>別<rt>べつ</rt></ruby>に</code></font> Não particularmente/Separadamente/Exceto
     - Usado com frases negativas no primeiro caso.
     - Com frases negativas, tem um sentido mais semelhante a "não é que", ou "na verdade não".
-- <font size="5"><code><ruby>別<rt>べつ</rt>々に</ruby></code></font> Separadamente
+- <font size="5"><code><ruby>別<rt>べつ</rt></ruby>々に</code></font> Separadamente
 - <font size="5"><code><ruby>別<rt>べつ</rt></ruby>なく</code></font> Independentemente de/Sem distinção de
     - É um substantivo e deve ser usado com `の`.
 - <font size="5"><code><ruby>普<rt>ふ</rt>通<rt>つう</rt></ruby></code></font> Normalmente/Geralmente
-- <font size="5"><code><ruby>砕<rt>くだ</rt>けた</ruby><ruby>言<rt>い</rt>い</ruby><ruby>方<rt>かた</rt></ruby></code></font> Casualmente/De maneira informal
+- <font size="5"><code><ruby>砕<rt>くだ</rt></ruby>けた<ruby>言<rt>い</rt></ruby>い<ruby>方<rt>かた</rt></ruby></code></font> Casualmente/De maneira informal
 - `たまたま` Por acaso/Inesperadamente
   <font size="5"><code><ruby>細<rt>こま</rt></ruby>かく</code></font> Minuciosamente
 - <font size="5"><code><ruby>急<rt>きゅう</rt></ruby>に</code></font> De repente/Abruptamente/Inesperadamente (mudança rápida)
@@ -222,9 +222,9 @@
 - `それほど` Desse tanto/A tal ponto
 - `ちょっと` Um pouco
     - Pode ser usado pra recusar algo, como um "não, desculpe". Somente `ちょっと`.
-    - <font size="5"><code><ruby>少<rt>すこ</rt>し</ruby></code></font> Um pouco (Honorífico)
+    - <font size="5"><code><ruby>少<rt>すこ</rt></ruby>し</code></font> Um pouco (Honorífico)
         - Pode ser usado para indicar hesitação.
-    - <font size="5"><code><ruby>少<rt>しょう</rt>々</ruby></code></font> Um pouco (Honorífico e Formal)
+    - <font size="5"><code><ruby>少<rt>しょう</rt></ruby>々</code></font> Um pouco (Honorífico e Formal)
         - Usado em contextos empresariais e na culinária.
         - Também é usado para indicar "só um minutinho".
     - <font size="5"><code>ちょっとの<ruby>間<rt>あいだ</rt></ruby></code></font> Por um instante/Por um momento
@@ -275,7 +275,7 @@
     - `まだまだ・まだです` Ainda não
 - `もう` Já
     - `すでに` Formal/Escrito
-    - <font size="5"><code>もう<ruby>少<rt>すこ</rt>し</ruby></code></font> Um pouco mais
+    - <font size="5"><code>もう<ruby>少<rt>すこ</rt></ruby>し</code></font> Um pouco mais
     - `もう一つ` Mais uma coisa/Mais um...
     - `もういちど` Mais uma vez
     - `もういちかい` Outra vez
@@ -319,7 +319,7 @@
     - Esse contraste entre signficar tanto "desta vez" e "da próxima vez" vem da ideia da vez ser que está logo em seguida. Ou seja, a vez que está em seguida pode ser imediata ou estar mais distante no futuro.
     - Costuma indicar mais "da próxima vez".
     - <font size="5"><code><ruby>今<rt>こん</rt>回<rt>かい</rt></ruby></code></font> é mais utilizado para "desta vez"
-- <font size="5"><code><ruby>少<rt>しょう</rt>々</ruby></code></font> Só um instante/Só um minuto
+- <font size="5"><code><ruby>少<rt>しょう</rt></ruby>々</code></font> Só um instante/Só um minuto
 - <font size="5"><code><ruby>頃<rt>ころ</rt></ruby></code></font> Aproximadamente/Por volta de (período específico no tempo)
     - `ごろ` quando usado como sufixo.
       – É mais geral que `時`, que indica um ponto específico no tempo.

@@ -20,7 +20,7 @@
     - `〜んだ・〜んです` Casual
     - `〜の` Casual e feminino
     - Para dar ênfase, funciona como uma exclamação
-- <font size="5"><code><ruby>何<rt>なん</rt>だ</ruby></code></font> O que...?!/O que é isso?!
+- <font size="5"><code><ruby>何<rt>なん</rt></ruby>だ</code></font> O que...?!/O que é isso?!
 - `〜そうだ・〜そうです` Dizem que.../Ouvi dizer que...
     - É diferente de usar somente o sufixo `そう`. Por ser uma construção completa, precisa de `だ` antes de substantivos e adjetivos-な, e não requer remover o `い` dos adjetivos-い.
 - `〜ようだ` Parece.../Como...
@@ -94,12 +94,12 @@
 - <font size="5"><code><ruby>念<rt>ねん</rt></ruby>のため</code></font> Por via das dúvidas
 - `かどうか` Se... ou não
     - `XてもXなくても` Alternativa (apenas com verbos)
-- <font size="5"><code><ruby>かも知<rt>し</rt></ruby>れない</code></font> Talvez
+- <font size="5"><code>かも<ruby>知<rt>し</rt></ruby>れない</code></font> Talvez
     - Usado de forma modal com predicados. Para uso elíptico ou em um nível discursivo, usa-se `ことによると`
     - Geralmente escrito somente com kana.
     - `かも` Abreviação (Mais comum)
-    - <font size="5"><code><ruby>かも知<rt>し</rt></ruby>らん</code></font> Abreviação (Mais masculina)
-    - <font size="5"><code><ruby>かも知<rt>し</rt></ruby>れん</code></font> Abreviação
+    - <font size="5"><code>かも<ruby>知<rt>し</rt></ruby>らん</code></font> Abreviação (Mais masculina)
+    - <font size="5"><code>かも<ruby>知<rt>し</rt></ruby>れん</code></font> Abreviação
 - `ことによると` Talvez
     - Mais encontrado no inicío de frases de forma discursiva, sem se ligar a um predicado.
 - `によると・によれば` De acordo com
@@ -184,7 +184,7 @@
 - <font size="5"><code><ruby>落<rt>お</rt></ruby>ち<ruby>着<rt>つい</rt></ruby>て</code></font> Se acalme!
 - <font size="5"><code><ruby>何<rt>なに</rt>様<rt>さま</rt></ruby>のつもり</code></font> Quem você pensa que é?!
     - <font size="5"><code><ruby>何<rt>なに</rt>様<rt>さま</rt></ruby></code></font> Abreviação
-- <font size="5"><code><ruby>昔<rt>むかし</rt>々</ruby></code></font> Era uma vez/Há muito tempo atrás
+- <font size="5"><code><ruby>昔<rt>むかし</rt></ruby>々</code></font> Era uma vez/Há muito tempo atrás
 - <font size="5"><code><ruby>一<rt>いっ</rt>生<rt>しょう</rt></ruby>に<ruby>一<rt>いち</rt>度<rt>ど</rt></ruby></code></font> Uma vez na vida
 - `そのため（に）` Por causa disso
 - <font size="5"><code>その<ruby>頃<rt>ころ</rt></ruby></code></font> Naquele momento/Naquela época

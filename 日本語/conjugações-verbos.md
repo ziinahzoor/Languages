@@ -437,7 +437,7 @@
 <h3 id="var_potencial"><ruby>可<rt>か</rt>能<rt>のう</rt>形<rt>けい</rt></ruby> - Forma potencial</h3>
 
 - Forma-se outro verbo, adicionando o verbo ichidan aulixiar `る`.
-    - `られる` para verbos ichidan. Na conversação, o `ら` geralmente não é dito, o que é chamado de <font size="5"><code><ruby>ら</ruby><ruby>抜<rt>ぬ</rt></ruby>き<ruby>言<rt>こと</rt>葉<rt>ば</rt></ruby></code></font>. Também se aplica ao verbo `来る`.
+    - `られる` para verbos ichidan. Na conversação, o `ら` geralmente não é dito, o que é chamado de <font size="5"><code>ら<ruby>抜<rt>ぬ</rt></ruby>き<ruby>言<rt>こと</rt>葉<rt>ば</rt></ruby></code></font>. Também se aplica ao verbo `来る`.
 - Este verbo é a forma potencial: demonstra a capacidade da ação ser feita.
 - Verbos na forma potencial acompanham as partículas `を` ou `が`, sendo a última mais comum.
 - Em contextos formais, utiliza-se a forma plana + `ことができる`.

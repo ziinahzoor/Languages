@@ -56,7 +56,7 @@
 - <font size="5"><code><ruby>楽<rt>たの</rt></ruby>しい</code></font> Divertido/Aprazível
 - `うるさい` Barulhento/Irritante
 - `ウザイ` Irritante
-- <font size="5"><code><ruby>忙<rt>いそが</rt>しい</ruby></code></font> Ocupado
+- <font size="5"><code><ruby>忙<rt>いそが</rt></ruby>しい</code></font> Ocupado
 - <font size="5"><code><ruby>頭<rt>あたま</rt></ruby>がいい</code></font> Inteligente
     - Adjetivo `いい`
 - <font size="5"><code><ruby>賢<rt>かしこ</rt></ruby>い</code></font> Inteligente/Sábio
@@ -83,13 +83,13 @@
 - <font size="5"><code><ruby>短<rt>みじか</rt></ruby>い</code></font> Curto
 - <font size="5"><code><ruby>危<rt>あぶ</rt></ruby>ない</code></font> Perigoso
 - <font size="5"><code><ruby>涼<rt>すず</rt></ruby>しい</code></font> Refrescante/Gelado
-- <font size="5"><code><ruby>寒<rt>さむ</rt>い</ruby></code></font> Frio (clima, sensação)
+- <font size="5"><code><ruby>寒<rt>さむ</rt></ruby>い</code></font> Frio (clima, sensação)
     - `さぶい` Kansai-ben
-    - <font size="5"><code><ruby>冷<rt>つめ</rt>たい</ruby></code></font> Coisas
-- <font size="5"><code><ruby>暑<rt>あつ</rt>い</ruby></code></font> Quente (clima, sensação)
-    - <font size="5"><code><ruby>熱<rt>あつ</rt>い</ruby></code></font> Coisas
-- <font size="5"><code><ruby>暖<rt>あたた</rt>かい</ruby></code></font> Morno/Quentinho (clima, sensação)
-    - <font size="5"><code><ruby>温<rt>あたた</rt>かい</ruby></code></font> Coisas
+    - <font size="5"><code><ruby>冷<rt>つめ</rt></ruby>たい</code></font> Coisas
+- <font size="5"><code><ruby>暑<rt>あつ</rt></ruby>い</code></font> Quente (clima, sensação)
+    - <font size="5"><code><ruby>熱<rt>あつ</rt></ruby>い</code></font> Coisas
+- <font size="5"><code><ruby>暖<rt>あたた</rt></ruby>かい</code></font> Morno/Quentinho (clima, sensação)
+    - <font size="5"><code><ruby>温<rt>あたた</rt></ruby>かい</code></font> Coisas
     - `あったかい` Casual
 - `ぬるい` Morno/Em temperatura ambiente
 - <font size="5"><code><ruby>温<rt>おん</rt>暖<rt>だん</rt></ruby></code></font> Ameno (clima)
@@ -107,10 +107,10 @@
 - `あぶらっこい` Gorduroso/Oleoso
 - `かたじけない` Agradecido
 - <font size="5"><code><ruby>怖<rt>こわ</rt></ruby>い</code></font> Assustador
-- <font size="5"><code><ruby>少<rt>すく</rt>ない</ruby></code></font> Pouco(s)/Insuficiente
-    - Não pode ser usado atributivamente. Usa-se <font size="5"><code><ruby>少<rt>すこ</rt>し</ruby></code></font> no lugar.
-- <font size="5"><code><ruby>多<rt>おお</rt>い</ruby></code></font> Muito(s)/Demais/Numeroso
-    - Não pode ser usado atributivamente. Usa-se <font size="5"><code><ruby>多<rt>おお</rt>くの</ruby></code></font> no lugar.
+- <font size="5"><code><ruby>少<rt>すく</rt></ruby>ない</code></font> Pouco(s)/Insuficiente
+    - Não pode ser usado atributivamente. Usa-se <font size="5"><code><ruby>少<rt>すこ</rt></ruby>し</code></font> no lugar.
+- <font size="5"><code><ruby>多<rt>おお</rt></ruby>い</code></font> Muito(s)/Demais/Numeroso
+    - Não pode ser usado atributivamente. Usa-se <font size="5"><code><ruby>多<rt>おお</rt></ruby>くの</code></font> no lugar.
     - Em frases comparativas costuma significar "mais".
 - <font size="5"><code><ruby>軽<rt>かる</rt></ruby>い</code></font> Leve
 - <font size="5"><code><ruby>重<rt>おも</rt></ruby>い</code></font> Pesado
@@ -195,7 +195,7 @@
 - <font size="5"><code><ruby>素敵<rt>すてき</rt></ruby></code></font> Adorável
 - `すき` Gostável
     - `だいすき` Amável
-- <font size="5"><code><ruby>色<rt>いろ</rt>々</ruby></code></font> Diversos/Vários/Todo tipo
+- <font size="5"><code><ruby>色<rt>いろ</rt></ruby>々</code></font> Diversos/Vários/Todo tipo
     - <font size="5"><code><ruby>様<rt>さま</rt>々<rt>ざま</rt></ruby></code></font> Formal
 - <font size="5"><code><ruby>大<rt>たい</rt>変<rt>へん</rt></ruby></code></font> Trabalhoso/Problemático/Complicado/Difícil/Muito (Extremamante)
     - Mais relacionado ao esforço físico ou emocional.
@@ -429,11 +429,11 @@
 **São adjetivos usados relacionados a sentimentos, onde em outras linguagens geralmente são verbos.**
 
 - <font size="5"><code><ruby>欲<rt>ほ</rt></ruby>しい</code></font> Querível (Querer)
-- <font size="5"><code><ruby>好<rt>す</rt>き</ruby></code></font> Gostável (Gostar) `な`
-    - <font size="5"><code><ruby>大<rt>だい</rt>好<rt>す</rt>き</ruby></code></font> Amável (Amar) `な`
+- <font size="5"><code><ruby>好<rt>す</rt></ruby>き</code></font> Gostável (Gostar) `な`
+    - <font size="5"><code><ruby>大<rt>だい</rt>好<rt>す</rt></ruby>き</code></font> Amável (Amar) `な`
     - Também pode significar "preferível/preferido". "Preferido" também pode ser representado pelo substantivo <font size="5"><code>お<ruby>気<rt>き</rt></ruby>に<ruby>入<rt>い</rt></ruby>り</code></font> (Teineigo), que possui uma nuance de ser algo mais especial.
-- <font size="5"><code><ruby>嫌<rt>きら</rt>い</ruby></code></font> Desgostável/Odiável (Desgostar) `な`
-    - <font size="5"><code><ruby>大<rt>だい</rt>嫌<rt>きら</rt>い</ruby></code></font> Detestável `な`
+- <font size="5"><code><ruby>嫌<rt>きら</rt></ruby>い</code></font> Desgostável/Odiável (Desgostar) `な`
+    - <font size="5"><code><ruby>大<rt>だい</rt>嫌<rt>きら</rt></ruby>い</code></font> Detestável `な`
     - É mais utilizado com objetos e pessoas.
     - Tem uma conotação mais forte que `嫌`.
-- <font size="5"><code><ruby>痛<rt>い</rt>たい</ruby></code></font> Doloroso/Vergonhoso (Doer)
+- <font size="5"><code><ruby>痛<rt>い</rt></ruby>たい</code></font> Doloroso/Vergonhoso (Doer)

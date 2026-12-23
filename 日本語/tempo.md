@@ -281,14 +281,14 @@
 - <font size="5"><code><ruby>飛鳥<rt>あすか</rt></ruby></code></font> Asuka (538 - 710)
     - Formação do Estado Japonês com base no Chinês.
     - Introdução ao budismo.
-    - Mudança do nome do país de <font size="5"><code>倭<ruby><rt>わ</rt></ruby></code></font> para <font size="5"><code><ruby>日<rt>にっ</rt>本<rt>ぽん</rt></ruby></code></font>.
+    - Mudança do nome do país de <font size="5"><code><ruby>倭<rt>わ</rt></ruby></code></font> para <font size="5"><code><ruby>日<rt>にっ</rt>本<rt>ぽん</rt></ruby></code></font>.
 - <font size="5"><code><ruby>奈<rt>な</rt>良<rt>ら</rt></ruby></code></font> Nara (710 - 794)
     - Estabelecimento da primeira capital japonesa: <font size="5"><code><ruby>平<rt>へい</rt>城<rt>じょう</rt>京<rt>きょう</rt></ruby></code></font>, Nara atualmente.
     - Alta influência chinesa.
 - <font size="5"><code><ruby>平<rt>へい</rt>安<rt>あん</rt></ruby></code></font> Heian (794 - 1185)
     - Crescimento da cultura aristocrática.
     - Ascensão da classe militar (samurais) através da elite aristocrática.
-    - Capital movida para <font size="5"><code>平<rt>へい</rt>安<rt>あん</rt>京<ruby><rt>きょう</rt></ruby></code></font>, Quioto atualmente.
+    - Capital movida para <font size="5"><code><ruby>平<rt>へい</rt>安<rt>あん</rt>京<rt>きょう</rt></ruby></code></font>, Quioto atualmente.
     - Influência chinesa começava a declinar.
     - Surgimento do hiragana e katakana.
     - Fim do período clássico.

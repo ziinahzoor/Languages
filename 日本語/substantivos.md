@@ -217,7 +217,7 @@
 - `ブラシ` Escova
 - <font size="5"><code><ruby>敷<rt>し</rt></ruby>き<ruby>物<rt>もの</rt></ruby></code></font> Tapete/Carpete
 - <font size="5"><code><ruby>薬<rt>くすり</rt></ruby></code></font> Medicamento/Remédio
-- <font size="5"><code><ruby>痛<rt>いた</rt></ruby>み<ruby>み止<rt>ど</rt></ruby>め</code></font> Analgésico
+- <font size="5"><code><ruby>痛<rt>いた</rt></ruby>みみ<ruby>止<rt>ど</rt></ruby>め</code></font> Analgésico
 - `かつら` Peruca
 - `ひも` Fio
 - `ケーブル` Cabo
@@ -903,7 +903,7 @@
     - Também pode significar "desconforto" ou "pobreza", "falta de recursos".
 - <font size="5"><code><ruby>困<rt>こん</rt>難<rt>なん</rt></ruby></code></font> Dificuldade/Apuros
 - <font size="5"><code><ruby>苦<rt>く</rt>労<rt>ろう</rt></ruby></code></font> Dificuldade/Trabalho duro
-- <font size="5"><code><ruby>役<rt>やく</rt></rt></ruby></code></font> Papel/Função/Cargo/Utilidade
+- <font size="5"><code><ruby>役<rt>やく</rt></ruby></code></font> Papel/Função/Cargo/Utilidade
 - <font size="5"><code><ruby>役<rt>やく</rt>目<rt>め</rt></ruby></code></font> Dever/Responsabilidade/Incumbência
 - <font size="5"><code><ruby>受<rt>う</rt></ruby>け<ruby>持<rt>も</rt></ruby>ち</code></font> Encargo/Responsabilidade
 - <font size="5"><code><ruby>機<rt>き</rt>能<rt>のう</rt></ruby></code></font> Função/Funcionalidade
@@ -1035,7 +1035,7 @@
 - <font size="5"><code><ruby>資<rt>し</rt>格<rt>かく</rt></ruby></code></font> Qualificação
 - <font size="5"><code><ruby>形<rt>けい</rt>式<rt>しき</rt></ruby></code></font> Formalidade
 
-### <ruby>気<rt>き</rt>持<rt>も</rt>ち</ruby> - Sentimentos e Sensações
+### <ruby>気<rt>き</rt>持<rt>も</rt></ruby>ち - Sentimentos e Sensações
 
 - <font size="5"><code><ruby>気<rt>き</rt></ruby></code></font> Espírito/Alma/Ânimo/Mente/Consciência
 - <font size="5"><code><ruby>心<rt>こころ</rt></ruby></code></font> Coração/Alma
@@ -1538,7 +1538,7 @@
 - <font size="5"><code><ruby>海<rt>かい</rt>外<rt>がい</rt>旅<rt>りょ</rt>行<rt>こう</rt></ruby></code></font> Viagem ao exterior
 - <font size="5"><code><ruby>帰<rt>かえ</rt></ruby>り</code></font> Retorno/Volta pra casa
 - `デート` Encontro (romântico)
-- <font size="5"><code><ruby>待<rt>ま</rt>ち</ruby><ruby>合<rt>あ</rt></ruby>わせ</code></font> Encontro/Compromisso
+- <font size="5"><code><ruby>待<rt>ま</rt></ruby>ち<ruby>合<rt>あ</rt></ruby>わせ</code></font> Encontro/Compromisso
 - <font size="5"><code><ruby>出<rt>で</rt>会<rt>あ</rt></ruby>い</code></font> Encontro (neutro)
     - Geralmente indica a primeira vez em que duas partes se conectam.
 - <font size="5"><code><ruby>戦<rt>せん</rt>争<rt>そう</rt></ruby></code></font> Guerra

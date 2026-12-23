@@ -27,7 +27,7 @@
     - `あんさん` usado em Kansai
 - <font size="5"><code><ruby>彼<rt>かれ</rt></ruby></code></font> Ele
 - <font size="5"><code><ruby>彼<rt>かの</rt>女<rt>じょ</rt></ruby></code></font> Ela
-- <font size="5"><code><ruby>我<rt>われ</rt>々<rt>われ</rt></ruby>・<ruby>我<rt>われ</rt>ら</ruby></code></font> Nós (geralmente quando grupo ou instituição, ou formal)
+- <font size="5"><code><ruby>我<rt>われ</rt>々<rt>われ</rt></ruby>・<ruby>我<rt>われ</rt></ruby>ら</code></font> Nós (geralmente quando grupo ou instituição, ou formal)
 - `うち` Nós (feminino)
     - Também é utilizado por homens em contextos possessivos, principalmente quando "nós" se refere à família ou núcleo familiar.
 - <font size="5"><code><ruby>彼<rt>かれ</rt></ruby>ら</code></font> Eles/Elas
@@ -191,7 +191,7 @@
 - <font size="5"><code><ruby>何<rt>なに</rt></ruby></code></font> O que
     - <font size="5"><code><ruby>何<rt>なん</rt></ruby></code></font> Usado com certos sufixos
         - Geralmente contadores ou palavras começando com "d", "t" ou "n".
-    - <font size="5"><code><ruby>何<rt>なん</rt>の</ruby></code></font> Que/Qual(is)/De que/De qual(is)
+    - <font size="5"><code><ruby>何<rt>なん</rt></ruby>の</code></font> Que/Qual(is)/De que/De qual(is)
 - <font size="5"><code><ruby>誰<rt>だれ</rt></ruby></code></font> Quem
     - <font size="5"><code><ruby>何方<rt>どなた</rt></ruby></code></font> Honorífico (Sonkeigo)
         - Geralmente escrito somente com kana.

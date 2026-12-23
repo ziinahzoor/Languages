@@ -15,7 +15,7 @@
 - `いたるところ` Em todo lugar
     - Geralmente usado adverbialmente como `いたるところに`.
 - <font size="5"><code><ruby>現<rt>げん</rt>場<rt>ば</rt></ruby></code></font> Cena (de um evento, acidente, crime)
-- <font size="5"><code><ruby>置<rt>お</rt><ruby>き</ruby>場<rt>ば</rt></ruby></code></font> Lugar para colocar algo
+- <font size="5"><code><ruby>置<rt>お</rt></ruby>き<ruby>場<rt>ば</rt></ruby></code></font> Lugar para colocar algo
 - <font size="5"><code><ruby>会<rt>かい</rt>場<rt>じょう</rt></ruby></code></font> Local/Ponto de encontro
 - <font size="5"><code><ruby>辺<rt>へん</rt></ruby></code></font> Área/Região
 - <font size="5"><code><ruby>区<rt>く</rt>域<rt>いき</rt></ruby></code></font> Zona/Área delimitada
@@ -222,7 +222,7 @@
 - <font size="5"><code><ruby>屋<rt>や</rt>台<rt>たい</rt></ruby></code></font> Banca/Barraquinha/Carrinho
 - <font size="5"><code><ruby>病<rt>びょう</rt>室<rt>しつ</rt></ruby></code></font> Enfermaria
 - <font size="5"><code><ruby>百<rt>ひゃく</rt>円<rt>えん</rt>均<rt>きん</rt>一<rt>いち</rt></ruby></code></font> Loja de 1,99
-    - <font size="5"><code><ruby>百<rt>ひゃっ</rt>均<rt>きん</rt></rt></ruby></code></font> Abreviação
+    - <font size="5"><code><ruby>百<rt>ひゃっ</rt>均<rt>きん</rt></ruby></code></font> Abreviação
 - <font size="5"><code><ruby>運<rt>うん</rt>動<rt>どう</rt>場<rt>じょう</rt></ruby></code></font> Campo esportivo
 - <font size="5"><code><ruby>市<rt>し</rt>役<rt>やく</rt>所<rt>しょ</rt></ruby></code></font> Prefeitura
 - <font size="5"><code><ruby>牧<rt>ぼく</rt>場<rt>じょう</rt></ruby></code></font> Fazenda (de pecuária)/Rancho
@@ -278,7 +278,7 @@
     - Não precisa de partícula para se ligar a um verbo.
 - <font size="5"><code><ruby>先<rt>さき</rt></ruby></code></font> Depois de/Na frente de/Em frente
     - É mais abstrato que `前`, não indica uma posição específica, e sim uma direção, algo que vem "primeiro".
-- <font size="5"><code><ruby>後<rt>うし</rt>ろ</ruby></code></font> Atrás/Detrás
+- <font size="5"><code><ruby>後<rt>うし</rt></ruby>ろ</code></font> Atrás/Detrás
 - <font size="5"><code><ruby>前<rt>ぜん</rt>後<rt>ご</rt></ruby></code></font> Frente e trás
 - `フロント` Fronte
 - <font size="5"><code><ruby>奥<rt>おく</rt></ruby></code></font> Fundos/Interior
@@ -357,7 +357,7 @@
     </tr>
     <tr>
         <td><font size="5"><ruby>南<rt>なん</rt>西<rt>せい</rt></ruby></font></td>
-        <td><font size="5"><ruby>南<rt>みなみ</rt>・サウス</ruby></font></td>
+        <td><font size="5"><ruby>南<rt>みなみ</rt></ruby>・サウス</font></td>
         <td><font size="5"><ruby>南<rt>なん</rt>東<rt>とう</rt></ruby></font></td>
     </tr>
 </table>
@@ -547,7 +547,7 @@
 - <font size="5"><code><ruby>東<rt>とう</rt>京<rt>きょう</rt></ruby></code></font>
     - <font size="5"><code><ruby>江<rt>え</rt>戸<rt>ど</rt></ruby></code></font> Nome histórico
 
-#### <ruby>特<rt>とく</rt>別<rt>べつ</rt>区<rt>く</rt>・</ruby><ruby>区<rt>く</rt></ruby> Alas especiais
+#### <ruby>特<rt>とく</rt>別<rt>べつ</rt>区<rt>く</rt></ruby>・<ruby>区<rt>く</rt></ruby> Alas especiais
 
 - <font size="5"><code><ruby>荒<rt>あら</rt>川<rt>かわ</rt></ruby></code></font> Arakawa
 - <font size="5"><code><ruby>千<rt>ち</rt>代<rt>よ</rt>田<rt>だ</rt></ruby></code></font> Chiyoda

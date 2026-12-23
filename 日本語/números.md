@@ -358,7 +358,7 @@
 
 - 1 e 2 usam wago
 
-### <font size="5"><code><ruby>引<rt>び</rt>き</ruby></code></font> Desconto
+### <font size="5"><code><ruby>引<rt>び</rt></ruby>き</code></font> Desconto
 
 - Não é um contador propriamente dito, sendo na verdade um sufixo.
 

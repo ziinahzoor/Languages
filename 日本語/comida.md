@@ -255,7 +255,7 @@
 - `そば` Soba
     - Macarrão tipo espaguete feito inteiramente ou parcialmente com farinha de trigo sarraceno.
     - Também é um termo genérico para macarrão, como usado em `やきそば`, que é macarrão frito feito com farinha de trigo comum.
-    - <font size="5"><code><ruby>月<rt>つき</rt>見<rt>み</rt>そば</ruby></code></font> Soba com ovo cru
+    - <font size="5"><code><ruby>月<rt>つき</rt>見<rt>み</rt></ruby>そば</code></font> Soba com ovo cru
 - <font size="5"><code><ruby>拉麺<rt>ラーメン</rt></ruby></code></font> Lámen
     - Geralmente escrito em kana.
     - `カップラーメン` Cup-Noodles

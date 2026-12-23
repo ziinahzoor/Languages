@@ -205,7 +205,7 @@
         <td>Usado somente em posição Kamae</td>
     </tr>
     <tr>
-        <td><font size="5"><ruby>土</ruby></font></td>
+        <td><font size="5">土</font></td>
         <td>Terra</td>
         <td>つち</td>
         <td>(つちへん, Hen)</td>
@@ -289,7 +289,7 @@
         <td></td>
     </tr>
     <tr>
-    	<td><font size="5"><ruby>山</ruby></font></td>
+    	<td><font size="5">山</font></td>
         <td>Montanha</td>
         <td>やま</td>
         <td>(やまへん, Hen), (やまかんむり, Kanmuri)</td>
@@ -446,7 +446,7 @@
         <td>旡 (すでのつくり, Tsukuri)</td>
     </tr>
         <tr>
-        <td><font size="5"><ruby>⽇</ruby></font></td>
+        <td><font size="5">⽇</font></td>
         <td>Sol</td>
         <td>ひ・にち</td>
         <td>(ひへん・にちへん, Hen)</td>
@@ -459,13 +459,13 @@
         <td></td>
     </tr>
     <tr>
-        <td><font size="5"><ruby>月</ruby></font></td>
+        <td><font size="5">月</font></td>
         <td>Lua</td>
         <td>つき</td>
         <td>⺝ (つきへん, Hen)</td>
     </tr>
     <tr>
-        <td><font size="5"><ruby>木</ruby></font></td>
+        <td><font size="5">木</font></td>
         <td>Árvore</td>
         <td>き</td>
         <td>(きへん, Hen)</td>
@@ -526,13 +526,13 @@
         <td></td>
     </tr>
     <tr>
-        <td><font size="5"><ruby>⽔</ruby></font></td>
+        <td><font size="5">⽔</font></td>
         <td>Água</td>
         <td>みず</td>
         <td>氺 (したみず), 氵 (さんずい, Hen)</td>
     </tr>
     <tr>
-        <td><font size="5"><ruby>⽕</ruby></font></td>
+        <td><font size="5">⽕</font></td>
         <td>Fogo</td>
         <td>ひ</td>
         <td>(ひへん, Hen), 灬 (れっか・れんが, Ashi)</td>
@@ -689,7 +689,7 @@
         <td>(やへん, Hen)</td>
     </tr>
     <tr>
-        <td><font size="5"><ruby>石</ruby></font></td>
+        <td><font size="5">石</font></td>
         <td>Pedra</td>
         <td>いし</td>
         <td>(いしへん, Hen)</td>
@@ -858,7 +858,7 @@
         <td></td>
     </tr>
     <tr>
-        <td><font size="5"><ruby>⾋</ruby></font></td>
+        <td><font size="5">⾋</font></td>
         <td>Grama</td>
         <td>くさ</td>
         <td>艹・䒑 (くさかんむり, Kanmuri)</td>

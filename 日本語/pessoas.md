@@ -346,7 +346,7 @@
 - <font size="5"><code><ruby>身<rt>み</rt>内<rt>うち</rt></ruby></code></font> Parentes (próximos)
 - <font size="5"><code><ruby>親<rt>しん</rt>戚<rt>せき</rt></ruby></code></font> Parente
 
-### <ruby>血<rt>ち</rt></ruby>の<ruby>繋<rt>つな</rt>がり</ruby> - Por sangue
+### <ruby>血<rt>ち</rt></ruby>の<ruby>繋<rt>つな</rt></ruby>がり - Por sangue
 
 > [!NOTE]
 > Para explicitar que você e algum familiar são relacionados por sangue, pode-se usar <font size="5"><code><ruby>実<rt>じつ</rt></ruby>の</code></font>.
