@@ -1,3 +1,3 @@
-# Sætninger - Frases
+# Frases
 
 - `Hej` Oi/Olá
