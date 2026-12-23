@@ -11,7 +11,7 @@
     </tr>
     <tr>
         <th>Pronomes</th>
-        <td>11: Pessoais (nominativos, acusativos, dativos e genitivos), possessivos, reflexivos, relativos, demonstrativos, indefinidos e interrogativos</td>
+        <td>10: Pessoais (nominativos, acusativos, dativos e genitivos), possessivos, reflexivos, relativos, demonstrativos, indefinidos e interrogativos</td>
     </tr>
     <tr>
         <th>Omissão de pronomes</th>
@@ -23,7 +23,7 @@
     </tr>
     <tr>
         <th>Gêneros</th>
-        <td>3: Masculino (Maskulin), feminino (Feminin) e neutro (Neutral)</td>
+        <td>3: Masculino (Maskulin), feminino (Feminin) e neutro (Neutrum)</td>
     </tr>
     <tr>
         <th>Números</th>
@@ -39,11 +39,11 @@
     </tr>
     <tr>
         <th>Adjetivos</th>
-        <td>São flexionados em gênero, caso e número, exceto predicativamente; Predecem o substantivo</td>
+        <td>São flexionados em gênero, caso e número, exceto predicativamente; Precedem o substantivo</td>
     </tr>
     <tr>
         <th>Verbos</th>
-        <td>Conjugados em tempo, pessoa e voz; Terminam em <code>-en</code>, <code>-eln</code> ou <code>-ern</code></td>
+        <td>Conjugados em pessoa, número, tempo, modo e voz; Terminam em <code>-en</code>, <code>-eln</code> ou <code>-ern</code></td>
     </tr>
     <tr>
         <th>Cópula</th>
@@ -51,7 +51,7 @@
     </tr>
 	<tr>
 		<th>Formas verbais</th>
-		<td>4 finitas: Indicativo, subjuntivo, imperativo e condicional; 2 não-finitas: Infinitivo e particípio</td>
+		<td>3 finitas: Indicativo, subjuntivo (Konjunktiv I e II) e imperativo; 2 não-finitas: Infinitivo e particípio (I e II)<br>O condicional é formado com o Konjunktiv II (<code>würde</code> + infinitivo)</td>
 	</tr>
 	<tr>
 		<th>Tempos verbais</th>
@@ -67,19 +67,19 @@
     </tr>
 </table>
 
-- Para fazer perguntas, basta inverter o sujeito e o verbo.
-- Geralmente para se colocar um substantivo no feminino, basta acrescentar `in`.
+- Para fazer perguntas de sim ou não, basta inverter o sujeito e o verbo. Ex.: `Du bist müde` "Você está cansado" → `Bist du müde?` "Você está cansado?"
+- Geralmente para se colocar um substantivo no feminino, basta acrescentar `-in`. Ex.: `Lehrer` "professor" → `Lehrerin` "professora".
 - Para dizer "em casa", geralmente se usa `zu Hause`.
-- No caso acusativo, apenas palavras masculinas mudam de forma em relação ao caso nominativo.
+- No caso acusativo, apenas os artigos, pronomes e adjetivos masculinos mudam de forma em relação ao caso nominativo. Ex.: `der` → `den`, `ein` → `einen`.
 - `ß` é usado depois de vogais longas e ditongos. É semelhante a um "ss".
-- A negação `nicht` vem no fim da frase (e antes do verbo auxiliar, quando há um). Para adjetivos, vem antes do adjetivo.
+- A negação `nicht` geralmente vem no fim da frase, mas antes do verbo no infinitivo ou particípio, quando há um. Para adjetivos, advérbios e locuções preposicionais, vem antes deles.
 - Advérbios podem vir no começo da frase, no fim, ou logo após o verbo principal.
 - Verbos principais sempre ficam na segunda posição:
     - `Heute IST es kalt`, `Es IST heute kalt`, `Es IST kalt heute` "Hoje está frio".
-- Em frases modais (ou com verbos auxiliares), o verbo principal (finito) é conjugado na posição em que se encontra, e o verbo auxiliar permanece em uma forma infinita (infinitivo ou particípio) e vem no fim da frase.
-    - A negação vem antes do verbo auxiliar.
-- Substantivos também vão no fim da frase, porém antes do verbo auxiliar.
-- A ordem preferencial de locuções adpositivas e advérbios é: Tempo → Maneira → Local.
+- Em frases com verbos modais ou auxiliares, o verbo modal ou auxiliar é conjugado e fica na segunda posição, e o verbo principal vai para o fim da frase no infinitivo ou particípio. Ex.: `Ich kann heute nicht kommen` "Não posso vir hoje", `Ich habe das Buch gelesen` "Eu li o livro".
+    - A negação vem antes do verbo principal no fim da frase.
+- Os complementos (objetos, advérbios, etc.) ficam entre o verbo conjugado e o verbo no fim da frase.
+- A ordem preferencial de locuções adpositivas e advérbios é: Tempo → Causa → Maneira → Local (`TeKaMoLo`: temporal, kausal, modal, lokal).
 
 ## Artigos
 
@@ -146,5 +146,5 @@
     </tr>
 </table>
 
-- Em alguns termos, partes repetidas de uma palavra podem ser omitidas usando um hífen (`Auslassungsstrich`), de forma similar ao que ocorre no inglês com o apóstrofe, com a diferença que o Auslassungsstrich costuma omitir partes inteiras da palavra, como um sufixo. Ex.: Ao invés de escrever `Hinfahrt und Rückfahrt`, pode-se escrever `Hin- und Rückfahrt`
-- Para idade, o alemão segue a mesma ideia do ingles: `Jahre alt` "Years old".
+- Em alguns termos, partes repetidas de uma palavra podem ser omitidas usando um hífen (`Auslassungsstrich`), de forma similar ao que ocorre no inglês com o apóstrofo, com a diferença que o Auslassungsstrich costuma omitir partes inteiras da palavra, como um sufixo. Ex.: Ao invés de escrever `Hinfahrt und Rückfahrt`, pode-se escrever `Hin- und Rückfahrt`
+- Para idade, o alemão segue a mesma ideia do inglês: `Jahre alt` "Years old". Ex.: `Ich bin 20 Jahre alt` "Tenho 20 anos".
