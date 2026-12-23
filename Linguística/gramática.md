@@ -9,8 +9,8 @@
 - [`Sintaxe`](sintaxe.md): estuda como palavras e morfemas se combinam para formar locuções e orações. Não se preocupa com o significado das palavras, portanto "eu bebo pão" é uma oração sintaticamente correta.
     - `Ordem das palavras`: indica como a linguagem é estruturada em relação à posição do sujeito, verbo e objetos.
     - `Constituintes`: unidades de palavras que formam um todo coeso e hierárquico.
-    - `Relações gramaticais`: indica a função das constituintes nas orações.
-    - `Concordância` (Agreement): garante que os morfemas e palavras sejam consistentes uns com os outros dentro em relação aos aspectos semânticos.
+    - `Relações gramaticais`: indica a função dos constituintes nas orações.
+    - `Concordância` (Agreement): garante que os morfemas e palavras sejam consistentes uns com os outros em relação aos aspectos semânticos.
         - `Verbal`: garante que os verbos sejam consistentes com os sujeitos.
         - `Nominal`: garante que os substantivos sejam consistentes com os adjetivos, artigos, numerais e pronomes.
 - [`Semântica`](semântica.md): estuda o significado das palavras, como o sentido é formado e como o sentido de uma expressão complexa depende de suas partes.
@@ -24,14 +24,14 @@
 
 - `Acento agudo (´)`: Na maior parte dos idiomas costuma indicar uma vogal aberta ou longa.
 - <code>Acento grave (`)</code>: Possui várias funções conforme a língua. Pode indicar uma vogal curta ou grave, marcar a sílaba tônica, desambiguação de palavras, etc.
-- `Acento circunflexo (^)`: Costuma indicar a posição da sílaba tônica.
+- `Acento circunflexo (^)`: Costuma indicar uma vogal fechada (como no português) ou longa, ou uma letra que deixou de ser escrita (como no francês: _forêt_, antes _forest_).
 - `Trema ou diérese (¨)`: Costuma indicar que as vogais devem ser pronunciadas separadamente ao invés de ditongos.
 - `Til ou tilde (~)`: Indica nasalização das vogais.
 - `Mácron (¯)`: Costuma indicar que a vogal é longa.
 - `Braquia (˘)`: Costuma indicar que a vogal é curta.
-- `Caron (ˇ)`: Indica palatalização ou suavização das letras.
+- `Caron (ˇ)`: Costuma indicar uma consoante palatal ou pós-alveolar. Ex.: `č`, `š`, `ž`.
 - `Cedilha (¸)`: Costuma indicar que uma consoante deve ser pronunciada de forma sibilante.
-- `Anel (˚)`: Costuma ser encontrada em línguas escandinavas.
+- `Anel (˚)`: Costuma ser encontrado em línguas escandinavas. Ex.: `å`.
 
 ## Pontuação
 
@@ -50,14 +50,14 @@
     - `Independente` ou `Insubordinada`: Expressa um pensamento completo.
     - `Dependente` ou `Subordinada` (Subordinate clause): Expressa um pensamento que depende de outra oração.
         - `Relativa` (Relative): Modifica um substantivo, semelhante a um adjetivo. No português, é introduzida por um pronome relativo, como "que", "quem", "cujo", "onde", etc.
-        - `Substantiva` (Embedded): Age como um substantivo, seja sujeito ou complemento. No português, costuma ser introduzida por "que", "se" e outras palavras interrogativas.
+        - `Substantiva` (Content clause): Age como um substantivo, seja sujeito ou complemento. No português, costuma ser introduzida por "que", "se" e outras palavras interrogativas.
 - `Frase`, `Sentença` ou `Período` (Sentence): Conjunto de uma ou mais orações.
 
 ## Relações gramaticais
 
 - `Sujeito`: O ator principal da oração, quem realiza a ação do verbo. Controla o verbo.
 - `Tópico`: Sobre o que a frase fala. Não é necessariamente o sujeito: "O João - eu não suporto ele" ("João" é o tópico, "eu" é o sujeito).
-- `Predicado`: O que se é dito sobre o sujeito na oração. Modifica o sujeito.
+- `Predicado`: O que é dito sobre o sujeito na oração. Modifica o sujeito.
 - `Objeto direto`: Recipiente imediato da ação.
 - `Objeto indireto`: O que se beneficia da ação.
 
@@ -68,23 +68,23 @@
     - `Próprio`: Identifica uma única entidade e é utilizado para se referir a ela.
     - `Comum`: Representa classes de entidades.
 - `Pronome` (Pronoun): Substituto genérico de um substantivo.
-    - `Pessoal`: Se refere à entidades específicas.
+    - `Pessoal`: Se refere a entidades específicas.
         - `Reto` (Direct): Indica o sujeito da oração. Ex.: "eu"; "tu"; "nós".
         - `Oblíquo` (Oblique): Indica o complemento da oração.
             - `Átono` (Unstressed): Não é utilizado com preposição. No português, são pronomes `clíticos`. Ex.: "me"; "te"; "nos".
             - `Tônico` (Stressed): É utilizado com preposição. Ex.: "comigo"; "contigo"; "conosco"; "[para] ele".
         - `Disjuntivo`: Também chamado tônico. Porém além da função oblíqua, também pode ser utilizado sozinho. Enfatiza ou identifica a entidade a qual se refere. Ex. (Francês): "moi"; "toi"; "lui".
             - Além de ser usado após preposições, costuma ser usado após verbos para enfatizar objetos e também em comparações.
-    - `Possessivo`: Se refere à uma entidade baseado em sua relação com a pessoa gramatical. Ex.: "meu"; "teu"; "dele".
+    - `Possessivo`: Se refere a uma entidade baseado em sua relação com a pessoa gramatical. Ex.: "meu"; "teu"; "dele".
     - `Reflexivo`: Usado quando se quer indicar que o sujeito e objeto da oração são a mesma entidade. Ex.: "si"; "consigo". Ex. (Inglês): "myself"; "yourself"; "ourselves".
-    - `Demonstrativo`: Indica as entidades de que se fala e as distinguem de outras entidades. Ex.: "este"; "aquelas".
+    - `Demonstrativo`: Indica as entidades de que se fala e as distingue de outras entidades. Ex.: "este"; "aquelas".
         - `Proximal`: Indica uma entidade próxima ao locutor (primeira pessoa). Ex.: "este".
         - `Medial`: Indica uma entidade próxima ao ouvinte (segunda pessoa). Ex.: "esse".
         - `Distal`: Indica uma entidade que não está próxima nem do locutor e nem do ouvinte (terceira pessoa). Em linguagens que não possuem o demonstrativo medial, costuma ocupar seu lugar. Ex.: "aquele".
-    - `Recíproco`: Indica que duas ou mais entidades estão realizando a ação mutualmente. Ex.: "se". Ex. (Inglês): "each other"; "one another".
+    - `Recíproco`: Indica que duas ou mais entidades estão realizando a ação mutuamente. Ex.: "se". Ex. (Inglês): "each other"; "one another".
     - `Relativo`: Introduz uma oração subordinada. Ex.: "que"; "quem"; "onde".
     - `Interrogativo`: É utilizado para fazer perguntas. Ex.: "quem"; "o que"; "qual".
-    - `Indefinido`: Refere-se a entidades inespecíficas ou genéricas. Ex.: "alguém"; "nada"; "nunca"; "todos".
+    - `Indefinido`: Refere-se a entidades inespecíficas ou genéricas. Ex.: "alguém"; "nada"; "algo"; "todos".
         - `Universal`: Refere-se a todas as entidades. Ex.: "todo".
             - `Distributivo`: Refere-se a todas as entidades individualmente. Ex.: "cada".
         - `Existencial`: Refere-se a uma única entidade específica. Ex.: "alguém".
@@ -97,7 +97,7 @@
         - `Definido`: Especifica sobre qual entidade se fala. Ex.: "o"; "as".
         - `Indefinido`: Não se especifica sobre qual entidade se fala, se refere a qualquer membro de sua classe. Ex.: "uma"; "uns".
         - `Partitivo`: Parecido com o indefinido, mas serve para uma quantidade não especificada da classe de que se fala. Ex. (Francês): "du"; "de la"; "des".
-    - `Demonstrativo`: Indica as entidades de que se fala e as distinguem de outras entidades. Ex.: "esse"; "aquele". Assim como os pronomes, pode ser proximal, medial ou distal.
+    - `Demonstrativo`: Indica as entidades de que se fala e as distingue de outras entidades. Ex.: "esse"; "aquele". Assim como os pronomes, pode ser proximal, medial ou distal.
     - `Possessivo`: Indica de quem é a posse do substantivo. Às vezes chamados "adjetivos possessivos". Ex.: "meu"; "seu"; "nosso".
     - `Quantificador`: Indica o conjunto ou o número de entidades da classe que se descreve. Ex.: "cada"; "todo"; "algum".
 - `Verbo` (Verb): Ação, ocorrência ou estado de ser descrito em uma oração. Define o predicado. Ex.: "ler"
@@ -126,23 +126,23 @@
 - `Número`: Indica a quantidade de entidades. Ex.: Singular; plural; dual; coletivo.
 - `Pessoa`: Indica quem participa da ação. Ex.: Primeira pessoa (quem fala); Segunda pessoa (com quem se fala); Terceira pessoa (de quem se fala).
 - `Voz`: Indica a relação entre a ação do verbo e seus participantes. Ex.: Ativa, passiva, etc.
-- `Caso`: Indica a função gramatical de uma palavra na oração. Ex.: Nomitativo, acusativo, possessivo, etc.
+- `Caso`: Indica a função gramatical de uma palavra na oração. Ex.: Nominativo, acusativo, possessivo, etc.
 - `Gênero`: Indica a classe à qual determinadas palavras pertencem, sem necessariamente relacioná-las com qualidades do mundo real. Ex.: Masculino; feminino; neutro; animado; inanimado.
 - `Polidez` (Politeness): Indica respeito ou um relacionamento social.
 
 ### Forma verbal
 
-**Pode ser finita (variável: é conjugável quanto à número e pessoa) ou não-finita (invariável: não é conjugável quanto à número e pessoa).**
+**Pode ser finita (variável: é conjugável quanto a número e pessoa) ou não-finita (invariável: não é conjugável quanto a número e pessoa).**
 
 #### Modo (Forma finita)
 
 **Determina a postura da pessoa que fala em relação ao que ela fala.**
 
-- `Realis`: Indica afirmações ou fatos. Na maior parte das linguagens, constitui apenas do indicativo.
+- `Realis`: Indica afirmações ou fatos. Na maior parte das linguagens, constitui-se apenas do indicativo.
     - `Indicativo`: Indica uma afirmação ou fato.
 - `Irrealis`: Indica situações que não se sabe se ocorreram no momento em que o locutor está falando.
     - `Subjuntivo`: Indica uma hipótese ou desejo.
-        - Geralmente se utiliza com os advérbios/preposições "que", "se" e "quando".
+        - Geralmente se utiliza com as conjunções "que", "se" e "quando".
     - `Imperativo`: Indica ordens, sugestões ou pedidos.
     - `Condicional`: Indica uma proposição que depende de uma condição. No português, corresponde ao tempo futuro do pretérito.
     - `Optativo`: Indica desejos, preces e maldizeres. Essa função geralmente se encontra no subjuntivo de muitas linguagens.
@@ -152,7 +152,7 @@
 
 - `Infinitivo`: Forma não flexionada do verbo. Geralmente a forma verbal encontrada nos dicionários de grande parte das línguas. Pode ser usado como substantivo, adjetivo ou advérbio.
 - `Gerúndio`: Forma predominantemente nominal ou adverbial do verbo.
-    - Geralmente indica o presente perfeito.
+    - Geralmente indica uma ação em andamento.
     - No português, pode desempenhar funções semelhantes a um particípio presente.
 - `Particípio`: Forma predominantemente adjetival do verbo.
     - Também pode atuar de forma nominal e adverbial.
@@ -163,7 +163,7 @@
 - `Supino`: Forma nominal proposital do verbo. Indica o propósito quando usado com verbos de movimento.
 
 > [!IMPORTANT]
-> Os conceitos de gerúndio e o partícipio podem se sobrepor causar confusão. Para diferenciar as funções, basta considerar:
+> Os conceitos de gerúndio e particípio podem se sobrepor e causar confusão. Para diferenciar as funções, basta considerar:
 > Se a palavra, separada da oração, pode ser considerada um adjetivo, e dentro da oração atua de forma semelhante a um, então é particípio. Do contrário, é gerúndio.
 > Em línguas como o inglês, o gerúndio e o particípio do presente possuem a mesma forma, então a função das palavras só pode ser determinada dentro das orações. Ex.: "The man enjoys swimming" (gerúndio) e "The swimming man enjoys it" (particípio).
 
@@ -191,7 +191,7 @@
 - `Passiva`: O sujeito sofre a ação do verbo e é dito "paciente".
     - Costuma-se usar quando quer-se focar no objeto da frase na voz ativa, e em muitos casos quando não é possível identificar o sujeito da voz ativa.
 - `Reflexiva`: O sujeito realiza e sofre a ação do verbo, sendo agente e paciente. Geralmente acompanha um pronome reflexivo em algumas línguas.
-    - `Reciproca`: Voz reflexiva com mais de um agente e paciente, onde cada agente realiza a ação do verbo a cada paciente.
+    - `Recíproca`: Voz reflexiva com mais de um agente e paciente, onde cada agente realiza a ação do verbo a cada paciente.
 - `Média`: Similar à voz reflexiva, mas tem uma nuance mais intransitiva, sem necessariamente indicar que o sujeito está agindo sobre si mesmo.
 - `Médio-passiva`: Possui as funções média e passiva.
 - `Depoente`: É uma forma verbal onde o verbo é escrito na voz passiva ou média, mas é usado na voz ativa. Encontrada no latim, grego, sânscrito e nas línguas escandinavas.

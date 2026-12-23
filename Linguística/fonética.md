@@ -2,4 +2,4 @@
 
 ## Fonologia
 
-- `Fonema`: menor unidade fonética distinguível, um som básico único diferente o suficiente de qualquer outro dentro de uma linguagem.
+- `Fonema`: menor unidade sonora capaz de distinguir significados dentro de uma linguagem. Ex.: /p/ e /b/ em "pato" e "bato".

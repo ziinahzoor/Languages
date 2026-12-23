@@ -11,19 +11,19 @@
 
 - `Metáfora`: comparação implícita entre dois termos. Ex.: "Ele é um LEÃO".
 - `Alegoria`: uma metáfora estendida, existindo um sentido literal e outro figurado, com ambos semanticamente válidos. Ex.: "O capitão do barco estava perdido no mar" (O presidente da empresa não sabia que decisão tomar).
-- `Catacrese`: alteração não-figurada do sentido de uma palavra. Ex.: "DENTE de alho".
+- `Catacrese`: uso de uma palavra em sentido figurado por falta de um termo próprio, já incorporado ao uso comum. Ex.: "DENTE de alho".
 - `Comparação ou símile`: comparação explícita, usando uma palavra de comparação. Ex.: "Ele é COMO UM LEÃO".
 - `Analogia`: similar à comparação, mas busca-se explicitar a relação. Ex: "Ele é como um leão: feroz e sem medo".
 - `Metonímia`: substitui-se um termo por outro relacionado. Ex.: "A Coroa permitiu o evento" (troca do rei por um item que o representa).
     - `Sinédoque` (Synecdoche): substitui-se uma parte pelo todo ou vice-versa. Ex.: "Ela ficou sem teto" (troca da casa, todo, pela parte, teto).
     - `Perífrase`: substitui-se um termo próprio por uma série de palavras. Ex.: "É hora de ir à luta" (Ir trabalhar);
         - `Antonomásia`: substitui-se o nome de algo por outro nome, adjetivo ou termo que o identifique. Ex.: "O Rei do Pop" (Michael Jackson)
-- `Prosopopeia ou personificação`: utiliza-se seres ou conceitos inanimados como animados. Ex.: "O trovão rugia".
+- `Prosopopeia ou personificação`: atribuem-se características de seres animados a seres ou conceitos inanimados. Ex.: "O trovão rugia".
 - `Eufemismo`: atenuação de fatos ou ideias. Ex.: "Bateu as botas" (Morreu).
 - `Disfemismo`: oposto do eufemismo, tratando fatos ou ideias de forma depreciativa ou sarcástica. Ex.: "Foi jogar no Vasco" (Morreu).
 - `Hipérbole ou auxese`: exagero, intensificação de algo. Ex.: "Estou MORRENDO de saudades".
 - `Lítote ou lítotes`: junção de um eufemismo com uma ironia, esboçando uma ideia pela negação de seu contrário. Ex.: "Não é dos mais bonitos" (É feio).
-- `Ironia`: deixa-se subentendido o oposto do que se é dito. Ex.: "Que linda essa bagunça que você fez!".
+- `Ironia`: deixa-se subentendido o oposto do que é dito. Ex.: "Que linda essa bagunça que você fez!".
 - `Sinestesia`: sobreposição de sentidos humanos. Ex.: "Que som doce!"
 - `Hipálage`: transferência de uma característica para um termo próximo. Ex.: "Meu pai me deu um olhar furioso" (O pai é quem está furioso, não o olhar).
 - `Apóstrofe`: invocação, vocativo mais expressivo. Ex.: "Você não sabe, MEU FILHO, as consequências disto".
@@ -33,7 +33,7 @@
     - Não confundir com o vício de linguagem, que consiste em repetir conceitos desnecessariamente. Ex.: "Adiar pra depois".
 - `Gradação`: utiliza sequências para intensificar ou suavizar uma ideia. Pode ser ascendente (intensifica) ou descendente (suaviza). Ex.: "Estava frio, muito frio, congelando".
 - `Aliteração`: repetição de sons de consoante, criando um efeito rítmico. Ex.: "Três praTos de Trigo para Três Tigres TrisTes".
-- `Assonância` repetição de sons de vogal, criando um efeito rítmico. Ex.: "BorboletiNHA, TÁ NA coziNHA, FAzendo chocolate, PARA A MAdriNHA.".
+- `Assonância`: repetição de sons de vogal, criando um efeito rítmico. Ex.: "BorboletiNHA, TÁ NA coziNHA, FAzendo chocolate, PARA A MAdriNHA.".
 - `Paronomásia`: uso de palavras com sonoridade e grafia semelhantes, mas com significados diferentes, para criar um jogo de palavras. Ex.: "Quem casa quer casa".
 - `Onomatopeia`: reprodução de sons por meio de fonemas. Ex.: "BUM!" (Explosão)
 - `Silepse`: concordância gramatical ideológica. Pode ser de pessoa, gênero ou número. Ex.: "O brasileiro é forte. Eles trabalham duro".
