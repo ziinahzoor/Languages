@@ -3,7 +3,7 @@
 **O termo entre parênteses indica a forma da palavra quando recebe sufixos.**
 
 - `Lú` Hora/Ocasião
-- `Yá` Antes (Ago)
+- `Yá` Atrás (no tempo, como em "há dois anos")
 - `Sí` Agora
 - `Síra` Hoje
 - `Enar` Amanhã
@@ -11,7 +11,7 @@
 - `Artuilë` Manhã (bem cedo)
 - `Arin` Manhã
 - `Aurë` Dia (completo)
-- `Árë` Dia (do nascer ao por do sol)
+- `Árë` Dia (do nascer ao pôr do sol)
 - `Undómë` Crepúsculo
 - `Sinyë` Anoitecer
 - `Lómë` Noite
@@ -24,7 +24,7 @@
 
 ## <span style="font-family: 'Tengwar Annatar', sans-serif;">`N1+^j#</span> (Otsola) - Dias da Semana
 
-**A semana dos élficos (Enquië) possui somente seis dias. Os Númenorianos adicionaram o sétimo.**
+**A semana élfica (`Enquië`) possui somente seis dias. Os Númenorianos adicionaram o sétimo.**
 
 **O primeiro dia da semana élfica é o sábado.**
 
@@ -42,7 +42,7 @@
 - `Valanya/Tárion` Quinta-feira
     - Dia dos Valar
     - Sexta-feira no calendário Númenoriano.
-- `Ëarenya` Quinta-feita (Númenoriano)
+- `Eärenya` Quinta-feira (Númenoriano)
     - Dia do mar
 
 ## Estações
@@ -50,3 +50,4 @@
 - `Tuilë` Primavera
 - `Lairë` Verão
 - `Lasselanta` Outono
+- `Hrívë` Inverno

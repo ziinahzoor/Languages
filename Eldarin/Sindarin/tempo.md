@@ -2,7 +2,7 @@
 
 ## <span style="font-family: 'Tengwar Annatar', sans-serif;">2^j2#</span> (Odlad) - Dias da Semana
 
-**A semana dos élficos (Enquië) possui somente seis dias. Os Númenorianos adicionaram o sétimo.**
+**A semana élfica possui somente seis dias. Os Númenorianos adicionaram o sétimo.**
 
 **O primeiro dia da semana élfica é o sábado.**
 
@@ -20,5 +20,5 @@
 - `Orbelain/Rodyn` Quinta-feira
     - Dia dos Valar
     - Sexta-feira no calendário Númenoriano.
-- `Oraearon` Quinta-feita (Númenoriano)
+- `Oraearon` Quinta-feira (Númenoriano)
     - Dia do mar

@@ -3,7 +3,7 @@
 **O termo entre parênteses indica a forma da palavra quando recebe sufixos.**
 
 - `Enno` Pessoa
-- `Quendë` Elfos
+- `Quendë` Elfo
     - `Elda` Elfo (que foi para Aman)
     - `Avar` Elfo (que não foi para Aman)
 - `Nauco` Anão
@@ -13,8 +13,8 @@
 - `Lië` Pessoas/Povo
     - Também é um sufixo.
 - `Vendë` Donzela
-- `Nér(ner-)` Homem
-- `Nís(niss-)` Mulher
+- `Nér (ner-)` Homem
+- `Nís (niss-)` Mulher
 - `Nettë` Menina
 - `Winë` Bebê
 - `Samno` Construtor/Carpinteiro
@@ -30,8 +30,10 @@
 ## <span style="font-family: 'Tengwar Annatar', sans-serif;">5^,F</span> (Nossë) - Família
 
 - `Nostar` Pai/Mãe
+- `Atar` Pai
 - `Amil` Mãe
     - `Amya` Mamãe
+- `Yondo` Filho
 - `Seldë` Filha
 - `Néþa` Irmã
 - `Háno` Irmão

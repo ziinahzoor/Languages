@@ -1,6 +1,6 @@
 # Pessoas
 
-- `Edhel` Elfo (que foi para Aman)
+- `Edhel` Elfo
 - `Adan` Homem (Humano)
 - `Rían` Rainha
 - `Gwaith` Pessoas/Povo

@@ -1,6 +1,6 @@
 # Lugares
 
-- `Talan (-talam)` Chão
+- `Talan (talam-)` Chão
 - `Osto` Cidade
 - `Mallë` Rua
 - `Yanta` Ponte
@@ -20,7 +20,7 @@
 
 ## <span style="font-family: 'Tengwar Annatar', sans-serif;">aY`C</span> (Cöa) - Casa
 
-- `Mar (mard-)` Minha casa (Home)
+- `Mar (mard-)` Lar
 - `Sambë` Quarto
 - `Tarwa` Jardim
 - `Ramba` Parede

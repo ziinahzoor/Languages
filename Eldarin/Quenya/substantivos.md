@@ -44,7 +44,7 @@
 - `Fenna` Porta
 - `Salpa` Tigela
 - `Yulma` Copo
-- `Olpe` Garrafa
+- `Olpë` Garrafa
 - `Tamma` Ferramenta
 - `Paluhta` Mesa
 - `Calma` Lâmpada
@@ -83,7 +83,6 @@
 - `Tindë` Brilho
 - `Opto` Traseira
 - `Tulma` Evento
-- `Metta` Fim
 - `Óma` Voz/Vogal
 - `Nemesta` Aparência
 - `Þossë` Medo

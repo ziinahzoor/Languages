@@ -1,13 +1,13 @@
 # Verbos
 
 - `Ná-/Na-` Ser/Estar
-    - Só é obrigatório quando carrega um sufixo pronomial ou é flexionado em tempo.
+    - Só é obrigatório quando carrega um sufixo pronominal ou é flexionado em tempo.
 - `Lá-` Não ser/Não estar
 
 ## Básicos
 
 - `Mat-` Comer
-- `Sil-` Brilhar (com luz branco ou prata)
+- `Sil-` Brilhar (com luz branca ou prateada)
 - `Hir-` Encontrar/Achar
 - `Cap-` Pular
 - `Tec-` Escrever
@@ -69,15 +69,16 @@
 - `Uv-` Estar atrás de
 - `Pel-` Cercar/Rodear
 - `Rac-` Quebrar
-- `Mel-` Amar
 - `Váquet-` Recusar/Negar
 - `Tuc-` Puxar
 - `Loicar-` Errar/Fazer errado
+- `Ton-` Bater
 
 ## Derivados
 
 - `Lala-` Rir
-- `Caita-` Repousar/Jazer
+- `Caita-` Repousar/Jazer/Estar deitado
+    - Estar em uma posição horizontal
 - `Mitta-` Inserir/Interromper
 - `Tulta-` Chamar/Convocar
 - `Linda-` Cantar
@@ -92,15 +93,13 @@
 - `Moia-` Trabalhar
 - `Cucumba-` Assentir (repetidamente)
 - `Caranya-` Ficar vermelho
-- `Cenda-` Ler
+- `Cenda-` Ler/Examinar
 - `Fara-` Caçar/Perseguir
 - `Nwara-` Roer
 - `Tana-` Mostrar/Indicar
 - `Orta-` Levantar/Ascender
 - `Hanya-` Entender
 - `Harya-` Ter/Possuir
-- `Caita-` Deitar/Estar deitado
-    - Estar em uma posição horizontal
 - `Lemya-` Ficar/Permanecer
 - `Poita-` Limpar
 - `Lahta-` Atravessar
@@ -139,7 +138,7 @@
 - `Húta-` Xingar
 - `Carpa-` Falar
 - `Cesta-` Buscar/Procurar
-- `Mína-` Ansear para ir/começar
+- `Mína-` Ansiar para ir/começar
 - `Hosta-` Coletar
 - `Apanta-` Demonstrar/Explicar
 - `Narta-` Acender
@@ -156,9 +155,7 @@
 - `Panya-` Consertar
 - `Arca-` Peticionar/Orar/Rezar
 - `Menta-` Enviar
-- `Ton-` Bater
 - `Rihta-` Sacudir
-- `Cenda-` Examinar
 - `Taita-` Estender/Prolongar
 - `Lasta-` Ouvir
 - `Rehta-` Salvar/Resgatar

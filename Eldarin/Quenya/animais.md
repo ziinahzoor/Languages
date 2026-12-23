@@ -1,4 +1,4 @@
-# <span style="font-family: 'Tengwar Annatar', sans-serif;">j#t#5%</span> (Lamani) Animais
+# <span style="font-family: 'Tengwar Annatar', sans-serif;">j#t#5%</span> (Lamani) - Animais
 
 **O termo entre parênteses indica a forma da palavra quando recebe sufixos.**
 
@@ -16,7 +16,7 @@
 
 ## <span style="font-family: 'Tengwar Annatar', sans-serif;">alUt#6</span> (Cuimar) - Criaturas
 
-- `Valarauco` Demônio de poder
+- `Valarauco` Balrog/Demônio de poder
 
 ## Relacionado
 
